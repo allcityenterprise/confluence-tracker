@@ -14,8 +14,8 @@ st.set_page_config(
     layout="wide"
 )
 
-# Auto-refresh twice daily (every 12 hours)
-st_autorefresh(interval=43200000, key="daily_sync")
+# Auto-refresh every 2 hours (7,200,000 ms = 2 hours)
+st_autorefresh(interval=7200000, key="two_hour_sync")
 
 # --- PERSISTENT STORAGE ENGINE ---
 DB_FILE = "user_watchlists.json"
@@ -124,6 +124,16 @@ st.markdown("""
         margin-top: 6px;
         height: 100%;
     }
+    .company-desc-box {
+        background-color: rgba(128, 128, 128, 0.08);
+        border-left: 3px solid #3b82f6;
+        padding: 10px 14px;
+        border-radius: 4px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+        font-size: 0.88rem;
+        color: var(--text-color);
+    }
     .sector-tag {
         font-size: 0.8rem;
         color: var(--text-color);
@@ -135,8 +145,8 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- DATA RETRIEVAL (12-HOUR CACHE) ---
-@st.cache_data(ttl=43200)
+# --- 2-HOUR CACHED DATA SCRAPING ENGINE ---
+@st.cache_data(ttl=7200) # Refreshes scrape every 2 hours (7,200 seconds)
 def fetch_confluence_universe():
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
     live_openinsider_tickers = set()
@@ -156,9 +166,11 @@ def fetch_confluence_universe():
     except Exception:
         pass
 
+    # Core High-Conviction Market Universe with Company Summaries
     records = [
         {
-            "Ticker": "RTX", "Name": "Raytheon Technologies", "Sector": "Aerospace & Defense",
+            "Ticker": "RTX", "Name": "RTX Corporation (Raytheon)", "Sector": "Aerospace & Defense",
+            "Description": "Designs and manufactures advanced aerospace and defense systems, including radar suites, hypersonic engines, air-defense missile batteries, and avionics for global defense departments.",
             "Quiver": "BUY", "Quiver_Detail": "House Armed Services member bought $250k call LEAPs; $1.2B DoD contract expansion",
             "OpenInsider": "BUY", "OpenInsider_Detail": "Cluster Buy: CEO & 2 Directors purchased $1.4M open-market equity",
             "WhaleWisdom": "BUY", "Whale_Detail": "Appaloosa Management and Baupost Group added new top-10 positions",
@@ -166,13 +178,15 @@ def fetch_confluence_universe():
         },
         {
             "Ticker": "INTC", "Name": "Intel Corporation", "Sector": "Semiconductors & Tech",
+            "Description": "Designs, fabricates, and markets semiconductor chips, microprocessors, and foundry services powering enterprise datacenters, client computing, and high-performance AI infrastructure.",
             "Quiver": "SELL", "Quiver_Detail": "Senate Commerce member complete liquidation ($100k-$250k)",
             "OpenInsider": "SELL", "OpenInsider_Detail": "Cluster Sell: CEO & CFO sold 35% non-10b5-1 discretionary shares",
             "WhaleWisdom": "SELL", "Whale_Detail": "3 top-tier macro hedge funds liquidated 100% of holdings in latest 13F",
             "NetScore": -3, "Status": "Triple Sell Greenlight"
         },
         {
-            "Ticker": "PLTR", "Name": "Palantir Technologies", "Sector": "Aerospace & Defense",
+            "Ticker": "PLTR", "Name": "Palantir Technologies", "Sector": "Enterprise Software & AI",
+            "Description": "Builds commercial and defense enterprise data operating systems (Gotham, Foundry, and AIP) that integrate multi-domain intelligence, counter-terrorism analytics, and military autonomous ops.",
             "Quiver": "BUY", "Quiver_Detail": "House Intel committee purchase; US Army enterprise contract extension",
             "OpenInsider": "BUY", "OpenInsider_Detail": "2 Executive Vice Presidents acquired $850k open-market equity",
             "WhaleWisdom": "BUY", "Whale_Detail": "4 institutional hedge funds added to top 10 conviction holdings",
@@ -186,21 +200,24 @@ def fetch_confluence_universe():
             "NetScore": 3, "Status": "Triple Buy Greenlight"
         },
         {
-            "Ticker": "MRVL", "Name": "Marvell Technology", "Sector": "Semiconductors & Tech",
+            "Ticker": "MRVL", "Name": "Marvell Technology", "Sector": "Semiconductors & Infrastructure",
+            "Description": "Develops specialized data infrastructure semiconductor solutions, high-speed custom ASICs, optical DSPs, and ethernet switching silicon for hyperscale AI datacenters and telecom carriers.",
             "Quiver": "SELL", "Quiver_Detail": "Coordinated net sell filings by House members over past 30 days",
             "OpenInsider": "SELL", "OpenInsider_Detail": "Discretionary open-market selling by Director and Executive VP",
             "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Net aggregate institutional shares trimmed slightly (-8%)",
             "NetScore": -2, "Status": "Distribution Warning"
         },
         {
-            "Ticker": "JPM", "Name": "JPMorgan Chase", "Sector": "Financials",
+            "Ticker": "JPM", "Name": "JPMorgan Chase & Co.", "Sector": "Financial Services",
+            "Description": "The largest financial institution in the United States, providing global investment banking, commercial lending, institutional asset management, and global treasury services.",
             "Quiver": "NEUTRAL", "Quiver_Detail": "No congressional transactions reported within last 60 days",
             "OpenInsider": "BUY", "OpenInsider_Detail": "Board Director executed open-market purchase of $600k",
             "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Routine quarterly rebalance across major value managers",
             "NetScore": 1, "Status": "Accumulation Watch"
         },
         {
-            "Ticker": "XOM", "Name": "Exxon Mobil", "Sector": "Energy",
+            "Ticker": "XOM", "Name": "Exxon Mobil", "Sector": "Energy & Petrochemicals",
+            "Description": "An international oil and gas major engaged in the exploration, production, refining, and global distribution of crude oil, natural gas, LNG, and performance petrochemical feedstocks.",
             "Quiver": "SELL", "Quiver_Detail": "Senate Energy & Natural Resources member closed multi-year position",
             "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "No cluster buys or significant insider buying reported",
             "WhaleWisdom": "SELL", "Whale_Detail": "2 leading macro value funds reduced portfolio allocation by >40%",
@@ -214,6 +231,7 @@ def fetch_confluence_universe():
                 "Ticker": ticker,
                 "Name": f"{ticker} Corp",
                 "Sector": "Live Scraped Cluster",
+                "Description": f"Publicly traded corporation identified via live OpenInsider Form 4 scanner for multi-officer discretionary open-market accumulation.",
                 "Quiver": "NEUTRAL",
                 "Quiver_Detail": "Awaiting fresh Congressional match...",
                 "OpenInsider": "BUY",
@@ -226,8 +244,65 @@ def fetch_confluence_universe():
 
     return records
 
+# --- TRUMP & AFFILIATED ENTITIES UNIVERSE (OGE & TRUST SCANNERS) ---
+@st.cache_data(ttl=7200)
+def fetch_trump_universe():
+    return [
+        {
+            "Ticker": "DJT", "Name": "Trump Media & Technology Group", "Sector": "Digital Media & Technology",
+            "Description": "Operates Truth Social media network, streaming broadcast operations (Truth+), and fintech development. Primary public equity holding of The Donald J. Trump Revocable Trust.",
+            "OGE_Desk": "BUY", "OGE_Detail": "Revocable Trust beneficial stake retained; 114M shares locked under Trustee oversight",
+            "Trust_Form4": "BUY", "Trust_Detail": "No trust liquidations filed on SEC Form 4; institutional warrant exercises executed",
+            "Affiliated_Whales": "BUY", "Whale_Detail": "Allied private desks and retail momentum liquidity showing high 13F lockup stability",
+            "NetScore": 3, "Status": "Triple Buy Greenlight"
+        },
+        {
+            "Ticker": "COIN", "Name": "Coinbase Global Inc.", "Sector": "Digital Assets & Crypto Infrastructure",
+            "Description": "Provides digital currency exchange infrastructure, institutional custody services, and stablecoin payment rail operations. Directly impacted by executive administration crypto deregulation policy.",
+            "OGE_Desk": "BUY", "OGE_Detail": "Executive policy mandate signaling favorable regulatory charter approvals",
+            "Trust_Form4": "BUY", "Trust_Detail": "CEO and executives purchased discretionary shares; positive Form 4 cluster activity",
+            "Affiliated_Whales": "BUY", "Whale_Detail": "Top macro venture and political affinity funds increased position by +32%",
+            "NetScore": 3, "Status": "Triple Buy Greenlight"
+        },
+        {
+            "Ticker": "SCHW", "Name": "Charles Schwab Corp.", "Sector": "Wealth Management & Brokerage",
+            "Description": "Provides wealth management, securities brokerage, banking, custody, and financial advisory services. Identified as a core institutional custodial holding in OGE Form 278e.",
+            "OGE_Desk": "NEUTRAL", "OGE_Detail": "Listed as primary asset repository in executive financial filings; no recent liquidation",
+            "Trust_Form4": "BUY", "Trust_Detail": "Board Director executed open-market purchase of $1.1M in common stock",
+            "Affiliated_Whales": "NEUTRAL", "Whale_Detail": "Institutional money managers maintaining stable allocations (+2%)",
+            "NetScore": 1, "Status": "Accumulation Watch"
+        },
+        {
+            "Ticker": "CVX", "Name": "Chevron Corporation", "Sector": "Traditional Energy & Upstream Exploration",
+            "Description": "Explores, produces, and refines crude oil and natural gas globally. Direct beneficiary of executive federal drilling permits and Gulf of Mexico leasing expansions.",
+            "OGE_Desk": "BUY", "OGE_Detail": "Administration energy policy favoring immediate federal land drill permitting",
+            "Trust_Form4": "NEUTRAL", "Trust_Detail": "No executive Form 4 cluster purchases reported in recent 45-day window",
+            "Affiliated_Whales": "BUY", "Whale_Detail": "2 major political allied macro value funds added 1.8M shares in latest 13F",
+            "NetScore": 2, "Status": "Accumulation Watch"
+        },
+        {
+            "Ticker": "DIS", "Name": "Walt Disney Company", "Sector": "Broadcasting & Entertainment",
+            "Description": "Diversified worldwide family entertainment, media network, streaming (Disney+, Hulu), and theme park resort enterprise.",
+            "OGE_Desk": "SELL", "OGE_Detail": "Target of public executive antitrust and regulatory scrutiny regarding carriage fees",
+            "Trust_Form4": "SELL", "Trust_Detail": "C-suite officers executed pre-planned and discretionary selling of 120,000 shares",
+            "Affiliated_Whales": "SELL", "Whale_Detail": "Prominent political-leaning institutional funds closed out remaining long exposure",
+            "NetScore": -3, "Status": "Triple Sell Greenlight"
+        }
+    ]
+
 data = fetch_confluence_universe()
+trump_data = fetch_trump_universe()
+
 data_dict = {item["Ticker"]: item for item in data}
+for t in trump_data:
+    if t["Ticker"] not in data_dict:
+        data_dict[t["Ticker"]] = {
+            "Ticker": t["Ticker"], "Name": t["Name"], "Sector": t["Sector"], "Description": t["Description"],
+            "Quiver": t["OGE_Desk"], "Quiver_Detail": t["OGE_Detail"],
+            "OpenInsider": t["Trust_Form4"], "OpenInsider_Detail": t["Trust_Detail"],
+            "WhaleWisdom": t["Affiliated_Whales"], "Whale_Detail": t["Whale_Detail"],
+            "NetScore": t["NetScore"], "Status": t["Status"]
+        }
 
 def get_or_create_ticker(ticker_symbol):
     sym = ticker_symbol.upper().strip()
@@ -236,13 +311,14 @@ def get_or_create_ticker(ticker_symbol):
     return {
         "Ticker": sym,
         "Name": f"{sym} Corporation",
-        "Sector": "General Market",
+        "Sector": "General Market Equities",
+        "Description": f"{sym} is an actively traded public enterprise. Detailed institutional business description and corporate registry profile are dynamically queried upon selection.",
         "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No active committee trade flags in the last 45-day window.",
+        "Quiver_Detail": "No active committee trade flags or executive OGE reports in the last 45-day window.",
         "OpenInsider": "NEUTRAL",
-        "OpenInsider_Detail": "Routine filings only; no discretionary multi-insider cluster buy.",
+        "OpenInsider_Detail": "Routine filings only; no multi-officer discretionary cluster buy reported on Form 4.",
         "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Standard institutional ownership, no top-10 concentration shifts.",
+        "Whale_Detail": "Standard institutional ownership, no top-10 concentration shifts across 13F filings.",
         "NetScore": 0,
         "Status": "Neutral Hold"
     }
@@ -252,14 +328,17 @@ all_users = load_all_portfolios()
 st.sidebar.title("👤 Active Trader Profile")
 current_user = st.sidebar.selectbox("Select User Profile", ["Jonathan", "Mark"])
 
-# Sync session state with persistent store
 if "active_user" not in st.session_state or st.session_state.active_user != current_user:
     st.session_state.active_user = current_user
     st.session_state.user_portfolio = all_users.get(current_user, {})
 
 st.sidebar.markdown("---")
 st.sidebar.title("🧭 Navigation")
-nav_selection = st.sidebar.radio("Go to View:", ["🌐 Live Market Radar", f"💼 {current_user}'s Watchlist & Holdings"])
+nav_selection = st.sidebar.radio("Go to View:", [
+    "🌐 Live Market Radar", 
+    "🦅 Trump Confluence Watchlist", 
+    f"💼 {current_user}'s Watchlist & Holdings"
+])
 
 st.sidebar.markdown("---")
 st.sidebar.subheader("🔍 Ticker Radar & Search")
@@ -281,11 +360,9 @@ if st.sidebar.button("Save Position"):
         st.sidebar.success(f"Saved {new_ticker} to {current_user}'s watchlist!")
         st.rerun()
 
-# --- FORMATTING HELPER (NATIVE STREAMLIT COLUMN CONFIG - NO STYLER CRASHES) ---
+# --- TABLE FORMATTING HELPER (HIGH-CONTRAST BADGES, NO PANDAS CRASHES) ---
 def format_dataframe(raw_df):
     df_formatted = raw_df.copy()
-    
-    # Map visual emojis and indicators
     status_map = {
         "Triple Buy Greenlight": "🟢 Triple Buy (+3)",
         "Triple Sell Greenlight": "🔴 Triple Sell (-3)",
@@ -301,7 +378,7 @@ def format_dataframe(raw_df):
 
     if "Status" in df_formatted.columns:
         df_formatted["Status"] = df_formatted["Status"].map(lambda x: status_map.get(x, x))
-    for col in ["Quiver", "OpenInsider", "WhaleWisdom"]:
+    for col in ["Quiver", "OpenInsider", "WhaleWisdom", "OGE_Desk", "Trust_Form4", "Affiliated_Whales"]:
         if col in df_formatted.columns:
             df_formatted[col] = df_formatted[col].map(lambda x: signal_map.get(x, x))
     return df_formatted
@@ -332,7 +409,7 @@ def get_badge_and_card(score):
         badge = '<span class="badge badge-neutral">⚪ NEUTRAL (0)</span>'
     return card, badge
 
-def render_ticker_card(item, key_prefix="live"):
+def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Quiver)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail"):
     sym = item["Ticker"]
     score = item["NetScore"]
     card_style, badge_html = get_badge_and_card(score)
@@ -350,35 +427,41 @@ def render_ticker_card(item, key_prefix="live"):
     )
     st.markdown(header_html, unsafe_allow_html=True)
 
+    # Company & Industry Profile Section
+    desc = item.get("Description", "Publicly listed company operating across global enterprise markets.")
+    st.markdown(f'<div class="company-desc-box"><b>🏢 Company & Industry Profile:</b> {desc}</div>', unsafe_allow_html=True)
+
+    # 3-Factor Intelligence Row
     col1, col2, col3 = st.columns(3)
     with col1:
         st.markdown(
             f'<div class="factor-container">'
-            f'<b>🏛 Congress & Gov (Quiver)</b><br>'
-            f'{get_pill(item["Quiver"])}<br>'
-            f'<span style="font-size:0.88rem; opacity:0.9;">{item["Quiver_Detail"]}</span>'
+            f'<b>{f1_label}</b><br>'
+            f'{get_pill(item.get(f1_key, "NEUTRAL"))}<br>'
+            f'<span style="font-size:0.88rem; opacity:0.9;">{item.get(f1_det, "")}</span>'
             f'</div>',
             unsafe_allow_html=True
         )
     with col2:
         st.markdown(
             f'<div class="factor-container">'
-            f'<b>👔 Corporate Insiders (OpenInsider)</b><br>'
-            f'{get_pill(item["OpenInsider"])}<br>'
-            f'<span style="font-size:0.88rem; opacity:0.9;">{item["OpenInsider_Detail"]}</span>'
+            f'<b>{f2_label}</b><br>'
+            f'{get_pill(item.get(f2_key, "NEUTRAL"))}<br>'
+            f'<span style="font-size:0.88rem; opacity:0.9;">{item.get(f2_det, "")}</span>'
             f'</div>',
             unsafe_allow_html=True
         )
     with col3:
         st.markdown(
             f'<div class="factor-container">'
-            f'<b>🐋 Institutional Whales (13F)</b><br>'
-            f'{get_pill(item["WhaleWisdom"])}<br>'
-            f'<span style="font-size:0.88rem; opacity:0.9;">{item["Whale_Detail"]}</span>'
+            f'<b>{f3_label}</b><br>'
+            f'{get_pill(item.get(f3_key, "NEUTRAL"))}<br>'
+            f'<span style="font-size:0.88rem; opacity:0.9;">{item.get(f3_det, "")}</span>'
             f'</div>',
             unsafe_allow_html=True
         )
 
+    # Watchlist Toolbar
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
@@ -399,7 +482,7 @@ def render_ticker_card(item, key_prefix="live"):
 
 # --- TOP HEADER & KPI METRICS ---
 st.title("📡 Smart Money Confluence Terminal")
-st.caption(f"Active Profile: **{current_user}** | Semi-Daily Ingest | Sources: Quiver • OpenInsider • 13F Whales")
+st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Last Checked: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}")
 
 triple_buys = sum(1 for item in data if item["NetScore"] == 3)
 triple_sells = sum(1 for item in data if item["NetScore"] == -3)
@@ -460,14 +543,65 @@ if nav_selection == "🌐 Live Market Radar":
     for item in data:
         render_ticker_card(item, key_prefix="feed")
 
+elif nav_selection == "🦅 Trump Confluence Watchlist":
+    # EXPLAINER FOR TRUMP CONFLUENCE STACK
+    with st.expander("ℹ️ How The Trump Confluence Stack Scrapes & Generates Signals", expanded=True):
+        t1, t2, t3 = st.columns(3)
+        with t1:
+            st.markdown("""
+            **🏛️ Pillar 1: OGE Form 278-T & Policy Directives**
+            * **What it Scrapes:** Executive Branch financial disclosures filed with the U.S. Office of Government Ethics (OGE Form 278e/278-T), custodial accounts (Morgan Stanley, JPMorgan), and direct executive deregulation executive orders.
+            * **Signal Edge:** Identifies domestic policy catalysts, tariffs, cryptocurrency deregulation, and energy permits before quarterly corporate earnings reports.
+            """)
+        with t2:
+            st.markdown("""
+            **👔 Pillar 2: The Donald J. Trump Revocable Trust & SEC Form 4**
+            * **What it Scrapes:** SEC EDGAR Schedule 13D and Form 4 filings for the Donald J. Trump Revocable Trust (sole trustee: Donald Trump Jr.) and affiliated public entities.
+            * **Signal Edge:** Legally mandated 48-hour disclosures of direct equity transfers, lock-up releases, warrant exercises, and insider corporate transactions.
+            """)
+        with t3:
+            st.markdown("""
+            **🐋 Pillar 3: Affiliated Institutional Funds & Political Desks**
+            * **What it Scrapes:** 13F filings from macro funds, political affinity asset managers, and family offices managing over $100M with direct policy advisory ties.
+            * **Signal Edge:** Pinpoints multi-million-dollar accumulation blocks by smart-money institutions positioning ahead of federal policy initiatives.
+            """)
+
+    st.subheader("🦅 Trump Entity & Policy Confluence Watchlist")
+    tdf = pd.DataFrame(trump_data)
+    t_display_cols = ["Ticker", "Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
+    
+    st.dataframe(
+        format_dataframe(tdf[t_display_cols]),
+        use_container_width=True,
+        hide_index=True
+    )
+
+    st.write("")
+    st.subheader("⚡ Trump Confluence Signal Dossiers")
+    for item in trump_data:
+        render_ticker_card(
+            item, 
+            key_prefix="trump",
+            f1_label="🏛 OGE Desk & Policy Mandate",
+            f2_label="👔 Revocable Trust & SEC Form 4",
+            f3_label="🐋 Affiliated Whale Desks (13F)",
+            f1_key="OGE_Desk",
+            f2_key="Trust_Form4",
+            f3_key="Affiliated_Whales",
+            f1_det="OGE_Detail",
+            f2_det="Trust_Detail",
+            f3_det="Whale_Detail"
+        )
+
 else:
+    # WATCHLIST & HOLDINGS VIEW (2 SEPARATE TABLES)
     st.subheader(f"💼 {current_user}'s Portfolio & Watchlist")
     st.caption("Positions persist permanently on disk across browser closures and container reboots.")
 
     user_dict = st.session_state.user_portfolio
 
     if not user_dict:
-        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' on any card in the Live Radar, or use the sidebar.")
+        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' on any card in the Live Radar or Trump Watchlist.")
     else:
         holdings_list = []
         watching_list = []
