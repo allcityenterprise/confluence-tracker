@@ -499,7 +499,7 @@ def resolve_and_fetch_ticker(user_query):
         "error": f"'{user_query}' could not be verified on Yahoo Finance or major stock exchanges. Please enter a valid company name or official ticker symbol."
     }
 
-# --- SIDEBAR: USER & NAVIGATION ---
+# --- SIDEBAR: CLEANED NAVIGATION & SEARCH ONLY ---
 all_users = load_all_portfolios()
 st.sidebar.title("👤 Active Trader Profile")
 current_user = st.sidebar.selectbox("Select User Profile", ["Jonathan", "Mark"])
@@ -519,27 +519,6 @@ nav_selection = st.sidebar.radio("Go to View:", [
 st.sidebar.markdown("---")
 st.sidebar.subheader("🔍 Ticker Radar & Search")
 search_input = st.sidebar.text_input("Look Up Any Ticker or Company", placeholder="e.g. Raytheon, RTX, Disney, DIS").strip()
-
-st.sidebar.markdown("---")
-st.sidebar.subheader(f"➕ Add to {current_user}'s Watchlist")
-new_input = st.sidebar.text_input("Ticker or Company", placeholder="e.g. Apple or AAPL").strip()
-pos_type = st.sidebar.selectbox("Category", ["Holding (Active Position)", "Watching (Pending Entry)"])
-pos_note = st.sidebar.text_input("Strategy Thesis", placeholder="e.g. 6-12 month defense rollout")
-
-if st.sidebar.button("Save Position"):
-    if new_input:
-        resolved_item = resolve_and_fetch_ticker(new_input)
-        if resolved_item and resolved_item.get("Name"):
-            real_sym = resolved_item["Ticker"]
-            st.session_state.user_portfolio[real_sym] = {
-                "Type": "Holding" if "Holding" in pos_type else "Watching",
-                "Notes": pos_note if pos_note else "Added manually"
-            }
-            save_portfolio(current_user, st.session_state.user_portfolio)
-            st.sidebar.success(f"Verified & Saved {real_sym} ({resolved_item['Name']}) to {current_user}'s watchlist!")
-            st.rerun()
-        else:
-            st.sidebar.error(f"Cannot save '{new_input}': Invalid ticker or unverified corporate entity.")
 
 # --- TABLE FORMATTING HELPER ---
 def format_dataframe(raw_df):
@@ -647,12 +626,12 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Q
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Radar"}
+            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Search/Radar"}
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with btn_col2:
         if st.button(f"👀 + Watching", key=f"{key_prefix}_watch_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Radar"}
+            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Search/Radar"}
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with status_col:
@@ -669,7 +648,6 @@ if "active_filter" not in st.session_state:
 st.title("📡 Smart Money Confluence Terminal")
 st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Strict SEC & STOCK Act Verification Active")
 
-# Choose active universe depending on navigation view for metric calculations
 active_universe = data if nav_selection == "🌐 Live Market Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Watchlist" else data)
 
 triple_buys = sum(1 for item in active_universe if item["NetScore"] == 3)
@@ -844,7 +822,7 @@ else:
     user_dict = st.session_state.user_portfolio
 
     if not user_dict:
-        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' on any card in the Live Radar or Trump Watchlist.")
+        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' directly on any card from search or radar.")
     else:
         holdings_list = []
         watching_list = []
