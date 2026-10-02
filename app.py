@@ -174,7 +174,7 @@ header_html = (
     )
 st.markdown(header_html, unsafe_allow_html=True)
 
-    c1, c2, c3 = st.columns(3)
+c1, c2, c3 = st.columns(3)
     with c1:
         st.markdown(
             f'<div class="factor-container">'
