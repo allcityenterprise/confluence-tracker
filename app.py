@@ -18,7 +18,6 @@ st_autorefresh(interval=43200000, key="daily_sync")
 # --- DYNAMIC THEME-ADAPTIVE STYLING ---
 st.markdown("""
 <style>
-    /* Adaptive containers using Streamlit theme variables */
     .metric-box {
         background-color: var(--secondary-background-color);
         color: var(--text-color);
@@ -37,7 +36,6 @@ st.markdown("""
         border-radius: 6px;
         text-transform: uppercase;
     }
-    /* Theme-agnostic high contrast badges */
     .badge-triple-buy {
         background-color: #00B347;
         color: #ffffff !important;
@@ -264,7 +262,8 @@ def get_badge_and_card(score):
         badge = '<span class="badge badge-neutral">⚪ NEUTRAL (0)</span>'
     return card, badge
 
-def render_ticker_card(item):
+def render_ticker_card(item, key_prefix="live"):
+    sym = item["Ticker"]
     score = item["NetScore"]
     card_style, badge_html = get_badge_and_card(score)
 
@@ -281,11 +280,12 @@ def render_ticker_card(item):
     )
     st.markdown(header_html, unsafe_allow_html=True)
 
+    # 3-Factor Intelligence Row
     col1, col2, col3 = st.columns(3)
     with col1:
         st.markdown(
             f'<div class="factor-container">'
-            f'<b>🏛️ Congress & Gov (Quiver)</b><br>'
+            f'<b>🏛️️ Congress & Gov (Quiver)</b><br>'
             f'{get_pill(item["Quiver"])}<br>'
             f'<span style="font-size:0.88rem; opacity:0.9;">{item["Quiver_Detail"]}</span>'
             f'</div>',
@@ -309,7 +309,23 @@ def render_ticker_card(item):
             f'</div>',
             unsafe_allow_html=True
         )
-    st.markdown("<div style='margin-bottom: 18px;'></div>", unsafe_allow_html=True)
+
+    # Action Toolbar: Add to Holding / Watching
+    btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
+    with btn_col1:
+        if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
+            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Live Radar"}
+            st.rerun()
+    with btn_col2:
+        if st.button(f"👀 + Watching", key=f"{key_prefix}_watch_{sym}", use_container_width=True):
+            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Live Radar"}
+            st.rerun()
+    with status_col:
+        if sym in st.session_state.user_portfolio:
+            current_status = st.session_state.user_portfolio[sym]["Type"]
+            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>✅ Currently in Watchlist as: <b>{current_status}</b></span>", unsafe_allow_html=True)
+
+    st.markdown("<div style='margin-bottom: 22px;'></div>", unsafe_allow_html=True)
 
 # --- TOP SUMMARY BAR ---
 st.title("📡 Smart Money Confluence Terminal")
@@ -332,7 +348,7 @@ st.write("")
 if search_input:
     st.subheader(f"🔎 Instant Radar Evaluation: {search_input}")
     searched_item = get_or_create_ticker(search_input)
-    render_ticker_card(searched_item)
+    render_ticker_card(searched_item, key_prefix="search")
     st.divider()
 
 # --- TABS FOR NAVIGATION ---
@@ -348,7 +364,7 @@ with tab_radar:
     st.write("")
     st.subheader("⚡ Live Signals (All Tracked Equities)")
     for item in data:
-        render_ticker_card(item)
+        render_ticker_card(item, key_prefix="feed")
 
 # --- TAB 2: PORTFOLIO & WATCHLIST ---
 with tab_portfolio:
@@ -356,7 +372,7 @@ with tab_portfolio:
     st.write("Track the confluence state of your open trades and candidates:")
 
     if not st.session_state.user_portfolio:
-        st.info("No custom tickers added yet. Use the left sidebar to add stocks you hold or want to watch.")
+        st.info("No custom tickers added yet. Use the buttons on any card or the left sidebar to add stocks.")
     else:
         portfolio_items = []
         for sym, details in list(st.session_state.user_portfolio.items()):
@@ -382,4 +398,4 @@ with tab_portfolio:
                     del st.session_state.user_portfolio[sym]
                     st.rerun()
 
-            render_ticker_card(item)
+            render_ticker_card(item, key_prefix="portfolio")
