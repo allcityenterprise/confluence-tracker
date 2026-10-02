@@ -14,22 +14,15 @@ st.set_page_config(
     layout="wide"
 )
 
-# Auto-refresh twice daily (every 12 hours)
+# Auto-refresh twice daily (every 12 hours = 43,200,000 ms)
 st_autorefresh(interval=43200000, key="daily_sync")
 
-# --- PERSISTENT STORAGE ENGINE (LOCAL JSON DB) ---
+# --- PERSISTENT STORAGE ENGINE ---
 DB_FILE = "user_watchlists.json"
 
 DEFAULT_DATA = {
-    "User 1": {
-        "RTX": {"Type": "Holding", "Notes": "Defense prime position (6-18 mo)"},
-        "PLTR": {"Type": "Holding", "Notes": "DoD enterprise software rollout"},
-        "LMT": {"Type": "Watching", "Notes": "Looking for entry consolidation pullback"}
-    },
-    "User 2": {
-        "NVDA": {"Type": "Watching", "Notes": "Monitoring congressional LEAP positioning"},
-        "JPM": {"Type": "Holding", "Notes": "Director cluster buy play"}
-    }
+    "Jonathan": {},
+    "Mark": {}
 }
 
 def load_all_portfolios():
@@ -39,7 +32,12 @@ def load_all_portfolios():
         return DEFAULT_DATA
     try:
         with open(DB_FILE, "r") as f:
-            return json.load(f)
+            data = json.load(f)
+            # Ensure both user keys exist
+            for u in ["Jonathan", "Mark"]:
+                if u not in data:
+                    data[u] = {}
+            return data
     except Exception:
         return DEFAULT_DATA
 
@@ -49,19 +47,7 @@ def save_portfolio(user_name, portfolio_dict):
     with open(DB_FILE, "w") as f:
         json.dump(all_data, f, indent=4)
 
-# --- USER PROFILE SELECTION ---
-all_users = load_all_portfolios()
-user_list = list(all_users.keys())
-
-st.sidebar.title("👤 Active Trader Profile")
-current_user = st.sidebar.selectbox("Select Your Profile", user_list)
-
-# Load current user's persistent positions into session
-if "active_user" not in st.session_state or st.session_state.active_user != current_user:
-    st.session_state.active_user = current_user
-    st.session_state.user_portfolio = all_users.get(current_user, {})
-
-# --- DYNAMIC THEME-ADAPTIVE STYLING ---
+# --- THEME STYLING ---
 st.markdown("""
 <style>
     .metric-box {
@@ -140,6 +126,13 @@ st.markdown("""
         padding: 3px 8px;
         border-radius: 4px;
         margin-left: 10px;
+    }
+    .info-card {
+        background-color: var(--secondary-background-color);
+        border-left: 4px solid #58a6ff;
+        border-radius: 6px;
+        padding: 12px 16px;
+        margin-bottom: 16px;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -256,28 +249,55 @@ def get_or_create_ticker(ticker_symbol):
         "Status": "Neutral Hold"
     }
 
-# --- SIDEBAR: SEARCH & CUSTOM TICKER LOOKUP ---
+# --- SIDEBAR: USER & NAVIGATION ---
+all_users = load_all_portfolios()
+st.sidebar.title("👤 Active Trader Profile")
+current_user = st.sidebar.selectbox("Select User Profile", ["Jonathan", "Mark"])
+
+# Sync session state with persistent store
+if "active_user" not in st.session_state or st.session_state.active_user != current_user:
+    st.session_state.active_user = current_user
+    st.session_state.user_portfolio = all_users.get(current_user, {})
+
 st.sidebar.markdown("---")
-st.sidebar.subheader("🔍 Instant Ticker Search")
+st.sidebar.title("🧭 Navigation")
+nav_selection = st.sidebar.radio("Go to View:", ["🌐 Live Market Radar", f"💼 {current_user}'s Watchlist & Holdings"])
+
+st.sidebar.markdown("---")
+st.sidebar.subheader("🔍 Ticker Radar & Search")
 search_input = st.sidebar.text_input("Look Up Any Ticker", placeholder="e.g. AAPL, NVDA, BA").upper().strip()
 
 st.sidebar.markdown("---")
 st.sidebar.subheader(f"➕ Add to {current_user}'s Watchlist")
 new_ticker = st.sidebar.text_input("Ticker Symbol", placeholder="e.g. MSFT").upper().strip()
-pos_type = st.sidebar.selectbox("Position Type", ["Holding (Active Position)", "Watching (Pending Entry)"])
-pos_note = st.sidebar.text_input("Thesis Note", placeholder="e.g. 6-month defense cycle")
+pos_type = st.sidebar.selectbox("Category", ["Holding (Active Position)", "Watching (Pending Entry)"])
+pos_note = st.sidebar.text_input("Strategy Thesis", placeholder="e.g. 6-12 month defense rollout")
 
-if st.sidebar.button("Save to My Watchlist"):
+if st.sidebar.button("Save Position"):
     if new_ticker:
         st.session_state.user_portfolio[new_ticker] = {
             "Type": "Holding" if "Holding" in pos_type else "Watching",
-            "Notes": pos_note if pos_note else "Tracked position"
+            "Notes": pos_note if pos_note else "Added manually"
         }
         save_portfolio(current_user, st.session_state.user_portfolio)
-        st.sidebar.success(f"Saved {new_ticker} to {current_user}'s permanent watchlist!")
+        st.sidebar.success(f"Saved {new_ticker} to {current_user}'s watchlist!")
         st.rerun()
 
-# --- HELPER RENDERING FUNCTIONS ---
+# --- TABLE COLOR STYLING FUNCTION ---
+def style_table(df_to_style):
+    def highlight_cells(val):
+        if str(val).upper() in ["BUY", "TRIPLE BUY GREENLIGHT"]:
+            return "background-color: rgba(0, 179, 71, 0.22); color: #00a843; font-weight: bold;"
+        elif str(val).upper() in ["SELL", "TRIPLE SELL GREENLIGHT", "DISTRIBUTION WARNING"]:
+            return "background-color: rgba(215, 38, 56, 0.22); color: #c82333; font-weight: bold;"
+        elif str(val).upper() in ["NEUTRAL", "NEUTRAL HOLD", "ACCUMULATION WATCH"]:
+            return "background-color: rgba(128, 128, 128, 0.15); color: #888888;"
+        return ""
+    
+    subset_cols = [c for c in ["Status", "Quiver", "OpenInsider", "WhaleWisdom"] if c in df_to_style.columns]
+    return df_to_style.style.applymap(highlight_cells, subset=subset_cols)
+
+# --- CARD RENDERING HELPER ---
 def get_pill(val):
     if val == "BUY":
         return '<span class="pill pill-buy">🟢 BUY SIGNAL</span>'
@@ -353,24 +373,24 @@ def render_ticker_card(item, key_prefix="live"):
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Live Radar"}
+            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Radar"}
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with btn_col2:
         if st.button(f"👀 + Watching", key=f"{key_prefix}_watch_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Live Radar"}
+            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Radar"}
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with status_col:
         if sym in st.session_state.user_portfolio:
             current_status = st.session_state.user_portfolio[sym]["Type"]
-            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>💾 Saved in <b>{current_user}</b>'s Watchlist as: <b>{current_status}</b></span>", unsafe_allow_html=True)
+            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>💾 Saved in <b>{current_user}</b>'s list as: <b>{current_status}</b></span>", unsafe_allow_html=True)
 
     st.markdown("<div style='margin-bottom: 22px;'></div>", unsafe_allow_html=True)
 
-# --- TOP SUMMARY BAR ---
+# --- TOP HEADER & KPI METRICS ---
 st.title("📡 Smart Money Confluence Terminal")
-st.caption(f"Profile: **{current_user}** | Sync Date: {datetime.date.today()} | Lawmakers • Insiders • Whales")
+st.caption(f"Active Profile: **{current_user}** | Semi-Daily Ingest | Sources: Quiver • OpenInsider • 13F Whales")
 
 triple_buys = sum(1 for item in data if item["NetScore"] == 3)
 triple_sells = sum(1 for item in data if item["NetScore"] == -3)
@@ -385,59 +405,118 @@ kpi4.markdown(f'<div class="metric-box"><span style="color:var(--text-color); fo
 
 st.write("")
 
-# --- DIRECT SEARCH RESULT OVERLAY ---
+# --- INSTANT SEARCH OVERLAY ---
 if search_input:
     st.subheader(f"🔎 Instant Radar Evaluation: {search_input}")
     searched_item = get_or_create_ticker(search_input)
     render_ticker_card(searched_item, key_prefix="search")
     st.divider()
 
-# --- TABS FOR NAVIGATION ---
-tab_radar, tab_portfolio = st.tabs(["🌐 Live Market Radar", f"💼 {current_user}'s Saved Watchlist"])
+# --- MAIN CONTENT ROUTING VIA SIDEBAR NAV ---
 
-# --- TAB 1: RADAR FEED ---
-with tab_radar:
+if nav_selection == "🌐 Live Market Radar":
+    # 3-TOOL ARCHITECTURAL EXPLAINER
+    with st.expander("ℹ️ How This Confluence Stack Operates (The 3 Signal Pillars)", expanded=False):
+        c_tool1, c_tool2, c_tool3 = st.columns(3)
+        with c_tool1:
+            st.markdown("""
+            **🏛️ Quiver Quantitative**
+            * **What it Scrapes:** Periodic Transaction Reports (PTRs) filed under the STOCK Act by U.S. House & Senate members, plus federal contract allocations.
+            * **Role in Stack:** Identifies policy tailwinds, defense awards, and committee-jurisdiction insider positioning (Armed Services, Energy, Banking) 6–24 months before budget authorization impacts revenue.
+            """)
+        with c_tool2:
+            st.markdown("""
+            **👔 OpenInsider (SEC Form 4)**
+            * **What it Scrapes:** Real-time SEC Form 4 filings submitted within 2 business days of open-market transactions by C-suite executives and board directors.
+            * **Role in Stack:** Filters out routine automated 10b5-1 sales to flag **Cluster Buys** (multiple executives committing personal cash), proving corporate turnaround conviction.
+            """)
+        with c_tool3:
+            st.markdown("""
+            **🐋 WhaleWisdom / Dataroma (SEC 13F)**
+            * **What it Scrapes:** Quarterly 13F filings from the top 50 long-only macro hedge funds and billionaire family offices managing over $100M.
+            * **Role in Stack:** Validates institutional sponsorship and long-term liquidity accumulation. Confluence occurs when high-conviction value managers buy into the same company.
+            """)
+
     st.subheader("📋 Master Confluence Watchlist")
     df = pd.DataFrame(data)
     display_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
-    st.dataframe(df[display_cols], use_container_width=True, hide_index=True)
+    
+    st.dataframe(
+        style_table(df[display_cols]),
+        use_container_width=True,
+        hide_index=True
+    )
 
     st.write("")
-    st.subheader("⚡ Live Signals (All Tracked Equities)")
+    st.subheader("⚡ Live Signal Cards (All Tracked Equities)")
     for item in data:
         render_ticker_card(item, key_prefix="feed")
 
-# --- TAB 2: PORTFOLIO & WATCHLIST ---
-with tab_portfolio:
-    st.subheader(f"🎯 Persistent Watchlist: {current_user}")
-    st.write("Saved permanently on disk. Survives browser closures and container restarts.")
+else:
+    # WATCHLIST & HOLDINGS VIEW (2 SEPARATE TABLES)
+    st.subheader(f"💼 {current_user}'s Portfolio & Watchlist")
+    st.caption("Positions persist permanently on disk across browser closures and container reboots.")
 
-    if not st.session_state.user_portfolio:
-        st.info(f"No custom tickers saved yet for {current_user}. Use the action buttons on any card or the left sidebar to add stocks.")
+    user_dict = st.session_state.user_portfolio
+
+    if not user_dict:
+        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' on any card in the Live Radar, or use the sidebar.")
     else:
-        portfolio_items = []
-        for sym, details in list(st.session_state.user_portfolio.items()):
-            ticker_info = get_or_create_ticker(sym)
-            ticker_info["User_Status"] = details["Type"]
-            ticker_info["User_Notes"] = details["Notes"]
-            portfolio_items.append(ticker_info)
+        holdings_list = []
+        watching_list = []
 
-        p_df = pd.DataFrame(portfolio_items)
-        p_cols = ["Ticker", "User_Status", "Status", "NetScore", "Quiver", "OpenInsider", "WhaleWisdom", "User_Notes"]
-        st.dataframe(p_df[p_cols], use_container_width=True, hide_index=True)
+        for sym, details in list(user_dict.items()):
+            ticker_info = get_or_create_ticker(sym)
+            ticker_info["Category"] = details["Type"]
+            ticker_info["Notes"] = details["Notes"]
+            
+            if details["Type"] == "Holding":
+                holdings_list.append(ticker_info)
+            else:
+                watching_list.append(ticker_info)
+
+        # TABLE 1: ACTIVE HOLDINGS
+        st.markdown("### 💼 Active Holdings (Currently Held Positions)")
+        if holdings_list:
+            h_df = pd.DataFrame(holdings_list)
+            h_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
+            st.dataframe(
+                style_table(h_df[h_cols]),
+                use_container_width=True,
+                hide_index=True
+            )
+        else:
+            st.caption("No active holdings added yet.")
 
         st.write("")
-        st.subheader("Active Positions & Holdings Management")
 
-        for item in portfolio_items:
+        # TABLE 2: WATCHING RADAR
+        st.markdown("### 👀 Watching Radar (Candidates Pending Entry)")
+        if watching_list:
+            w_df = pd.DataFrame(watching_list)
+            w_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
+            st.dataframe(
+                style_table(w_df[w_cols]),
+                use_container_width=True,
+                hide_index=True
+            )
+        else:
+            st.caption("No watched candidates added yet.")
+
+        st.write("")
+        st.divider()
+        st.subheader("Card Dossier & Position Management")
+
+        all_user_items = holdings_list + watching_list
+        for item in all_user_items:
             sym = item["Ticker"]
             row_c1, row_c2 = st.columns([5, 1])
             with row_c1:
-                st.caption(f"**Position Type:** {item['User_Status']} | **Note:** {item['User_Notes']}")
+                st.caption(f"**Category:** {item['Category']} | **Thesis:** {item['Notes']}")
             with row_c2:
                 if st.button(f"🗑️ Remove {sym}", key=f"del_{sym}"):
                     del st.session_state.user_portfolio[sym]
                     save_portfolio(current_user, st.session_state.user_portfolio)
                     st.rerun()
 
-            render_ticker_card(item, key_prefix="portfolio")
+            render_ticker_card(item, key_prefix="port")
