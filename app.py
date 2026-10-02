@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import datetime
 import requests
+import json
+import os
 from bs4 import BeautifulSoup
 from streamlit_autorefresh import st_autorefresh
 
@@ -12,8 +14,52 @@ st.set_page_config(
     layout="wide"
 )
 
-# Auto-refresh twice daily (every 12 hours = 43,200,000 ms)
+# Auto-refresh twice daily (every 12 hours)
 st_autorefresh(interval=43200000, key="daily_sync")
+
+# --- PERSISTENT STORAGE ENGINE (LOCAL JSON DB) ---
+DB_FILE = "user_watchlists.json"
+
+DEFAULT_DATA = {
+    "User 1": {
+        "RTX": {"Type": "Holding", "Notes": "Defense prime position (6-18 mo)"},
+        "PLTR": {"Type": "Holding", "Notes": "DoD enterprise software rollout"},
+        "LMT": {"Type": "Watching", "Notes": "Looking for entry consolidation pullback"}
+    },
+    "User 2": {
+        "NVDA": {"Type": "Watching", "Notes": "Monitoring congressional LEAP positioning"},
+        "JPM": {"Type": "Holding", "Notes": "Director cluster buy play"}
+    }
+}
+
+def load_all_portfolios():
+    if not os.path.exists(DB_FILE):
+        with open(DB_FILE, "w") as f:
+            json.dump(DEFAULT_DATA, f, indent=4)
+        return DEFAULT_DATA
+    try:
+        with open(DB_FILE, "r") as f:
+            return json.load(f)
+    except Exception:
+        return DEFAULT_DATA
+
+def save_portfolio(user_name, portfolio_dict):
+    all_data = load_all_portfolios()
+    all_data[user_name] = portfolio_dict
+    with open(DB_FILE, "w") as f:
+        json.dump(all_data, f, indent=4)
+
+# --- USER PROFILE SELECTION ---
+all_users = load_all_portfolios()
+user_list = list(all_users.keys())
+
+st.sidebar.title("👤 Active Trader Profile")
+current_user = st.sidebar.selectbox("Select Your Profile", user_list)
+
+# Load current user's persistent positions into session
+if "active_user" not in st.session_state or st.session_state.active_user != current_user:
+    st.session_state.active_user = current_user
+    st.session_state.user_portfolio = all_users.get(current_user, {})
 
 # --- DYNAMIC THEME-ADAPTIVE STYLING ---
 st.markdown("""
@@ -97,14 +143,6 @@ st.markdown("""
     }
 </style>
 """, unsafe_allow_html=True)
-
-# --- USER PORTFOLIO & WATCHLIST STATE ---
-if "user_portfolio" not in st.session_state:
-    st.session_state.user_portfolio = {
-        "RTX": {"Type": "Holding", "Notes": "Defense prime position (6-18 mo)"},
-        "PLTR": {"Type": "Holding", "Notes": "DoD enterprise software rollout"},
-        "LMT": {"Type": "Watching", "Notes": "Looking for entry consolidation pullback"}
-    }
 
 # --- DATA RETRIEVAL (12-HOUR CACHE) ---
 @st.cache_data(ttl=43200)
@@ -219,24 +257,27 @@ def get_or_create_ticker(ticker_symbol):
     }
 
 # --- SIDEBAR: SEARCH & CUSTOM TICKER LOOKUP ---
-st.sidebar.title("🔍 Ticker Radar & Search")
+st.sidebar.markdown("---")
+st.sidebar.subheader("🔍 Instant Ticker Search")
 search_input = st.sidebar.text_input("Look Up Any Ticker", placeholder="e.g. AAPL, NVDA, BA").upper().strip()
 
 st.sidebar.markdown("---")
-st.sidebar.subheader("➕ Add to My Positions")
-new_ticker = st.sidebar.text_input("Ticker to Add", placeholder="e.g. MSFT").upper().strip()
-pos_type = st.sidebar.selectbox("Position Status", ["Holding (Active Position)", "Watching (Pending Entry)"])
-pos_note = st.sidebar.text_input("Strategy Note", placeholder="e.g. Long-term defense tailwind")
+st.sidebar.subheader(f"➕ Add to {current_user}'s Watchlist")
+new_ticker = st.sidebar.text_input("Ticker Symbol", placeholder="e.g. MSFT").upper().strip()
+pos_type = st.sidebar.selectbox("Position Type", ["Holding (Active Position)", "Watching (Pending Entry)"])
+pos_note = st.sidebar.text_input("Thesis Note", placeholder="e.g. 6-month defense cycle")
 
-if st.sidebar.button("Add Ticker"):
+if st.sidebar.button("Save to My Watchlist"):
     if new_ticker:
         st.session_state.user_portfolio[new_ticker] = {
             "Type": "Holding" if "Holding" in pos_type else "Watching",
             "Notes": pos_note if pos_note else "Tracked position"
         }
-        st.sidebar.success(f"Added {new_ticker} successfully!")
+        save_portfolio(current_user, st.session_state.user_portfolio)
+        st.sidebar.success(f"Saved {new_ticker} to {current_user}'s permanent watchlist!")
+        st.rerun()
 
-# --- HELPER FUNCTIONS FOR RENDERING ---
+# --- HELPER RENDERING FUNCTIONS ---
 def get_pill(val):
     if val == "BUY":
         return '<span class="pill pill-buy">🟢 BUY SIGNAL</span>'
@@ -280,12 +321,11 @@ def render_ticker_card(item, key_prefix="live"):
     )
     st.markdown(header_html, unsafe_allow_html=True)
 
-    # 3-Factor Intelligence Row
     col1, col2, col3 = st.columns(3)
     with col1:
         st.markdown(
             f'<div class="factor-container">'
-            f'<b>🏛️️ Congress & Gov (Quiver)</b><br>'
+            f'<b>🏛 Congress & Gov (Quiver)</b><br>'
             f'{get_pill(item["Quiver"])}<br>'
             f'<span style="font-size:0.88rem; opacity:0.9;">{item["Quiver_Detail"]}</span>'
             f'</div>',
@@ -310,26 +350,27 @@ def render_ticker_card(item, key_prefix="live"):
             unsafe_allow_html=True
         )
 
-    # Action Toolbar: Add to Holding / Watching
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
             st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Live Radar"}
+            save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with btn_col2:
         if st.button(f"👀 + Watching", key=f"{key_prefix}_watch_{sym}", use_container_width=True):
             st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Live Radar"}
+            save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with status_col:
         if sym in st.session_state.user_portfolio:
             current_status = st.session_state.user_portfolio[sym]["Type"]
-            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>✅ Currently in Watchlist as: <b>{current_status}</b></span>", unsafe_allow_html=True)
+            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>💾 Saved in <b>{current_user}</b>'s Watchlist as: <b>{current_status}</b></span>", unsafe_allow_html=True)
 
     st.markdown("<div style='margin-bottom: 22px;'></div>", unsafe_allow_html=True)
 
 # --- TOP SUMMARY BAR ---
 st.title("📡 Smart Money Confluence Terminal")
-st.caption(f"Refreshes Semi-Daily | Sync Date: {datetime.date.today()} | Lawmakers • Insiders • Whales")
+st.caption(f"Profile: **{current_user}** | Sync Date: {datetime.date.today()} | Lawmakers • Insiders • Whales")
 
 triple_buys = sum(1 for item in data if item["NetScore"] == 3)
 triple_sells = sum(1 for item in data if item["NetScore"] == -3)
@@ -352,7 +393,7 @@ if search_input:
     st.divider()
 
 # --- TABS FOR NAVIGATION ---
-tab_radar, tab_portfolio = st.tabs(["🌐 Live Market Radar", "💼 My Watchlist & Holdings"])
+tab_radar, tab_portfolio = st.tabs(["🌐 Live Market Radar", f"💼 {current_user}'s Saved Watchlist"])
 
 # --- TAB 1: RADAR FEED ---
 with tab_radar:
@@ -368,11 +409,11 @@ with tab_radar:
 
 # --- TAB 2: PORTFOLIO & WATCHLIST ---
 with tab_portfolio:
-    st.subheader("🎯 Active Positions & Tracked Watchlist")
-    st.write("Track the confluence state of your open trades and candidates:")
+    st.subheader(f"🎯 Persistent Watchlist: {current_user}")
+    st.write("Saved permanently on disk. Survives browser closures and container restarts.")
 
     if not st.session_state.user_portfolio:
-        st.info("No custom tickers added yet. Use the buttons on any card or the left sidebar to add stocks.")
+        st.info(f"No custom tickers saved yet for {current_user}. Use the action buttons on any card or the left sidebar to add stocks.")
     else:
         portfolio_items = []
         for sym, details in list(st.session_state.user_portfolio.items()):
@@ -386,7 +427,7 @@ with tab_portfolio:
         st.dataframe(p_df[p_cols], use_container_width=True, hide_index=True)
 
         st.write("")
-        st.subheader("Card Breakdown & Position Management")
+        st.subheader("Active Positions & Holdings Management")
 
         for item in portfolio_items:
             sym = item["Ticker"]
@@ -396,6 +437,7 @@ with tab_portfolio:
             with row_c2:
                 if st.button(f"🗑️ Remove {sym}", key=f"del_{sym}"):
                     del st.session_state.user_portfolio[sym]
+                    save_portfolio(current_user, st.session_state.user_portfolio)
                     st.rerun()
 
             render_ticker_card(item, key_prefix="portfolio")
