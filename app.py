@@ -1,5 +1,4 @@
 import streamlit as st
-import pandas as pd
 import datetime
 
 # --- PAGE SETUP ---
@@ -12,44 +11,12 @@ st.set_page_config(
 # --- MODERN DARK TERMINAL STYLING ---
 st.markdown("""
 <style>
-    .reportview-container, .main {
-        background-color: #0b0e14;
-        color: #e6edf3;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
     .metric-box {
         background: #161b22;
         border: 1px solid #30363d;
         border-radius: 8px;
         padding: 14px 20px;
         text-align: center;
-    }
-    .ticker-card {
-        background: #161b22;
-        border-radius: 10px;
-        padding: 20px;
-        margin-bottom: 24px;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-    }
-    .card-buy {
-        border-left: 8px solid #00FF66;
-        border-top: 1px solid #238636;
-        border-right: 1px solid #238636;
-        border-bottom: 1px solid #238636;
-    }
-    .card-sell {
-        border-left: 8px solid #FF3333;
-        border-top: 1px solid #da3633;
-        border-right: 1px solid #da3633;
-        border-bottom: 1px solid #da3633;
-    }
-    .card-warn {
-        border-left: 8px solid #d29922;
-        border: 1px solid #846316;
-    }
-    .card-neutral {
-        border-left: 8px solid #8b949e;
-        border: 1px solid #30363d;
     }
     .badge {
         display: inline-block;
@@ -165,75 +132,75 @@ kpi3.markdown(f'<div class="metric-box"><span style="color:#d29922; font-size:1.
 kpi4.markdown(f'<div class="metric-box"><span style="color:#8b949e; font-size:1.8rem; font-weight:900;">{watch}</span><br><b style="color:#8b949e;">ACCUMULATION WATCH</b></div>', unsafe_allow_html=True)
 
 st.write("")
-st.write("")
+st.divider()
 
-# --- RENDER FULL FEED OF TICKERS (NO DROPDOWNS) ---
+# --- HELPER FUNCTIONS ---
+def get_pill(val):
+    if val == "BUY":
+        return '<span class="pill pill-buy">🟢 BUY SIGNAL</span>'
+    elif val == "SELL":
+        return '<span class="pill pill-sell">🔴 SELL SIGNAL</span>'
+    return '<span class="pill pill-neutral">⚪ NEUTRAL</span>'
+
+def get_badge_and_card(score):
+    if score == 3:
+        card = "border-left: 8px solid #00FF66; border-top: 1px solid #238636; border-right: 1px solid #238636; border-bottom: 1px solid #238636;"
+        badge = '<span class="badge badge-triple-buy">⚡ TRIPLE BUY GREENLIGHT (+3)</span>'
+    elif score == -3:
+        card = "border-left: 8px solid #FF3333; border-top: 1px solid #da3633; border-right: 1px solid #da3633; border-bottom: 1px solid #da3633;"
+        badge = '<span class="badge badge-triple-sell">🛑 TRIPLE SELL GREENLIGHT (-3)</span>'
+    elif score < 0:
+        card = "border-left: 8px solid #d29922; border: 1px solid #846316;"
+        badge = f'<span class="badge badge-watch">⚠️ DISTRIBUTION WARNING ({score})</span>'
+    else:
+        card = "border-left: 8px solid #8b949e; border: 1px solid #30363d;"
+        badge = f'<span class="badge badge-neutral">👀 ACCUMULATION WATCH (+{score})</span>'
+    return card, badge
+
+# --- RENDER FULL FEED OF TICKERS ---
 for item in data:
     score = item["NetScore"]
-    
-    # Visual status style mapping
-    if score == 3:
-        card_class = "card-buy"
-        badge_html = '<span class="badge badge-triple-buy">⚡ TRIPLE BUY GREENLIGHT (+3)</span>'
-        elif score == -3:
-        card_class = "card-sell"
-        badge_html = '<span class="badge badge-triple-sell">🛑 TRIPLE SELL GREENLIGHT (-3)</span>'
-    elif score < 0:
-        card_class = "card-warn"
-        badge_html = f'<span class="badge badge-watch">⚠️ DISTRIBUTION WARNING ({score})</span>'
-    else:
-        card_class = "card-neutral"
-        badge_html = f'<span class="badge badge-neutral">👀 ACCUMULATION WATCH (+{score})</span>'
+    card_style, badge_html = get_badge_and_card(score)
+header_html = (
+        f'<div style="background:#161b22; border-radius:10px; padding:18px 20px; {card_style} margin-bottom:12px;">'
+        f'<div style="display:flex; justify-content:space-between; align-items:center;">'
+        f'<div>'
+        f'<span style="font-size:1.8rem; font-weight:900; letter-spacing:0.02em;">{item["Ticker"]}</span>'
+        f'<span style="font-size:1.1rem; color:#8b949e; margin-left:12px;">{item["Name"]}</span>'
+        f'<span style="font-size:0.85rem; color:#58a6ff; margin-left:12px; background:#1f2937; padding:3px 10px; border-radius:4px;">{item["Sector"]}</span>'
+        f'</div>'
+        f'<div>{badge_html}</div>'
+        f'</div></div>'
+    )
+    st.markdown(header_html, unsafe_allow_html=True)
 
-    # Factor pill badges
-    def get_pill(val):
-        if val == "BUY":
-            return '<span class="pill pill-buy">🟢 BUY SIGNAL</span>'
-        elif val == "SELL":
-            return '<span class="pill pill-sell">🔴 SELL SIGNAL</span>'
-        return '<span class="pill pill-neutral">⚪ NEUTRAL</span>'
-
-    # Card rendering
-    st.markdown(f"""
-    <div class="ticker-card {card_class}">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px;">
-            <div>
-                <span style="font-size:1.8rem; font-weight:900; letter-spacing:0.02em;">{item['Ticker']}</span>
-                <span style="font-size:1.1rem; color:#8b949e; margin-left:10px;">{item['Name']}</span>
-                <span style="font-size:0.85rem; color:#58a6ff; margin-left:10px; background:#1f2937; padding:2px 8px; border-radius:4px;">{item['Sector']}</span>
-            </div>
-            <div>
-                {badge_html}
-            </div>
-        </div>
-    </div>
-    """, unsafe_allow_html=True)
-
-    # 3-Factor Deep Breakdown Columns under each ticker
     c1, c2, c3 = st.columns(3)
     with c1:
-        st.markdown(f"""
-        <div class="factor-container">
-            <b>🏛️ Congress & Gov (Quiver)</b><br>
-            {get_pill(item['Quiver'])}<br>
-            <span style="font-size:0.88rem; color:#c9d1d9;">{item['Quiver_Detail']}</span>
-        </div>
-        """, unsafe_allow_html=True)
+        st.markdown(
+            f'<div class="factor-container">'
+            f'<b>🏛️ Congress & Gov (Quiver)</b><br>'
+            f'{get_pill(item["Quiver"])}<br>'
+            f'<span style="font-size:0.88rem; color:#c9d1d9;">{item["Quiver_Detail"]}</span>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
     with c2:
-        st.markdown(f"""
-        <div class="factor-container">
-            <b>👔 Corporate Insiders (OpenInsider)</b><br>
-            {get_pill(item['OpenInsider'])}<br>
-            <span style="font-size:0.88rem; color:#c9d1d9;">{item['OpenInsider_Detail']}</span>
-        </div>
-        """, unsafe_allow_html=True)
+        st.markdown(
+            f'<div class="factor-container">'
+            f'<b>👔 Corporate Insiders (OpenInsider)</b><br>'
+            f'{get_pill(item["OpenInsider"])}<br>'
+            f'<span style="font-size:0.88rem; color:#c9d1d9;">{item["OpenInsider_Detail"]}</span>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
     with c3:
-        st.markdown(f"""
-        <div class="factor-container">
-            <b>🐋 Institutional Whales (13F)</b><br>
-            {get_pill(item['WhaleWisdom'])}<br>
-            <span style="font-size:0.88rem; color:#c9d1d9;">{item['Whale_Detail']}</span>
-        </div>
-        """, unsafe_allow_html=True)
+        st.markdown(
+            f'<div class="factor-container">'
+            f'<b>🐋 Institutional Whales (13F)</b><br>'
+            f'{get_pill(item["WhaleWisdom"])}<br>'
+            f'<span style="font-size:0.88rem; color:#c9d1d9;">{item["Whale_Detail"]}</span>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
 
     st.markdown("<div style='margin-bottom: 24px;'></div>", unsafe_allow_html=True)
