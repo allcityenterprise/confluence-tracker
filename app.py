@@ -14,7 +14,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# Auto-refresh twice daily (every 12 hours = 43,200,000 ms)
+# Auto-refresh twice daily (every 12 hours)
 st_autorefresh(interval=43200000, key="daily_sync")
 
 # --- PERSISTENT STORAGE ENGINE ---
@@ -27,13 +27,15 @@ DEFAULT_DATA = {
 
 def load_all_portfolios():
     if not os.path.exists(DB_FILE):
-        with open(DB_FILE, "w") as f:
-            json.dump(DEFAULT_DATA, f, indent=4)
+        try:
+            with open(DB_FILE, "w") as f:
+                json.dump(DEFAULT_DATA, f, indent=4)
+        except Exception:
+            pass
         return DEFAULT_DATA
     try:
         with open(DB_FILE, "r") as f:
             data = json.load(f)
-            # Ensure both user keys exist
             for u in ["Jonathan", "Mark"]:
                 if u not in data:
                     data[u] = {}
@@ -44,8 +46,11 @@ def load_all_portfolios():
 def save_portfolio(user_name, portfolio_dict):
     all_data = load_all_portfolios()
     all_data[user_name] = portfolio_dict
-    with open(DB_FILE, "w") as f:
-        json.dump(all_data, f, indent=4)
+    try:
+        with open(DB_FILE, "w") as f:
+            json.dump(all_data, f, indent=4)
+    except Exception:
+        pass
 
 # --- THEME STYLING ---
 st.markdown("""
@@ -127,13 +132,6 @@ st.markdown("""
         border-radius: 4px;
         margin-left: 10px;
     }
-    .info-card {
-        background-color: var(--secondary-background-color);
-        border-left: 4px solid #58a6ff;
-        border-radius: 6px;
-        padding: 12px 16px;
-        margin-bottom: 16px;
-    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -146,7 +144,7 @@ def fetch_confluence_universe():
         url = "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=60&fdr=&td=0&tdr=&fdly=-1&daysago=&xp=1&xs=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&isofficer=1&isdirector=1&iscfo=1&isceo=1&ispres=1&group_by=ticker&sortcol=0"
         resp = requests.get(url, headers=headers, timeout=5)
         if resp.status_code == 200:
-            soup = BeautifulSoup(resp.text, "lxml")
+            soup = BeautifulSoup(resp.text, "html.parser")
             table = soup.find("table", {"class": "tinytable"})
             if table:
                 for row in table.find_all("tr")[1:15]:
@@ -283,25 +281,36 @@ if st.sidebar.button("Save Position"):
         st.sidebar.success(f"Saved {new_ticker} to {current_user}'s watchlist!")
         st.rerun()
 
-# --- TABLE COLOR STYLING FUNCTION ---
-def style_table(df_to_style):
-    def highlight_cells(val):
-        if str(val).upper() in ["BUY", "TRIPLE BUY GREENLIGHT"]:
-            return "background-color: rgba(0, 179, 71, 0.22); color: #00a843; font-weight: bold;"
-        elif str(val).upper() in ["SELL", "TRIPLE SELL GREENLIGHT", "DISTRIBUTION WARNING"]:
-            return "background-color: rgba(215, 38, 56, 0.22); color: #c82333; font-weight: bold;"
-        elif str(val).upper() in ["NEUTRAL", "NEUTRAL HOLD", "ACCUMULATION WATCH"]:
-            return "background-color: rgba(128, 128, 128, 0.15); color: #888888;"
-        return ""
+# --- FORMATTING HELPER (NATIVE STREAMLIT COLUMN CONFIG - NO STYLER CRASHES) ---
+def format_dataframe(raw_df):
+    df_formatted = raw_df.copy()
     
-    subset_cols = [c for c in ["Status", "Quiver", "OpenInsider", "WhaleWisdom"] if c in df_to_style.columns]
-    return df_to_style.style.applymap(highlight_cells, subset=subset_cols)
+    # Map visual emojis and indicators
+    status_map = {
+        "Triple Buy Greenlight": "🟢 Triple Buy (+3)",
+        "Triple Sell Greenlight": "🔴 Triple Sell (-3)",
+        "Distribution Warning": "🟠 Warning (-2)",
+        "Accumulation Watch": "🟡 Watch (+1)",
+        "Neutral Hold": "⚪ Neutral (0)"
+    }
+    signal_map = {
+        "BUY": "🟢 BUY",
+        "SELL": "🔴 SELL",
+        "NEUTRAL": "⚪ NEUTRAL"
+    }
+
+    if "Status" in df_formatted.columns:
+        df_formatted["Status"] = df_formatted["Status"].map(lambda x: status_map.get(x, x))
+    for col in ["Quiver", "OpenInsider", "WhaleWisdom"]:
+        if col in df_formatted.columns:
+            df_formatted[col] = df_formatted[col].map(lambda x: signal_map.get(x, x))
+    return df_formatted
 
 # --- CARD RENDERING HELPER ---
 def get_pill(val):
-    if val == "BUY":
+    if "BUY" in str(val).upper():
         return '<span class="pill pill-buy">🟢 BUY SIGNAL</span>'
-    elif val == "SELL":
+    elif "SELL" in str(val).upper():
         return '<span class="pill pill-sell">🔴 SELL SIGNAL</span>'
     return '<span class="pill pill-neutral">⚪ NEUTRAL</span>'
 
@@ -415,7 +424,6 @@ if search_input:
 # --- MAIN CONTENT ROUTING VIA SIDEBAR NAV ---
 
 if nav_selection == "🌐 Live Market Radar":
-    # 3-TOOL ARCHITECTURAL EXPLAINER
     with st.expander("ℹ️ How This Confluence Stack Operates (The 3 Signal Pillars)", expanded=False):
         c_tool1, c_tool2, c_tool3 = st.columns(3)
         with c_tool1:
@@ -442,7 +450,7 @@ if nav_selection == "🌐 Live Market Radar":
     display_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
     
     st.dataframe(
-        style_table(df[display_cols]),
+        format_dataframe(df[display_cols]),
         use_container_width=True,
         hide_index=True
     )
@@ -453,7 +461,6 @@ if nav_selection == "🌐 Live Market Radar":
         render_ticker_card(item, key_prefix="feed")
 
 else:
-    # WATCHLIST & HOLDINGS VIEW (2 SEPARATE TABLES)
     st.subheader(f"💼 {current_user}'s Portfolio & Watchlist")
     st.caption("Positions persist permanently on disk across browser closures and container reboots.")
 
@@ -481,7 +488,7 @@ else:
             h_df = pd.DataFrame(holdings_list)
             h_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
             st.dataframe(
-                style_table(h_df[h_cols]),
+                format_dataframe(h_df[h_cols]),
                 use_container_width=True,
                 hide_index=True
             )
@@ -496,7 +503,7 @@ else:
             w_df = pd.DataFrame(watching_list)
             w_cols = ["Ticker", "Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
             st.dataframe(
-                style_table(w_df[w_cols]),
+                format_dataframe(w_df[w_cols]),
                 use_container_width=True,
                 hide_index=True
             )
