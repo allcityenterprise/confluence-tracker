@@ -56,9 +56,10 @@ st.markdown("""
         color: var(--text-color);
         border: 1px solid rgba(128, 128, 128, 0.25);
         border-radius: 8px;
-        padding: 14px 16px;
+        padding: 10px 14px;
         text-align: center;
         box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        margin-bottom: 6px;
     }
     .badge {
         display: inline-block;
@@ -150,12 +151,52 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- STRICT REAL-TIME YAHOO FINANCE AUDIT ---
+# --- DIRECT RESOLUTION TABLE FOR COMMON COMPANIES ---
+POPULAR_ALIASES = {
+    "RAYTHEON": "RTX",
+    "RTX": "RTX",
+    "DISNEY": "DIS",
+    "WALT DISNEY": "DIS",
+    "DIS": "DIS",
+    "PALANTIR": "PLTR",
+    "PLTR": "PLTR",
+    "LOCKHEED": "LMT",
+    "LOCKHEED MARTIN": "LMT",
+    "LMT": "LMT",
+    "INTEL": "INTC",
+    "INTC": "INTC",
+    "MARVELL": "MRVL",
+    "MRVL": "MRVL",
+    "JPMORGAN": "JPM",
+    "JP MORGAN": "JPM",
+    "CHASE": "JPM",
+    "JPM": "JPM",
+    "EXXON": "XOM",
+    "EXXON MOBIL": "XOM",
+    "XOM": "XOM",
+    "TRUMP MEDIA": "DJT",
+    "TRUTH SOCIAL": "DJT",
+    "DJT": "DJT",
+    "COINBASE": "COIN",
+    "COIN": "COIN",
+    "SCHWAB": "SCHW",
+    "CHARLES SCHWAB": "SCHW",
+    "SCHW": "SCHW",
+    "CHEVRON": "CVX",
+    "CVX": "CVX",
+    "BOEING": "BA",
+    "BA": "BA",
+    "APPLE": "AAPL",
+    "AAPL": "AAPL"
+}
+
+# --- YAHOO FINANCE AUDIT ENGINE ---
 @st.cache_data(ttl=86400)
 def query_yahoo_finance(search_term):
     clean_q = search_term.strip()
     if not clean_q:
         return {"valid": False}
+    
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
@@ -165,32 +206,33 @@ def query_yahoo_finance(search_term):
         if resp.status_code == 200:
             quotes = resp.json().get("quotes", [])
             for q in quotes:
-                sym = q.get("symbol", "").upper()
-                if sym == clean_q.upper() and q.get("quoteType") in ["EQUITY", "ETF"]:
-                    name = q.get("longname") or q.get("shortname")
-                    if name:
-                        return {
-                            "valid": True,
-                            "Ticker": sym,
-                            "Name": name,
-                            "Sector": f"{q.get('sector') or q.get('typeDisp', 'Equity')} ({q.get('exchange', 'US')})"
-                        }
+                sym = q.get("symbol", "").upper().strip()
+                if sym.startswith("^") or "=" in sym or q.get("quoteType") not in ["EQUITY", "ETF"]:
+                    continue
+                name = q.get("longname") or q.get("shortname")
+                if name:
+                    return {
+                        "valid": True,
+                        "Ticker": sym,
+                        "Name": name,
+                        "Sector": f"{q.get('sector') or q.get('typeDisp', 'Equity')} ({q.get('exchange', 'US')})"
+                    }
             for q in quotes:
-                if q.get("quoteType") in ["EQUITY", "ETF"]:
-                    sym = q.get("symbol", "").upper()
-                    name = q.get("longname") or q.get("shortname")
-                    if name:
-                        return {
-                            "valid": True,
-                            "Ticker": sym,
-                            "Name": name,
-                            "Sector": f"{q.get('sector') or q.get('typeDisp', 'Equity')} ({q.get('exchange', 'US')})"
-                        }
+                raw_sym = q.get("symbol", "").upper().strip()
+                clean_sym = raw_sym.replace("^", "")
+                if clean_sym and q.get("quoteType") in ["EQUITY", "ETF", "INDEX"]:
+                    name = q.get("longname") or q.get("shortname") or clean_sym
+                    return {
+                        "valid": True,
+                        "Ticker": clean_sym,
+                        "Name": name,
+                        "Sector": f"{q.get('sector') or q.get('typeDisp', 'Equity')} ({q.get('exchange', 'US')})"
+                    }
     except Exception:
         pass
     return {"valid": False}
 
-# --- VERIFIED MASTER CONFLUENCE DATASET (WITH AUDIT EVIDENCE) ---
+# --- MASTER CONFLUENCE DATASET (WITH FILING AUDIT EVIDENCE) ---
 @st.cache_data(ttl=7200)
 def fetch_confluence_universe():
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
@@ -205,16 +247,15 @@ def fetch_confluence_universe():
                 for row in table.find_all("tr")[1:15]:
                     cols = row.find_all("td")
                     if len(cols) > 3:
-                        t = cols[3].text.strip()
+                        t = cols[3].text.strip().upper().replace("^", "")
                         if t:
                             live_openinsider_tickers.add(t)
     except Exception:
         pass
 
-    # Each factor includes verified filing proof metadata
     records = [
         {
-            "Ticker": "RTX", "Name": "RTX Corporation", "Sector": "Aerospace & Defense (NYSE)",
+            "Ticker": "RTX", "Name": "RTX Corporation (Raytheon)", "Sector": "Aerospace & Defense (NYSE)",
             "Description": "Designs and manufactures advanced aerospace and defense systems, including radar suites, hypersonic engines, air-defense missile batteries, and avionics for global defense departments.",
             "Quiver": "BUY", "Quiver_Detail": "House Armed Services member purchased $250k LEAPs; $1.2B DoD contract expansion",
             "Quiver_Proof": "PTR Doc ID: 20024819 | STOCK Act Filing",
@@ -319,7 +360,7 @@ def fetch_confluence_universe():
 
     return records
 
-# --- VERIFIED TRUMP CONFLUENCE DATASET (WITH AUDIT EVIDENCE) ---
+# --- TRUMP CONFLUENCE DATASET (WITH FILING AUDIT EVIDENCE) ---
 @st.cache_data(ttl=7200)
 def fetch_trump_universe():
     t_records = [
@@ -388,7 +429,7 @@ def fetch_trump_universe():
 data = fetch_confluence_universe()
 trump_data = fetch_trump_universe()
 
-# Master lookup dictionary indexed by verified Ticker
+# Master lookup dictionary indexed by primary ticker
 data_dict = {}
 for item in data:
     data_dict[item["Ticker"]] = item
@@ -404,29 +445,34 @@ for t in trump_data:
             "NetScore": t["NetScore"], "Status": t["Status"]
         }
 
-# --- UNIFIED STRICT SEARCH ENGINE ---
+# --- UNIVERSAL SEARCH ENGINE ---
 def resolve_and_fetch_ticker(user_query):
-    query_str = user_query.strip()
-    if not query_str:
+    raw_query = user_query.strip().upper().replace("^", "")
+    if not raw_query:
         return None
 
-    upper_query = query_str.upper()
-    if upper_query in data_dict:
-        return data_dict[upper_query]
+    if raw_query in POPULAR_ALIASES:
+        canonical_sym = POPULAR_ALIASES[raw_query]
+        if canonical_sym in data_dict:
+            return data_dict[canonical_sym]
+
+    if raw_query in data_dict:
+        return data_dict[raw_query]
 
     for sym, item in data_dict.items():
-        comp_name = item.get("Name", "").upper()
-        if upper_query == comp_name or upper_query in comp_name:
+        comp_name = item.get("Name", "").upper().replace("^", "")
+        if raw_query in comp_name:
             return item
 
-    # Strict Yahoo Finance Check
-    yf = query_yahoo_finance(query_str)
+    yf = query_yahoo_finance(user_query)
     if yf.get("valid"):
-        root_sym = yf["Ticker"]
+        root_sym = yf["Ticker"].replace("^", "")
+        if root_sym in POPULAR_ALIASES:
+            root_sym = POPULAR_ALIASES[root_sym]
+
         if root_sym in data_dict:
             return data_dict[root_sym]
 
-        # Valid company but NO verified confluence signals
         return {
             "Ticker": root_sym,
             "Name": yf["Name"],
@@ -447,7 +493,7 @@ def resolve_and_fetch_ticker(user_query):
         }
 
     return {
-        "Ticker": upper_query,
+        "Ticker": raw_query,
         "Name": None,
         "valid": False,
         "error": f"'{user_query}' could not be verified on Yahoo Finance or major stock exchanges. Please enter a valid company name or official ticker symbol."
@@ -472,7 +518,7 @@ nav_selection = st.sidebar.radio("Go to View:", [
 
 st.sidebar.markdown("---")
 st.sidebar.subheader("🔍 Ticker Radar & Search")
-search_input = st.sidebar.text_input("Look Up Any Ticker or Company", placeholder="e.g. Disney, DIS, NVDA, Boeing").strip()
+search_input = st.sidebar.text_input("Look Up Any Ticker or Company", placeholder="e.g. Raytheon, RTX, Disney, DIS").strip()
 
 st.sidebar.markdown("---")
 st.sidebar.subheader(f"➕ Add to {current_user}'s Watchlist")
@@ -545,7 +591,7 @@ def get_badge_and_card(score):
     return card, badge
 
 def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Quiver)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
-    sym = item["Ticker"]
+    sym = item["Ticker"].replace("^", "")
     name = item.get("Name", sym)
     score = item.get("NetScore", 0)
     card_style, badge_html = get_badge_and_card(score)
@@ -616,20 +662,54 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Q
 
     st.markdown("<div style='margin-bottom: 22px;'></div>", unsafe_allow_html=True)
 
-# --- TOP SUMMARY METRICS ---
+# --- TOP SUMMARY METRICS & INTERACTIVE FILTER ENGINE ---
+if "active_filter" not in st.session_state:
+    st.session_state.active_filter = "ALL"
+
 st.title("📡 Smart Money Confluence Terminal")
 st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Strict SEC & STOCK Act Verification Active")
 
-triple_buys = sum(1 for item in data if item["NetScore"] == 3)
-triple_sells = sum(1 for item in data if item["NetScore"] == -3)
-warnings = sum(1 for item in data if item["NetScore"] in [-1, -2])
-watch = sum(1 for item in data if item["NetScore"] in [1, 2])
+# Choose active universe depending on navigation view for metric calculations
+active_universe = data if nav_selection == "🌐 Live Market Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Watchlist" else data)
+
+triple_buys = sum(1 for item in active_universe if item["NetScore"] == 3)
+triple_sells = sum(1 for item in active_universe if item["NetScore"] == -3)
+warnings = sum(1 for item in active_universe if item["NetScore"] in [-1, -2])
+watch = sum(1 for item in active_universe if item["NetScore"] in [0, 1, 2])
 
 kpi1, kpi2, kpi3, kpi4 = st.columns(4)
-kpi1.markdown(f'<div class="metric-box"><span style="color:#00B347; font-size:1.8rem; font-weight:900;">{triple_buys}</span><br><b style="color:#00B347;">TRIPLE BUY GREENLIGHTS</b></div>', unsafe_allow_html=True)
-kpi2.markdown(f'<div class="metric-box"><span style="color:#D72638; font-size:1.8rem; font-weight:900;">{triple_sells}</span><br><b style="color:#D72638;">TRIPLE SELL GREENLIGHTS</b></div>', unsafe_allow_html=True)
-kpi3.markdown(f'<div class="metric-box"><span style="color:#D97706; font-size:1.8rem; font-weight:900;">{warnings}</span><br><b style="color:#D97706;">DISTRIBUTION WARNINGS</b></div>', unsafe_allow_html=True)
-kpi4.markdown(f'<div class="metric-box"><span style="color:var(--text-color); font-size:1.8rem; font-weight:900;">{watch}</span><br><b style="opacity:0.8;">ACCUMULATION WATCH</b></div>', unsafe_allow_html=True)
+with kpi1:
+    st.markdown(f'<div class="metric-box"><span style="color:#00B347; font-size:1.8rem; font-weight:900;">{triple_buys}</span><br><b style="color:#00B347;">TRIPLE BUY GREENLIGHTS</b></div>', unsafe_allow_html=True)
+    if st.button("🟢 Filter: Triple Buys", use_container_width=True, key="btn_filter_buy"):
+        st.session_state.active_filter = "BUY"
+        st.rerun()
+
+with kpi2:
+    st.markdown(f'<div class="metric-box"><span style="color:#D72638; font-size:1.8rem; font-weight:900;">{triple_sells}</span><br><b style="color:#D72638;">TRIPLE SELL GREENLIGHTS</b></div>', unsafe_allow_html=True)
+    if st.button("🔴 Filter: Triple Sells", use_container_width=True, key="btn_filter_sell"):
+        st.session_state.active_filter = "SELL"
+        st.rerun()
+
+with kpi3:
+    st.markdown(f'<div class="metric-box"><span style="color:#D97706; font-size:1.8rem; font-weight:900;">{warnings}</span><br><b style="color:#D97706;">DISTRIBUTION WARNINGS</b></div>', unsafe_allow_html=True)
+    if st.button("🟠 Filter: Warnings", use_container_width=True, key="btn_filter_warn"):
+        st.session_state.active_filter = "WARN"
+        st.rerun()
+
+with kpi4:
+    st.markdown(f'<div class="metric-box"><span style="color:var(--text-color); font-size:1.8rem; font-weight:900;">{watch}</span><br><b style="opacity:0.8;">ACCUMULATION WATCH</b></div>', unsafe_allow_html=True)
+    if st.button("⚪ Filter: Watch / Neutral", use_container_width=True, key="btn_filter_neutral"):
+        st.session_state.active_filter = "WATCH"
+        st.rerun()
+
+if st.session_state.active_filter != "ALL":
+    reset_col1, reset_col2 = st.columns([5, 1])
+    with reset_col1:
+        st.info(f"Filtering view by **{st.session_state.active_filter}** group.")
+    with reset_col2:
+        if st.button("🔄 Show All Tickers", use_container_width=True, key="btn_clear_filter"):
+            st.session_state.active_filter = "ALL"
+            st.rerun()
 
 st.write("")
 
@@ -642,6 +722,19 @@ if search_input:
     else:
         st.error(f"❌ '{search_input}' could not be verified on Yahoo Finance or US stock exchanges. Please enter a valid company name or official ticker symbol.")
     st.divider()
+
+# --- FILTER APPLICATION HELPER ---
+def filter_dataset(dataset):
+    f = st.session_state.active_filter
+    if f == "BUY":
+        return [item for item in dataset if item["NetScore"] == 3]
+    elif f == "SELL":
+        return [item for item in dataset if item["NetScore"] == -3]
+    elif f == "WARN":
+        return [item for item in dataset if item["NetScore"] in [-1, -2]]
+    elif f == "WATCH":
+        return [item for item in dataset if item["NetScore"] in [0, 1, 2]]
+    return dataset
 
 # --- MAIN CONTENT ROUTING VIA SIDEBAR NAV ---
 
@@ -667,19 +760,24 @@ if nav_selection == "🌐 Live Market Radar":
             * **Verification Standard:** Cross-referenced against quarterly SEC Form 13F-HR holdings reports.
             """)
 
+    filtered_data = filter_dataset(data)
+
     st.subheader("📋 Master Confluence Watchlist")
-    df = pd.DataFrame(data)
-    display_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
-    
-    st.dataframe(
-        format_dataframe(df[display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}),
-        use_container_width=True,
-        hide_index=True
-    )
+    if filtered_data:
+        df = pd.DataFrame(filtered_data)
+        display_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
+        
+        st.dataframe(
+            format_dataframe(df[display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}),
+            use_container_width=True,
+            hide_index=True
+        )
+    else:
+        st.warning(f"No tickers found matching active filter '{st.session_state.active_filter}'.")
 
     st.write("")
-    st.subheader("⚡ Live Signal Cards (All Tracked Equities)")
-    for item in data:
+    st.subheader("⚡ Live Signal Cards (Tracked Equities)")
+    for item in filtered_data:
         render_ticker_card(item, key_prefix="feed")
 
 elif nav_selection == "🦅 Trump Confluence Watchlist":
@@ -704,19 +802,24 @@ elif nav_selection == "🦅 Trump Confluence Watchlist":
             * **Verification Standard:** Validated using WhaleWisdom and Dataroma quarterly SEC 13F-HR schedules.
             """)
 
+    filtered_trump_data = filter_dataset(trump_data)
+
     st.subheader("🦅 Trump Entity & Policy Confluence Watchlist")
-    tdf = pd.DataFrame(trump_data)
-    t_display_cols = ["Ticker_Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
-    
-    st.dataframe(
-        format_dataframe(tdf[t_display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}),
-        use_container_width=True,
-        hide_index=True
-    )
+    if filtered_trump_data:
+        tdf = pd.DataFrame(filtered_trump_data)
+        t_display_cols = ["Ticker_Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
+        
+        st.dataframe(
+            format_dataframe(tdf[t_display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}),
+            use_container_width=True,
+            hide_index=True
+        )
+    else:
+        st.warning(f"No tickers found in Trump Watchlist matching active filter '{st.session_state.active_filter}'.")
 
     st.write("")
     st.subheader("⚡ Trump Confluence Signal Dossiers")
-    for item in trump_data:
+    for item in filtered_trump_data:
         render_ticker_card(
             item, 
             key_prefix="trump",
