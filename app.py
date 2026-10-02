@@ -175,7 +175,7 @@ header_html = (
 st.markdown(header_html, unsafe_allow_html=True)
 
 c1, c2, c3 = st.columns(3)
-    with c1:
+with c1:
         st.markdown(
             f'<div class="factor-container">'
             f'<b>🏛️ Congress & Gov (Quiver)</b><br>'
@@ -184,7 +184,7 @@ c1, c2, c3 = st.columns(3)
             f'</div>',
             unsafe_allow_html=True
         )
-    with c2:
+with c2:
         st.markdown(
             f'<div class="factor-container">'
             f'<b>👔 Corporate Insiders (OpenInsider)</b><br>'
@@ -193,7 +193,7 @@ c1, c2, c3 = st.columns(3)
             f'</div>',
             unsafe_allow_html=True
         )
-    with c3:
+with c3:
         st.markdown(
             f'<div class="factor-container">'
             f'<b>🐋 Institutional Whales (13F)</b><br>'
@@ -203,4 +203,4 @@ c1, c2, c3 = st.columns(3)
             unsafe_allow_html=True
         )
 
-    st.markdown("<div style='margin-bottom: 24px;'></div>", unsafe_allow_html=True)
+st.markdown("<div style='margin-bottom: 24px;'></div>", unsafe_allow_html=True)
