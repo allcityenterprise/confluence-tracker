@@ -175,7 +175,7 @@ for item in data:
     if score == 3:
         card_class = "card-buy"
         badge_html = '<span class="badge badge-triple-buy">⚡ TRIPLE BUY GREENLIGHT (+3)</span>'
-        elif score = -3:
+        elif score == -3:
         card_class = "card-sell"
         badge_html = '<span class="badge badge-triple-sell">🛑 TRIPLE SELL GREENLIGHT (-3)</span>'
     elif score < 0:
