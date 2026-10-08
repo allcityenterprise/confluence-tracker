@@ -2,9 +2,8 @@ name: 2-Hour Market Radar Ingestion
 
 on:
   schedule:
-    # Runs every 2 hours at minute 0 (00:00, 02:00, 04:00, etc. UTC)
     - cron: '0 */2 * * *'
-  workflow_dispatch: # Allows manual one-click trigger from the GitHub Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,6 +15,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -30,10 +31,10 @@ jobs:
       - name: Execute Radar Ingest Engine
         run: |
           python ingest_engine.py
-          
-       - name: Commit and Push Updated Datasets
+
+      - name: Commit and Push Updated Datasets
         run: |
-          git config --global user.name "Market-Radar-Bot"
-          git config --global user.email "radar-bot@github.actions"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add confluence_live.json trump_live.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-Sync: Updated 2-hour market confluence datasets [skip ci]" && git push)
