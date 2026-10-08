@@ -1,3 +1,4 @@
+"""
 ingest_engine.py: Autonomous Market Radar Scraper & Confluence Engine
 Compiles verified multi-factor data across all 4 signal tiers:
 - Triple Buy Greenlight (+3)
