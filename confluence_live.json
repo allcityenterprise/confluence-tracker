@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "URGN",
+        "Name": "UroGen Pharma Ltd.",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Degnan Chris purchased -$80,791 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-09 12:57:06)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "URGN - UroGen Pharma Ltd."
+    },
+    {
         "Ticker": "AVBC",
         "Name": "Avidia Bancorp, Inc.",
         "Sector": "Financial Services (NYQ)",
@@ -556,23 +574,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "MDB - MongoDB, Inc."
-    },
-    {
-        "Ticker": "SAIL",
-        "Name": "SailPoint, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: McClain Mark D. purchased -$4,388,710 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-08 17:05:15)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "SAIL - SailPoint, Inc."
     }
 ]
