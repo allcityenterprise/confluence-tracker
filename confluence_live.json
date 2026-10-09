@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "GGR",
+        "Name": "Gogoro Inc.",
+        "Sector": "Consumer Cyclical (NCM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NCM).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Yin Chung-Yao purchased +$35,114,298 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-09 06:30:03)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "GGR - Gogoro Inc."
+    },
+    {
         "Ticker": "SE",
         "Name": "Sea Limited",
         "Sector": "Consumer Cyclical (NYQ)",
@@ -520,23 +538,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "SAIL - SailPoint, Inc."
-    },
-    {
-        "Ticker": "EVER",
-        "Name": "EverQuote, Inc.",
-        "Sector": "Communication Services (NGM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Communication Services (NGM).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Brainard David purchased -$97,724 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-08 17:00:04)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "EVER - EverQuote, Inc."
     }
 ]
