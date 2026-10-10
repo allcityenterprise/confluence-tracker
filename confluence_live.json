@@ -396,6 +396,24 @@
         "Ticker_Name": "OKTA - Okta, Inc."
     },
     {
+        "Ticker": "CVSA",
+        "Name": "Covista Inc.",
+        "Sector": "Consumer Defensive (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Defensive (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Beard, Stephen W. purchased -$1,084,712 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-09 17:07:34)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "CVSA - Covista Inc."
+    },
+    {
         "Ticker": "IMVT",
         "Name": "Immunovant, Inc.",
         "Sector": "Healthcare (NMS)",
@@ -412,6 +430,24 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "IMVT - Immunovant, Inc."
+    },
+    {
+        "Ticker": "XYZ",
+        "Name": "Block, Inc.",
+        "Sector": "Technology (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Eisen Anthony Mathew purchased -$1,357,620 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-09 17:05:20)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "XYZ - Block, Inc."
     },
     {
         "Ticker": "ACN",
