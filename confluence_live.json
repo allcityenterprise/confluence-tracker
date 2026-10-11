@@ -416,8 +416,8 @@
     {
         "Ticker": "IMVT",
         "Name": "Immunovant, Inc.",
-        "Sector": "Healthcare (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
+        "Sector": "Healthcare (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NMS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
