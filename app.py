@@ -38,27 +38,49 @@ def get_remote_repo_base():
 
 REMOTE_RAW_BASE = get_remote_repo_base()
 
+# --- PERSISTENT USER STORAGE (SESSION + DISK + BACKUP SYNC) ---
 def load_all_portfolios():
-    if not os.path.exists(DB_FILE):
+    # 1. Check in-memory persistent cache
+    if "master_portfolios_cache" in st.session_state:
+        return st.session_state["master_portfolios_cache"]
+
+    # 2. Try loading remote raw backup from GitHub if present
+    if REMOTE_RAW_BASE:
+        url = f"{REMOTE_RAW_BASE}/{DB_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
-            with open(DB_FILE, "w") as f:
-                json.dump(DEFAULT_DATA, f, indent=4)
+            r = requests.get(url, timeout=4)
+            if r.status_code == 200:
+                remote_data = r.json()
+                if isinstance(remote_data, dict):
+                    for u in ["Jonathan", "Mark"]:
+                        if u not in remote_data:
+                            remote_data[u] = {}
+                    st.session_state["master_portfolios_cache"] = remote_data
+                    return remote_data
         except Exception:
             pass
-        return DEFAULT_DATA
-    try:
-        with open(DB_FILE, "r") as f:
-            data = json.load(f)
-            for u in ["Jonathan", "Mark"]:
-                if u not in data:
-                    data[u] = {}
-            return data
-    except Exception:
-        return DEFAULT_DATA
+
+    # 3. Try reading local container workspace
+    if os.path.exists(DB_FILE):
+        try:
+            with open(DB_FILE, "r") as f:
+                disk_data = json.load(f)
+                for u in ["Jonathan", "Mark"]:
+                    if u not in disk_data:
+                        disk_data[u] = {}
+                st.session_state["master_portfolios_cache"] = disk_data
+                return disk_data
+        except Exception:
+            pass
+
+    # 4. Fallback baseline
+    st.session_state["master_portfolios_cache"] = DEFAULT_DATA.copy()
+    return st.session_state["master_portfolios_cache"]
 
 def save_portfolio(user_name, portfolio_dict):
     all_data = load_all_portfolios()
     all_data[user_name] = portfolio_dict
+    st.session_state["master_portfolios_cache"] = all_data
     try:
         with open(DB_FILE, "w") as f:
             json.dump(all_data, f, indent=4)
@@ -168,7 +190,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# Common name-to-ticker mapping for user convenience in search bar
+# Common name-to-ticker mapping for search bar
 SEARCH_ALIASES = {
     "MICROSOFT": "MSFT", "AMAZON": "AMZN", "APPLE": "AAPL",
     "GOOGLE": "GOOGL", "TESLA": "TSLA", "META": "META",
@@ -207,10 +229,9 @@ def query_yahoo_finance(search_term):
         pass
     return {"valid": False}
 
-# --- 100% DYNAMIC DATA LOADERS (NO HARDCODED TICKER LISTS) ---
+# --- DYNAMIC DATA LOADERS ---
 @st.cache_data(ttl=1800)
 def fetch_confluence_universe():
-    # 1. Fetch remote raw file updated by 2-hour GitHub Action
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{CONFLUENCE_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
@@ -222,7 +243,6 @@ def fetch_confluence_universe():
         except Exception:
             pass
 
-    # 2. Fetch local workspace file
     if os.path.exists(CONFLUENCE_FILE):
         try:
             with open(CONFLUENCE_FILE, "r") as f:
@@ -236,7 +256,6 @@ def fetch_confluence_universe():
 
 @st.cache_data(ttl=1800)
 def fetch_trump_universe():
-    # 1. Fetch remote raw file updated by 2-hour GitHub Action
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{TRUMP_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
@@ -248,7 +267,6 @@ def fetch_trump_universe():
         except Exception:
             pass
 
-    # 2. Fetch local workspace file
     if os.path.exists(TRUMP_FILE):
         try:
             with open(TRUMP_FILE, "r") as f:
@@ -263,7 +281,7 @@ def fetch_trump_universe():
 data = fetch_confluence_universe()
 trump_data = fetch_trump_universe()
 
-# Build fast in-memory index for search resolution
+# Index for fast search
 data_dict = {}
 for item in data:
     data_dict[item["Ticker"]] = item
@@ -436,9 +454,13 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Q
 if "active_filter" not in st.session_state:
     st.session_state.active_filter = "ALL"
 
+# Set views and headers
 if nav_selection == "🦅 Trump Confluence Radar":
     st.title("🦅 Trump Confluence Radar")
     st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
+elif nav_selection == f"💼 {current_user}'s Watchlist & Holdings":
+    st.title(f"💼 {current_user}'s Watchlist and Holdings")
+    st.caption(f"Active Profile: **{current_user}** | Persistent Tracking Engine | Manual Removal Required")
 else:
     st.title("📡 Live Market Confluence Radar")
     st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
@@ -582,8 +604,35 @@ elif nav_selection == "🦅 Trump Confluence Radar":
             )
 
 else:
-    st.subheader(f"💼 {current_user}'s Portfolio & Watchlist")
+    # --- JONATHAN'S / MARK'S PORTFOLIO VIEW ---
     user_dict = st.session_state.user_portfolio
+
+    # Backup & Persistence Toolbar
+    with st.expander("💾 Backup & Sync Portfolio Data", expanded=False):
+        st.write("Ensure your customized holdings and watchlists persist permanently across cloud container redeployments.")
+        b_col1, b_col2 = st.columns(2)
+        with b_col1:
+            all_ports_json = json.dumps(load_all_portfolios(), indent=4)
+            st.download_button(
+                label="📥 Download user_watchlists.json Backup",
+                data=all_ports_json,
+                file_name="user_watchlists.json",
+                mime="application/json",
+                use_container_width=True
+            )
+        with b_col2:
+            uploaded_backup = st.file_uploader("📤 Restore from Backup File", type=["json"], label_visibility="collapsed")
+            if uploaded_backup is not None:
+                try:
+                    restored_data = json.load(uploaded_backup)
+                    st.session_state["master_portfolios_cache"] = restored_data
+                    st.session_state.user_portfolio = restored_data.get(current_user, {})
+                    save_portfolio(current_user, st.session_state.user_portfolio)
+                    st.success("Successfully synchronized and restored watchlist!")
+                    st.rerun()
+                except Exception as e:
+                    st.error(f"Invalid backup file: {e}")
+
     if not user_dict:
         st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' directly on any card from search or radar.")
     else:
@@ -592,7 +641,7 @@ else:
             ticker_info = resolve_and_fetch_ticker(sym)
             if ticker_info and ticker_info.get("Name"):
                 ticker_info["Category"] = details["Type"]
-                ticker_info["Notes"] = details["Notes"]
+                ticker_info["Notes"] = details.get("Notes", "Active Position")
                 if details["Type"] == "Holding":
                     holdings_list.append(ticker_info)
                 else:
@@ -603,12 +652,19 @@ else:
             h_df = pd.DataFrame(holdings_list)
             h_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
             st.dataframe(format_dataframe(h_df[h_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
+        else:
+            st.caption("No tickers currently marked as Active Holdings.")
+
         st.markdown("### 👀 Watching Radar")
         if watching_list:
             w_df = pd.DataFrame(watching_list)
             w_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore", "Notes"]
             st.dataframe(format_dataframe(w_df[w_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
+        else:
+            st.caption("No tickers currently marked as Watching.")
 
+        st.markdown("---")
+        st.subheader("Manage Saved Positions")
         for item in holdings_list + watching_list:
             sym = item["Ticker"]
             c1, c2 = st.columns([5, 1])
