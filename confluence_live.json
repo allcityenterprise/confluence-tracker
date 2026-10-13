@@ -502,23 +502,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "NTNX - Nutanix, Inc."
-    },
-    {
-        "Ticker": "DDOG",
-        "Name": "Datadog, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Le-Quoc Alexis purchased -$14,750,067 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-09 16:51:48)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "DDOG - Datadog, Inc."
     }
 ]
