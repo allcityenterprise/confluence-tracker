@@ -4,6 +4,8 @@ import datetime
 import requests
 import json
 import os
+import subprocess
+import re
 from streamlit_autorefresh import st_autorefresh
 
 # --- PAGE SETUP ---
@@ -13,14 +15,28 @@ st.set_page_config(
     layout="wide"
 )
 
-# Re-checks every 2 hours (7,200,000 ms)
+# Auto-refresh session every 2 hours (7,200,000 ms)
 st_autorefresh(interval=7200000, key="two_hour_sync")
 
-# --- DATA STORES ---
+# --- DATA STORES & REMOTE SYNC DETECTOR ---
 DB_FILE = "user_watchlists.json"
 CONFLUENCE_FILE = "confluence_live.json"
 TRUMP_FILE = "trump_live.json"
 DEFAULT_DATA = {"Jonathan": {}, "Mark": {}}
+
+def get_remote_repo_base():
+    """Dynamically resolves the GitHub raw URL path from the local git environment."""
+    try:
+        git_url = subprocess.check_output(["git", "config", "--get", "remote.origin.url"], text=True).strip()
+        match = re.search(r"github\.com[:/](.+?)(?:\.git)?$", git_url)
+        if match:
+            repo_path = match.group(1).rstrip("/")
+            return f"https://raw.githubusercontent.com/{repo_path}/main"
+    except Exception:
+        pass
+    return None
+
+REMOTE_RAW_BASE = get_remote_repo_base()
 
 def load_all_portfolios():
     if not os.path.exists(DB_FILE):
@@ -201,9 +217,22 @@ def query_yahoo_finance(search_term):
         pass
     return {"valid": False}
 
-# --- DYNAMIC DATA LOADER ---
-@st.cache_data(ttl=7200)
+# --- DYNAMIC DATA LOADER (BYPASSES STALE CONTAINER CACHE) ---
+@st.cache_data(ttl=1800)
 def fetch_confluence_universe():
+    # 1. Attempt live pull from GitHub main branch
+    if REMOTE_RAW_BASE:
+        url = f"{REMOTE_RAW_BASE}/{CONFLUENCE_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
+        try:
+            r = requests.get(url, timeout=5)
+            if r.status_code == 200:
+                res = r.json()
+                if len(res) >= 5:
+                    return res
+        except Exception:
+            pass
+
+    # 2. Attempt local disk pull
     if os.path.exists(CONFLUENCE_FILE):
         try:
             with open(CONFLUENCE_FILE, "r") as f:
@@ -212,7 +241,8 @@ def fetch_confluence_universe():
                     return res
         except Exception:
             pass
-    # Comprehensive baseline across all 4 signal tiers
+
+    # 3. Comprehensive baseline fallback
     return [
         {
             "Ticker": "RTX", "Name": "RTX Corporation (Raytheon)", "Sector": "Aerospace & Defense (NYSE)",
@@ -300,8 +330,21 @@ def fetch_confluence_universe():
         }
     ]
 
-@st.cache_data(ttl=7200)
+@st.cache_data(ttl=1800)
 def fetch_trump_universe():
+    # 1. Attempt live pull from GitHub main branch
+    if REMOTE_RAW_BASE:
+        url = f"{REMOTE_RAW_BASE}/{TRUMP_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
+        try:
+            r = requests.get(url, timeout=5)
+            if r.status_code == 200:
+                res = r.json()
+                if len(res) >= 5:
+                    return res
+        except Exception:
+            pass
+
+    # 2. Attempt local disk pull
     if os.path.exists(TRUMP_FILE):
         try:
             with open(TRUMP_FILE, "r") as f:
@@ -310,7 +353,8 @@ def fetch_trump_universe():
                     return res
         except Exception:
             pass
-    # Comprehensive baseline across all 4 signal tiers
+
+    # 3. Comprehensive baseline fallback
     return [
         {
             "Ticker": "AVGO", "Name": "Broadcom Inc.", "Sector": "Semiconductors & AI Silicon (NASDAQ)",
@@ -601,10 +645,10 @@ if "active_filter" not in st.session_state:
 
 if nav_selection == "🦅 Trump Confluence Radar":
     st.title("🦅 Trump Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | OGE Form 278-T Disclosures Ingested")
+    st.caption(f"Active Profile: **{current_user}** | Autonomous Stream Ingest | OGE Form 278-T Disclosures")
 else:
     st.title("📡 Live Market Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Strict STOCK Act & SEC Form 4 Ingest")
+    st.caption(f"Active Profile: **{current_user}** | Autonomous Stream Ingest | Strict STOCK Act & SEC Form 4 Ingest")
 
 active_universe = data if nav_selection == "🌐 Live Market Confluence Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Radar" else data)
 triple_buys = sum(1 for item in active_universe if item["NetScore"] == 3)
@@ -688,7 +732,7 @@ if nav_selection == "🌐 Live Market Confluence Radar":
         with c_tool3:
             st.markdown("""
             **🐋 WhaleWisdom / Dataroma (SEC 13F)**
-            * **What it Scrapes:** Quarterly 13F filings from the top 50 long-only macro hedge funds and billionaire family offices managing over $100M.
+            * **What it Scrapes:** Quarterly 13F filings from the top 50 long-only macro hedge funds and billionaire family offices managing over 100M dollars.
             * **Trigger Edge:** Validates institutional sponsorship and long-term liquidity accumulation. Confluence occurs when high-conviction value managers buy into the same company.
             """)
 
@@ -702,7 +746,6 @@ if nav_selection == "🌐 Live Market Confluence Radar":
         render_ticker_card(item, key_prefix="feed")
 
 elif nav_selection == "🦅 Trump Confluence Radar":
-    # 3-COLUMN DETAILED TRUMP ARCHITECTURAL EXPLAINER (LaTeX Escaped)
     with st.expander("ℹ️ How The Trump Confluence Stack Scrapes & Generates Signals", expanded=True):
         t1, t2, t3 = st.columns(3)
         with t1:
