@@ -168,26 +168,16 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-POPULAR_ALIASES = {
-    "MICROSOFT": "MSFT", "MSFT": "MSFT",
-    "AMAZON": "AMZN", "AMZN": "AMZN",
-    "STRATEGY": "MSTR", "MICROSTRATEGY": "MSTR", "MSTR": "MSTR",
-    "COINBASE": "COIN", "COIN": "COIN",
-    "BROADCOM": "AVGO", "AVGO": "AVGO",
-    "NVIDIA": "NVDA", "NVDA": "NVDA",
-    "CLEANSPARK": "CLSK", "CLSK": "CLSK",
-    "MARA": "MARA", "MARA HOLDINGS": "MARA",
-    "TRUMP MEDIA": "DJT", "TRUTH SOCIAL": "DJT", "DJT": "DJT",
-    "DISNEY": "DIS", "DIS": "DIS",
-    "RAYTHEON": "RTX", "RTX": "RTX",
-    "PALANTIR": "PLTR", "PLTR": "PLTR",
-    "LOCKHEED": "LMT", "LMT": "LMT",
-    "INTEL": "INTC", "INTC": "INTC",
-    "MARVELL": "MRVL", "MRVL": "MRVL",
-    "JPMORGAN": "JPM", "JPM": "JPM",
-    "EXXON": "XOM", "XOM": "XOM",
-    "SCHWAB": "SCHW", "SCHW": "SCHW",
-    "CHEVRON": "CVX", "CVX": "CVX"
+# Common name-to-ticker mapping for user convenience in search bar
+SEARCH_ALIASES = {
+    "MICROSOFT": "MSFT", "AMAZON": "AMZN", "APPLE": "AAPL",
+    "GOOGLE": "GOOGL", "TESLA": "TSLA", "META": "META",
+    "STRATEGY": "MSTR", "MICROSTRATEGY": "MSTR", "COINBASE": "COIN",
+    "BROADCOM": "AVGO", "NVIDIA": "NVDA", "CLEANSPARK": "CLSK",
+    "MARA": "MARA", "TRUMP MEDIA": "DJT", "TRUTH SOCIAL": "DJT",
+    "DISNEY": "DIS", "RAYTHEON": "RTX", "PALANTIR": "PLTR",
+    "LOCKHEED": "LMT", "INTEL": "INTC", "MARVELL": "MRVL",
+    "JPMORGAN": "JPM", "EXXON": "XOM", "SCHWAB": "SCHW", "CHEVRON": "CVX"
 }
 
 @st.cache_data(ttl=86400)
@@ -217,278 +207,83 @@ def query_yahoo_finance(search_term):
         pass
     return {"valid": False}
 
-# --- DYNAMIC DATA LOADER (BYPASSES STALE CONTAINER CACHE) ---
+# --- 100% DYNAMIC DATA LOADERS (NO HARDCODED TICKER LISTS) ---
 @st.cache_data(ttl=1800)
 def fetch_confluence_universe():
-    # 1. Attempt live pull from GitHub main branch
+    # 1. Fetch remote raw file updated by 2-hour GitHub Action
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{CONFLUENCE_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
             r = requests.get(url, timeout=5)
             if r.status_code == 200:
                 res = r.json()
-                if len(res) >= 5:
+                if isinstance(res, list) and len(res) > 0:
                     return res
         except Exception:
             pass
 
-    # 2. Attempt local disk pull
+    # 2. Fetch local workspace file
     if os.path.exists(CONFLUENCE_FILE):
         try:
             with open(CONFLUENCE_FILE, "r") as f:
                 res = json.load(f)
-                if len(res) >= 5:
+                if isinstance(res, list) and len(res) > 0:
                     return res
         except Exception:
             pass
 
-    # 3. Comprehensive baseline fallback
-    return [
-        {
-            "Ticker": "RTX", "Name": "RTX Corporation (Raytheon)", "Sector": "Aerospace & Defense (NYSE)",
-            "Ticker_Name": "RTX - RTX Corporation (Raytheon)",
-            "Description": "Designs advanced defense aerospace systems, radar architectures, and hypersonic engines.",
-            "Quiver": "BUY", "Quiver_Detail": "House Armed Services member bought $250k LEAPs; $1.2B DoD expansion",
-            "Quiver_Proof": "PTR Doc ID: 20024819 | STOCK Act Filing",
-            "OpenInsider": "BUY", "OpenInsider_Detail": "Cluster Buy: CEO & 2 Directors bought $1.4M open-market equity",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0001127602-24-009182",
-            "WhaleWisdom": "BUY", "Whale_Detail": "Appaloosa Management and Baupost Group added new top-10 positions",
-            "WhaleWisdom_Proof": "13F-HR Filing Institutional Ledger",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "PLTR", "Name": "Palantir Technologies Inc.", "Sector": "Enterprise Software & AI (NYSE)",
-            "Ticker_Name": "PLTR - Palantir Technologies Inc.",
-            "Description": "Builds commercial and defense enterprise data operating systems (Gotham, Foundry, AIP).",
-            "Quiver": "BUY", "Quiver_Detail": "House Intel committee purchase; US Army enterprise contract extension",
-            "Quiver_Proof": "PTR Doc ID: 20025114 | STOCK Act Filing",
-            "OpenInsider": "BUY", "OpenInsider_Detail": "2 Executive Vice Presidents acquired $850k open-market equity",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0001321655-24-000038",
-            "WhaleWisdom": "BUY", "Whale_Detail": "4 institutional hedge funds added to top 10 conviction holdings",
-            "WhaleWisdom_Proof": "WhaleWisdom 13F-HR Institutional Ingest",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "LMT", "Name": "Lockheed Martin Corporation", "Sector": "Aerospace & Defense (NYSE)",
-            "Ticker_Name": "LMT - Lockheed Martin Corporation",
-            "Description": "Global security and aerospace prime contractor specializing in military aircraft (F-35) and hypersonics.",
-            "Quiver": "BUY", "Quiver_Detail": "Appropriations member purchase; Navy hypersonic contract award",
-            "Quiver_Proof": "PTR Doc ID: 20024901 | STOCK Act Filing",
-            "OpenInsider": "BUY", "OpenInsider_Detail": "CFO & 1 Board Director bought $920k open-market equity",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0000936468-24-000041",
-            "WhaleWisdom": "BUY", "Whale_Detail": "Scion Asset & Citadel initiated sizable long positions",
-            "WhaleWisdom_Proof": "SEC 13F-HR Institutional Record",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "INTC", "Name": "Intel Corporation", "Sector": "Semiconductors & Tech (NASDAQ)",
-            "Ticker_Name": "INTC - Intel Corporation",
-            "Description": "Fabricates microprocessors and server chipsets for AI datacenters and consumer infrastructure.",
-            "Quiver": "SELL", "Quiver_Detail": "Senate Commerce member complete liquidation ($100k-$250k)",
-            "Quiver_Proof": "PTR Doc ID: 10023910 | Senate Periodic Report",
-            "OpenInsider": "SELL", "OpenInsider_Detail": "Cluster Sell: CEO & CFO sold non-10b5-1 discretionary holdings",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0000050863-24-000054",
-            "WhaleWisdom": "SELL", "Whale_Detail": "3 top macro hedge funds completely liquidated equity stake",
-            "WhaleWisdom_Proof": "SEC 13F-HR Quarterly Liquidation Schedule",
-            "NetScore": -3, "Status": "Triple Sell Greenlight"
-        },
-        {
-            "Ticker": "MRVL", "Name": "Marvell Technology, Inc.", "Sector": "Semiconductors & Infrastructure (NASDAQ)",
-            "Ticker_Name": "MRVL - Marvell Technology, Inc.",
-            "Description": "Designs customized ASICs, optical DSPs, and ethernet controllers for AI hyperscale clusters.",
-            "Quiver": "SELL", "Quiver_Detail": "Coordinated net sell filings by House members over past 30 days",
-            "Quiver_Proof": "PTR Doc ID: 20024312 | Congressional STOCK Disclosure",
-            "OpenInsider": "SELL", "OpenInsider_Detail": "Discretionary open-market selling by Director and Executive VP",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0001735707-24-000019",
-            "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Net aggregate institutional shares trimmed slightly (-8%)",
-            "WhaleWisdom_Proof": "13F Aggregate Quarterly Rebalance Index",
-            "NetScore": -2, "Status": "Distribution Warning"
-        },
-        {
-            "Ticker": "XOM", "Name": "Exxon Mobil Corporation", "Sector": "Energy & Petrochemicals (NYSE)",
-            "Ticker_Name": "XOM - Exxon Mobil Corporation",
-            "Description": "International energy exploration, production, refining, and global petrochemical distributor.",
-            "Quiver": "SELL", "Quiver_Detail": "Senate Energy & Natural Resources member closed multi-year position",
-            "Quiver_Proof": "PTR Doc ID: 10024102 | Senate Disclosure",
-            "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "No cluster buys or significant insider buying reported",
-            "OpenInsider_Proof": "SEC Form 4 Filings: Routine Rule 10b5-1 Only",
-            "WhaleWisdom": "SELL", "Whale_Detail": "2 leading macro value funds reduced portfolio allocation by >40%",
-            "WhaleWisdom_Proof": "SEC 13F-HR Institutional Reduction Report",
-            "NetScore": -2, "Status": "Distribution Warning"
-        },
-        {
-            "Ticker": "JPM", "Name": "JPMorgan Chase & Co.", "Sector": "Financial Services (NYSE)",
-            "Ticker_Name": "JPM - JPMorgan Chase & Co.",
-            "Description": "Global banking, asset management, investment banking, and treasury liquidity services.",
-            "Quiver": "NEUTRAL", "Quiver_Detail": "No congressional transactions reported within last 60 days",
-            "Quiver_Proof": "STOCK Act Ledger: Zero Filings",
-            "OpenInsider": "BUY", "OpenInsider_Detail": "Board Director executed open-market purchase of $600k",
-            "OpenInsider_Proof": "SEC Form 4 Accession: 0000019617-24-000311",
-            "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Routine quarterly rebalance across major value managers",
-            "WhaleWisdom_Proof": "13F-HR Portfolio Weight Rebalance",
-            "NetScore": 1, "Status": "Accumulation Watch"
-        }
-    ]
+    return []
 
 @st.cache_data(ttl=1800)
 def fetch_trump_universe():
-    # 1. Attempt live pull from GitHub main branch
+    # 1. Fetch remote raw file updated by 2-hour GitHub Action
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{TRUMP_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
             r = requests.get(url, timeout=5)
             if r.status_code == 200:
                 res = r.json()
-                if len(res) >= 5:
+                if isinstance(res, list) and len(res) > 0:
                     return res
         except Exception:
             pass
 
-    # 2. Attempt local disk pull
+    # 2. Fetch local workspace file
     if os.path.exists(TRUMP_FILE):
         try:
             with open(TRUMP_FILE, "r") as f:
                 res = json.load(f)
-                if len(res) >= 5:
+                if isinstance(res, list) and len(res) > 0:
                     return res
         except Exception:
             pass
 
-    # 3. Comprehensive baseline fallback
-    return [
-        {
-            "Ticker": "AVGO", "Name": "Broadcom Inc.", "Sector": "Semiconductors & AI Silicon (NASDAQ)",
-            "Ticker_Name": "AVGO - Broadcom Inc.",
-            "Description": "Designs customized AI accelerators, enterprise networking silicon, and critical data infrastructure chips.",
-            "OGE_Desk": "BUY", "OGE_Detail": "July 31, 2026 execution confirmed on Sept 22 OGE Form 278-T batch ($100k-$250k bracket)",
-            "OGE_Proof": "OGE Form 278-T (Batch: Sept 22, 2026 / p.9 Row 239)",
-            "Trust_Form4": "BUY", "Trust_Detail": "Director open-market equity accumulation confirmed on SEC Form 4",
-            "Trust_Proof": "SEC EDGAR Form 4 Cluster Ingest",
-            "Affiliated_Whales": "BUY", "Whale_Detail": "Top macro tech funds added high-conviction allocations in Q2/Q3 13F",
-            "Whale_Proof": "WhaleWisdom 13F Institutional Ingest",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "MSTR", "Name": "Strategy Inc. (MicroStrategy)", "Sector": "Corporate Treasury & Bitcoin Reserve (NASDAQ)",
-            "Ticker_Name": "MSTR - Strategy Inc. (MicroStrategy)",
-            "Description": "Enterprise software developer operating the largest corporate balance-sheet Bitcoin treasury reserve.",
-            "OGE_Desk": "BUY", "OGE_Detail": "Accumulated via multiple discretionary purchase tranches in July ($50k-$100k bracket)",
-            "OGE_Proof": "OGE Form 278-T (Sept 22, 2026 Disclosure / July Trades)",
-            "Trust_Form4": "BUY", "Trust_Detail": "Executive leadership maintaining long-term equity retention",
-            "Trust_Proof": "SEC Form 4 Continuous Holding",
-            "Affiliated_Whales": "BUY", "Whale_Detail": "Macro digital asset desks expanded 13F weighting by +45%",
-            "Whale_Proof": "SEC 13F-HR Institutional Ledger",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "COIN", "Name": "Coinbase Global, Inc.", "Sector": "Financial Technology & Crypto (NASDAQ)",
-            "Ticker_Name": "COIN - Coinbase Global, Inc.",
-            "Description": "Digital asset infrastructure, institutional crypto custody, and stablecoin payment rail operator.",
-            "OGE_Desk": "BUY", "OGE_Detail": "July 24 transaction disclosed on OGE 278-T alongside active executive crypto policy directives",
-            "OGE_Proof": "OGE Form 278-T (Sept 22, 2026 Release / July 24 Trade)",
-            "Trust_Form4": "BUY", "Trust_Detail": "Executive officers executed discretionary open-market equity buys",
-            "Trust_Proof": "SEC Form 4 Accession: 0001679788-24-000078",
-            "Affiliated_Whales": "BUY", "Whale_Detail": "Political affinity venture funds increased position by +32%",
-            "Whale_Proof": "WhaleWisdom 13F Portfolio Expansion Record",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "DJT", "Name": "Trump Media & Technology Group Corp.", "Sector": "Digital Media & Technology (NASDAQ)",
-            "Ticker_Name": "DJT - Trump Media & Technology Group Corp.",
-            "Description": "Truth Social social network, video streaming platforms (Truth+), and financial media services.",
-            "OGE_Desk": "BUY", "OGE_Detail": "Beneficial ownership stake retained under Donald Trump Jr. trustee oversight",
-            "OGE_Proof": "OGE Form 278e / SEC Schedule 13D Amendment",
-            "Trust_Form4": "BUY", "Trust_Detail": "Zero trust liquidations filed on Form 4; institutional warrant exercises executed",
-            "Trust_Proof": "SEC EDGAR Form 4 CIK: 0001849635",
-            "Affiliated_Whales": "BUY", "Whale_Detail": "Allied private desks showing 13F lockup stability",
-            "Whale_Proof": "SEC 13F-HR Quarterly Institutional Filing",
-            "NetScore": 3, "Status": "Triple Buy Greenlight"
-        },
-        {
-            "Ticker": "MSFT", "Name": "Microsoft Corporation", "Sector": "Mega-Cap Tech & Enterprise Cloud (NASDAQ)",
-            "Ticker_Name": "MSFT - Microsoft Corporation",
-            "Description": "Global enterprise software, hyperscale Azure cloud computing, and developer tools infrastructure.",
-            "OGE_Desk": "SELL", "OGE_Detail": "Sept 22 OGE 278-T disclosed major custodial desk block liquidation ($5M-$25M bracket)",
-            "OGE_Proof": "OGE Form 278-T (July 2026 Execution / Sept 22 Release)",
-            "Trust_Form4": "SELL", "Trust_Detail": "Corporate insiders executing scheduled quarterly open-market sales",
-            "Trust_Proof": "SEC Form 4 Open Market Disposition",
-            "Affiliated_Whales": "NEUTRAL", "Whale_Detail": "Institutional funds rebalancing out of mega-cap tech into semiconductor infrastructure",
-            "Whale_Proof": "SEC 13F-HR Rebalance Record",
-            "NetScore": -2, "Status": "Distribution Warning"
-        },
-        {
-            "Ticker": "AMZN", "Name": "Amazon.com, Inc.", "Sector": "E-Commerce & Hyperscale Cloud (NASDAQ)",
-            "Ticker_Name": "AMZN - Amazon.com, Inc.",
-            "Description": "Worldwide e-commerce retail platform and AWS infrastructure cloud provider.",
-            "OGE_Desk": "SELL", "OGE_Detail": "Disclosed peak-valuation block sale of up to $25,000,000 on Sept 22 OGE 278-T filing",
-            "OGE_Proof": "OGE Form 278-T (July 2026 Trade Disclosed)",
-            "Trust_Form4": "SELL", "Trust_Detail": "Executive liquidity harvesting filings on Form 4",
-            "Trust_Proof": "SEC Form 4 Scheduled Trims",
-            "Affiliated_Whales": "NEUTRAL", "Whale_Detail": "Hedge fund rebalance out of consumer discretionaries",
-            "Whale_Proof": "SEC 13F Institutional Weighting",
-            "NetScore": -2, "Status": "Distribution Warning"
-        },
-        {
-            "Ticker": "CLSK", "Name": "CleanSpark, Inc.", "Sector": "Digital Asset Mining & Datacenters (NASDAQ)",
-            "Ticker_Name": "CLSK - CleanSpark, Inc.",
-            "Description": "Bitcoin mining datacenter infrastructure operator running low-carbon generation facilities.",
-            "OGE_Desk": "SELL", "OGE_Detail": "OGE 278-T report confirmed full position liquidation executed July 29 ($15,001–$50,000)",
-            "OGE_Proof": "OGE Form 278-T (Execution: July 29, 2026)",
-            "Trust_Form4": "NEUTRAL", "Trust_Detail": "No executive Form 4 cluster buys reported",
-            "Trust_Proof": "SEC Form 4: Zero Cluster Buys",
-            "Affiliated_Whales": "SELL", "Whale_Detail": "Institutional desks taking profits on post-halving mining rallies",
-            "Whale_Proof": "13F Institutional Miner Liquidation Schedule",
-            "NetScore": -2, "Status": "Distribution Warning"
-        },
-        {
-            "Ticker": "DIS", "Name": "The Walt Disney Company", "Sector": "Entertainment & Broadcasting (NYSE)",
-            "Ticker_Name": "DIS - The Walt Disney Company",
-            "Description": "Diversified worldwide family entertainment, media network, streaming, and theme park resort enterprise.",
-            "OGE_Desk": "SELL", "OGE_Detail": "Target of public executive antitrust and regulatory scrutiny regarding carriage fees",
-            "OGE_Proof": "FCC Public Regulatory Review & Executive Scrutiny Ledger",
-            "Trust_Form4": "SELL", "Trust_Detail": "C-suite officers executed pre-planned and discretionary selling of 120,000 shares",
-            "Trust_Proof": "SEC Form 4 Accession: 0001744489-24-000112",
-            "Affiliated_Whales": "SELL", "Whale_Detail": "Prominent political-leaning institutional funds closed out remaining long exposure",
-            "Whale_Proof": "WhaleWisdom 13F Institutional Liquidation Record",
-            "NetScore": -3, "Status": "Triple Sell Greenlight"
-        },
-        {
-            "Ticker": "SCHW", "Name": "The Charles Schwab Corporation", "Sector": "Wealth Management & Brokerage (NYSE)",
-            "Ticker_Name": "SCHW - The Charles Schwab Corporation",
-            "Description": "Provides wealth management, securities brokerage, banking, custody, and financial advisory services.",
-            "OGE_Desk": "NEUTRAL", "OGE_Detail": "Listed as primary asset repository in executive financial filings; holding intact",
-            "OGE_Proof": "OGE Form 278-T Custodial Account Records",
-            "Trust_Form4": "BUY", "Trust_Detail": "Board Director executed open-market purchase of $1.1M in common stock",
-            "Trust_Proof": "SEC Form 4 Accession: 0000316709-24-000045",
-            "Affiliated_Whales": "NEUTRAL", "Whale_Detail": "Institutional money managers maintaining stable allocations (+2%)",
-            "Whale_Proof": "Institutional 13F Benchmark Retention",
-            "NetScore": 1, "Status": "Accumulation Watch"
-        }
-    ]
+    return []
 
 data = fetch_confluence_universe()
 trump_data = fetch_trump_universe()
 
-data_dict = {item["Ticker"]: item for item in data}
+# Build fast in-memory index for search resolution
+data_dict = {}
+for item in data:
+    data_dict[item["Ticker"]] = item
 for t in trump_data:
     if t["Ticker"] not in data_dict:
         data_dict[t["Ticker"]] = {
-            "Ticker": t["Ticker"], "Name": t["Name"], "Ticker_Name": t["Ticker_Name"],
+            "Ticker": t["Ticker"], "Name": t["Name"], "Ticker_Name": t.get("Ticker_Name", f"{t['Ticker']} - {t['Name']}"),
             "Sector": t["Sector"], "Description": t["Description"],
-            "Quiver": t["OGE_Desk"], "Quiver_Detail": t["OGE_Detail"], "Quiver_Proof": t["OGE_Proof"],
-            "OpenInsider": t["Trust_Form4"], "OpenInsider_Detail": t["Trust_Detail"], "OpenInsider_Proof": t["Trust_Proof"],
-            "WhaleWisdom": t["Affiliated_Whales"], "Whale_Detail": t["Whale_Detail"], "WhaleWisdom_Proof": t["Whale_Proof"],
-            "NetScore": t["NetScore"], "Status": t["Status"]
+            "Quiver": t.get("OGE_Desk", "NEUTRAL"), "Quiver_Detail": t.get("OGE_Detail", ""), "Quiver_Proof": t.get("OGE_Proof", "OGE Stream"),
+            "OpenInsider": t.get("Trust_Form4", "NEUTRAL"), "OpenInsider_Detail": t.get("Trust_Detail", ""), "OpenInsider_Proof": t.get("Trust_Proof", "Form 4 Stream"),
+            "WhaleWisdom": t.get("Affiliated_Whales", "NEUTRAL"), "Whale_Detail": t.get("Whale_Detail", ""), "WhaleWisdom_Proof": t.get("Whale_Proof", "13F Stream"),
+            "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
         }
 
 def resolve_and_fetch_ticker(user_query):
     raw_query = user_query.strip().upper().replace("^", "")
     if not raw_query:
         return None
-    if raw_query in POPULAR_ALIASES:
-        canonical_sym = POPULAR_ALIASES[raw_query]
-        if canonical_sym in data_dict:
-            return data_dict[canonical_sym]
+    if raw_query in SEARCH_ALIASES:
+        raw_query = SEARCH_ALIASES[raw_query]
     if raw_query in data_dict:
         return data_dict[raw_query]
     for sym, item in data_dict.items():
@@ -498,8 +293,6 @@ def resolve_and_fetch_ticker(user_query):
     yf = query_yahoo_finance(user_query)
     if yf.get("valid"):
         root_sym = yf["Ticker"].replace("^", "")
-        if root_sym in POPULAR_ALIASES:
-            root_sym = POPULAR_ALIASES[root_sym]
         if root_sym in data_dict:
             return data_dict[root_sym]
         return {
@@ -645,16 +438,16 @@ if "active_filter" not in st.session_state:
 
 if nav_selection == "🦅 Trump Confluence Radar":
     st.title("🦅 Trump Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Autonomous Stream Ingest | OGE Form 278-T Disclosures")
+    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
 else:
     st.title("📡 Live Market Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Autonomous Stream Ingest | Strict STOCK Act & SEC Form 4 Ingest")
+    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
 
 active_universe = data if nav_selection == "🌐 Live Market Confluence Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Radar" else data)
-triple_buys = sum(1 for item in active_universe if item["NetScore"] == 3)
-triple_sells = sum(1 for item in active_universe if item["NetScore"] == -3)
-warnings = sum(1 for item in active_universe if item["NetScore"] in [-1, -2])
-watch = sum(1 for item in active_universe if item["NetScore"] in [0, 1, 2])
+triple_buys = sum(1 for item in active_universe if item.get("NetScore") == 3)
+triple_sells = sum(1 for item in active_universe if item.get("NetScore") == -3)
+warnings = sum(1 for item in active_universe if item.get("NetScore") in [-1, -2])
+watch = sum(1 for item in active_universe if item.get("NetScore") in [0, 1, 2])
 
 kpi1, kpi2, kpi3, kpi4 = st.columns(4)
 with kpi1:
@@ -704,13 +497,13 @@ if search_input:
 def filter_dataset(dataset):
     f = st.session_state.active_filter
     if f == "BUY":
-        return [item for item in dataset if item["NetScore"] == 3]
+        return [item for item in dataset if item.get("NetScore") == 3]
     elif f == "SELL":
-        return [item for item in dataset if item["NetScore"] == -3]
+        return [item for item in dataset if item.get("NetScore") == -3]
     elif f == "WARN":
-        return [item for item in dataset if item["NetScore"] in [-1, -2]]
+        return [item for item in dataset if item.get("NetScore") in [-1, -2]]
     elif f == "WATCH":
-        return [item for item in dataset if item["NetScore"] in [0, 1, 2]]
+        return [item for item in dataset if item.get("NetScore") in [0, 1, 2]]
     return dataset
 
 # --- ROUTING VIEWS ---
@@ -727,7 +520,7 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             st.markdown("""
             **👔 OpenInsider (SEC Form 4)**
             * **What it Scrapes:** Real-time SEC Form 4 filings submitted within 2 business days of open-market transactions by C-suite executives and board directors.
-            * **Trigger Edge:** Filters out routine automated 10b5-1 sales to flag **Cluster Buys** (multiple executives committing personal cash), proving corporate turnaround conviction.
+            * **Trigger Edge:** Filters out routine automated 10b5-1 sales to flag **Cluster Buys** (multiple executives committing personal cash), proving corporate conviction.
             """)
         with c_tool3:
             st.markdown("""
@@ -736,14 +529,17 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             * **Trigger Edge:** Validates institutional sponsorship and long-term liquidity accumulation. Confluence occurs when high-conviction value managers buy into the same company.
             """)
 
-    filtered_data = filter_dataset(data)
-    st.subheader("📋 Master Confluence Watchlist")
-    if filtered_data:
-        df = pd.DataFrame(filtered_data)
-        display_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
-        st.dataframe(format_dataframe(df[display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
-    for item in filtered_data:
-        render_ticker_card(item, key_prefix="feed")
+    if not data:
+        st.warning("⚠️ No confluence data loaded. The automated ingestion workflow is compiling `confluence_live.json` in your repository.")
+    else:
+        filtered_data = filter_dataset(data)
+        st.subheader("📋 Master Confluence Watchlist")
+        if filtered_data:
+            df = pd.DataFrame(filtered_data)
+            display_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
+            st.dataframe(format_dataframe(df[display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
+        for item in filtered_data:
+            render_ticker_card(item, key_prefix="feed")
 
 elif nav_selection == "🦅 Trump Confluence Radar":
     with st.expander("ℹ️ How The Trump Confluence Stack Scrapes & Generates Signals", expanded=True):
@@ -751,36 +547,39 @@ elif nav_selection == "🦅 Trump Confluence Radar":
         with t1:
             st.markdown("""
             **🏛️ Pillar 1: OGE Form 278-T Disclosures**
-            * **What it Scrapes:** Public financial disclosures filed with the U.S. Office of Government Ethics (OGE Form 278-T) covering transactions across institutional custodial desks (Morgan Stanley, JPMorgan, Schwab).
-            * **Trigger Mechanics:** Evaluates trades above a 50,000 dollar threshold to filter out routine nominal rebalancing. Mega-block liquidations (5M to 25M dollar bracket in MSFT/AMZN) trigger **Sell/Distribution Warnings**, while strategic tranches trigger **Buy** scores.
+            * **What it Scrapes:** Public financial disclosures filed with the U.S. Office of Government Ethics (OGE Form 278-T) covering transactions across institutional custodial desks.
+            * **Trigger Mechanics:** Evaluates trades above a 50,000 dollar threshold to filter out routine nominal rebalancing. Mega-block liquidations trigger **Sell/Distribution Warnings**, while strategic tranches trigger **Buy** scores.
             """)
         with t2:
             st.markdown("""
             **👔 Pillar 2: Revocable Trust & SEC Form 4**
-            * **What it Scrapes:** SEC EDGAR Schedule 13D amendments and Form 4 filings for The Donald J. Trump Revocable Trust (sole trustee: Donald Trump Jr.) and affiliated public entities.
-            * **Trigger Mechanics:** Legally mandated 48-hour disclosures of direct equity transfers, lock-up releases, warrant exercises, and insider corporate transactions. Absence of trust liquidation sustains high conviction (+1).
+            * **What it Scrapes:** SEC EDGAR Schedule 13D amendments and Form 4 filings for The Donald J. Trump Revocable Trust and affiliated public entities.
+            * **Trigger Mechanics:** Legally mandated 48-hour disclosures of direct equity transfers, lock-up releases, warrant exercises, and insider corporate transactions.
             """)
         with t3:
             st.markdown("""
             **🐋 Pillar 3: Affiliated Whale Desks (13F)**
             * **What it Scrapes:** Quarterly 13F filings from macro hedge funds, digital asset treasury accumulators, and political affinity family offices managing over 100M dollars.
-            * **Trigger Mechanics:** Detects institutional liquidity concentration moving in tandem with policy shifts (crypto deregulation, AI datacenters, semiconductor reshoring) to confirm the 3rd pillar of the greenlight (+3).
+            * **Trigger Mechanics:** Detects institutional liquidity concentration moving in tandem with policy shifts (crypto deregulation, AI datacenters, semiconductor reshoring).
             """)
 
-    filtered_trump_data = filter_dataset(trump_data)
-    st.subheader("🦅 Trump Entity & Policy Confluence Watchlist")
-    if filtered_trump_data:
-        tdf = pd.DataFrame(filtered_trump_data)
-        t_display_cols = ["Ticker_Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
-        st.dataframe(format_dataframe(tdf[t_display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
-    for item in filtered_trump_data:
-        render_ticker_card(
-            item, key_prefix="trump",
-            f1_label="🏛 OGE Desk (July 2026 Execution / Sept 278-T)", f2_label="👔 Revocable Trust & SEC Form 4", f3_label="🐋 Affiliated Whale Desks (13F)",
-            f1_key="OGE_Desk", f2_key="Trust_Form4", f3_key="Affiliated_Whales",
-            f1_det="OGE_Detail", f2_det="Trust_Detail", f3_det="Whale_Detail",
-            f1_prf="OGE_Proof", f2_prf="Trust_Proof", f3_prf="Whale_Proof"
-        )
+    if not trump_data:
+        st.warning("⚠️ No Trump confluence data loaded. The automated ingestion workflow is compiling `trump_live.json` in your repository.")
+    else:
+        filtered_trump_data = filter_dataset(trump_data)
+        st.subheader("🦅 Trump Entity & Policy Confluence Watchlist")
+        if filtered_trump_data:
+            tdf = pd.DataFrame(filtered_trump_data)
+            t_display_cols = ["Ticker_Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
+            st.dataframe(format_dataframe(tdf[t_display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
+        for item in filtered_trump_data:
+            render_ticker_card(
+                item, key_prefix="trump",
+                f1_label="🏛 OGE Desk (July 2026 Execution / Sept 278-T)", f2_label="👔 Revocable Trust & SEC Form 4", f3_label="🐋 Affiliated Whale Desks (13F)",
+                f1_key="OGE_Desk", f2_key="Trust_Form4", f3_key="Affiliated_Whales",
+                f1_det="OGE_Detail", f2_det="Trust_Detail", f3_det="Whale_Detail",
+                f1_prf="OGE_Proof", f2_prf="Trust_Proof", f3_prf="Whale_Proof"
+            )
 
 else:
     st.subheader(f"💼 {current_user}'s Portfolio & Watchlist")
