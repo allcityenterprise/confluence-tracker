@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "IMSR",
+        "Name": "Terrestrial Energy Inc.",
+        "Sector": "Utilities (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Utilities (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Irish Simon purchased +$50,818 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-14 09:15:50)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "IMSR - Terrestrial Energy Inc."
+    },
+    {
         "Ticker": "ASX",
         "Name": "ASE Technology Holding Co., Ltd.",
         "Sector": "Technology (NYQ)",
@@ -142,24 +160,6 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "ASX - ASE Technology Holding Co., Ltd."
-    },
-    {
-        "Ticker": "GME",
-        "Name": "GameStop Corp.",
-        "Sector": "Consumer Cyclical (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Moore Daniel William purchased -$417,960 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-13 21:21:48)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "GME - GameStop Corp."
     },
     {
         "Ticker": "OCGN",
@@ -217,7 +217,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "Zone Frontier Inc.",
+        "Name": "CleanCore Solutions, Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -231,7 +231,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - Zone Frontier Inc."
+        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
     },
     {
         "Ticker": "LQDA",
@@ -394,23 +394,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "SNEX - StoneX Group Inc."
-    },
-    {
-        "Ticker": "ADPT",
-        "Name": "Adaptive Biotechnologies Corporation",
-        "Sector": "Healthcare (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Rubinstein Julie purchased -$919,870 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-13 19:05:56)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "ADPT - Adaptive Biotechnologies Corporation"
     }
 ]
