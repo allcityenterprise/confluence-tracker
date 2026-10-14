@@ -254,8 +254,8 @@
     {
         "Ticker": "NTRP",
         "Name": "NextTrip, Inc.",
-        "Sector": "Consumer Cyclical (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NAS).",
+        "Sector": "Consumer Cyclical (NCM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NCM).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
