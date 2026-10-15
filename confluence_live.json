@@ -217,7 +217,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "CleanCore Solutions, Inc.",
+        "Name": "Zone Frontier Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -231,7 +231,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
+        "Ticker_Name": "ZONE - Zone Frontier Inc."
     },
     {
         "Ticker": "FORM",
@@ -343,7 +343,7 @@
     },
     {
         "Ticker": "CSHR",
-        "Name": "CoinShares PLC Ordinary Shares",
+        "Name": "CoinShares PLC",
         "Sector": "Financial Services (NMS)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
         "Quiver": "NEUTRAL",
@@ -357,7 +357,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "CSHR - CoinShares PLC Ordinary Shares"
+        "Ticker_Name": "CSHR - CoinShares PLC"
     },
     {
         "Ticker": "MAX",
