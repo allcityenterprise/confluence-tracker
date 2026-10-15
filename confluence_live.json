@@ -126,6 +126,60 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "DBX",
+        "Name": "Dropbox, Inc.",
+        "Sector": "Technology (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Houston Andrew purchased -$1,035,235 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-15 11:54:10)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "DBX - Dropbox, Inc."
+    },
+    {
+        "Ticker": "CRESY",
+        "Name": "Cresud Sociedad An\u00f3nima, Comercial, Inmobiliaria, Financiera y Agropecuaria",
+        "Sector": "Industrials (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Elsztain Alejandro Gustavo purchased +$92,738 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-15 11:29:36)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "CRESY - Cresud Sociedad An\u00f3nima, Comercial, Inmobiliaria, Financiera y Agropecuaria"
+    },
+    {
+        "Ticker": "BBD",
+        "Name": "Banco Bradesco S.A.",
+        "Sector": "Financial Services (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: De Oliveira Andre Luis Duarte purchased +$1,148,221 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-15 10:43:59)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "BBD - Banco Bradesco S.A."
+    },
+    {
         "Ticker": "GSL",
         "Name": "Global Ship Lease, Inc.",
         "Sector": "Industrials (NYQ)",
@@ -252,24 +306,6 @@
         "Ticker_Name": "CUE - Cue Biopharma, Inc."
     },
     {
-        "Ticker": "PAYS",
-        "Name": "Paysign, Inc.",
-        "Sector": "Technology (NCM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NCM).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Newcomer Mark purchased -$766,895 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-14 21:00:08)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "PAYS - Paysign, Inc."
-    },
-    {
         "Ticker": "DSP",
         "Name": "Viant Technology Inc.",
         "Sector": "Technology (NMS)",
@@ -325,7 +361,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "Zone Frontier Inc.",
+        "Name": "CleanCore Solutions, Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -339,7 +375,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - Zone Frontier Inc."
+        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
     },
     {
         "Ticker": "FORM",
@@ -451,7 +487,7 @@
     },
     {
         "Ticker": "CSHR",
-        "Name": "CoinShares PLC",
+        "Name": "CoinShares PLC Ordinary Shares",
         "Sector": "Financial Services (NMS)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
         "Quiver": "NEUTRAL",
@@ -465,7 +501,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "CSHR - CoinShares PLC"
+        "Ticker_Name": "CSHR - CoinShares PLC Ordinary Shares"
     },
     {
         "Ticker": "MAX",
@@ -538,59 +574,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "BLLN - BillionToOne, Inc."
-    },
-    {
-        "Ticker": "MSFT",
-        "Name": "Microsoft Corporation",
-        "Sector": "Technology (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Hood Amy purchased -$3,984,303 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-14 18:08:42)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "MSFT - Microsoft Corporation"
-    },
-    {
-        "Ticker": "ELF",
-        "Name": "e.l.f. Beauty, Inc.",
-        "Sector": "Consumer Defensive (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Defensive (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Franks Joshua Allen purchased -$920,310 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-14 18:05:17)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "ELF - e.l.f. Beauty, Inc."
-    },
-    {
-        "Ticker": "HTFL",
-        "Name": "Heartflow, Inc.",
-        "Sector": "Healthcare (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Farquhar John C.M. purchased -$1,928,195 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-14 18:05:15)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "HTFL - Heartflow, Inc."
     }
 ]
