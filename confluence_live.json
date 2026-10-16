@@ -487,7 +487,7 @@
     },
     {
         "Ticker": "FLSC",
-        "Name": "Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares",
+        "Name": "Frazier Life Sciences Acquisition Corp II",
         "Sector": "Financial Services (NCM)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NCM).",
         "Quiver": "NEUTRAL",
@@ -501,7 +501,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "FLSC - Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares"
+        "Ticker_Name": "FLSC - Frazier Life Sciences Acquisition Corp II"
     },
     {
         "Ticker": "P",
