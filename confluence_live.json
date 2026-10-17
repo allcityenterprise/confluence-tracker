@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "NTRA",
+        "Name": "Natera, Inc.",
+        "Sector": "Healthcare (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Rabinowitz Matthew purchased -$20,132,028 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-16 21:35:08)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "NTRA - Natera, Inc."
+    },
+    {
         "Ticker": "BEAM",
         "Name": "Beam Therapeutics Inc.",
         "Sector": "Healthcare (NMS)",
@@ -574,23 +592,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "CDNS - Cadence Design Systems, Inc."
-    },
-    {
-        "Ticker": "MPLT",
-        "Name": "MapLight Therapeutics, Inc.",
-        "Sector": "Healthcare (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Kreitzer Anatol purchased -$96,024 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-16 17:00:19)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "MPLT - MapLight Therapeutics, Inc."
     }
 ]
