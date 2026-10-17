@@ -199,7 +199,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "CleanCore Solutions, Inc.",
+        "Name": "Zone Frontier Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -213,7 +213,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
+        "Ticker_Name": "ZONE - Zone Frontier Inc."
     },
     {
         "Ticker": "KTOS",
@@ -448,6 +448,24 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "PACS - PACS Group, Inc."
+    },
+    {
+        "Ticker": "PL",
+        "Name": "Planet Labs PBC",
+        "Sector": "Industrials (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Robinson Kristen purchased -$565,560 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-16 17:53:55)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "PL - Planet Labs PBC"
     },
     {
         "Ticker": "TRU",
