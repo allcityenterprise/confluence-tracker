@@ -199,7 +199,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "Zone Frontier Inc.",
+        "Name": "CleanCore Solutions, Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -213,7 +213,7 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - Zone Frontier Inc."
+        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
     },
     {
         "Ticker": "KTOS",
