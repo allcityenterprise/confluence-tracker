@@ -362,8 +362,8 @@
     {
         "Ticker": "URBN",
         "Name": "Urban Outfitters, Inc.",
-        "Sector": "Consumer Cyclical (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NMS).",
+        "Sector": "Consumer Cyclical (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
