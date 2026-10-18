@@ -199,7 +199,7 @@
     },
     {
         "Ticker": "ZONE",
-        "Name": "CleanCore Solutions, Inc.",
+        "Name": "Zone Frontier Inc.",
         "Sector": "Technology (ASE)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (ASE).",
         "Quiver": "NEUTRAL",
@@ -213,13 +213,13 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "ZONE - CleanCore Solutions, Inc."
+        "Ticker_Name": "ZONE - Zone Frontier Inc."
     },
     {
         "Ticker": "KTOS",
         "Name": "Kratos Defense & Security Solutions, Inc.",
-        "Sector": "Industrials (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NMS).",
+        "Sector": "Industrials (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -326,8 +326,8 @@
     {
         "Ticker": "RDDT",
         "Name": "Reddit, Inc.",
-        "Sector": "Communication Services (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Communication Services (NYQ).",
+        "Sector": "Communication Services (NYSE)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Communication Services (NYSE).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
