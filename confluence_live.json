@@ -218,8 +218,8 @@
     {
         "Ticker": "KTOS",
         "Name": "Kratos Defense & Security Solutions, Inc.",
-        "Sector": "Industrials (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NAS).",
+        "Sector": "Industrials (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NMS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -326,8 +326,8 @@
     {
         "Ticker": "RDDT",
         "Name": "Reddit, Inc.",
-        "Sector": "Communication Services (NYSE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Communication Services (NYSE).",
+        "Sector": "Communication Services (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Communication Services (NYQ).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
