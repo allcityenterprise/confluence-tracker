@@ -452,8 +452,8 @@
     {
         "Ticker": "PL",
         "Name": "Planet Labs PBC",
-        "Sector": "Industrials (NYSE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NYSE).",
+        "Sector": "Industrials (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Industrials (NYQ).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
