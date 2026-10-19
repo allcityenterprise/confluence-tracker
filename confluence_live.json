@@ -360,6 +360,24 @@
         "Ticker_Name": "CORT - Corcept Therapeutics Incorporated"
     },
     {
+        "Ticker": "URBN",
+        "Name": "Urban Outfitters, Inc.",
+        "Sector": "Consumer Cyclical (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Cherken Harry S Jr purchased -$435,310 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-16 18:05:34)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "URBN - Urban Outfitters, Inc."
+    },
+    {
         "Ticker": "WSM",
         "Name": "Williams-Sonoma, Inc.",
         "Sector": "Consumer Cyclical (NYQ)",
@@ -538,6 +556,24 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "PTCT - PTC Therapeutics, Inc."
+    },
+    {
+        "Ticker": "IOT",
+        "Name": "Samsara Inc.",
+        "Sector": "Technology (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Kirchhoff Benjamin Louis purchased -$87,466 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-16 17:18:34)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "IOT - Samsara Inc."
     },
     {
         "Ticker": "CDNS",
