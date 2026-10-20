@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "CHH",
+        "Name": "Choice Hotels International, Inc.",
+        "Sector": "Consumer Cyclical (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Dragisich Dominic purchased -$137,424 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-20 12:33:26)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "CHH - Choice Hotels International, Inc."
+    },
+    {
         "Ticker": "ELPC",
         "Name": "Companhia Paranaense de Energia",
         "Sector": "Utilities (NYQ)",
@@ -502,23 +520,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "ELF - e.l.f. Beauty, Inc."
-    },
-    {
-        "Ticker": "INSW",
-        "Name": "International Seaways, Inc.",
-        "Sector": "Energy (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Energy (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Zabrocky Lois K purchased -$228,459 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-19 17:39:13)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "INSW - International Seaways, Inc."
     }
 ]
