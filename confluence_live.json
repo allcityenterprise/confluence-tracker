@@ -360,24 +360,6 @@
         "Ticker_Name": "CRSP - CRISPR Therapeutics AG"
     },
     {
-        "Ticker": "BRCC",
-        "Name": "BRC Inc.",
-        "Sector": "Consumer Defensive (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Defensive (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Hafer Evan purchased -$87,768 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-20 17:27:48)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "BRCC - BRC Inc."
-    },
-    {
         "Ticker": "VG",
         "Name": "Venture Global, Inc.",
         "Sector": "Energy (NYQ)",
