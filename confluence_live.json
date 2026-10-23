@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "API",
+        "Name": "Agora, Inc.",
+        "Sector": "Technology (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Zhao Bin purchased +$168,305 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-22 20:56:55)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "API - Agora, Inc."
+    },
+    {
         "Ticker": "IHT",
         "Name": "InnSuites Hospitality Trust",
         "Sector": "Real Estate (ASE)",
@@ -502,23 +520,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "BB - BlackBerry Limited"
-    },
-    {
-        "Ticker": "ALLY",
-        "Name": "Ally Financial Inc.",
-        "Sector": "Financial Services (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Patterson Kathleen L. purchased -$495,884 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-22 16:42:25)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "ALLY - Ally Financial Inc."
     }
 ]
