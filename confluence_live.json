@@ -146,8 +146,8 @@
     {
         "Ticker": "IHT",
         "Name": "InnSuites Hospitality Trust",
-        "Sector": "Real Estate (ASE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Real Estate (ASE).",
+        "Sector": "Real Estate (AMEX)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Real Estate (AMEX).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -218,8 +218,8 @@
     {
         "Ticker": "ANET",
         "Name": "Arista Networks, Inc.",
-        "Sector": "Technology (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYQ).",
+        "Sector": "Technology (NYSE)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYSE).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
