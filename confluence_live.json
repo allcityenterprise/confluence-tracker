@@ -146,8 +146,8 @@
     {
         "Ticker": "CRWD",
         "Name": "CrowdStrike Holdings, Inc.",
-        "Sector": "Technology (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NAS).",
+        "Sector": "Technology (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
