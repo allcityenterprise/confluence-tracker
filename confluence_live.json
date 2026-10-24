@@ -200,8 +200,8 @@
     {
         "Ticker": "ZM",
         "Name": "Zoom Communications, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
+        "Sector": "Technology (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
