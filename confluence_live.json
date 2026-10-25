@@ -470,8 +470,8 @@
     {
         "Ticker": "PEBO",
         "Name": "Peoples Bancorp Inc.",
-        "Sector": "Financial Services (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
+        "Sector": "Financial Services (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
