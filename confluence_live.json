@@ -216,6 +216,24 @@
         "Ticker_Name": "ZM - Zoom Communications, Inc."
     },
     {
+        "Ticker": "CRCT",
+        "Name": "Cricut, Inc.",
+        "Sector": "Technology (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Ashish Arora purchased -$1,133,604 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-23 18:47:53)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "CRCT - Cricut, Inc."
+    },
+    {
         "Ticker": "CRL",
         "Name": "Charles River Laboratories International, Inc.",
         "Sector": "Healthcare (NYQ)",
@@ -448,6 +466,24 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "UTHR - United Therapeutics Corporation"
+    },
+    {
+        "Ticker": "PEBO",
+        "Name": "Peoples Bancorp Inc.",
+        "Sector": "Financial Services (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Donlon Hugh J purchased -$101,013 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-23 16:33:53)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "PEBO - Peoples Bancorp Inc."
     },
     {
         "Ticker": "HOOD",
