@@ -414,24 +414,6 @@
         "Ticker_Name": "HPE - Hewlett Packard Enterprise Company"
     },
     {
-        "Ticker": "ASAN",
-        "Name": "Asana, Inc.",
-        "Sector": "Technology (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Rogers Daniel Mark purchased -$226,597 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-23 16:40:54)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "ASAN - Asana, Inc."
-    },
-    {
         "Ticker": "WINA",
         "Name": "Winmark Corporation",
         "Sector": "Consumer Cyclical (NGM)",
