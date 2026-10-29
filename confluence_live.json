@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "SE",
+        "Name": "Sea Limited",
+        "Sector": "Consumer Cyclical (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NYQ).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Wang Yanjun purchased -$119,556 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-29 06:03:11)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "SE - Sea Limited"
+    },
+    {
         "Ticker": "VOYA",
         "Name": "Voya Financial, Inc.",
         "Sector": "Financial Services (NYQ)",
@@ -520,23 +538,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "NEGG - Newegg Commerce, Inc."
-    },
-    {
-        "Ticker": "PB",
-        "Name": "Prosperity Bancshares, Inc.",
-        "Sector": "Financial Services (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NYQ).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Holmes Ned S purchased -$77,014 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-28 16:46:48)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "PB - Prosperity Bancshares, Inc."
     }
 ]
