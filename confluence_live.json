@@ -126,6 +126,24 @@
         "Ticker_Name": "JPM - JPMorgan Chase & Co."
     },
     {
+        "Ticker": "API",
+        "Name": "Agora, Inc.",
+        "Sector": "Technology (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "Awaiting fresh committee trade match...",
+        "Quiver_Proof": "STOCK Act Public Ingest",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "SEC Form 4 Cluster: Zhao Bin purchased +$56,081 open-market equity.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-29 08:16:03)",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "Awaiting 13F whale matching...",
+        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
+        "NetScore": 1,
+        "Status": "Accumulation Watch",
+        "Ticker_Name": "API - Agora, Inc."
+    },
+    {
         "Ticker": "SE",
         "Name": "Sea Limited",
         "Sector": "Consumer Cyclical (NYQ)",
@@ -520,23 +538,5 @@
         "NetScore": 1,
         "Status": "Accumulation Watch",
         "Ticker_Name": "R - Ryder System, Inc."
-    },
-    {
-        "Ticker": "NEGG",
-        "Name": "Newegg Commerce, Inc.",
-        "Sector": "Consumer Cyclical (NCM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NCM).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Chang Fred Faching purchased -$68,688 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-10-28 17:06:19)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "NEGG - Newegg Commerce, Inc."
     }
 ]
