@@ -433,7 +433,7 @@
     },
     {
         "Ticker": "SCQCU",
-        "Name": "SPACCircle Acquisition Corp.",
+        "Name": "SPACCircle Acquisition Corp. Units",
         "Sector": "Financial Services (NGM)",
         "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NGM).",
         "Quiver": "NEUTRAL",
@@ -447,6 +447,6 @@
         "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
         "NetScore": 1,
         "Status": "Accumulation Watch",
-        "Ticker_Name": "SCQCU - SPACCircle Acquisition Corp."
+        "Ticker_Name": "SCQCU - SPACCircle Acquisition Corp. Units"
     }
 ]
