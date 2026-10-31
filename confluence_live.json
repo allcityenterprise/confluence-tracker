@@ -182,8 +182,8 @@
     {
         "Ticker": "RAPP",
         "Name": "Rapport Therapeutics, Inc.",
-        "Sector": "Healthcare (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -506,8 +506,8 @@
     {
         "Ticker": "PD",
         "Name": "PagerDuty, Inc.",
-        "Sector": "Technology (NYSE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYSE).",
+        "Sector": "Technology (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NYQ).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
