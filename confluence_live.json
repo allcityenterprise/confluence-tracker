@@ -362,8 +362,8 @@
     {
         "Ticker": "MORN",
         "Name": "Morningstar, Inc.",
-        "Sector": "Financial Services (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
+        "Sector": "Financial Services (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -452,8 +452,8 @@
     {
         "Ticker": "VIK",
         "Name": "Viking Holdings Ltd",
-        "Sector": "Consumer Cyclical (NYSE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NYSE).",
+        "Sector": "Consumer Cyclical (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Consumer Cyclical (NYQ).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -470,8 +470,8 @@
     {
         "Ticker": "LGND",
         "Name": "Ligand Pharmaceuticals Incorporated",
-        "Sector": "Healthcare (NGM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
+        "Sector": "Healthcare (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -488,8 +488,8 @@
     {
         "Ticker": "PRCH",
         "Name": "Porch Group, Inc.",
-        "Sector": "Financial Services (NCM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NCM).",
+        "Sector": "Financial Services (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
