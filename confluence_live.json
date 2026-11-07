@@ -290,8 +290,8 @@
     {
         "Ticker": "KMI",
         "Name": "Kinder Morgan, Inc.",
-        "Sector": "Energy (NYQ)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Energy (NYQ).",
+        "Sector": "Energy (NYSE)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Energy (NYSE).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -362,8 +362,8 @@
     {
         "Ticker": "MORN",
         "Name": "Morningstar, Inc.",
-        "Sector": "Financial Services (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NAS).",
+        "Sector": "Financial Services (NMS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NMS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -470,8 +470,8 @@
     {
         "Ticker": "LGND",
         "Name": "Ligand Pharmaceuticals Incorporated",
-        "Sector": "Healthcare (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -488,8 +488,8 @@
     {
         "Ticker": "PRCH",
         "Name": "Porch Group, Inc.",
-        "Sector": "Financial Services (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NAS).",
+        "Sector": "Financial Services (NCM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Financial Services (NCM).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
