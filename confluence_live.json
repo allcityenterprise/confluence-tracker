@@ -290,8 +290,8 @@
     {
         "Ticker": "KMI",
         "Name": "Kinder Morgan, Inc.",
-        "Sector": "Energy (NYSE)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Energy (NYSE).",
+        "Sector": "Energy (NYQ)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Energy (NYQ).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
@@ -470,8 +470,8 @@
     {
         "Ticker": "LGND",
         "Name": "Ligand Pharmaceuticals Incorporated",
-        "Sector": "Healthcare (NGM)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
+        "Sector": "Healthcare (NAS)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
