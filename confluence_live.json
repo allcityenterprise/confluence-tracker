@@ -270,24 +270,6 @@
         "Ticker_Name": "RELY - Remitly Global, Inc."
     },
     {
-        "Ticker": "AEVA",
-        "Name": "Aeva Technologies, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Technology (NMS).",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "Awaiting fresh committee trade match...",
-        "Quiver_Proof": "STOCK Act Public Ingest",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "SEC Form 4 Cluster: Rezk Mina purchased -$248,537 open-market equity.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 (Filed: 2026-11-06 19:03:04)",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "Awaiting 13F whale matching...",
-        "WhaleWisdom_Proof": "SEC 13F-HR Ingest",
-        "NetScore": 1,
-        "Status": "Accumulation Watch",
-        "Ticker_Name": "AEVA - Aeva Technologies, Inc."
-    },
-    {
         "Ticker": "KMI",
         "Name": "Kinder Morgan, Inc.",
         "Sector": "Energy (NYQ)",
@@ -470,8 +452,8 @@
     {
         "Ticker": "LGND",
         "Name": "Ligand Pharmaceuticals Incorporated",
-        "Sector": "Healthcare (NAS)",
-        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NAS).",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Discovered by real-time OpenInsider Form 4 cluster ingest. Sector: Healthcare (NGM).",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "Awaiting fresh committee trade match...",
         "Quiver_Proof": "STOCK Act Public Ingest",
