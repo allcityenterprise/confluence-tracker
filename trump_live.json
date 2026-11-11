@@ -16,5 +16,41 @@
         "Whale_Proof": "SEC 13F-HR Ledger",
         "NetScore": 2,
         "Status": "Accumulation Watch"
+    },
+    {
+        "Ticker": "MSFT",
+        "Name": "Microsoft Corporation",
+        "Ticker_Name": "MSFT - Microsoft Corporation",
+        "Sector": "Technology (NMS)",
+        "Description": "Policy-sensitive equity in Technology (NMS) with active filings in the last 45 days.",
+        "OGE_Desk": "NEUTRAL",
+        "OGE_Detail": "Awaiting next OGE Form 278-T periodic batch release.",
+        "OGE_Proof": "OGE Form 278-T Portal",
+        "Trust_Form4": "SELL",
+        "Trust_Detail": "Filed 2026-11-10 | SEC Form 4 (Discretionary Sale (Code S)): Hood Amy transacted -$3,976,633.",
+        "Trust_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-10",
+        "Affiliated_Whales": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR shift detected.",
+        "Whale_Proof": "Dataroma 13F-HR Feed",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "SCHW",
+        "Name": "The Charles Schwab Corporation",
+        "Ticker_Name": "SCHW - The Charles Schwab Corporation",
+        "Sector": "Financial Services (NYQ)",
+        "Description": "Policy-sensitive equity in Financial Services (NYQ) with active filings in the last 45 days.",
+        "OGE_Desk": "NEUTRAL",
+        "OGE_Detail": "Awaiting next OGE Form 278-T periodic batch release.",
+        "OGE_Proof": "OGE Form 278-T Portal",
+        "Trust_Form4": "SELL",
+        "Trust_Detail": "Filed 2026-11-10 | SEC Form 4 (Discretionary Sale (Code S)): Schwab Charles R. transacted -$6,580,274.",
+        "Trust_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-10",
+        "Affiliated_Whales": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR shift detected.",
+        "Whale_Proof": "Dataroma 13F-HR Feed",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
     }
 ]
