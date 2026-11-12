@@ -2,8 +2,8 @@ name: 30-Min Market Radar Ingestion
 
 on:
   schedule:
-    # Runs every 30 minutes from 13:00 to 23:30 UTC (9:00 AM - 7:30 PM EST), Monday-Friday
-    - cron: '*/30 13-23 * * 1-5'
+    # Runs at :14 and :44 past the hour from 8:14 AM to 10:44 PM EST (13:14 - 03:44 UTC), Mon-Fri
+    - cron: '14,44 13-23,0-3 * * 1-5'
   workflow_dispatch:
 
 permissions:
