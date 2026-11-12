@@ -15,8 +15,8 @@ st.set_page_config(
     layout="wide"
 )
 
-# Auto-refresh session every 2 hours (7,200,000 ms)
-st_autorefresh(interval=7200000, key="two_hour_sync")
+# Auto-refresh session every 30 minutes (1,800,000 ms)
+st_autorefresh(interval=1800000, key="thirty_min_sync")
 
 # --- DATA STORES & REMOTE SYNC DETECTOR ---
 DB_FILE = "user_watchlists.json"
@@ -457,13 +457,13 @@ if "active_filter" not in st.session_state:
 # Set views and headers
 if nav_selection == "🦅 Trump Confluence Radar":
     st.title("🦅 Trump Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
+    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Live Stream Ingestion")
 elif nav_selection == f"💼 {current_user}'s Watchlist & Holdings":
     st.title(f"💼 {current_user}'s Watchlist and Holdings")
     st.caption(f"Active Profile: **{current_user}** | Persistent Tracking Engine | Manual Removal Required")
 else:
     st.title("📡 Live Market Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 2 Hours** | Live Stream Ingestion")
+    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Live Stream Ingestion")
 
 active_universe = data if nav_selection == "🌐 Live Market Confluence Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Radar" else data)
 triple_buys = sum(1 for item in active_universe if item.get("NetScore") == 3)
@@ -546,9 +546,9 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             """)
         with c_tool3:
             st.markdown("""
-            **🐋 WhaleWisdom / Dataroma (SEC 13F)**
-            * **What it Scrapes:** Quarterly 13F filings from the top 50 long-only macro hedge funds and billionaire family offices managing over 100M dollars.
-            * **Trigger Edge:** Validates institutional sponsorship and long-term liquidity accumulation. Confluence occurs when high-conviction value managers buy into the same company.
+            **🐋 WhaleWisdom / Dataroma (SEC 13F & 13D/13G)**
+            * **What it Scrapes:** Quarterly 13F filings from top macro hedge funds plus real-time SEC Schedule 13D/13G 5%+ activist and institutional ownership disclosures.
+            * **Trigger Edge:** Validates institutional sponsorship and real-time 5%+ stake accumulation without waiting for quarterly 13F lags.
             """)
 
     if not data:
@@ -580,8 +580,8 @@ elif nav_selection == "🦅 Trump Confluence Radar":
             """)
         with t3:
             st.markdown("""
-            **🐋 Pillar 3: Affiliated Whale Desks (13F)**
-            * **What it Scrapes:** Quarterly 13F filings from macro hedge funds, digital asset treasury accumulators, and political affinity family offices managing over 100M dollars.
+            **🐋 Pillar 3: Affiliated Whale Desks (13F & 13D)**
+            * **What it Scrapes:** Quarterly 13F filings and real-time Schedule 13D/13G filings from macro hedge funds, digital asset treasury accumulators, and political affinity family offices.
             * **Trigger Mechanics:** Detects institutional liquidity concentration moving in tandem with policy shifts (crypto deregulation, AI datacenters, semiconductor reshoring).
             """)
 
@@ -597,7 +597,7 @@ elif nav_selection == "🦅 Trump Confluence Radar":
         for item in filtered_trump_data:
             render_ticker_card(
                 item, key_prefix="trump",
-                f1_label="🏛 OGE Desk (July 2026 Execution / Sept 278-T)", f2_label="👔 Revocable Trust & SEC Form 4", f3_label="🐋 Affiliated Whale Desks (13F)",
+                f1_label="🏛 OGE Desk (Form 278e / 278-T)", f2_label="👔 Revocable Trust & SEC Form 4", f3_label="🐋 Affiliated Whale Desks (13F / 13D)",
                 f1_key="OGE_Desk", f2_key="Trust_Form4", f3_key="Affiliated_Whales",
                 f1_det="OGE_Detail", f2_det="Trust_Detail", f3_det="Whale_Detail",
                 f1_prf="OGE_Proof", f2_prf="Trust_Proof", f3_prf="Whale_Proof"
