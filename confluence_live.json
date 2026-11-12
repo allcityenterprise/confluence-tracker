@@ -324,24 +324,6 @@
         "Status": "Accumulation Watch"
     },
     {
-        "Ticker": "DTI",
-        "Name": "Drilling Tools International Corporation",
-        "Ticker_Name": "DTI - Drilling Tools International Corporation",
-        "Sector": "Energy (NCM)",
-        "Description": "Live confluence match in Energy (NCM). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-10 | SEC Form 4 (Open-Market Purchase (Code P)): Prejean Robert Wayne transacted +$164,300.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-10",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
-    },
-    {
         "Ticker": "EBAY",
         "Name": "eBay Inc.",
         "Ticker_Name": "EBAY - eBay Inc.",
@@ -718,5 +700,23 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "PAM",
+        "Name": "Pampa Energ\u00eda S.A.",
+        "Ticker_Name": "PAM - Pampa Energ\u00eda S.A.",
+        "Sector": "Industrials (NYQ)",
+        "Description": "Live confluence match in Industrials (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-12 | SEC Form 4 (Open-Market Purchase (Code P)): Mindlin Damian Miguel transacted +$1,300,012.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-12",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
     }
 ]
