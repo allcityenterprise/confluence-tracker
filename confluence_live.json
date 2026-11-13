@@ -90,16 +90,16 @@
         "Status": "Accumulation Watch"
     },
     {
-        "Ticker": "BFH",
-        "Name": "Bread Financial Holdings, Inc.",
-        "Ticker_Name": "BFH - Bread Financial Holdings, Inc.",
-        "Sector": "Financial Services (NYQ)",
-        "Description": "Live confluence match in Financial Services (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Ticker": "ASR",
+        "Name": "Grupo Aeroportuario del Sureste, S. A. B. de C. V.",
+        "Ticker_Name": "ASR - Grupo Aeroportuario del Sureste, S. A. B. de C. V.",
+        "Sector": "Industrials (NYQ)",
+        "Description": "Live confluence match in Industrials (NYQ). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
         "Quiver_Proof": "STOCK Act Portal: No Recent Match",
         "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-12 | SEC Form 4 (Open-Market Purchase (Code P)): Fawcett John J. transacted +$226,000.",
+        "OpenInsider_Detail": "Filed 2026-11-12 | SEC Form 4 (Open-Market Purchase (Code P)): Perez Anton Jose Antonio transacted +$497,650.",
         "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-12",
         "WhaleWisdom": "NEUTRAL",
         "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
@@ -522,6 +522,24 @@
         "Status": "Accumulation Watch"
     },
     {
+        "Ticker": "LRMR",
+        "Name": "Larimar Therapeutics, Inc.",
+        "Ticker_Name": "LRMR - Larimar Therapeutics, Inc.",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Live confluence match in Healthcare (NGM). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-12 | SEC Form 4 (Open-Market Purchase (Code P)): Hamilton Thomas Edward transacted +$187,082.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-12",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
+    },
+    {
         "Ticker": "MAX",
         "Name": "MediaAlpha, Inc.",
         "Ticker_Name": "MAX - MediaAlpha, Inc.",
@@ -700,23 +718,5 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
-    },
-    {
-        "Ticker": "RM",
-        "Name": "Regional Management Corp.",
-        "Ticker_Name": "RM - Regional Management Corp.",
-        "Sector": "Financial Services (NYQ)",
-        "Description": "Live confluence match in Financial Services (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-12 | SEC Form 4 (Open-Market Purchase (Code P)): Basswood Capital Management, L.L.C. transacted +$359,108.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-12",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
     }
 ]
