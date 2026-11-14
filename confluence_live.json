@@ -198,6 +198,24 @@
         "Status": "Accumulation Watch"
     },
     {
+        "Ticker": "CRVS",
+        "Name": "Corvus Pharmaceuticals, Inc.",
+        "Ticker_Name": "CRVS - Corvus Pharmaceuticals, Inc.",
+        "Sector": "Healthcare (NGM)",
+        "Description": "Live confluence match in Healthcare (NGM). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): Arcara Jeffrey transacted +$50,475.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
+    },
+    {
         "Ticker": "CRWD",
         "Name": "CrowdStrike Holdings, Inc.",
         "Ticker_Name": "CRWD - CrowdStrike Holdings, Inc.",
@@ -394,24 +412,6 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
-    },
-    {
-        "Ticker": "INDI",
-        "Name": "indie Semiconductor, Inc.",
-        "Ticker_Name": "INDI - indie Semiconductor, Inc.",
-        "Sector": "Technology (NCM)",
-        "Description": "Live confluence match in Technology (NCM). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): Aldrich David J transacted +$299,000.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
     },
     {
         "Ticker": "INSW",
