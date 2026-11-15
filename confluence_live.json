@@ -235,8 +235,8 @@
     },
     {
         "Ticker": "CSHR",
-        "Name": "CoinShares PLC",
-        "Ticker_Name": "CSHR - CoinShares PLC",
+        "Name": "CoinShares PLC Ordinary Shares",
+        "Ticker_Name": "CSHR - CoinShares PLC Ordinary Shares",
         "Sector": "Financial Services (NMS)",
         "Description": "Live confluence match in Financial Services (NMS). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
@@ -358,24 +358,6 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": 1,
         "Status": "Accumulation Watch"
-    },
-    {
-        "Ticker": "FICO",
-        "Name": "Fair Isaac Corporation",
-        "Ticker_Name": "FICO - Fair Isaac Corporation",
-        "Sector": "Technology (NYQ)",
-        "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Discretionary Sale (Code S)): Lansing William J transacted -$183,750.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
     },
     {
         "Ticker": "FUN",
@@ -718,5 +700,23 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "NXGL",
+        "Name": "NEXGEL, Inc.",
+        "Ticker_Name": "NXGL - NEXGEL, Inc.",
+        "Sector": "Healthcare (NCM)",
+        "Description": "Live confluence match in Healthcare (NCM). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): Kieser Brian Joseph transacted +$732,688.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
     }
 ]
