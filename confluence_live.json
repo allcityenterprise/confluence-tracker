@@ -36,24 +36,6 @@
         "Status": "Distribution Warning"
     },
     {
-        "Ticker": "ADPT",
-        "Name": "Adaptive Biotechnologies Corporation",
-        "Ticker_Name": "ADPT - Adaptive Biotechnologies Corporation",
-        "Sector": "Healthcare (NMS)",
-        "Description": "Live confluence match in Healthcare (NMS). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Discretionary Sale (Code S)): Rubinstein Julie transacted -$1,047,303.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
-    },
-    {
         "Ticker": "AER",
         "Name": "AerCap Holdings N.V.",
         "Ticker_Name": "AER - AerCap Holdings N.V.",
@@ -235,8 +217,8 @@
     },
     {
         "Ticker": "CSHR",
-        "Name": "CoinShares PLC",
-        "Ticker_Name": "CSHR - CoinShares PLC",
+        "Name": "CoinShares PLC Ordinary Shares",
+        "Ticker_Name": "CSHR - CoinShares PLC Ordinary Shares",
         "Sector": "Financial Services (NMS)",
         "Description": "Live confluence match in Financial Services (NMS). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
@@ -684,24 +666,6 @@
         "Status": "Distribution Warning"
     },
     {
-        "Ticker": "NTHI",
-        "Name": "NeOnc Technologies Holdings, Inc.",
-        "Ticker_Name": "NTHI - NeOnc Technologies Holdings, Inc.",
-        "Sector": "Healthcare (NGM)",
-        "Description": "Live confluence match in Healthcare (NGM). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): Heshmatpour Amir F transacted +$150,501.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
-    },
-    {
         "Ticker": "NTRA",
         "Name": "Natera, Inc.",
         "Ticker_Name": "NTRA - Natera, Inc.",
@@ -718,5 +682,41 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "NXGL",
+        "Name": "NEXGEL, Inc.",
+        "Ticker_Name": "NXGL - NEXGEL, Inc.",
+        "Sector": "Healthcare (NCM)",
+        "Description": "Live confluence match in Healthcare (NCM). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): Kieser Brian Joseph transacted +$732,688.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
+    },
+    {
+        "Ticker": "NXRT",
+        "Name": "NexPoint Residential Trust, Inc.",
+        "Ticker_Name": "NXRT - NexPoint Residential Trust, Inc.",
+        "Sector": "Real Estate (NYQ)",
+        "Description": "Live confluence match in Real Estate (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-13 | SEC Form 4 (Open-Market Purchase (Code P)): McGraner Matt transacted +$99,931.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-13",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
     }
 ]
