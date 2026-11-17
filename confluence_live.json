@@ -1,8 +1,8 @@
 [
     {
         "Ticker": "ADIG",
-        "Name": "ADI Global Distribution Inc",
-        "Ticker_Name": "ADIG - ADI Global Distribution Inc",
+        "Name": "ADI Global Distribution Inc.",
+        "Ticker_Name": "ADIG - ADI Global Distribution Inc.",
         "Sector": "Technology (NYQ)",
         "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
@@ -489,8 +489,8 @@
         "Ticker": "HL",
         "Name": "Hecla Mining Company",
         "Ticker_Name": "HL - Hecla Mining Company",
-        "Sector": "Basic Materials (NYSE)",
-        "Description": "Live confluence match in Basic Materials (NYSE). Automatically surfaced from filings within the last 45 days.",
+        "Sector": "Basic Materials (NYQ)",
+        "Description": "Live confluence match in Basic Materials (NYQ). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
         "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
         "Quiver_Proof": "STOCK Act Portal: No Recent Match",
