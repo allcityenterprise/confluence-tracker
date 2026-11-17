@@ -1,8 +1,8 @@
 [
     {
         "Ticker": "ADIG",
-        "Name": "ADI Global Distribution Inc.",
-        "Ticker_Name": "ADIG - ADI Global Distribution Inc.",
+        "Name": "ADI Global Distribution Inc",
+        "Ticker_Name": "ADIG - ADI Global Distribution Inc",
         "Sector": "Technology (NYQ)",
         "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
@@ -178,24 +178,6 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
-    },
-    {
-        "Ticker": "CRMD",
-        "Name": "CorMedix Inc.",
-        "Ticker_Name": "CRMD - CorMedix Inc.",
-        "Sector": "Healthcare (NGM)",
-        "Description": "Live confluence match in Healthcare (NGM). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-16 | SEC Form 4 (Open-Market Purchase (Code P)): Todisco Joseph transacted +$391,200.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-16",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
     },
     {
         "Ticker": "CSQR",
@@ -376,6 +358,24 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "GOOD",
+        "Name": "Gladstone Commercial Corporation",
+        "Ticker_Name": "GOOD - Gladstone Commercial Corporation",
+        "Sector": "Real Estate (NMS)",
+        "Description": "Live confluence match in Real Estate (NMS). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-16 | SEC Form 4 (Open-Market Purchase (Code P)): Cooper Arthur S. transacted +$100,000.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-16",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
     },
     {
         "Ticker": "GRAB",
