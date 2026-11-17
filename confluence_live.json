@@ -1,8 +1,8 @@
 [
     {
         "Ticker": "ADIG",
-        "Name": "ADI Global Distribution Inc.",
-        "Ticker_Name": "ADIG - ADI Global Distribution Inc.",
+        "Name": "ADI Global Distribution Inc",
+        "Ticker_Name": "ADIG - ADI Global Distribution Inc",
         "Sector": "Technology (NYQ)",
         "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
         "Quiver": "NEUTRAL",
