@@ -16,23 +16,5 @@
         "Whale_Proof": "SEC 13F-HR Ledger",
         "NetScore": 2,
         "Status": "Accumulation Watch"
-    },
-    {
-        "Ticker": "AMZN",
-        "Name": "Amazon.com, Inc.",
-        "Ticker_Name": "AMZN - Amazon.com, Inc.",
-        "Sector": "Consumer Cyclical (NMS)",
-        "Description": "Policy-sensitive equity in Consumer Cyclical (NMS) with active filings in the last 45 days.",
-        "OGE_Desk": "NEUTRAL",
-        "OGE_Detail": "Awaiting next OGE Form 278-T periodic batch release.",
-        "OGE_Proof": "OGE Form 278-T Portal",
-        "Trust_Form4": "SELL",
-        "Trust_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Herrington Douglas J transacted -$976,711.",
-        "Trust_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "Affiliated_Whales": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "Whale_Proof": "Dataroma / SEC 13D Feed",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
     }
 ]
