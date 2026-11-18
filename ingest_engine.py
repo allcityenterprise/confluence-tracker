@@ -141,10 +141,6 @@ def resolve_ticker_meta(ticker):
     return {"valid": False, "Ticker": clean, "Name": clean, "Sector": "US Equity"}
 
 def fetch_yahoo_price_series(ticker, start_date_str):
-    """
-    Fetches live price and daily closing series from start_date_str to present
-    using Yahoo Finance's v8 chart endpoint.
-    """
     clean = ticker.strip().upper().replace("^", "")
     start_dt = parse_date_safe(start_date_str) or datetime.datetime.now(datetime.timezone.utc)
     p1 = int((start_dt - datetime.timedelta(days=2)).timestamp())
@@ -711,15 +707,16 @@ def load_triple_history():
             pass
     return {}
 
-def update_triple_signal_history(universe, trump_universe, history):
+def update_triple_signal_history(universe, trump_universe, history, old_universe):
     """
     - Starts tracking on the exact date & price when a ticker hits +3 (TRIPLE BUY) or -3 (TRIPLE SELL).
-    - Continues recording daily closing prices every day thereafter, even if the 45-day score later drops to +2/+1.
-    - Stops & resets ONLY when the opposite triple signal (-3 vs +3) fires in the future,
-      returning a list of completed round-trip trade summaries for Telegram alerting.
+    - Deduplicates Telegram alerts against BOTH triple_history.json AND previous confluence_live.json scores
+      so repeated 30-min sweeps NEVER spam duplicate alerts.
+    - Continues recording daily closing prices every day thereafter until the opposite triple fires.
     """
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    old_scores = {item["Ticker"]: item.get("NetScore", 0) for item in old_universe}
 
     current_triples = {}
     for item in trump_universe + universe:
@@ -728,6 +725,7 @@ def update_triple_signal_history(universe, trump_universe, history):
         if score == 3:
             current_triples[sym] = {
                 "direction": "TRIPLE BUY",
+                "score": 3,
                 "name": item.get("Name", sym),
                 "sector": item.get("Sector", "US Equity"),
                 "item": item
@@ -735,6 +733,7 @@ def update_triple_signal_history(universe, trump_universe, history):
         elif score == -3:
             current_triples[sym] = {
                 "direction": "TRIPLE SELL",
+                "score": -3,
                 "name": item.get("Name", sym),
                 "sector": item.get("Sector", "US Equity"),
                 "item": item
@@ -743,15 +742,15 @@ def update_triple_signal_history(universe, trump_universe, history):
     completed_round_trips = []
     newly_opened_triples = []
 
-    # 1. Start new trackers or close/flip existing ones ONLY on opposite triple signal
     for sym, info in current_triples.items():
         new_dir = info["direction"]
+        new_score = info["score"]
         existing = history.get(sym)
+        prev_live_score = old_scores.get(sym, 0)
 
         if not existing or existing.get("direction") != new_dir:
             live_px, series = fetch_yahoo_price_series(sym, today_str)
             if live_px is not None:
-                # Check if this closes an active opposite triple signal (Full Round-Trip Completed!)
                 if existing and existing.get("direction") and existing.get("direction") != new_dir:
                     prev_dir = existing["direction"]
                     prev_entry_px = float(existing.get("entry_price", live_px))
@@ -780,13 +779,15 @@ def update_triple_signal_history(universe, trump_universe, history):
                     completed_round_trips.append(closed_summary)
                 else:
                     closed_summary = None
-                    newly_opened_triples.append({
-                        "ticker": sym,
-                        "name": info["name"],
-                        "direction": new_dir,
-                        "entry_price": live_px,
-                        "item": info["item"]
-                    })
+                    # Only dispatch a new Telegram alert if it wasn't already at this exact triple score on the previous run
+                    if prev_live_score != new_score:
+                        newly_opened_triples.append({
+                            "ticker": sym,
+                            "name": info["name"],
+                            "direction": new_dir,
+                            "entry_price": live_px,
+                            "item": info["item"]
+                        })
 
                 history[sym] = {
                     "ticker": sym,
@@ -805,7 +806,6 @@ def update_triple_signal_history(universe, trump_universe, history):
                     "closed_previous": closed_summary
                 }
 
-    # 2. Update daily price series for ALL active trackers until opposite triple fires
     for sym, tracker in list(history.items()):
         entry_date = tracker["entry_date"]
         entry_price = float(tracker["entry_price"])
@@ -1053,7 +1053,6 @@ def send_telegram_alerts(newly_opened_triples, completed_round_trips):
 
     sections = []
 
-    # 1. Full Round-Trip Completed Messages (Opposite Triple Closed Out Initial Triple)
     for rt in completed_round_trips:
         sym = rt["ticker"]
         ret_pct = rt["round_trip_return_pct"]
@@ -1064,14 +1063,13 @@ def send_telegram_alerts(newly_opened_triples, completed_round_trips):
 
         sections.append(
             f"🏁 *FULL ROUND-TRIP COMPLETED: {sym}* ({rt['name']})\n"
-            f"• Closed Leg: *{rt['closed_direction']}* ({rt['entry_date']} $\\rightarrow$ {rt['exit_date']}, {rt['days_held']}d held)\n"
+            f"• Closed Leg: *{rt['closed_direction']}* ({rt['entry_date']} → {rt['exit_date']}, {rt['days_held']}d held)\n"
             f"• Entry Price: *${rt['entry_price']:,.2f}* | Closeout Price: *${rt['exit_price']:,.2f}* ({sign_dlr}${rt['dollar_move']:,.2f})\n"
             f"• {outcome_icon} Round-Trip Strategy Return: *{sign_ret}{ret_pct:.2f}%*\n"
             f"• Reversal Initiated: *{new_badge}* (Daily chart tracker reset to ${rt['exit_price']:,.2f})\n"
             f"{format_pillar_lines(rt['item'])}"
         )
 
-    # 2. Brand-New Triple Greenlight Initiations
     for op in newly_opened_triples:
         sym = op["ticker"]
         is_buy = op["direction"] == "TRIPLE BUY"
@@ -1093,10 +1091,18 @@ def send_telegram_alerts(newly_opened_triples, completed_round_trips):
             print(f"[Telegram] Send error: {e}")
 
 def main():
+    old_universe = []
+    if os.path.exists(CONFLUENCE_OUT):
+        try:
+            with open(CONFLUENCE_OUT, "r") as f:
+                old_universe = json.load(f)
+        except Exception:
+            pass
+
     history = load_triple_history()
     new_universe, trump_universe = build_master_universe()
     history, newly_opened_triples, completed_round_trips = update_triple_signal_history(
-        new_universe, trump_universe, history
+        new_universe, trump_universe, history, old_universe
     )
     send_telegram_alerts(newly_opened_triples, completed_round_trips)
 
