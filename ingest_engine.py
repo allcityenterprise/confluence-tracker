@@ -9,12 +9,13 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9"
 }
 
 SEC_HEADERS = {
-    "User-Agent": "ConfluenceResearchDesk/1.0 (admin@confluenceresearch.org)",
+    "User-Agent": "ConfluenceRadarResearch/1.0 (ops@confluenceradar.org)",
     "Accept-Encoding": "gzip, deflate"
 }
 
@@ -30,7 +31,8 @@ NON_TICKERS = {
     "PARTIAL", "FULL", "SALE", "PURCHASE", "EXCHANGE", "DESCRIPTION", "OWNER",
     "FILING", "STATUS", "ID", "CAP", "GAINS", "DIVIDEND", "NONE", "YES", "NO",
     "BOND", "NOTE", "BILL", "TREASURY", "FUND", "INDEX", "SP", "NYSE", "NASDAQ",
-    "ST", "OP", "OT", "DC", "JT", "HN", "SP", "US", "UK", "EU", "Q1", "Q2", "Q3", "Q4"
+    "ST", "OP", "OT", "DC", "JT", "HN", "US", "UK", "EU", "Q1", "Q2", "Q3", "Q4",
+    "ADD", "REDUCE", "HOLD", "SOLD"
 }
 
 def cutoff_date():
@@ -54,6 +56,22 @@ def within_window(date_str):
         return False
     return dt >= cutoff_date()
 
+def load_sec_cik_ticker_map():
+    """Fetches official SEC CIK -> Ticker mapping (~10,000+ US listed equities)."""
+    cik_map = {}
+    try:
+        r = requests.get("https://www.sec.gov/files/company_tickers.json", headers=SEC_HEADERS, timeout=15)
+        if r.status_code == 200:
+            for _, entry in r.json().items():
+                cik_int = entry.get("cik_str")
+                sym = str(entry.get("ticker", "")).upper().strip()
+                if cik_int is not None and sym and "." not in sym and "-" not in sym:
+                    cik_padded = str(cik_int).zfill(10)
+                    cik_map[cik_padded] = sym
+    except Exception as e:
+        print(f"[SEC CIK Map] Error: {e}")
+    return cik_map
+
 def resolve_ticker_meta(ticker):
     clean = ticker.strip().upper().replace("^", "")
     url = f"https://query2.finance.yahoo.com/v1/finance/search?q={clean}&quotesCount=5&newsCount=0"
@@ -69,24 +87,6 @@ def resolve_ticker_meta(ticker):
     except Exception:
         pass
     return {"valid": False, "Ticker": clean, "Name": clean, "Sector": "US Equity"}
-
-def resolve_company_to_ticker(company_name):
-    clean_q = re.sub(r"\b(INC|CORP|CORPORATION|LTD|LIMITED|PLC|HOLDINGS|GROUP|CO|COMPANY|LP|LLC)\b\.?", "", company_name.upper()).strip()
-    if len(clean_q) < 3:
-        return None
-    url = f"https://query2.finance.yahoo.com/v1/finance/search?q={requests.utils.quote(clean_q)}&quotesCount=5&newsCount=0"
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=5)
-        if r.status_code == 200:
-            for q in r.json().get("quotes", []):
-                sym = q.get("symbol", "").upper().strip()
-                if sym.startswith("^") or "." in sym or "=" in sym:
-                    continue
-                if q.get("quoteType") in ["EQUITY", "ETF"]:
-                    return sym
-    except Exception:
-        pass
-    return None
 
 # ==============================================================================
 # PILLAR 1: OFFICIAL U.S. HOUSE CLERK & SENATE EFD CONGRESSIONAL PTR PARSER
@@ -138,7 +138,6 @@ def scrape_house_clerk_ptrs():
                 for page in reader.pages:
                     lines.extend((page.extract_text() or "").splitlines())
 
-                # Inspect a 3-line sliding window so wrapped PDF rows still match ticker + P/S
                 for idx, line in enumerate(lines):
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
@@ -220,7 +219,6 @@ def scrape_senate_efd_ptrs():
             timeout=15
         )
         if r2.status_code != 200:
-            print(f"[Senate eFD] Search API returned HTTP {r2.status_code}")
             return signals
 
         rows = r2.json().get("data", [])
@@ -367,73 +365,86 @@ def scrape_openinsider():
 def scrape_whales():
     results = {}
 
-    # 3A. Dataroma Superinvestor Activity (handles '≡ TICKER - Name' formatting)
+    # 3A. Dataroma Superinvestor 13F Activity (scans all tables & handles '≡ TICKER - Name')
     try:
-        r = requests.get("https://www.dataroma.com/m/activity.php", headers=HEADERS, timeout=15)
+        dr_headers = dict(HEADERS)
+        dr_headers["Referer"] = "https://www.dataroma.com/m/home.php"
+        r = requests.get("https://www.dataroma.com/m/activity.php", headers=dr_headers, timeout=15)
+        print(f"[Dataroma] HTTP {r.status_code}")
         if r.status_code == 200:
             soup = BeautifulSoup(r.text, "lxml")
-            table = soup.find("table", {"id": "grid"})
-            if table:
-                current_fund = "Superinvestor 13F"
-                for tr in table.find_all("tr")[1:180]:
-                    cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                    if len(cols) == 1 and cols[0]:
-                        current_fund = cols[0].strip()
-                        continue
-                    if len(cols) < 3:
-                        continue
-                    # Strip leading '≡' symbol before extracting ticker
-                    stock_cell = re.sub(r"^[^A-Z0-9]+", "", cols[0].strip().upper())
-                    sym_match = re.match(r"^([A-Z]{1,5})\b", stock_cell)
-                    if not sym_match:
-                        continue
-                    sym = sym_match.group(1)
-                    if sym in NON_TICKERS:
-                        continue
-                    action = cols[1] if len(cols) >= 2 else ""
-                    upper_act = action.upper()
-                    if any(w in upper_act for w in ["BUY", "ADD"]):
-                        direction = "BUY"
-                    elif any(w in upper_act for w in ["SELL", "REDUCE"]):
-                        direction = "SELL"
-                    else:
-                        continue
+            current_fund = "Superinvestor 13F"
+            for tr in soup.find_all("tr"):
+                cols = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+                if not cols:
+                    continue
+                # Manager header rows span the table with 1 cell
+                if len(cols) == 1 and len(cols[0]) > 4 and "STOCK" not in cols[0].upper():
+                    current_fund = re.sub(r"Updated.*$", "", cols[0]).strip()
+                    continue
+                if len(cols) < 2:
+                    continue
 
-                    if sym not in results:
-                        results[sym] = {
-                            "signal": direction,
-                            "detail": f"Superinvestor 13F Activity: {current_fund} executed '{action}'.",
-                            "proof": "Dataroma / SEC Form 13F-HR"
-                        }
-        else:
-            print(f"[Dataroma] HTTP {r.status_code}")
+                # Check every cell for a ticker link or 'TICKER - Company' pattern
+                sym = None
+                for a_tag in tr.find_all("a", href=True):
+                    m_href = re.search(r"sym=([A-Za-z]{1,5})\b", a_tag["href"])
+                    if m_href:
+                        sym = m_href.group(1).upper()
+                        break
+                if not sym:
+                    cleaned_cell = re.sub(r"^[^A-Z0-9]+", "", cols[0].strip().upper())
+                    m_txt = re.match(r"^([A-Z]{1,5})\s*-", cleaned_cell)
+                    if m_txt:
+                        sym = m_txt.group(1)
+
+                if not sym or sym in NON_TICKERS or len(sym) < 1:
+                    continue
+
+                row_text = " ".join(cols[1:]).upper()
+                if any(w in row_text for w in ["BUY", "ADD"]):
+                    direction = "BUY"
+                elif any(w in row_text for w in ["SELL", "REDUCE"]):
+                    direction = "SELL"
+                else:
+                    continue
+
+                action_desc = cols[1].strip() if len(cols) >= 2 else direction
+                if sym not in results:
+                    results[sym] = {
+                        "signal": direction,
+                        "detail": f"Superinvestor 13F Activity: {current_fund} executed '{action_desc}'.",
+                        "proof": "Dataroma / SEC Form 13F-HR"
+                    }
     except Exception as e:
         print(f"[Dataroma] Error: {e}")
 
-    # 3B. Live SEC EDGAR Schedule 13D / 13G (5%+ Activist & Institutional Stakes)
+    # 3B. Live SEC EDGAR Schedule 13D / 13G (Exact CIK -> Ticker mapping)
+    cik_ticker_map = load_sec_cik_ticker_map()
     for form_type in ("SC 13D", "SC 13G"):
-        rss_url = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type={requests.utils.quote(form_type)}&company=&dateb=&owner=include&start=0&count=40&output=atom"
+        rss_url = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type={requests.utils.quote(form_type)}&company=&dateb=&owner=include&start=0&count=80&output=atom"
         try:
             r = requests.get(rss_url, headers=SEC_HEADERS, timeout=15)
+            print(f"[SEC {form_type}] HTTP {r.status_code}")
             if r.status_code != 200:
-                print(f"[SEC {form_type}] HTTP {r.status_code}")
                 continue
-            soup = BeautifulSoup(r.text, "xml")
-            for entry in soup.find_all("entry")[:30]:
+            soup = BeautifulSoup(r.content, "xml")
+            for entry in soup.find_all("entry"):
                 title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
                 updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
                 if "(Subject)" not in title or not within_window(updated):
                     continue
-                comp_match = re.search(r"-\s*(.+?)\s*\(\d+\)\s*\(Subject\)", title)
+                comp_match = re.search(r"-\s*(.+?)\s*\((\d{7,10})\)\s*\(Subject\)", title)
                 if not comp_match:
                     continue
                 comp_name = comp_match.group(1).strip()
-                sym = resolve_company_to_ticker(comp_name)
+                subject_cik = comp_match.group(2).zfill(10)
+                sym = cik_ticker_map.get(subject_cik)
                 if sym and sym not in results and sym not in NON_TICKERS:
                     results[sym] = {
                         "signal": "BUY",
                         "detail": f"Real-Time {form_type} 5%+ Institutional Ownership Disclosure for {comp_name} ({updated[:10]}).",
-                        "proof": f"SEC EDGAR {form_type} Live Feed | {updated[:10]}"
+                        "proof": f"SEC EDGAR {form_type} Live Feed | CIK {subject_cik}"
                     }
         except Exception as e:
             print(f"[SEC {form_type}] Error: {e}")
