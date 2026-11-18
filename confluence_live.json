@@ -1,23 +1,5 @@
 [
     {
-        "Ticker": "ACHR",
-        "Name": "Archer Aviation Inc.",
-        "Ticker_Name": "ACHR - Archer Aviation Inc.",
-        "Sector": "Industrials (NYQ)",
-        "Description": "Live confluence match in Industrials (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Lyon Benjamin transacted -$195,926.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
-    },
-    {
         "Ticker": "ATEC",
         "Name": "Alphatec Holdings, Inc.",
         "Ticker_Name": "ATEC - Alphatec Holdings, Inc.",
@@ -376,6 +358,24 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": 1,
         "Status": "Accumulation Watch"
+    },
+    {
+        "Ticker": "KO",
+        "Name": "The Coca-Cola Company",
+        "Ticker_Name": "KO - The Coca-Cola Company",
+        "Sector": "Consumer Defensive (NYQ)",
+        "Description": "Live confluence match in Consumer Defensive (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "SELL",
+        "OpenInsider_Detail": "Filed 2026-11-18 | SEC Form 4 (Discretionary Sale (Code S)): Arroyo Manuel transacted -$5,723,834.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-18",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
     },
     {
         "Ticker": "LH",
