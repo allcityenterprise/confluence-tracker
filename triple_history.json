@@ -1,0 +1,24 @@
+{
+  "AMZN": {
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "sector": "Consumer Cyclical (NMS)",
+    "direction": "TRIPLE SELL",
+    "entry_date": "2026-11-18",
+    "entry_timestamp": "2026-11-18 20:51 UTC",
+    "entry_price": 267.34,
+    "current_price": 267.32,
+    "price_change_dollar": -0.02,
+    "price_change_pct": -0.01,
+    "signal_return_pct": 0.01,
+    "days_tracked": 0,
+    "daily_series": [
+      {
+        "date": "2026-11-18",
+        "close": 267.34
+      }
+    ],
+    "closed_previous": null,
+    "last_updated": "2026-11-18 20:51 UTC"
+  }
+}
