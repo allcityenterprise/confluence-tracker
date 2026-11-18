@@ -2,8 +2,6 @@ import os
 import io
 import re
 import json
-import time
-import zipfile
 import datetime
 import xml.etree.ElementTree as ET
 import requests
@@ -11,12 +9,12 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 HEADERS = {
-    "User-Agent": "MarketConfluenceRadar/2.0 (Contact: research@confluence-radar.local)",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 }
 
 SEC_HEADERS = {
-    "User-Agent": "MarketConfluenceRadar research@confluence-radar.local",
+    "User-Agent": "ConfluenceResearchDesk/1.0 (admin@confluenceresearch.org)",
     "Accept-Encoding": "gzip, deflate"
 }
 
@@ -31,7 +29,8 @@ NON_TICKERS = {
     "IRA", "ROTH", "JOINT", "SPOUSE", "CHILD", "ASSET", "TYPE", "DATE", "AMOUNT",
     "PARTIAL", "FULL", "SALE", "PURCHASE", "EXCHANGE", "DESCRIPTION", "OWNER",
     "FILING", "STATUS", "ID", "CAP", "GAINS", "DIVIDEND", "NONE", "YES", "NO",
-    "BOND", "NOTE", "BILL", "TREASURY", "FUND", "INDEX", "SP", "NYSE", "NASDAQ"
+    "BOND", "NOTE", "BILL", "TREASURY", "FUND", "INDEX", "SP", "NYSE", "NASDAQ",
+    "ST", "OP", "OT", "DC", "JT", "HN", "SP", "US", "UK", "EU", "Q1", "Q2", "Q3", "Q4"
 }
 
 def cutoff_date():
@@ -98,9 +97,9 @@ def scrape_house_clerk_ptrs():
     zip_url = f"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{current_year}FD.zip"
 
     try:
-        r = requests.get(zip_url, headers=HEADERS, timeout=20)
+        r = requests.get(zip_url, headers=HEADERS, timeout=25)
         if r.status_code != 200:
-            print(f"[House Clerk] Failed to fetch {zip_url}: HTTP {r.status_code}")
+            print(f"[House Clerk] HTTP {r.status_code} fetching {zip_url}")
             return signals
 
         with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
@@ -113,7 +112,7 @@ def scrape_house_clerk_ptrs():
         recent_ptrs = []
         for member in root.findall("Member"):
             filing_type = (member.findtext("FilingType") or "").strip().upper()
-            if filing_type != "P": # Periodic Transaction Report only
+            if filing_type != "P":
                 continue
             filing_date = (member.findtext("FilingDate") or "").strip()
             if not within_window(filing_date):
@@ -125,27 +124,28 @@ def scrape_house_clerk_ptrs():
             if doc_id and dt:
                 recent_ptrs.append((dt, f"{first} {last}".strip(), doc_id, filing_date))
 
-        # Sort newest first and inspect up to 65 most recent PTR filings
         recent_ptrs.sort(key=lambda x: x[0], reverse=True)
-        print(f"[House Clerk] Found {len(recent_ptrs)} PTRs in last {LOOKBACK_DAYS} days. Parsing PDFs...")
+        print(f"[House Clerk] Found {len(recent_ptrs)} PTRs in last {LOOKBACK_DAYS} days. Parsing top 75 PDFs...")
 
-        for _, rep_name, doc_id, f_date in recent_ptrs[:65]:
+        for _, rep_name, doc_id, f_date in recent_ptrs[:75]:
             pdf_url = f"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{current_year}/{doc_id}.pdf"
             try:
                 pr = requests.get(pdf_url, headers=HEADERS, timeout=10)
                 if pr.status_code != 200:
                     continue
                 reader = PdfReader(io.BytesIO(pr.content))
-                full_text = "\n".join(page.extract_text() or "" for page in reader.pages)
+                lines = []
+                for page in reader.pages:
+                    lines.extend((page.extract_text() or "").splitlines())
 
-                # House PTR PDFs format equity tickers in parentheses like "(NVDA) [ST]"
-                for line in full_text.splitlines():
+                # Inspect a 3-line sliding window so wrapped PDF rows still match ticker + P/S
+                for idx, line in enumerate(lines):
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
                         continue
-                    upper_line = line.upper()
-                    is_buy = bool(re.search(r"\bP\b|\bPURCHASE\b", upper_line))
-                    is_sell = bool(re.search(r"\bS\b|\bSALE\b|\bS\s*\(PARTIAL\)", upper_line))
+                    window_text = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 3)]).upper()
+                    is_buy = bool(re.search(r"(?:\bP\b|\bPURCHASE\b)", window_text))
+                    is_sell = bool(re.search(r"(?:\bS\b|\bSALE\b|\bS\s*\(PARTIAL\))", window_text))
                     if not is_buy and not is_sell:
                         continue
 
@@ -185,7 +185,6 @@ def scrape_senate_efd_ptrs():
             return signals
         csrf_token = csrf_input.get("value", "")
 
-        # Acknowledge Senate eFD prohibition agreement
         session.post(
             home_url,
             data={"prohibition_agreement": "1", "csrfmiddlewaretoken": csrf_token},
@@ -200,7 +199,7 @@ def scrape_senate_efd_ptrs():
             "draw": "1",
             "start": "0",
             "length": "60",
-            "report_types": "[11]", # Periodic Transaction Reports
+            "report_types": "[11]",
             "filer_types": "[]",
             "submitted_start_date": start_str,
             "submitted_end_date": end_str,
@@ -221,12 +220,13 @@ def scrape_senate_efd_ptrs():
             timeout=15
         )
         if r2.status_code != 200:
+            print(f"[Senate eFD] Search API returned HTTP {r2.status_code}")
             return signals
 
         rows = r2.json().get("data", [])
         print(f"[Senate eFD] Found {len(rows)} PTRs in last {LOOKBACK_DAYS} days.")
 
-        for row in rows[:40]:
+        for row in rows[:45]:
             if len(row) < 5:
                 continue
             sen_name = f"{BeautifulSoup(row[0], 'lxml').get_text(strip=True)} {BeautifulSoup(row[1], 'lxml').get_text(strip=True)}".strip()
@@ -312,7 +312,7 @@ def scrape_congressional_ptrs():
             "proof": f"Official House/Senate PTR Stream | DocID: {latest_doc}"
         }
 
-    print(f"[Pillar 1 Summary] Total active Congressional tickers: {len(results)}")
+    print(f"[Pillar 1 Summary] Active Congressional tickers ({len(results)}): {list(results.keys())[:15]}")
     return results
 
 # ==============================================================================
@@ -321,8 +321,8 @@ def scrape_congressional_ptrs():
 def scrape_openinsider():
     results = {}
     endpoints = [
-        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=60&page=1"),
-        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=60&page=1")
+        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=80&page=1"),
+        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=80&page=1")
     ]
 
     for direction, url in endpoints:
@@ -358,7 +358,7 @@ def scrape_openinsider():
         except Exception as e:
             print(f"[OpenInsider {direction}] Error: {e}")
 
-    print(f"[Pillar 2 Summary] Total active Insider tickers: {len(results)}")
+    print(f"[Pillar 2 Summary] Active Insider tickers ({len(results)}): {list(results.keys())[:15]}")
     return results
 
 # ==============================================================================
@@ -367,25 +367,30 @@ def scrape_openinsider():
 def scrape_whales():
     results = {}
 
-    # 3A. Dataroma Superinvestor Activity
+    # 3A. Dataroma Superinvestor Activity (handles '≡ TICKER - Name' formatting)
     try:
         r = requests.get("https://www.dataroma.com/m/activity.php", headers=HEADERS, timeout=15)
         if r.status_code == 200:
             soup = BeautifulSoup(r.text, "lxml")
             table = soup.find("table", {"id": "grid"})
             if table:
-                for tr in table.find_all("tr")[1:120]:
+                current_fund = "Superinvestor 13F"
+                for tr in table.find_all("tr")[1:180]:
                     cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                    if len(cols) < 4:
+                    if len(cols) == 1 and cols[0]:
+                        current_fund = cols[0].strip()
                         continue
-                    sym_match = re.match(r"^([A-Z]{1,5})\b", cols[1].strip().upper())
+                    if len(cols) < 3:
+                        continue
+                    # Strip leading '≡' symbol before extracting ticker
+                    stock_cell = re.sub(r"^[^A-Z0-9]+", "", cols[0].strip().upper())
+                    sym_match = re.match(r"^([A-Z]{1,5})\b", stock_cell)
                     if not sym_match:
                         continue
                     sym = sym_match.group(1)
                     if sym in NON_TICKERS:
                         continue
-                    fund_name = cols[0]
-                    action = cols[2]
+                    action = cols[1] if len(cols) >= 2 else ""
                     upper_act = action.upper()
                     if any(w in upper_act for w in ["BUY", "ADD"]):
                         direction = "BUY"
@@ -397,9 +402,11 @@ def scrape_whales():
                     if sym not in results:
                         results[sym] = {
                             "signal": direction,
-                            "detail": f"Superinvestor 13F Activity: {fund_name} executed '{action}'.",
+                            "detail": f"Superinvestor 13F Activity: {current_fund} executed '{action}'.",
                             "proof": "Dataroma / SEC Form 13F-HR"
                         }
+        else:
+            print(f"[Dataroma] HTTP {r.status_code}")
     except Exception as e:
         print(f"[Dataroma] Error: {e}")
 
@@ -409,9 +416,10 @@ def scrape_whales():
         try:
             r = requests.get(rss_url, headers=SEC_HEADERS, timeout=15)
             if r.status_code != 200:
+                print(f"[SEC {form_type}] HTTP {r.status_code}")
                 continue
             soup = BeautifulSoup(r.text, "xml")
-            for entry in soup.find_all("entry")[:25]:
+            for entry in soup.find_all("entry")[:30]:
                 title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
                 updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
                 if "(Subject)" not in title or not within_window(updated):
@@ -430,7 +438,7 @@ def scrape_whales():
         except Exception as e:
             print(f"[SEC {form_type}] Error: {e}")
 
-    print(f"[Pillar 3 Summary] Total active Institutional tickers: {len(results)}")
+    print(f"[Pillar 3 Summary] Active Institutional tickers ({len(results)}): {list(results.keys())[:15]}")
     return results
 
 # ==============================================================================
@@ -458,7 +466,6 @@ def build_trump_universe(congress_map, insider_map, whale_map):
          "EV, energy storage, and autonomous robotics leader exposed to federal AV deregulation and tariff policy.")
     ]
 
-    # Check live SEC EDGAR filings for DJT (CIK 0001849635)
     djt_sec_note = "Monitoring SEC EDGAR CIK 0001849635 for Revocable Trust Form 4 & Schedule 13D amendments."
     djt_sec_sig = "NEUTRAL"
     try:
@@ -539,7 +546,6 @@ def build_master_universe():
         active_pillars = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
         candidates.append((abs(net_score), active_pillars, sym, p1, p2, p3, net_score))
 
-    # Prioritize highest confluence alignment first, cap at top 80 tickers to keep Yahoo enrichment fast
     candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
     universe = []
 
