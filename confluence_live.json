@@ -18,24 +18,6 @@
         "Status": "Distribution Warning"
     },
     {
-        "Ticker": "ANET",
-        "Name": "Arista Networks, Inc.",
-        "Ticker_Name": "ANET - Arista Networks, Inc.",
-        "Sector": "Technology (NYQ)",
-        "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Chew Lewis transacted -$492,213.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
-    },
-    {
         "Ticker": "ANGX",
         "Name": "Angel Studios, Inc.",
         "Ticker_Name": "ANGX - Angel Studios, Inc.",
@@ -378,6 +360,24 @@
         "Status": "Accumulation Watch"
     },
     {
+        "Ticker": "LH",
+        "Name": "Labcorp Holdings Inc.",
+        "Ticker_Name": "LH - Labcorp Holdings Inc.",
+        "Sector": "Healthcare (NYQ)",
+        "Description": "Live confluence match in Healthcare (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "SELL",
+        "OpenInsider_Detail": "Filed 2026-11-18 | SEC Form 4 (Discretionary Sale (Code S)): Summy Amy B. transacted -$135,992.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-18",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
+    },
+    {
         "Ticker": "LPG",
         "Name": "Dorian LPG Ltd.",
         "Ticker_Name": "LPG - Dorian LPG Ltd.",
@@ -502,6 +502,24 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "NHI",
+        "Name": "National Health Investors, Inc.",
+        "Ticker_Name": "NHI - National Health Investors, Inc.",
+        "Sector": "Real Estate (NYQ)",
+        "Description": "Live confluence match in Real Estate (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "BUY",
+        "OpenInsider_Detail": "Filed 2026-11-18 | SEC Form 4 (Open-Market Purchase (Code P)): Mendelsohn D. Eric transacted +$90,795.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-18",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": 1,
+        "Status": "Accumulation Watch"
     },
     {
         "Ticker": "NPCE",
@@ -700,23 +718,5 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
-    },
-    {
-        "Ticker": "RDW",
-        "Name": "Redwire Corporation",
-        "Ticker_Name": "RDW - Redwire Corporation",
-        "Sector": "Industrials (NYQ)",
-        "Description": "Live confluence match in Industrials (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Open-Market Purchase (Code P)): Cannito Peter Anthony Jr transacted +$99,997.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
     }
 ]
