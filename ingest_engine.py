@@ -25,11 +25,17 @@ CONFLUENCE_OUT = "confluence_live.json"
 TRUMP_OUT = "trump_live.json"
 LOOKBACK_DAYS = 45
 
-# Calibrated High-Conviction Thresholds
-MIN_CONGRESS_DOLLARS = 50001 # $50,001+ STOCK Act / OGE 278-T bracket floor
-MIN_INSIDER_DOLLARS = 250000 # $250,000+ open-market executive cluster floor
-MIN_WHALE_13F_DOLLARS = 10000000 # $10,000,000+ 13F position floor (or >= 1.0% portfolio weight)
-MIN_WHALE_13F_PCT = 1.0 # 1.0%+ portfolio weight floor on 13F
+# Market Radar Calibrated Thresholds
+MKT_CONGRESS_MIN = 50001 # $50,001+ STOCK Act bracket
+MKT_INSIDER_CLUSTER_MIN = 100000 # $100,000+ combined C-suite cluster ($50K+ per leg)
+MKT_WHALE_13F_MIN = 10000000 # $10,000,000+ 13F position (or >= 1.0% portfolio weight)
+MKT_WHALE_PCT_MIN = 1.0
+
+# Trump Radar Calibrated Thresholds (Lowered for Policy & Entity Sensitivity)
+TRUMP_CONGRESS_MIN = 15001 # $15,001+ OGE Form 278-T / STOCK Act bracket
+TRUMP_INSIDER_MIN = 50000 # $50,000+ single or cluster C-suite trade (plus direct DJT Trust filings)
+TRUMP_WHALE_13F_MIN = 2000000 # $2,000,000+ 13F position (or >= 0.5% portfolio weight)
+TRUMP_WHALE_PCT_MIN = 0.5
 
 NON_TICKERS = {
     "CEO", "CFO", "COO", "CTO", "EVP", "SVP", "VP", "SEC", "USA", "INC", "LLC",
@@ -65,10 +71,6 @@ def within_window(date_str):
     return dt >= cutoff_date()
 
 def parse_dollar_min(text):
-    """
-    Extracts minimum dollar value and display string from brackets/amounts like:
-    '$50,001 - $100,000', 'Over $1,000,000', '+$1,250,000', '$45,200,000'.
-    """
     if not text:
         return 0, ""
 
@@ -98,7 +100,6 @@ def parse_pct_float(pct_str):
     return float(m.group(1)) if m else 0.0
 
 def load_sec_cik_ticker_map():
-    """Fetches official SEC CIK -> Ticker mapping (~10,000+ US listed equities)."""
     cik_map = {}
     try:
         r = requests.get("https://www.sec.gov/files/company_tickers.json", headers=SEC_HEADERS, timeout=20)
@@ -130,10 +131,10 @@ def resolve_ticker_meta(ticker):
     return {"valid": False, "Ticker": clean, "Name": clean, "Sector": "US Equity"}
 
 # ==============================================================================
-# PILLAR 1: CONGRESSIONAL PTRs ($50,001+ CALIBRATED CONVICTION FLOOR)
+# PILLAR 1: CONGRESSIONAL PTRs (RETURNS BOTH $50K+ MARKET & $15K+ TRUMP TIERS)
 # ==============================================================================
 def scrape_house_clerk_ptrs():
-    signals = {}
+    raw_entries = {}
     current_year = datetime.datetime.now(datetime.timezone.utc).year
     zip_url = f"https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{current_year}FD.zip"
 
@@ -141,12 +142,12 @@ def scrape_house_clerk_ptrs():
         r = requests.get(zip_url, headers=HEADERS, timeout=25)
         if r.status_code != 200:
             print(f"[House Clerk] HTTP {r.status_code} fetching {zip_url}")
-            return signals
+            return raw_entries
 
         with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
             xml_names = [n for n in zf.namelist() if n.endswith(".xml")]
             if not xml_names:
-                return signals
+                return raw_entries
             xml_bytes = zf.read(xml_names[0])
 
         root = ET.fromstring(xml_bytes)
@@ -166,7 +167,7 @@ def scrape_house_clerk_ptrs():
                 recent_ptrs.append((dt, f"{first} {last}".strip(), doc_id, filing_date))
 
         recent_ptrs.sort(key=lambda x: x[0], reverse=True)
-        print(f"[House Clerk] Found {len(recent_ptrs)} PTRs in last {LOOKBACK_DAYS}d. Filtering for >= ${MIN_CONGRESS_DOLLARS:,}...")
+        print(f"[House Clerk] Found {len(recent_ptrs)} PTRs in last {LOOKBACK_DAYS}d. Parsing PDFs...")
 
         for _, rep_name, doc_id, f_date in recent_ptrs[:80]:
             pdf_url = f"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{current_year}/{doc_id}.pdf"
@@ -187,7 +188,7 @@ def scrape_house_clerk_ptrs():
                     upper_win = window_text.upper()
 
                     min_val, amount_label = parse_dollar_min(window_text)
-                    if min_val < MIN_CONGRESS_DOLLARS:
+                    if min_val < TRUMP_CONGRESS_MIN:
                         continue
 
                     is_buy = bool(re.search(r"(?:\bP\b|\bPURCHASE\b)", upper_win))
@@ -199,7 +200,7 @@ def scrape_house_clerk_ptrs():
                     for sym in ticker_matches:
                         if sym in NON_TICKERS or len(sym) < 2:
                             continue
-                        signals.setdefault(sym, []).append({
+                        raw_entries.setdefault(sym, []).append({
                             "chamber": "House",
                             "politician": rep_name,
                             "direction": direction,
@@ -213,10 +214,10 @@ def scrape_house_clerk_ptrs():
     except Exception as e:
         print(f"[House Clerk] Error: {e}")
 
-    return signals
+    return raw_entries
 
 def scrape_senate_efd_ptrs():
-    signals = {}
+    raw_entries = {}
     session = requests.Session()
     session.headers.update(HEADERS)
     home_url = "https://efdsearch.senate.gov/search/home/"
@@ -226,11 +227,11 @@ def scrape_senate_efd_ptrs():
     try:
         r1 = session.get(home_url, timeout=12)
         if r1.status_code != 200:
-            return signals
+            return raw_entries
         soup = BeautifulSoup(r1.text, "lxml")
         csrf_input = soup.find("input", {"name": "csrfmiddlewaretoken"})
         if not csrf_input:
-            return signals
+            return raw_entries
         csrf_token = csrf_input.get("value", "")
 
         session.post(
@@ -268,7 +269,7 @@ def scrape_senate_efd_ptrs():
             timeout=15
         )
         if r2.status_code != 200:
-            return signals
+            return raw_entries
 
         rows = r2.json().get("data", [])
         print(f"[Senate eFD] Found {len(rows)} PTRs in last {LOOKBACK_DAYS}d.")
@@ -303,7 +304,7 @@ def scrape_senate_efd_ptrs():
                     amount_col = cols[7].strip()
 
                     min_val, amount_label = parse_dollar_min(amount_col)
-                    if min_val < MIN_CONGRESS_DOLLARS:
+                    if min_val < TRUMP_CONGRESS_MIN:
                         continue
 
                     if not raw_ticker or raw_ticker in ("--", "N/A") or len(raw_ticker) > 5 or not raw_ticker.isalpha():
@@ -316,7 +317,7 @@ def scrape_senate_efd_ptrs():
                         direction = "SELL"
                     else:
                         continue
-                    signals.setdefault(raw_ticker, []).append({
+                    raw_entries.setdefault(raw_ticker, []).append({
                         "chamber": "Senate",
                         "politician": sen_name,
                         "direction": direction,
@@ -330,21 +331,16 @@ def scrape_senate_efd_ptrs():
     except Exception as e:
         print(f"[Senate eFD] Error: {e}")
 
-    return signals
+    return raw_entries
 
-def scrape_congressional_ptrs():
-    house_sigs = scrape_house_clerk_ptrs()
-    senate_sigs = scrape_senate_efd_ptrs()
-
-    combined = {}
-    for src in (house_sigs, senate_sigs):
-        for sym, entries in src.items():
-            combined.setdefault(sym, []).extend(entries)
-
+def compile_congress_tier(combined_entries, min_dollars, label_tag):
     results = {}
-    for sym, entries in combined.items():
-        buys = [e for e in entries if e["direction"] == "BUY"]
-        sells = [e for e in entries if e["direction"] == "SELL"]
+    for sym, entries in combined_entries.items():
+        qualified = [e for e in entries if e["min_val"] >= min_dollars]
+        if not qualified:
+            continue
+        buys = [e for e in qualified if e["direction"] == "BUY"]
+        sells = [e for e in qualified if e["direction"] == "SELL"]
         if not buys and not sells:
             continue
 
@@ -366,25 +362,39 @@ def scrape_congressional_ptrs():
 
         results[sym] = {
             "signal": direction,
-            "detail": f"{len(chosen)} STOCK Act {action_word}(s) >= $50K in last {LOOKBACK_DAYS}d: {', '.join(member_notes[:3])} (Latest: {latest_date}).",
-            "proof": f"Official House/Senate PTR (>= $50K) | DocID: {latest_doc}"
+            "detail": f"[Threshold: {label_tag} STOCK Act Bracket] {len(chosen)} {action_word}(s) in last {LOOKBACK_DAYS}d: {', '.join(member_notes[:3])} (Latest: {latest_date}).",
+            "proof": f"Official House/Senate PTR ({label_tag}) | DocID: {latest_doc}"
         }
-
-    print(f"[Pillar 1 Summary] Congressional tickers >= $50K ({len(results)}): {list(results.keys())[:20]}")
     return results
 
+def scrape_congressional_ptrs():
+    house_sigs = scrape_house_clerk_ptrs()
+    senate_sigs = scrape_senate_efd_ptrs()
+
+    combined = {}
+    for src in (house_sigs, senate_sigs):
+        for sym, entries in src.items():
+            combined.setdefault(sym, []).extend(entries)
+
+    market_congress = compile_congress_tier(combined, MKT_CONGRESS_MIN, ">= $50,001")
+    trump_congress = compile_congress_tier(combined, TRUMP_CONGRESS_MIN, ">= $15,001")
+
+    print(f"[Pillar 1 Summary] Market >= $50,001 ({len(market_congress)}): {list(market_congress.keys())[:15]} | Trump >= $15,001 ({len(trump_congress)})")
+    return market_congress, trump_congress
+
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS ($250,000+ OPENINSIDER FORM 4 CLUSTERS)
+# PILLAR 2: CORPORATE INSIDERS ($100K+ MARKET CLUSTERS & $50K+ TRUMP INSIDERS)
 # ==============================================================================
 def scrape_openinsider():
-    results = {}
-    # vl=250 filters OpenInsider screener for >= $250,000 open-market cluster value
-    endpoints = [
-        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=250&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=80&page=1"),
-        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=250&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=80&page=1")
+    market_results = {}
+    trump_results = {}
+
+    cluster_endpoints = [
+        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
+        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
     ]
 
-    for direction, url in endpoints:
+    for direction, url in cluster_endpoints:
         try:
             r = requests.get(url, headers=HEADERS, timeout=15)
             if r.status_code != 200:
@@ -411,32 +421,79 @@ def scrape_openinsider():
                 value_str = cols[11].strip()
 
                 min_val, _ = parse_dollar_min(value_str)
-                if min_val < MIN_INSIDER_DOLLARS:
+                if min_val < MKT_INSIDER_CLUSTER_MIN:
                     continue
 
                 pct_note = f" ({delta_own} stake change)" if delta_own and "%" in delta_own else ""
-                if sym not in results:
-                    results[sym] = {
+                if sym not in market_results:
+                    market_results[sym] = {
                         "signal": direction,
-                        "detail": f"SEC Form 4 Cluster ({insiders_cnt} insiders): {trade_type} for {value_str}{pct_note} (Filed {filing_date}).",
-                        "proof": f"OpenInsider / SEC Form 4 (>= $250K) | Filing: {filing_date}"
+                        "detail": f"[Threshold: >= $100K Multi-Insider Cluster] SEC Form 4 ({insiders_cnt} insiders): {trade_type} totaling {value_str}{pct_note} (Filed {filing_date}).",
+                        "proof": f"OpenInsider / SEC Form 4 (>= $100K Cluster) | Filing: {filing_date}"
                     }
         except Exception as e:
-            print(f"[OpenInsider {direction}] Error: {e}")
+            print(f"[OpenInsider Cluster {direction}] Error: {e}")
 
-    print(f"[Pillar 2 Summary] Insider tickers >= $250K ({len(results)}): {list(results.keys())[:20]}")
-    return results
+    single_endpoints = [
+        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
+        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
+    ]
+
+    for direction, url in single_endpoints:
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=15)
+            if r.status_code != 200:
+                continue
+            soup = BeautifulSoup(r.text, "lxml")
+            table = soup.find("table", {"class": "tinytable"})
+            if not table:
+                continue
+
+            for tr in table.find_all("tr")[1:]:
+                cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+                if len(cols) < 13:
+                    continue
+                filing_date = cols[1].split()[0]
+                if not within_window(filing_date):
+                    continue
+                sym = cols[3].strip().upper()
+                if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
+                    continue
+
+                insider_name = cols[5].strip()
+                insider_title = cols[6].strip()
+                trade_type = cols[7].strip()
+                delta_own = cols[11].strip()
+                value_str = cols[12].strip()
+
+                min_val, _ = parse_dollar_min(value_str)
+                if min_val < TRUMP_INSIDER_MIN:
+                    continue
+
+                pct_note = f" ({delta_own} stake change)" if delta_own and "%" in delta_own else ""
+                if sym not in trump_results:
+                    trump_results[sym] = {
+                        "signal": direction,
+                        "detail": f"[Threshold: >= $50K C-Suite Form 4] {insider_name} ({insider_title}) executed {trade_type} for {value_str}{pct_note} (Filed {filing_date}).",
+                        "proof": f"OpenInsider / SEC Form 4 (>= $50K) | Filing: {filing_date}"
+                    }
+        except Exception as e:
+            print(f"[OpenInsider Single {direction}] Error: {e}")
+
+    print(f"[Pillar 2 Summary] Market Clusters >= $100K ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Insiders >= $50K ({len(trump_results)})")
+    return market_results, trump_results
 
 # ==============================================================================
-# PILLAR 3: INSTITUTIONAL WHALES (5%+ 13D/13G + $10M+ / 1%+ 13F DESKS)
+# PILLAR 3: INSTITUTIONAL WHALES (5%+ 13D/13G + $10M+ MARKET / $2M+ TRUMP 13F)
 # ==============================================================================
 def scrape_whales():
-    results = {}
+    market_results = {}
+    trump_results = {}
+
     cik_ticker_map = load_sec_cik_ticker_map()
     print(f"[SEC CIK Map] Loaded {len(cik_ticker_map)} issuer CIK-to-ticker mappings.")
     time.sleep(0.25)
 
-    # 3A. Real-Time SEC EDGAR Schedule 13D & Schedule 13G (5%+ Beneficial Ownership Stakes)
     for form_type in ("SCHEDULE 13D", "SCHEDULE 13G"):
         rss_url = (
             f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type="
@@ -462,19 +519,22 @@ def scrape_whales():
                 comp_name = comp_match.group(1).strip()
                 subject_cik = comp_match.group(2).zfill(10)
                 sym = cik_ticker_map.get(subject_cik)
-                if sym and sym not in results and sym not in NON_TICKERS:
+                if sym and sym not in NON_TICKERS:
                     matched_cnt += 1
-                    results[sym] = {
+                    record = {
                         "signal": "BUY",
-                        "detail": f"Real-Time {form_type} (5%+ Institutional Ownership Stake) disclosed for {comp_name} ({updated[:10]}).",
+                        "detail": f"[Threshold: 5%+ Beneficial Ownership Stake] Real-Time {form_type} disclosed for {comp_name} ({updated[:10]}).",
                         "proof": f"SEC EDGAR {form_type} (5%+ Stake) | CIK {subject_cik}"
                     }
+                    if sym not in market_results:
+                        market_results[sym] = record
+                    if sym not in trump_results:
+                        trump_results[sym] = record
             print(f"[SEC {form_type}] Parsed {len(entries)} entries -> {matched_cnt} matched listed tickers.")
         except Exception as e:
             print(f"[SEC {form_type}] Error: {e}")
         time.sleep(0.25)
 
-    # 3B. Superinvestor 13F Holdings ($10,000,000+ Position Value OR >= 1.0% Portfolio Weight)
     top_managers = [
         ("BRK", "Berkshire Hathaway (Warren Buffett)"),
         ("psc", "Pershing Square (Bill Ackman)"),
@@ -483,7 +543,9 @@ def scrape_whales():
         ("DUQ", "Duquesne Family Office (Stanley Druckenmiller)"),
         ("SAM", "Scion Asset Management (Michael Burry)"),
         ("COAT", "Coatue Management (Philippe Laffont)"),
-        ("GLRE", "Greenlight Capital (David Einhorn)")
+        ("GLRE", "Greenlight Capital (David Einhorn)"),
+        ("TCI", "TCI Fund Management (Chris Hohn)"),
+        ("VIK", "Viking Global Investors (Andreas Halvorsen)")
     ]
     dr_headers = dict(HEADERS)
     dr_headers["Referer"] = "https://www.dataroma.com/m/home.php"
@@ -531,28 +593,32 @@ def scrape_whales():
                             dollar_val = dv
                             dollar_label = dl
 
-                # Enforce calibrated institutional floor: >= $10M position value OR >= 1.0% portfolio weight
-                if dollar_val < MIN_WHALE_13F_DOLLARS and pct_val < MIN_WHALE_13F_PCT:
-                    continue
-
                 dollar_part = f" | Position Value: {dollar_label}" if dollar_label else ""
-                if sym not in results:
-                    results[sym] = {
+
+                if (dollar_val >= MKT_WHALE_13F_MIN or pct_val >= MKT_WHALE_PCT_MIN) and sym not in market_results:
+                    market_results[sym] = {
                         "signal": direction,
-                        "detail": f"Superinvestor 13F Filing: {mgr_label} executed '{activity_text}' ({pct_portfolio_str}% of portfolio{dollar_part}).",
+                        "detail": f"[Threshold: >= $10M or >= 1.0% Portfolio] {mgr_label} executed '{activity_text}' ({pct_portfolio_str}% of portfolio{dollar_part}).",
                         "proof": f"Dataroma / SEC Form 13F-HR (>= $10M or 1%+) | {mgr_code}"
+                    }
+
+                if (dollar_val >= TRUMP_WHALE_13F_MIN or pct_val >= TRUMP_WHALE_PCT_MIN) and sym not in trump_results:
+                    trump_results[sym] = {
+                        "signal": direction,
+                        "detail": f"[Threshold: >= $2M or >= 0.5% Portfolio] {mgr_label} executed '{activity_text}' ({pct_portfolio_str}% of portfolio{dollar_part}).",
+                        "proof": f"Dataroma / SEC Form 13F-HR (>= $2M or 0.5%+) | {mgr_code}"
                     }
         except Exception:
             continue
 
-    print(f"[Pillar 3 Summary] Active Institutional tickers ({len(results)}): {list(results.keys())[:20]}")
-    return results
+    print(f"[Pillar 3 Summary] Market Whales ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Whales ({len(trump_results)})")
+    return market_results, trump_results
 
 # ==============================================================================
-# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR
+# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR (DYNAMIC + CORE WATCHLIST)
 # ==============================================================================
-def build_trump_universe(congress_map, insider_map, whale_map):
-    trump_watchlist = [
+def build_trump_universe(trump_congress, trump_insiders, trump_whales):
+    core_trump_watchlist = [
         ("DJT", "Trump Media & Technology Group Corp.", "Communication Services (NASDAQ)",
          "Parent company of Truth Social, Truth+, and Truth.Fi; primary public equity tied to The Donald J. Trump Revocable Trust."),
         ("PLTR", "Palantir Technologies Inc.", "Technology / Defense AI (NASDAQ)",
@@ -561,19 +627,37 @@ def build_trump_universe(congress_map, insider_map, whale_map):
          "Largest US regulated crypto exchange positioned for federal digital asset market structure and SEC regulatory clarity."),
         ("MSTR", "Strategy (MicroStrategy Incorporated)", "Technology / Bitcoin Treasury (NASDAQ)",
          "Enterprise software and leveraged corporate Bitcoin treasury vehicle sensitive to US Strategic Bitcoin Reserve policy."),
+        ("HOOD", "Robinhood Markets, Inc.", "Financials / Retail & Crypto Brokerage (NASDAQ)",
+         "Retail equities and digital asset trading platform sensitive to SEC crypto enforcement policy and retail capital flows."),
         ("GEO", "The GEO Group, Inc.", "Industrials / Federal Corrections (NYSE)",
          "Private detention and ICE electronic monitoring contractor directly exposed to federal border enforcement budgets."),
         ("CXW", "CoreCivic, Inc.", "Real Estate / Federal Facilities (NYSE)",
          "Government-contracted correctional and immigration processing facility operator."),
         ("LMT", "Lockheed Martin Corporation", "Industrials / Aerospace & Defense (NYSE)",
          "Prime US defense contractor across F-35, missile defense, and space systems."),
+        ("RTX", "RTX Corporation", "Industrials / Aerospace & Defense (NYSE)",
+         "Missile defense, radar, and propulsion contractor heavily exposed to Pentagon procurement budgets."),
+        ("NOC", "Northrop Grumman Corporation", "Industrials / Aerospace & Defense (NYSE)",
+         "Strategic bomber, autonomous systems, and space defense prime contractor."),
         ("XOM", "Exxon Mobil Corporation", "Energy / Oil & Gas (NYSE)",
          "Integrated US energy producer exposed to federal LNG export approvals and domestic drilling deregulation."),
+        ("CVX", "Chevron Corporation", "Energy / Oil & Gas (NYSE)",
+         "Global oil and gas major sensitive to federal offshore leasing and domestic energy permitting."),
+        ("ET", "Energy Transfer LP", "Energy / Midstream Pipelines (NYSE)",
+         "Major US natural gas and NGL pipeline operator directly benefiting from federal LNG and pipeline permitting."),
         ("TSLA", "Tesla, Inc.", "Consumer Cyclical / AI & Autonomy (NASDAQ)",
-         "EV, energy storage, and autonomous robotics leader exposed to federal AV deregulation and tariff policy.")
+         "EV, energy storage, and autonomous robotics leader exposed to federal AV deregulation and tariff policy."),
+        ("RKLB", "Rocket Lab USA, Inc.", "Industrials / Space & Defense Launch (NASDAQ)",
+         "Commercial and national security launch provider aligned with Space Force and defense satellite procurement."),
+        ("INTC", "Intel Corporation", "Technology / US Semiconductor Foundry (NASDAQ)",
+         "Domestic semiconductor manufacturing anchor tied to US reshoring tariffs and federal foundry incentives."),
+        ("AVGO", "Broadcom Inc.", "Technology / AI Semiconductors (NASDAQ)",
+         "Custom AI accelerator and networking silicon giant aligned with domestic AI infrastructure buildouts."),
+        ("NVDA", "NVIDIA Corporation", "Technology / AI Compute & Export Policy (NASDAQ)",
+         "Dominant AI GPU supplier directly affected by federal AI export controls and sovereign AI infrastructure deals.")
     ]
 
-    djt_sec_note = "Monitoring SEC EDGAR CIK 0001849635 for Revocable Trust Form 4 & Schedule 13D amendments."
+    djt_sec_note = "[Threshold: Direct Trust Filing] Monitoring SEC EDGAR CIK 0001849635 for Revocable Trust Form 4 & Schedule 13D amendments."
     djt_sec_sig = "NEUTRAL"
     try:
         r = requests.get("https://data.sec.gov/submissions/CIK0001849635.json", headers=SEC_HEADERS, timeout=15)
@@ -583,17 +667,20 @@ def build_trump_universe(congress_map, insider_map, whale_map):
             dates = recent.get("filingDate", [])
             for f_code, f_date in zip(forms[:15], dates[:15]):
                 if f_code in ("4", "SCHEDULE 13D", "SCHEDULE 13D/A", "SC 13D", "SC 13D/A") and within_window(f_date):
-                    djt_sec_note = f"Live SEC Form {f_code} filed on {f_date} under CIK 0001849635."
+                    djt_sec_note = f"[Threshold: Direct Trust Filing] Live SEC Form {f_code} filed on {f_date} under CIK 0001849635."
                     djt_sec_sig = "BUY" if "13D" in f_code else "NEUTRAL"
                     break
     except Exception:
         pass
 
     output = []
-    for sym, name, sector, desc in trump_watchlist:
-        p1 = congress_map.get(sym, {"signal": "NEUTRAL", "detail": "No OGE 278-T or Congressional STOCK Act filing >= $50K in last 45d.", "proof": "OGE / STOCK Act (>= $50K)"})
-        p2 = insider_map.get(sym, {"signal": "NEUTRAL", "detail": "No SEC Form 4 cluster filing >= $250K in last 45d.", "proof": "SEC EDGAR Form 4 (>= $250K)"})
-        p3 = whale_map.get(sym, {"signal": "NEUTRAL", "detail": "No 13F (>= $10M / 1%+) or 5%+ 13D/13G shift in last 45d.", "proof": "SEC 13F / 13D Stream"})
+    seen_syms = set()
+
+    for sym, name, sector, desc in core_trump_watchlist:
+        seen_syms.add(sym)
+        p1 = trump_congress.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $15,001 Bracket] No OGE 278-T or Congressional STOCK Act filing in last 45d.", "proof": "OGE / STOCK Act (>= $15,001)"})
+        p2 = trump_insiders.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $50,000 Form 4] No C-suite open-market insider trade in last 45d.", "proof": "SEC EDGAR Form 4 (>= $50,000)"})
+        p3 = trump_whales.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $2M / 0.5% 13F or 5%+ 13D/13G] No institutional overweight shift in last 45d.", "proof": "SEC 13F / 13D Stream"})
 
         if sym == "DJT" and djt_sec_sig != "NEUTRAL":
             p2 = {"signal": djt_sec_sig, "detail": djt_sec_note, "proof": "SEC EDGAR CIK 0001849635"}
@@ -629,25 +716,68 @@ def build_trump_universe(congress_map, insider_map, whale_map):
             "Status": status
         })
 
-    output.sort(key=lambda x: abs(x["NetScore"]), reverse=True)
+    extra_candidates = []
+    all_trump_syms = (set(trump_congress.keys()) | set(trump_insiders.keys()) | set(trump_whales.keys())) - seen_syms
+    score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
+    for sym in all_trump_syms:
+        p1 = trump_congress.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $15,001 Bracket] No OGE 278-T / STOCK Act filing in last 45d.", "proof": "OGE / STOCK Act (>= $15,001)"})
+        p2 = trump_insiders.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $50,000 Form 4] No C-suite trade in last 45d.", "proof": "SEC Form 4 (>= $50,000)"})
+        p3 = trump_whales.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $2M / 0.5% 13F or 5%+ 13D/13G] No institutional shift in last 45d.", "proof": "SEC 13F / 13D Stream"})
+        net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
+        active_cnt = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
+        if active_cnt >= 2 and abs(net_score) >= 2:
+            extra_candidates.append((abs(net_score), sym, p1, p2, p3, net_score))
+
+    extra_candidates.sort(key=lambda x: x[0], reverse=True)
+    for _, sym, p1, p2, p3, net_score in extra_candidates[:12]:
+        meta = resolve_ticker_meta(sym)
+        if not meta["valid"]:
+            continue
+        status = (
+            "Triple Buy Greenlight" if net_score == 3 else
+            "Triple Sell Greenlight" if net_score == -3 else
+            "Distribution Warning" if net_score < 0 else
+            "Accumulation Watch" if net_score > 0 else
+            "Neutral Hold"
+        )
+        output.append({
+            "Ticker": sym,
+            "Name": meta["Name"],
+            "Ticker_Name": f"{sym} - {meta['Name']}",
+            "Sector": meta["Sector"],
+            "Description": f"Dynamic high-conviction equity ({meta['Sector']}) triggered under calibrated policy/entity thresholds (>= $15,001 Gov / >= $50,000 Insider / >= $2M or 5%+ Whale).",
+            "OGE_Desk": p1["signal"],
+            "OGE_Detail": p1["detail"],
+            "OGE_Proof": p1["proof"],
+            "Trust_Form4": p2["signal"],
+            "Trust_Detail": p2["detail"],
+            "Trust_Proof": p2["proof"],
+            "Affiliated_Whales": p3["signal"],
+            "Whale_Detail": p3["detail"],
+            "Whale_Proof": p3["proof"],
+            "NetScore": net_score,
+            "Status": status
+        })
+
+    output.sort(key=lambda x: (abs(x["NetScore"]), 1 if x["OGE_Desk"] != "NEUTRAL" or x["Trust_Form4"] != "NEUTRAL" or x["Affiliated_Whales"] != "NEUTRAL" else 0), reverse=True)
     return output
 
 # ==============================================================================
 # MASTER UNIVERSE BUILDER & TELEGRAM DISPATCHER
 # ==============================================================================
 def build_master_universe():
-    congress_map = scrape_congressional_ptrs()
-    insider_map = scrape_openinsider()
-    whale_map = scrape_whales()
+    mkt_congress, trump_congress = scrape_congressional_ptrs()
+    mkt_insiders, trump_insiders = scrape_openinsider()
+    mkt_whales, trump_whales = scrape_whales()
 
-    all_tickers = set(congress_map.keys()) | set(insider_map.keys()) | set(whale_map.keys())
+    all_tickers = set(mkt_congress.keys()) | set(mkt_insiders.keys()) | set(mkt_whales.keys())
     score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
 
     candidates = []
     for sym in all_tickers:
-        p1 = congress_map.get(sym, {"signal": "NEUTRAL", "detail": f"No House/Senate STOCK Act PTR >= $50K filed in last {LOOKBACK_DAYS}d.", "proof": "Official House/Senate PTR (>= $50K)"})
-        p2 = insider_map.get(sym, {"signal": "NEUTRAL", "detail": f"No SEC Form 4 cluster transaction >= $250K in last {LOOKBACK_DAYS}d.", "proof": "OpenInsider / SEC Form 4 (>= $250K)"})
-        p3 = whale_map.get(sym, {"signal": "NEUTRAL", "detail": f"No 13F (>= $10M / 1%+) or 5%+ 13D/13G overweight in last {LOOKBACK_DAYS}d.", "proof": "SEC 13D-13G / 13F-HR"})
+        p1 = mkt_congress.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $50,001 Bracket] No House/Senate STOCK Act PTR filed in last {LOOKBACK_DAYS}d.", "proof": "Official House/Senate PTR (>= $50,001)"})
+        p2 = mkt_insiders.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $100K Multi-Insider Cluster] No SEC Form 4 cluster in last {LOOKBACK_DAYS}d.", "proof": "OpenInsider / SEC Form 4 (>= $100K Cluster)"})
+        p3 = mkt_whales.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $10M / 1.0% 13F or 5%+ 13D/13G] No institutional overweight in last {LOOKBACK_DAYS}d.", "proof": "SEC 13D-13G / 13F-HR"})
 
         net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
         active_pillars = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
@@ -672,7 +802,7 @@ def build_master_universe():
             "Name": meta["Name"],
             "Ticker_Name": f"{sym} - {meta['Name']}",
             "Sector": meta["Sector"],
-            "Description": f"Publicly traded equity ({meta['Sector']}) passing calibrated conviction thresholds across regulatory, insider, or institutional disclosure streams.",
+            "Description": f"Publicly traded equity ({meta['Sector']}) passing calibrated conviction thresholds (>= $50,001 Congress / >= $100K Insider Cluster / >= $10M or 5%+ Whale).",
             "Quiver": p1["signal"],
             "Quiver_Detail": p1["detail"],
             "Quiver_Proof": p1["proof"],
@@ -686,7 +816,7 @@ def build_master_universe():
             "Status": status
         })
 
-    trump_universe = build_trump_universe(congress_map, insider_map, whale_map)
+    trump_universe = build_trump_universe(trump_congress, trump_insiders, trump_whales)
     return universe, trump_universe
 
 def send_telegram_alerts(new_universe, old_universe):
