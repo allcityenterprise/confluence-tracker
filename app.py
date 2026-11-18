@@ -22,6 +22,7 @@ st_autorefresh(interval=1800000, key="thirty_min_sync")
 DB_FILE = "user_watchlists.json"
 CONFLUENCE_FILE = "confluence_live.json"
 TRUMP_FILE = "trump_live.json"
+TRIPLE_HISTORY_FILE = "triple_history.json"
 DEFAULT_DATA = {"Jonathan": {}, "Mark": {}}
 
 def get_remote_repo_base():
@@ -40,11 +41,9 @@ REMOTE_RAW_BASE = get_remote_repo_base()
 
 # --- PERSISTENT USER STORAGE (SESSION + DISK + BACKUP SYNC) ---
 def load_all_portfolios():
-    # 1. Check in-memory persistent cache
     if "master_portfolios_cache" in st.session_state:
         return st.session_state["master_portfolios_cache"]
 
-    # 2. Try loading remote raw backup from GitHub if present
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{DB_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
@@ -60,7 +59,6 @@ def load_all_portfolios():
         except Exception:
             pass
 
-    # 3. Try reading local container workspace
     if os.path.exists(DB_FILE):
         try:
             with open(DB_FILE, "r") as f:
@@ -73,7 +71,6 @@ def load_all_portfolios():
         except Exception:
             pass
 
-    # 4. Fallback baseline
     st.session_state["master_portfolios_cache"] = DEFAULT_DATA.copy()
     return st.session_state["master_portfolios_cache"]
 
@@ -160,6 +157,32 @@ st.markdown("""
         margin-top: 6px;
         height: 100%;
     }
+    .threshold-banner {
+        background-color: rgba(59, 130, 246, 0.08);
+        border: 1px solid rgba(59, 130, 246, 0.3);
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-bottom: 12px;
+        font-size: 0.9rem;
+    }
+    .tracker-banner {
+        background-color: rgba(16, 185, 129, 0.08);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-top: 10px;
+        margin-bottom: 6px;
+        font-size: 0.88rem;
+    }
+    .roundtrip-banner {
+        background-color: rgba(245, 158, 11, 0.1);
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        border-radius: 6px;
+        padding: 8px 12px;
+        margin-top: 6px;
+        margin-bottom: 6px;
+        font-size: 0.84rem;
+    }
     .company-desc-box {
         background-color: rgba(128, 128, 128, 0.08);
         border-left: 3px solid #3b82f6;
@@ -190,7 +213,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# Common name-to-ticker mapping for search bar
 SEARCH_ALIASES = {
     "MICROSOFT": "MSFT", "AMAZON": "AMZN", "APPLE": "AAPL",
     "GOOGLE": "GOOGL", "TESLA": "TSLA", "META": "META",
@@ -231,9 +253,9 @@ def query_yahoo_finance(search_term):
 
 # --- DYNAMIC DATA LOADERS ---
 @st.cache_data(ttl=1800)
-def fetch_confluence_universe():
+def fetch_json_list(filename):
     if REMOTE_RAW_BASE:
-        url = f"{REMOTE_RAW_BASE}/{CONFLUENCE_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
+        url = f"{REMOTE_RAW_BASE}/{filename}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
             r = requests.get(url, timeout=5)
             if r.status_code == 200:
@@ -243,9 +265,9 @@ def fetch_confluence_universe():
         except Exception:
             pass
 
-    if os.path.exists(CONFLUENCE_FILE):
+    if os.path.exists(filename):
         try:
-            with open(CONFLUENCE_FILE, "r") as f:
+            with open(filename, "r") as f:
                 res = json.load(f)
                 if isinstance(res, list) and len(res) > 0:
                     return res
@@ -255,33 +277,33 @@ def fetch_confluence_universe():
     return []
 
 @st.cache_data(ttl=1800)
-def fetch_trump_universe():
+def fetch_triple_history():
     if REMOTE_RAW_BASE:
-        url = f"{REMOTE_RAW_BASE}/{TRUMP_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
+        url = f"{REMOTE_RAW_BASE}/{TRIPLE_HISTORY_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
         try:
             r = requests.get(url, timeout=5)
             if r.status_code == 200:
                 res = r.json()
-                if isinstance(res, list) and len(res) > 0:
+                if isinstance(res, dict):
                     return res
         except Exception:
             pass
 
-    if os.path.exists(TRUMP_FILE):
+    if os.path.exists(TRIPLE_HISTORY_FILE):
         try:
-            with open(TRUMP_FILE, "r") as f:
+            with open(TRIPLE_HISTORY_FILE, "r") as f:
                 res = json.load(f)
-                if isinstance(res, list) and len(res) > 0:
+                if isinstance(res, dict):
                     return res
         except Exception:
             pass
 
-    return []
+    return {}
 
-data = fetch_confluence_universe()
-trump_data = fetch_trump_universe()
+data = fetch_json_list(CONFLUENCE_FILE)
+trump_data = fetch_json_list(TRUMP_FILE)
+triple_history = fetch_triple_history()
 
-# Index for fast search
 data_dict = {}
 for item in data:
     data_dict[item["Ticker"]] = item
@@ -295,6 +317,29 @@ for t in trump_data:
             "WhaleWisdom": t.get("Affiliated_Whales", "NEUTRAL"), "Whale_Detail": t.get("Whale_Detail", ""), "WhaleWisdom_Proof": t.get("Whale_Proof", "13F Stream"),
             "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
         }
+
+# Ensure any open Triple Signal tracker stays visible even if 45-day score later decayed
+for trk_sym, trk in triple_history.items():
+    if trk_sym not in data_dict:
+        sig_status = "Triple Buy Greenlight" if trk.get("direction") == "TRIPLE BUY" else "Triple Sell Greenlight"
+        sig_score = 3 if trk.get("direction") == "TRIPLE BUY" else -3
+        synthetic = {
+            "Ticker": trk_sym,
+            "Name": trk.get("name", trk_sym),
+            "Ticker_Name": f"{trk_sym} - {trk.get('name', trk_sym)}",
+            "Sector": trk.get("sector", "US Equity"),
+            "Description": f"Active {trk.get('direction')} performance tracker initiated on {trk.get('entry_date')} at ${trk.get('entry_price', 0):.2f} (tracking daily until opposite triple signal fires).",
+            "Quiver": "NEUTRAL", "Quiver_Detail": f"Initial {trk.get('direction')} recorded on {trk.get('entry_date')}; daily price tracking remains active.",
+            "Quiver_Proof": "Triple Signal Tracker",
+            "OpenInsider": "NEUTRAL", "OpenInsider_Detail": f"Entry Price: ${trk.get('entry_price', 0):.2f} | Current: ${trk.get('current_price', 0):.2f}",
+            "OpenInsider_Proof": "Triple Signal Tracker",
+            "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Tracking continues until opposite triple signal occurs.",
+            "WhaleWisdom_Proof": "Triple Signal Tracker",
+            "NetScore": sig_score,
+            "Status": sig_status
+        }
+        data_dict[trk_sym] = synthetic
+        data.insert(0, synthetic)
 
 def resolve_and_fetch_ticker(user_query):
     raw_query = user_query.strip().upper().replace("^", "")
@@ -315,13 +360,13 @@ def resolve_and_fetch_ticker(user_query):
             return data_dict[root_sym]
         return {
             "Ticker": root_sym, "Name": yf["Name"], "Ticker_Name": f"{root_sym} - {yf['Name']}", "Sector": yf["Sector"],
-            "Description": f"Verified public corporation via Yahoo Finance ({yf['Sector']}). Active entity not currently matching 3-pillar confluence triggers.",
-            "Quiver": "NEUTRAL", "Quiver_Detail": "No transactions filed under STOCK Act or OGE 278-T in current window.",
-            "Quiver_Proof": "Regulatory Portal: No Match",
-            "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "Routine filings only; zero multi-officer discretionary cluster buys.",
-            "OpenInsider_Proof": "SEC EDGAR: Form 4 Cluster Absent",
-            "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Standard institutional index weightings; no top-10 shift.",
-            "WhaleWisdom_Proof": "SEC 13F-HR: No High-Conviction Overweight",
+            "Description": f"Verified public corporation via Yahoo Finance ({yf['Sector']}). Active entity not currently matching calibrated 3-pillar confluence thresholds.",
+            "Quiver": "NEUTRAL", "Quiver_Detail": "No transactions >= $50,001 filed under STOCK Act or OGE 278-T in current 45-day window.",
+            "Quiver_Proof": "Regulatory Portal (>= $50,001): No Match",
+            "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "No discretionary open-market Form 4 cluster buys/sales >= $100,000 ($50K+ per leg) in current 45-day window.",
+            "OpenInsider_Proof": "SEC EDGAR Form 4 (>= $100K Cluster): No Match",
+            "WhaleWisdom": "NEUTRAL", "Whale_Detail": "No 13F position >= $10M (or 1.0%+ portfolio weight) or 5%+ Schedule 13D/13G filing in current window.",
+            "WhaleWisdom_Proof": "SEC 13F / 13D-13G: No Match",
             "NetScore": 0, "Status": "Neutral Hold"
         }
     return {"Ticker": raw_query, "Name": None, "valid": False}
@@ -389,7 +434,67 @@ def get_badge_and_card(score):
         badge = '<span class="badge badge-neutral">⚪ NEUTRAL (0)</span>'
     return card, badge
 
-def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Quiver)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
+def render_triple_signal_chart(sym):
+    """Renders daily price progress chart since initial +3/-3 signal until opposite triple fires."""
+    trk = triple_history.get(sym)
+    if not trk:
+        return
+
+    direction = trk.get("direction", "TRIPLE BUY")
+    entry_date = trk.get("entry_date", "")
+    entry_px = float(trk.get("entry_price", 0.0))
+    curr_px = float(trk.get("current_price", entry_px))
+    diff_dlr = float(trk.get("price_change_dollar", 0.0))
+    raw_pct = float(trk.get("price_change_pct", 0.0))
+    sig_ret = float(trk.get("signal_return_pct", 0.0))
+    days_cnt = int(trk.get("days_tracked", 0))
+    series = trk.get("daily_series", [])
+    closed_prev = trk.get("closed_previous")
+
+    icon = "🟢" if direction == "TRIPLE BUY" else "🔴"
+    ret_color = "#00B347" if sig_ret >= 0 else "#D72638"
+    sign_dlr = "+" if diff_dlr >= 0 else ""
+    sign_ret = "+" if sig_ret >= 0 else ""
+
+    st.markdown(
+        f'<div class="tracker-banner">'
+        f'<b>{icon} {direction} Signal Performance Tracker (Active Until Opposite Triple Fires)</b><br>'
+        f'Initial Signal Date: <b>{entry_date}</b> ({days_cnt}d elapsed) &nbsp;|&nbsp; '
+        f'Signal Entry Price: <b>${entry_px:,.2f}</b> &nbsp;|&nbsp; '
+        f'Current Price: <b>${curr_px:,.2f}</b> ({sign_dlr}${diff_dlr:,.2f} / {raw_pct:+.2f}%) &nbsp;|&nbsp; '
+        f'Strategy Return: <b style="color:{ret_color};">{sign_ret}{sig_ret:.2f}%</b>'
+        f'</div>',
+        unsafe_allow_html=True
+    )
+
+    if closed_prev and isinstance(closed_prev, dict):
+        rt_ret = float(closed_prev.get("round_trip_return_pct", 0.0))
+        rt_sign = "+" if rt_ret >= 0 else ""
+        st.markdown(
+            f'<div class="roundtrip-banner">'
+            f'🏁 <b>Previous Round-Trip Completed:</b> {closed_prev.get("closed_direction")} '
+            f'({closed_prev.get("entry_date")} @ ${float(closed_prev.get("entry_price", 0)):,.2f} &rarr; '
+            f'{closed_prev.get("exit_date")} @ ${float(closed_prev.get("exit_price", 0)):,.2f}, '
+            f'{closed_prev.get("days_held", 0)}d held) &nbsp;|&nbsp; '
+            f'Completed Round-Trip Return: <b>{rt_sign}{rt_ret:.2f}%</b>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
+
+    if series:
+        chart_df = pd.DataFrame(series)
+        chart_df["Date"] = pd.to_datetime(chart_df["date"])
+        chart_df = chart_df.sort_values("Date").set_index("Date")
+        chart_df["Close Price ($)"] = chart_df["close"]
+        chart_df["Signal Entry Price ($)"] = entry_px
+        st.line_chart(
+            chart_df[["Close Price ($)", "Signal Entry Price ($)"]],
+            color=["#00B347" if direction == "TRIPLE BUY" else "#D72638", "#6B7280"],
+            height=220,
+            use_container_width=True
+        )
+
+def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (STOCK Act)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F / 13D)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
     sym = item["Ticker"].replace("^", "")
     name = item.get("Name", sym)
     score = item.get("NetScore", 0)
@@ -433,6 +538,8 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Q
             unsafe_allow_html=True
         )
 
+    render_triple_signal_chart(sym)
+
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
@@ -454,10 +561,9 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (Q
 if "active_filter" not in st.session_state:
     st.session_state.active_filter = "ALL"
 
-# Set views and headers
 if nav_selection == "🦅 Trump Confluence Radar":
     st.title("🦅 Trump Confluence Radar")
-    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Live Stream Ingestion")
+    st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Policy-Calibrated Stream Ingestion")
 elif nav_selection == f"💼 {current_user}'s Watchlist & Holdings":
     st.title(f"💼 {current_user}'s Watchlist and Holdings")
     st.caption(f"Active Profile: **{current_user}** | Persistent Tracking Engine | Manual Removal Required")
@@ -530,25 +636,38 @@ def filter_dataset(dataset):
 
 # --- ROUTING VIEWS ---
 if nav_selection == "🌐 Live Market Confluence Radar":
-    with st.expander("ℹ️ How The Live Market Confluence Stack Operates (The 3 Signal Pillars)", expanded=True):
+    with st.expander("ℹ️ How The Live Market Confluence Stack Operates (The 3 Pillars & Conviction Thresholds)", expanded=True):
+        st.markdown(
+            '<div class="threshold-banner">'
+            '<b>🎯 Active Market Confluence Thresholds (45-Day Rolling Window):</b> '
+            '<b>Pillar 1 (Congress):</b> <code>$50,001+</code> STOCK Act bracket &nbsp;|&nbsp; '
+            '<b>Pillar 2 (Corporate Insiders):</b> <code>$100,000+</code> multi-insider open-market cluster (<code>$50,000+</code> min per executive leg) &nbsp;|&nbsp; '
+            '<b>Pillar 3 (Institutional Whales):</b> <code>$10,000,000+</code> position value (or <code>&ge; 1.0%</code> of fund portfolio) on Form 13F, OR any <code>5%+</code> beneficial ownership stake on SEC Schedule 13D/13G. '
+            '<i>When a Triple (+3 / -3) fires, a daily price chart tracks performance from the initial signal price until the opposite triple occurs (triggering a Full Round-Trip Telegram alert).</i>'
+            '</div>',
+            unsafe_allow_html=True
+        )
         c_tool1, c_tool2, c_tool3 = st.columns(3)
         with c_tool1:
             st.markdown("""
-            **🏛️ Quiver Quantitative (STOCK Act)**
-            * **What it Scrapes:** Periodic Transaction Reports (PTRs) filed under the STOCK Act by U.S. House & Senate members across Armed Services, Energy, Commerce, and Intel committees.
-            * **Trigger Edge:** Identifies legislative budget authorizations, federal contract awards, and policy tailwinds 6–24 months before corporate revenue recognition.
+            **🏛️ Pillar 1: Congress & Gov (STOCK Act PTRs)**
+            * **Minimum Threshold:** **`$50,001+`** disclosed transaction bracket (`$50,001–$100,000` up to `$50M+`).
+            * **What We Hunt For:** Official U.S. House Clerk and Senate eFD Periodic Transaction Reports filed within 45 days.
+            * **Why This Filter:** Over 85% of Congressional filings sit in the bottom two brackets (`$1,001–$15,000` and `$15,001–$50,000`), reflecting routine financial adviser rebalancing. Enforcing `$50,001+` isolates deliberate, high-conviction Capitol Hill bets.
             """)
         with c_tool2:
             st.markdown("""
-            **👔 OpenInsider (SEC Form 4)**
-            * **What it Scrapes:** Real-time SEC Form 4 filings submitted within 2 business days of open-market transactions by C-suite executives and board directors.
-            * **Trigger Edge:** Filters out routine automated 10b5-1 sales to flag **Cluster Buys** (multiple executives committing personal cash), proving corporate conviction.
+            **👔 Pillar 2: Corporate Insiders (OpenInsider Form 4)**
+            * **Minimum Threshold:** **`$100,000+` combined cluster value** across multiple insiders (with at least **`$50,000+` per individual executive leg**).
+            * **What We Hunt For:** Discretionary open-market Form 4 purchases (`P - Purchase`) or unscheduled sales (`S - Sale`) by C-suite officers and board directors—excluding automated 10b5-1 plans and stock compensation grants.
+            * **Why This Filter:** Requiring multiple insiders to commit `$50K+` each (`$100K+` total) captures mid-cap and large-cap leadership conviction while filtering out token `$5,000–$15,000` buys.
             """)
         with c_tool3:
             st.markdown("""
-            **🐋 WhaleWisdom / Dataroma (SEC 13F & 13D/13G)**
-            * **What it Scrapes:** Quarterly 13F filings from top macro hedge funds plus real-time SEC Schedule 13D/13G 5%+ activist and institutional ownership disclosures.
-            * **Trigger Edge:** Validates institutional sponsorship and real-time 5%+ stake accumulation without waiting for quarterly 13F lags.
+            **🐋 Pillar 3: Institutional Whales (13F & Schedule 13D/13G)**
+            * **Minimum Threshold:** **`$10,000,000+` position value (or `>= 1.0%` of fund AUM)** on Form 13F-HR, OR a **`5%+` beneficial ownership stake** on SEC Schedule 13D/13G.
+            * **What We Hunt For:** New buys, major adds, or sharp reductions by top superinvestor funds alongside real-time 5%+ activist/institutional stake filings.
+            * **Why This Filter:** On multi-billion-dollar funds, sub-$10M trades are rounding errors. Requiring `$10M+` (or `1.0%+` portfolio weight) ensures genuine institutional sponsorship.
             """)
 
     if not data:
@@ -561,35 +680,53 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             display_cols = ["Ticker_Name", "Sector", "Status", "Quiver", "OpenInsider", "WhaleWisdom", "NetScore"]
             st.dataframe(format_dataframe(df[display_cols]).rename(columns={"Ticker_Name": "Company & Ticker"}), use_container_width=True, hide_index=True)
         for item in filtered_data:
-            render_ticker_card(item, key_prefix="feed")
+            render_ticker_card(
+                item, key_prefix="feed",
+                f1_label="🏛 Congress & Gov (>= $50K)",
+                f2_label="👔 Corporate Insiders (>= $100K Cluster)",
+                f3_label="🐋 Institutional Whales (>= $10M / 5%+)"
+            )
 
 elif nav_selection == "🦅 Trump Confluence Radar":
-    with st.expander("ℹ️ How The Trump Confluence Stack Scrapes & Generates Signals", expanded=True):
+    with st.expander("ℹ️ How The Trump Confluence Stack Operates (Policy-Calibrated Pillars & Lowered Thresholds)", expanded=True):
+        st.markdown(
+            '<div class="threshold-banner">'
+            '<b>🦅 Active Trump Policy & Entity Thresholds (45-Day Rolling Window):</b> '
+            '<b>Pillar 1 (OGE 278-T & Oversight):</b> <code>$15,001+</code> bracket &nbsp;|&nbsp; '
+            '<b>Pillar 2 (Revocable Trust & Entity Insiders):</b> <code>$50,000+</code> single or cluster C-suite Form 4 trade (plus any direct <code>DJT</code> Trust filing) &nbsp;|&nbsp; '
+            '<b>Pillar 3 (Affiliated Whale Desks):</b> <code>$2,000,000+</code> position value (or <code>&ge; 0.5%</code> of fund portfolio) on Form 13F, OR any <code>5%+</code> Schedule 13D/13G stake. '
+            '<i>Tracks an 18-stock core policy watchlist plus dynamic multi-pillar movers, with daily chart tracking and Full Round-Trip alerts on Triple reversals.</i>'
+            '</div>',
+            unsafe_allow_html=True
+        )
         t1, t2, t3 = st.columns(3)
         with t1:
             st.markdown("""
-            **🏛️ Pillar 1: OGE Form 278-T Disclosures**
-            * **What it Scrapes:** Public financial disclosures filed with the U.S. Office of Government Ethics (OGE Form 278-T) covering transactions across institutional custodial desks.
-            * **Trigger Mechanics:** Evaluates trades above a 50,000 dollar threshold to filter out routine nominal rebalancing. Mega-block liquidations trigger **Sell/Distribution Warnings**, while strategic tranches trigger **Buy** scores.
+            **🏛️ Pillar 1: OGE Form 278-T & Congressional Oversight**
+            * **Minimum Threshold:** **`$15,001+`** disclosed transaction bracket (`$15,001–$50,000` and `$50,001+` tiers).
+            * **What We Hunt For:** Executive branch Periodic Transaction Reports (OGE Form 278-T) and Congressional STOCK Act filings across defense, crypto, energy, space, and border-enforcement committees.
+            * **Why This Filter:** Lowered from `$50K` to `$15,001+` so early policy-aligned positioning across Capitol Hill and federal disclosures triggers immediately while still excluding micro-trades (`$1,001–$15,000`).
             """)
         with t2:
             st.markdown("""
-            **👔 Pillar 2: Revocable Trust & SEC Form 4**
-            * **What it Scrapes:** SEC EDGAR Schedule 13D amendments and Form 4 filings for The Donald J. Trump Revocable Trust and affiliated public entities.
-            * **Trigger Mechanics:** Legally mandated 48-hour disclosures of direct equity transfers, lock-up releases, warrant exercises, and insider corporate transactions.
+            **👔 Pillar 2: Revocable Trust & Entity Insiders**
+            * **Minimum Threshold:** **`$50,000+`** single or cluster open-market Form 4 trade (plus **any direct `DJT` Trust Form 4 / Schedule 13D filing** under `CIK 0001849635`).
+            * **What We Hunt For:** Direct controlling-trust filings on Trump Media (`DJT`) and C-suite open-market purchases/sales across defense, digital asset, energy, and federal contracting equities.
+            * **Why This Filter:** Unlike the broad market radar (which requires a multi-insider cluster), single executives at policy-exposed firms frequently act alone—lowering the floor to `$50,000+` captures individual executive conviction immediately.
             """)
         with t3:
             st.markdown("""
-            **🐋 Pillar 3: Affiliated Whale Desks (13F & 13D)**
-            * **What it Scrapes:** Quarterly 13F filings and real-time Schedule 13D/13G filings from macro hedge funds, digital asset treasury accumulators, and political affinity family offices.
-            * **Trigger Mechanics:** Detects institutional liquidity concentration moving in tandem with policy shifts (crypto deregulation, AI datacenters, semiconductor reshoring).
+            **🐋 Pillar 3: Affiliated Whale Desks & Policy Funds**
+            * **Minimum Threshold:** **`$2,000,000+` position value (or `>= 0.5%` of fund AUM)** on Form 13F-HR, OR a **`5%+` beneficial ownership stake** on SEC Schedule 13D/13G.
+            * **What We Hunt For:** Institutional capital rotation into Trump-aligned policy sectors (defense primes, digital assets, domestic energy, private corrections, commercial space) plus dynamic multi-pillar movers.
+            * **Why This Filter:** Lowered from `$10M` to `$2,000,000+` (`0.5%+` weight) so mid-cap policy plays (`GEO`, `CXW`, `RKLB`, `HOOD`) trigger when institutional desks initiate high-conviction starter positions.
             """)
 
     if not trump_data:
         st.warning("⚠️ No Trump confluence data loaded. The automated ingestion workflow is compiling `trump_live.json` in your repository.")
     else:
         filtered_trump_data = filter_dataset(trump_data)
-        st.subheader("🦅 Trump Entity & Policy Confluence Watchlist")
+        st.subheader("🦅 Trump Entity & Policy Confluence Watchlist (Sorted by Active Signal Strength)")
         if filtered_trump_data:
             tdf = pd.DataFrame(filtered_trump_data)
             t_display_cols = ["Ticker_Name", "Sector", "Status", "OGE_Desk", "Trust_Form4", "Affiliated_Whales", "NetScore"]
@@ -597,17 +734,17 @@ elif nav_selection == "🦅 Trump Confluence Radar":
         for item in filtered_trump_data:
             render_ticker_card(
                 item, key_prefix="trump",
-                f1_label="🏛 OGE Desk (Form 278e / 278-T)", f2_label="👔 Revocable Trust & SEC Form 4", f3_label="🐋 Affiliated Whale Desks (13F / 13D)",
+                f1_label="🏛 OGE Desk & Oversight (>= $15K)",
+                f2_label="👔 Revocable Trust & Insiders (>= $50K)",
+                f3_label="🐋 Affiliated Whale Desks (>= $2M / 5%+)",
                 f1_key="OGE_Desk", f2_key="Trust_Form4", f3_key="Affiliated_Whales",
                 f1_det="OGE_Detail", f2_det="Trust_Detail", f3_det="Whale_Detail",
                 f1_prf="OGE_Proof", f2_prf="Trust_Proof", f3_prf="Whale_Proof"
             )
 
 else:
-    # --- JONATHAN'S / MARK'S PORTFOLIO VIEW ---
     user_dict = st.session_state.user_portfolio
 
-    # Backup & Persistence Toolbar
     with st.expander("💾 Backup & Sync Portfolio Data", expanded=False):
         st.write("Ensure your customized holdings and watchlists persist permanently across cloud container redeployments.")
         b_col1, b_col2 = st.columns(2)
