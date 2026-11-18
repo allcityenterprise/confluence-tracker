@@ -23,6 +23,7 @@ SEC_HEADERS = {
 
 CONFLUENCE_OUT = "confluence_live.json"
 TRUMP_OUT = "trump_live.json"
+TRIPLE_HISTORY_OUT = "triple_history.json"
 LOOKBACK_DAYS = 45
 
 # Market Radar Calibrated Thresholds
@@ -31,7 +32,7 @@ MKT_INSIDER_CLUSTER_MIN = 100000 # $100,000+ combined C-suite cluster ($50K+ per
 MKT_WHALE_13F_MIN = 10000000 # $10,000,000+ 13F position (or >= 1.0% portfolio weight)
 MKT_WHALE_PCT_MIN = 1.0
 
-# Trump Radar Calibrated Thresholds (Lowered for Policy & Entity Sensitivity)
+# Trump Radar Calibrated Thresholds
 TRUMP_CONGRESS_MIN = 15001 # $15,001+ OGE Form 278-T / STOCK Act bracket
 TRUMP_INSIDER_MIN = 50000 # $50,000+ single or cluster C-suite trade (plus direct DJT Trust filings)
 TRUMP_WHALE_13F_MIN = 2000000 # $2,000,000+ 13F position (or >= 0.5% portfolio weight)
@@ -71,10 +72,6 @@ def within_window(date_str):
     return dt >= cutoff_date()
 
 def parse_dollar_min(text):
-    """
-    Normalizes whitespace/newlines first so split PDF ranges like '$50,001 -\\n$100,000'
-    and OpenInsider values like '+$1,250,000' parse reliably.
-    """
     if not text:
         return 0, ""
 
@@ -98,7 +95,6 @@ def parse_dollar_min(text):
             clean_lbl = raw_lbl.replace(" ", "")
             num_str = re.sub(r"[^0-9.]", "", clean_lbl)
             val = int(float(num_str)) if num_str else 0
-            # Ignore $200 capital gains header text
             if val > 200 and val > best_val:
                 best_val = val
                 best_lbl = clean_lbl
@@ -144,8 +140,56 @@ def resolve_ticker_meta(ticker):
         pass
     return {"valid": False, "Ticker": clean, "Name": clean, "Sector": "US Equity"}
 
+def fetch_yahoo_price_series(ticker, start_date_str):
+    """
+    Fetches live price and daily closing series from start_date_str to present
+    using Yahoo Finance's v8 chart endpoint.
+    """
+    clean = ticker.strip().upper().replace("^", "")
+    start_dt = parse_date_safe(start_date_str) or datetime.datetime.now(datetime.timezone.utc)
+    p1 = int((start_dt - datetime.timedelta(days=2)).timestamp())
+    p2 = int((datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).timestamp())
+
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{clean}?period1={p1}&period2={p2}&interval=1d"
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=10)
+        if r.status_code != 200:
+            return None, []
+        res = r.json().get("chart", {}).get("result", [])
+        if not res:
+            return None, []
+
+        meta = res[0].get("meta", {})
+        live_price = meta.get("regularMarketPrice")
+        timestamps = res[0].get("timestamp", [])
+        closes = res[0].get("indicators", {}).get("quote", [{}])[0].get("close", [])
+
+        series = []
+        entry_date_only = start_date_str[:10]
+        for ts, c_val in zip(timestamps, closes):
+            if c_val is None:
+                continue
+            d_str = datetime.datetime.fromtimestamp(ts, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
+            if d_str >= entry_date_only:
+                series.append({"date": d_str, "close": round(float(c_val), 2)})
+
+        today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+        if live_price is not None:
+            live_rounded = round(float(live_price), 2)
+            if series and series[-1]["date"] == today_str:
+                series[-1]["close"] = live_rounded
+            else:
+                series.append({"date": today_str, "close": live_rounded})
+            return live_rounded, series
+
+        if series:
+            return series[-1]["close"], series
+    except Exception as e:
+        print(f"[Price Series {clean}] Error: {e}")
+    return None, []
+
 # ==============================================================================
-# PILLAR 1: CONGRESSIONAL PTRs (RETURNS BOTH $50K+ MARKET & $15K+ TRUMP TIERS)
+# PILLAR 1: CONGRESSIONAL PTRs
 # ==============================================================================
 def scrape_house_clerk_ptrs():
     raw_entries = {}
@@ -155,7 +199,6 @@ def scrape_house_clerk_ptrs():
     try:
         r = requests.get(zip_url, headers=HEADERS, timeout=25)
         if r.status_code != 200:
-            print(f"[House Clerk] HTTP {r.status_code} fetching {zip_url}")
             return raw_entries
 
         with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
@@ -181,8 +224,6 @@ def scrape_house_clerk_ptrs():
                 recent_ptrs.append((dt, f"{first} {last}".strip(), doc_id, filing_date))
 
         recent_ptrs.sort(key=lambda x: x[0], reverse=True)
-        print(f"[House Clerk] Found {len(recent_ptrs)} PTRs in last {LOOKBACK_DAYS}d. Parsing PDFs...")
-
         for _, rep_name, doc_id, f_date in recent_ptrs[:80]:
             pdf_url = f"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{current_year}/{doc_id}.pdf"
             try:
@@ -198,7 +239,6 @@ def scrape_house_clerk_ptrs():
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
                         continue
-                    # Expand sliding window to +8 lines so multi-line wrapped PTR rows always capture the dollar range
                     window_text = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 8)])
                     upper_win = window_text.upper()
 
@@ -287,8 +327,6 @@ def scrape_senate_efd_ptrs():
             return raw_entries
 
         rows = r2.json().get("data", [])
-        print(f"[Senate eFD] Found {len(rows)} PTRs in last {LOOKBACK_DAYS}d.")
-
         for row in rows[:45]:
             if len(row) < 5:
                 continue
@@ -393,15 +431,12 @@ def scrape_congressional_ptrs():
 
     market_congress = compile_congress_tier(combined, MKT_CONGRESS_MIN, ">= $50,001")
     trump_congress = compile_congress_tier(combined, TRUMP_CONGRESS_MIN, ">= $15,001")
-
-    print(f"[Pillar 1 Summary] Market >= $50,001 ({len(market_congress)}): {list(market_congress.keys())[:15]} | Trump >= $15,001 ({len(trump_congress)})")
     return market_congress, trump_congress
 
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS (HEADER-MAPPED OPENINSIDER PARSER)
+# PILLAR 2: CORPORATE INSIDERS
 # ==============================================================================
 def map_openinsider_headers(table):
-    """Maps OpenInsider table header names to exact column indices dynamically."""
     header_row = table.find("tr")
     col_map = {}
     if header_row:
@@ -429,7 +464,6 @@ def scrape_openinsider():
     market_results = {}
     trump_results = {}
 
-    # 2A. Market Radar: Multi-insider clusters (grp=2) with >= $50K per leg and >= $100K total cluster
     cluster_endpoints = [
         ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
         ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
@@ -461,7 +495,6 @@ def scrape_openinsider():
                 trade_type = cols[cmap.get("trade_type", 7)].strip()
                 delta_own = cols[cmap.get("delta_own", 11)].strip() if cmap.get("delta_own", 11) < len(cols) else ""
 
-                # Read exact Value column by header index (or scan rightmost $ cell)
                 val_idx = cmap.get("value", len(cols) - 1)
                 value_str = cols[val_idx].strip() if val_idx < len(cols) else ""
                 if "$" not in value_str:
@@ -484,7 +517,6 @@ def scrape_openinsider():
         except Exception as e:
             print(f"[OpenInsider Cluster {direction}] Error: {e}")
 
-    # 2B. Trump Radar: Single or cluster C-suite trades >= $50,000 (grp=0, vl=50)
     single_endpoints = [
         ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
         ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
@@ -539,18 +571,16 @@ def scrape_openinsider():
         except Exception as e:
             print(f"[OpenInsider Single {direction}] Error: {e}")
 
-    print(f"[Pillar 2 Summary] Market Clusters >= $100K ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Insiders >= $50K ({len(trump_results)})")
     return market_results, trump_results
 
 # ==============================================================================
-# PILLAR 3: INSTITUTIONAL WHALES (5%+ 13D/13G + $10M+ MARKET / $2M+ TRUMP 13F)
+# PILLAR 3: INSTITUTIONAL WHALES
 # ==============================================================================
 def scrape_whales():
     market_results = {}
     trump_results = {}
 
     cik_ticker_map = load_sec_cik_ticker_map()
-    print(f"[SEC CIK Map] Loaded {len(cik_ticker_map)} issuer CIK-to-ticker mappings.")
     time.sleep(0.25)
 
     for form_type in ("SCHEDULE 13D", "SCHEDULE 13G"):
@@ -560,14 +590,11 @@ def scrape_whales():
         )
         try:
             r = requests.get(rss_url, headers=SEC_HEADERS, timeout=25)
-            print(f"[SEC {form_type}] HTTP {r.status_code}")
             if r.status_code != 200:
                 time.sleep(0.25)
                 continue
             soup = BeautifulSoup(r.content, "xml")
-            entries = soup.find_all("entry")
-            matched_cnt = 0
-            for entry in entries:
+            for entry in soup.find_all("entry"):
                 title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
                 updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
                 if "(Subject)" not in title or not within_window(updated):
@@ -579,7 +606,6 @@ def scrape_whales():
                 subject_cik = comp_match.group(2).zfill(10)
                 sym = cik_ticker_map.get(subject_cik)
                 if sym and sym not in NON_TICKERS:
-                    matched_cnt += 1
                     record = {
                         "signal": "BUY",
                         "detail": f"[Threshold: 5%+ Beneficial Ownership Stake] Real-Time {form_type} disclosed for {comp_name} ({updated[:10]}).",
@@ -589,7 +615,6 @@ def scrape_whales():
                         market_results[sym] = record
                     if sym not in trump_results:
                         trump_results[sym] = record
-            print(f"[SEC {form_type}] Parsed {len(entries)} entries -> {matched_cnt} matched listed tickers.")
         except Exception as e:
             print(f"[SEC {form_type}] Error: {e}")
         time.sleep(0.25)
@@ -670,11 +695,147 @@ def scrape_whales():
         except Exception:
             continue
 
-    print(f"[Pillar 3 Summary] Market Whales ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Whales ({len(trump_results)})")
     return market_results, trump_results
 
 # ==============================================================================
-# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR (DYNAMIC + CORE WATCHLIST)
+# TRIPLE SIGNAL PERSISTENT DAILY PRICE TRACKER & ROUND-TRIP DETECTOR
+# ==============================================================================
+def load_triple_history():
+    if os.path.exists(TRIPLE_HISTORY_OUT):
+        try:
+            with open(TRIPLE_HISTORY_OUT, "r") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception:
+            pass
+    return {}
+
+def update_triple_signal_history(universe, trump_universe, history):
+    """
+    - Starts tracking on the exact date & price when a ticker hits +3 (TRIPLE BUY) or -3 (TRIPLE SELL).
+    - Continues recording daily closing prices every day thereafter, even if the 45-day score later drops to +2/+1.
+    - Stops & resets ONLY when the opposite triple signal (-3 vs +3) fires in the future,
+      returning a list of completed round-trip trade summaries for Telegram alerting.
+    """
+    today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    current_triples = {}
+    for item in trump_universe + universe:
+        sym = item["Ticker"]
+        score = item.get("NetScore", 0)
+        if score == 3:
+            current_triples[sym] = {
+                "direction": "TRIPLE BUY",
+                "name": item.get("Name", sym),
+                "sector": item.get("Sector", "US Equity"),
+                "item": item
+            }
+        elif score == -3:
+            current_triples[sym] = {
+                "direction": "TRIPLE SELL",
+                "name": item.get("Name", sym),
+                "sector": item.get("Sector", "US Equity"),
+                "item": item
+            }
+
+    completed_round_trips = []
+    newly_opened_triples = []
+
+    # 1. Start new trackers or close/flip existing ones ONLY on opposite triple signal
+    for sym, info in current_triples.items():
+        new_dir = info["direction"]
+        existing = history.get(sym)
+
+        if not existing or existing.get("direction") != new_dir:
+            live_px, series = fetch_yahoo_price_series(sym, today_str)
+            if live_px is not None:
+                # Check if this closes an active opposite triple signal (Full Round-Trip Completed!)
+                if existing and existing.get("direction") and existing.get("direction") != new_dir:
+                    prev_dir = existing["direction"]
+                    prev_entry_px = float(existing.get("entry_price", live_px))
+                    prev_entry_date = existing.get("entry_date", today_str)
+                    start_dt = parse_date_safe(prev_entry_date) or datetime.datetime.now(datetime.timezone.utc)
+                    days_held = max(0, (datetime.datetime.now(datetime.timezone.utc) - start_dt).days)
+                    dollar_move = round(live_px - prev_entry_px, 2)
+                    raw_pct = round(((live_px - prev_entry_px) / prev_entry_px) * 100, 2) if prev_entry_px > 0 else 0.0
+                    round_trip_ret = raw_pct if prev_dir == "TRIPLE BUY" else round(-raw_pct, 2)
+
+                    closed_summary = {
+                        "ticker": sym,
+                        "name": info["name"],
+                        "closed_direction": prev_dir,
+                        "opened_direction": new_dir,
+                        "entry_date": prev_entry_date,
+                        "exit_date": today_str,
+                        "days_held": days_held,
+                        "entry_price": prev_entry_px,
+                        "exit_price": live_px,
+                        "dollar_move": dollar_move,
+                        "raw_pct": raw_pct,
+                        "round_trip_return_pct": round_trip_ret,
+                        "item": info["item"]
+                    }
+                    completed_round_trips.append(closed_summary)
+                else:
+                    closed_summary = None
+                    newly_opened_triples.append({
+                        "ticker": sym,
+                        "name": info["name"],
+                        "direction": new_dir,
+                        "entry_price": live_px,
+                        "item": info["item"]
+                    })
+
+                history[sym] = {
+                    "ticker": sym,
+                    "name": info["name"],
+                    "sector": info["sector"],
+                    "direction": new_dir,
+                    "entry_date": today_str,
+                    "entry_timestamp": now_iso,
+                    "entry_price": live_px,
+                    "current_price": live_px,
+                    "price_change_dollar": 0.0,
+                    "price_change_pct": 0.0,
+                    "signal_return_pct": 0.0,
+                    "days_tracked": 0,
+                    "daily_series": series if series else [{"date": today_str, "close": live_px}],
+                    "closed_previous": closed_summary
+                }
+
+    # 2. Update daily price series for ALL active trackers until opposite triple fires
+    for sym, tracker in list(history.items()):
+        entry_date = tracker["entry_date"]
+        entry_price = float(tracker["entry_price"])
+        live_px, series = fetch_yahoo_price_series(sym, entry_date)
+        if live_px is None:
+            continue
+
+        if series:
+            if series[0]["date"] == entry_date:
+                series[0]["close"] = round(entry_price, 2)
+            tracker["daily_series"] = series
+
+        diff_dollar = round(live_px - entry_price, 2)
+        raw_pct = round(((live_px - entry_price) / entry_price) * 100, 2) if entry_price > 0 else 0.0
+        sig_return = raw_pct if tracker["direction"] == "TRIPLE BUY" else round(-raw_pct, 2)
+
+        start_dt = parse_date_safe(entry_date) or datetime.datetime.now(datetime.timezone.utc)
+        days_elapsed = max(0, (datetime.datetime.now(datetime.timezone.utc) - start_dt).days)
+
+        tracker["current_price"] = live_px
+        tracker["price_change_dollar"] = diff_dollar
+        tracker["price_change_pct"] = raw_pct
+        tracker["signal_return_pct"] = sig_return
+        tracker["days_tracked"] = days_elapsed
+        tracker["last_updated"] = now_iso
+
+    return history, newly_opened_triples, completed_round_trips
+
+# ==============================================================================
+# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR
 # ==============================================================================
 def build_trump_universe(trump_congress, trump_insiders, trump_whales):
     core_trump_watchlist = [
@@ -878,37 +1039,50 @@ def build_master_universe():
     trump_universe = build_trump_universe(trump_congress, trump_insiders, trump_whales)
     return universe, trump_universe
 
-def send_telegram_alerts(new_universe, old_universe):
+def format_pillar_lines(item):
+    p1 = item.get("Quiver_Detail") or item.get("OGE_Detail", "")
+    p2 = item.get("OpenInsider_Detail") or item.get("Trust_Detail", "")
+    p3 = item.get("Whale_Detail", "")
+    return f"• Congress/Gov: {p1}\n• Insiders/Trust: {p2}\n• Whales: {p3}"
+
+def send_telegram_alerts(newly_opened_triples, completed_round_trips):
     bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not bot_token or not chat_id:
         return
 
-    old_scores = {item["Ticker"]: item.get("NetScore", 0) for item in old_universe}
-    alerts = []
+    sections = []
 
-    for item in new_universe:
-        sym = item["Ticker"]
-        score = item["NetScore"]
-        prev_score = old_scores.get(sym, 0)
+    # 1. Full Round-Trip Completed Messages (Opposite Triple Closed Out Initial Triple)
+    for rt in completed_round_trips:
+        sym = rt["ticker"]
+        ret_pct = rt["round_trip_return_pct"]
+        outcome_icon = "✅" if ret_pct >= 0 else "❌"
+        sign_dlr = "+" if rt["dollar_move"] >= 0 else ""
+        sign_ret = "+" if ret_pct >= 0 else ""
+        new_badge = "🟢 TRIPLE BUY (+3)" if rt["opened_direction"] == "TRIPLE BUY" else "🔴 TRIPLE SELL (-3)"
 
-        if score == 3 and prev_score != 3:
-            alerts.append(
-                f"🟢 *TRIPLE BUY GREENLIGHT (+3): {sym}* ({item['Name']})\n"
-                f"• Congress: {item['Quiver_Detail']}\n"
-                f"• Insiders: {item['OpenInsider_Detail']}\n"
-                f"• Whales: {item['Whale_Detail']}"
-            )
-        elif score == -3 and prev_score != -3:
-            alerts.append(
-                f"🔴 *TRIPLE SELL GREENLIGHT (-3): {sym}* ({item['Name']})\n"
-                f"• Congress: {item['Quiver_Detail']}\n"
-                f"• Insiders: {item['OpenInsider_Detail']}\n"
-                f"• Whales: {item['Whale_Detail']}"
-            )
+        sections.append(
+            f"🏁 *FULL ROUND-TRIP COMPLETED: {sym}* ({rt['name']})\n"
+            f"• Closed Leg: *{rt['closed_direction']}* ({rt['entry_date']} $\\rightarrow$ {rt['exit_date']}, {rt['days_held']}d held)\n"
+            f"• Entry Price: *${rt['entry_price']:,.2f}* | Closeout Price: *${rt['exit_price']:,.2f}* ({sign_dlr}${rt['dollar_move']:,.2f})\n"
+            f"• {outcome_icon} Round-Trip Strategy Return: *{sign_ret}{ret_pct:.2f}%*\n"
+            f"• Reversal Initiated: *{new_badge}* (Daily chart tracker reset to ${rt['exit_price']:,.2f})\n"
+            f"{format_pillar_lines(rt['item'])}"
+        )
 
-    if alerts:
-        msg = "📡 *Market Confluence Radar Alert*\n\n" + "\n\n".join(alerts)
+    # 2. Brand-New Triple Greenlight Initiations
+    for op in newly_opened_triples:
+        sym = op["ticker"]
+        is_buy = op["direction"] == "TRIPLE BUY"
+        header = f"🟢 *TRIPLE BUY GREENLIGHT (+3): {sym}*" if is_buy else f"🔴 *TRIPLE SELL GREENLIGHT (-3): {sym}*"
+        sections.append(
+            f"{header} ({op['name']}) | Entry Price: *${op['entry_price']:,.2f}*\n"
+            f"{format_pillar_lines(op['item'])}"
+        )
+
+    if sections:
+        msg = "📡 *Market Confluence Radar Alert*\n\n" + "\n\n".join(sections)
         try:
             requests.post(
                 f"https://api.telegram.org/bot{bot_token}/sendMessage",
@@ -919,23 +1093,24 @@ def send_telegram_alerts(new_universe, old_universe):
             print(f"[Telegram] Send error: {e}")
 
 def main():
-    old_universe = []
-    if os.path.exists(CONFLUENCE_OUT):
-        try:
-            with open(CONFLUENCE_OUT, "r") as f:
-                old_universe = json.load(f)
-        except Exception:
-            pass
-
+    history = load_triple_history()
     new_universe, trump_universe = build_master_universe()
-    send_telegram_alerts(new_universe, old_universe)
+    history, newly_opened_triples, completed_round_trips = update_triple_signal_history(
+        new_universe, trump_universe, history
+    )
+    send_telegram_alerts(newly_opened_triples, completed_round_trips)
 
     with open(CONFLUENCE_OUT, "w") as f:
         json.dump(new_universe, f, indent=2)
     with open(TRUMP_OUT, "w") as f:
         json.dump(trump_universe, f, indent=2)
+    with open(TRIPLE_HISTORY_OUT, "w") as f:
+        json.dump(history, f, indent=2)
 
-    print(f"Sync complete: {len(new_universe)} market tickers, {len(trump_universe)} Trump radar tickers.")
+    print(
+        f"Sync complete: {len(new_universe)} market tickers, {len(trump_universe)} Trump radar tickers, "
+        f"{len(history)} active triple trackers ({len(completed_round_trips)} round-trips closed)."
+    )
 
 if __name__ == "__main__":
     main()
