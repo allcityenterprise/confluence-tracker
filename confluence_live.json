@@ -144,24 +144,6 @@
         "Status": "Distribution Warning"
     },
     {
-        "Ticker": "CHYM",
-        "Name": "Chime Financial, Inc.",
-        "Ticker_Name": "CHYM - Chime Financial, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Live confluence match in Technology (NMS). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Feuille James transacted -$5,416,180.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
-    },
-    {
         "Ticker": "CIEN",
         "Name": "Ciena Corporation",
         "Ticker_Name": "CIEN - Ciena Corporation",
@@ -214,6 +196,24 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": 1,
         "Status": "Accumulation Watch"
+    },
+    {
+        "Ticker": "DFIN",
+        "Name": "Donnelley Financial Solutions, Inc.",
+        "Ticker_Name": "DFIN - Donnelley Financial Solutions, Inc.",
+        "Sector": "Technology (NYQ)",
+        "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "SELL",
+        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Leib Daniel transacted -$3,394,135.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
     },
     {
         "Ticker": "DKNG",
@@ -378,24 +378,6 @@
         "Status": "Accumulation Watch"
     },
     {
-        "Ticker": "LIF",
-        "Name": "Life360, Inc.",
-        "Ticker_Name": "LIF - Life360, Inc.",
-        "Sector": "Technology (NMS)",
-        "Description": "Live confluence match in Technology (NMS). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "SELL",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Prober Charles J. transacted -$346,541.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": -1,
-        "Status": "Distribution Warning"
-    },
-    {
         "Ticker": "LPG",
         "Name": "Dorian LPG Ltd.",
         "Ticker_Name": "LPG - Dorian LPG Ltd.",
@@ -450,6 +432,24 @@
         "Status": "Distribution Warning"
     },
     {
+        "Ticker": "MGTX",
+        "Name": "MeiraGTx Holdings plc",
+        "Ticker_Name": "MGTX - MeiraGTx Holdings plc",
+        "Sector": "Healthcare (NMS)",
+        "Description": "Live confluence match in Healthcare (NMS). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "SELL",
+        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Forbes Alexandria transacted -$523,900.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
+    },
+    {
         "Ticker": "MP",
         "Name": "MP Materials Corp.",
         "Ticker_Name": "MP - MP Materials Corp.",
@@ -496,6 +496,24 @@
         "Quiver_Proof": "STOCK Act Portal: No Recent Match",
         "OpenInsider": "SELL",
         "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Murphy Matthew J transacted -$1,099,050.",
+        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
+        "WhaleWisdom": "NEUTRAL",
+        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
+        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
+        "NetScore": -1,
+        "Status": "Distribution Warning"
+    },
+    {
+        "Ticker": "NET",
+        "Name": "Cloudflare, Inc.",
+        "Ticker_Name": "NET - Cloudflare, Inc.",
+        "Sector": "Technology (NYQ)",
+        "Description": "Live confluence match in Technology (NYQ). Automatically surfaced from filings within the last 45 days.",
+        "Quiver": "NEUTRAL",
+        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
+        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
+        "OpenInsider": "SELL",
+        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Discretionary Sale (Code S)): Seifert Thomas J transacted -$3,540,779.",
         "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
         "WhaleWisdom": "NEUTRAL",
         "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
@@ -700,23 +718,5 @@
         "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
         "NetScore": -1,
         "Status": "Distribution Warning"
-    },
-    {
-        "Ticker": "RDW",
-        "Name": "Redwire Corporation",
-        "Ticker_Name": "RDW - Redwire Corporation",
-        "Sector": "Industrials (NYQ)",
-        "Description": "Live confluence match in Industrials (NYQ). Automatically surfaced from filings within the last 45 days.",
-        "Quiver": "NEUTRAL",
-        "Quiver_Detail": "No STOCK Act PTRs filed in the last 45 days.",
-        "Quiver_Proof": "STOCK Act Portal: No Recent Match",
-        "OpenInsider": "BUY",
-        "OpenInsider_Detail": "Filed 2026-11-17 | SEC Form 4 (Open-Market Purchase (Code P)): Cannito Peter Anthony Jr transacted +$99,997.",
-        "OpenInsider_Proof": "SEC EDGAR Form 4 | Filed: 2026-11-17",
-        "WhaleWisdom": "NEUTRAL",
-        "Whale_Detail": "No recent 13F-HR or 13D/13G shift detected.",
-        "WhaleWisdom_Proof": "13F-HR / 13D Ledger: Neutral",
-        "NetScore": 1,
-        "Status": "Accumulation Watch"
     }
 ]
