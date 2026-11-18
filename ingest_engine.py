@@ -71,12 +71,18 @@ def within_window(date_str):
     return dt >= cutoff_date()
 
 def parse_dollar_min(text):
+    """
+    Normalizes whitespace/newlines first so split PDF ranges like '$50,001 -\\n$100,000'
+    and OpenInsider values like '+$1,250,000' parse reliably.
+    """
     if not text:
         return 0, ""
 
+    norm = re.sub(r"\s+", " ", str(text)).strip()
+
     range_match = re.search(
-        r"(\$\s*[\d,]+(?:\.\d+)?\s*(?:-|to|–)\s*\$\s*[\d,]+(?:\.\d+)?|(?:Over|Greater than)\s*\$\s*[\d,]+(?:\.\d+)?)",
-        text,
+        r"(\$\s*[\d,]+(?:\.\d+)?\s*(?:-|to|–|—)\s*\$\s*[\d,]+(?:\.\d+)?|(?:Over|Greater than)\s*\$\s*[\d,]+(?:\.\d+)?)",
+        norm,
         re.IGNORECASE
     )
     if range_match:
@@ -84,12 +90,20 @@ def parse_dollar_min(text):
         nums = [int(float(n.replace(",", ""))) for n in re.findall(r"\$\s*([\d,]+(?:\.\d+)?)", label)]
         return (min(nums) if nums else 0), label
 
-    single_match = re.search(r"([+-]?\$\s*[\d,]+(?:\.\d+)?)", text)
-    if single_match:
-        raw_lbl = single_match.group(1).replace(" ", "")
-        num_str = re.sub(r"[^0-9.]", "", raw_lbl)
-        val = int(float(num_str)) if num_str else 0
-        return val, raw_lbl
+    single_matches = re.findall(r"([+-]?\$\s*[\d,]+(?:\.\d+)?)", norm)
+    if single_matches:
+        best_val = 0
+        best_lbl = ""
+        for raw_lbl in single_matches:
+            clean_lbl = raw_lbl.replace(" ", "")
+            num_str = re.sub(r"[^0-9.]", "", clean_lbl)
+            val = int(float(num_str)) if num_str else 0
+            # Ignore $200 capital gains header text
+            if val > 200 and val > best_val:
+                best_val = val
+                best_lbl = clean_lbl
+        if best_val > 0:
+            return best_val, best_lbl
 
     return 0, ""
 
@@ -184,7 +198,8 @@ def scrape_house_clerk_ptrs():
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
                         continue
-                    window_text = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 4)])
+                    # Expand sliding window to +8 lines so multi-line wrapped PTR rows always capture the dollar range
+                    window_text = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 8)])
                     upper_win = window_text.upper()
 
                     min_val, amount_label = parse_dollar_min(window_text)
@@ -383,12 +398,38 @@ def scrape_congressional_ptrs():
     return market_congress, trump_congress
 
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS ($100K+ MARKET CLUSTERS & $50K+ TRUMP INSIDERS)
+# PILLAR 2: CORPORATE INSIDERS (HEADER-MAPPED OPENINSIDER PARSER)
 # ==============================================================================
+def map_openinsider_headers(table):
+    """Maps OpenInsider table header names to exact column indices dynamically."""
+    header_row = table.find("tr")
+    col_map = {}
+    if header_row:
+        for idx, th in enumerate(header_row.find_all(["th", "td"])):
+            h_txt = re.sub(r"\s+", " ", th.get_text(" ", strip=True)).upper()
+            if "FILING" in h_txt:
+                col_map["filing"] = idx
+            elif "TICKER" in h_txt:
+                col_map["ticker"] = idx
+            elif "INSIDER NAME" in h_txt:
+                col_map["insider_name"] = idx
+            elif "TITLE" in h_txt:
+                col_map["title"] = idx
+            elif "INSIDERS" in h_txt:
+                col_map["insiders_cnt"] = idx
+            elif "TRADE TYPE" in h_txt:
+                col_map["trade_type"] = idx
+            elif "OWN" in h_txt and ("Δ" in h_txt or "D" in h_txt or "%" in h_txt or "CHG" in h_txt):
+                col_map["delta_own"] = idx
+            elif "VALUE" in h_txt:
+                col_map["value"] = idx
+    return col_map
+
 def scrape_openinsider():
     market_results = {}
     trump_results = {}
 
+    # 2A. Market Radar: Multi-insider clusters (grp=2) with >= $50K per leg and >= $100K total cluster
     cluster_endpoints = [
         ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
         ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
@@ -404,21 +445,30 @@ def scrape_openinsider():
             if not table:
                 continue
 
+            cmap = map_openinsider_headers(table)
             for tr in table.find_all("tr")[1:]:
                 cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                if len(cols) < 12:
+                if len(cols) < 10:
                     continue
-                filing_date = cols[1].split()[0]
+                filing_date = cols[cmap.get("filing", 1)].split()[0]
                 if not within_window(filing_date):
                     continue
-                sym = cols[3].strip().upper()
+                sym = cols[cmap.get("ticker", 3)].strip().upper()
                 if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
                     continue
 
-                insiders_cnt = cols[6]
-                trade_type = cols[7]
-                delta_own = cols[10].strip() if len(cols) > 10 else ""
-                value_str = cols[11].strip()
+                insiders_cnt = cols[cmap.get("insiders_cnt", 6)].strip()
+                trade_type = cols[cmap.get("trade_type", 7)].strip()
+                delta_own = cols[cmap.get("delta_own", 11)].strip() if cmap.get("delta_own", 11) < len(cols) else ""
+
+                # Read exact Value column by header index (or scan rightmost $ cell)
+                val_idx = cmap.get("value", len(cols) - 1)
+                value_str = cols[val_idx].strip() if val_idx < len(cols) else ""
+                if "$" not in value_str:
+                    for c_txt in reversed(cols):
+                        if "$" in c_txt and ("+" in c_txt or "-" in c_txt or "," in c_txt):
+                            value_str = c_txt.strip()
+                            break
 
                 min_val, _ = parse_dollar_min(value_str)
                 if min_val < MKT_INSIDER_CLUSTER_MIN:
@@ -434,6 +484,7 @@ def scrape_openinsider():
         except Exception as e:
             print(f"[OpenInsider Cluster {direction}] Error: {e}")
 
+    # 2B. Trump Radar: Single or cluster C-suite trades >= $50,000 (grp=0, vl=50)
     single_endpoints = [
         ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
         ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
@@ -449,22 +500,30 @@ def scrape_openinsider():
             if not table:
                 continue
 
+            cmap = map_openinsider_headers(table)
             for tr in table.find_all("tr")[1:]:
                 cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                if len(cols) < 13:
+                if len(cols) < 10:
                     continue
-                filing_date = cols[1].split()[0]
+                filing_date = cols[cmap.get("filing", 1)].split()[0]
                 if not within_window(filing_date):
                     continue
-                sym = cols[3].strip().upper()
+                sym = cols[cmap.get("ticker", 3)].strip().upper()
                 if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
                     continue
 
-                insider_name = cols[5].strip()
-                insider_title = cols[6].strip()
-                trade_type = cols[7].strip()
-                delta_own = cols[11].strip()
-                value_str = cols[12].strip()
+                insider_name = cols[cmap.get("insider_name", 5)].strip()
+                insider_title = cols[cmap.get("title", 6)].strip()
+                trade_type = cols[cmap.get("trade_type", 7)].strip()
+                delta_own = cols[cmap.get("delta_own", 11)].strip() if cmap.get("delta_own", 11) < len(cols) else ""
+
+                val_idx = cmap.get("value", len(cols) - 1)
+                value_str = cols[val_idx].strip() if val_idx < len(cols) else ""
+                if "$" not in value_str:
+                    for c_txt in reversed(cols):
+                        if "$" in c_txt and ("+" in c_txt or "-" in c_txt or "," in c_txt):
+                            value_str = c_txt.strip()
+                            break
 
                 min_val, _ = parse_dollar_min(value_str)
                 if min_val < TRUMP_INSIDER_MIN:
