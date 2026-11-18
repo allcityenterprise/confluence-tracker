@@ -251,8 +251,8 @@ def query_yahoo_finance(search_term):
         pass
     return {"valid": False}
 
-# --- DYNAMIC DATA LOADERS ---
-@st.cache_data(ttl=1800)
+# --- DYNAMIC DATA LOADERS (2-MIN TTL SO NEW CHARTS APPEAR IMMEDIATELY) ---
+@st.cache_data(ttl=120)
 def fetch_json_list(filename):
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{filename}?nocache={int(datetime.datetime.now().timestamp())}"
@@ -276,7 +276,7 @@ def fetch_json_list(filename):
 
     return []
 
-@st.cache_data(ttl=1800)
+@st.cache_data(ttl=120)
 def fetch_triple_history():
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{TRIPLE_HISTORY_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
@@ -435,7 +435,7 @@ def get_badge_and_card(score):
     return card, badge
 
 def render_triple_signal_chart(sym):
-    """Renders daily price progress chart since initial +3/-3 signal until opposite triple fires."""
+    """Renders daily price progress line chart since initial +3/-3 signal until opposite triple fires."""
     trk = triple_history.get(sym)
     if not trk:
         return
@@ -643,7 +643,7 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             '<b>Pillar 1 (Congress):</b> <code>$50,001+</code> STOCK Act bracket &nbsp;|&nbsp; '
             '<b>Pillar 2 (Corporate Insiders):</b> <code>$100,000+</code> multi-insider open-market cluster (<code>$50,000+</code> min per executive leg) &nbsp;|&nbsp; '
             '<b>Pillar 3 (Institutional Whales):</b> <code>$10,000,000+</code> position value (or <code>&ge; 1.0%</code> of fund portfolio) on Form 13F, OR any <code>5%+</code> beneficial ownership stake on SEC Schedule 13D/13G. '
-            '<i>When a Triple (+3 / -3) fires, a daily price chart tracks performance from the initial signal price until the opposite triple occurs (triggering a Full Round-Trip Telegram alert).</i>'
+            '<i>When a Triple (+3 / -3) fires, a daily price line chart tracks performance from the initial signal price until the opposite triple occurs (triggering a Full Round-Trip Telegram alert).</i>'
             '</div>',
             unsafe_allow_html=True
         )
