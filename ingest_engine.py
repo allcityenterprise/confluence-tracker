@@ -2,6 +2,8 @@ import os
 import io
 import re
 import json
+import time
+import zipfile
 import datetime
 import xml.etree.ElementTree as ET
 import requests
@@ -60,7 +62,7 @@ def load_sec_cik_ticker_map():
     """Fetches official SEC CIK -> Ticker mapping (~10,000+ US listed equities)."""
     cik_map = {}
     try:
-        r = requests.get("https://www.sec.gov/files/company_tickers.json", headers=SEC_HEADERS, timeout=15)
+        r = requests.get("https://www.sec.gov/files/company_tickers.json", headers=SEC_HEADERS, timeout=20)
         if r.status_code == 200:
             for _, entry in r.json().items():
                 cik_int = entry.get("cik_str")
@@ -360,76 +362,30 @@ def scrape_openinsider():
     return results
 
 # ==============================================================================
-# PILLAR 3: INSTITUTIONAL WHALES (DATAROMA 13F + SEC EDGAR 13D/13G RSS)
+# PILLAR 3: INSTITUTIONAL WHALES (LIVE SEC SCHEDULE 13D/13G + 13F DESKS)
 # ==============================================================================
 def scrape_whales():
     results = {}
-
-    # 3A. Dataroma Superinvestor 13F Activity (scans all tables & handles '≡ TICKER - Name')
-    try:
-        dr_headers = dict(HEADERS)
-        dr_headers["Referer"] = "https://www.dataroma.com/m/home.php"
-        r = requests.get("https://www.dataroma.com/m/activity.php", headers=dr_headers, timeout=15)
-        print(f"[Dataroma] HTTP {r.status_code}")
-        if r.status_code == 200:
-            soup = BeautifulSoup(r.text, "lxml")
-            current_fund = "Superinvestor 13F"
-            for tr in soup.find_all("tr"):
-                cols = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-                if not cols:
-                    continue
-                # Manager header rows span the table with 1 cell
-                if len(cols) == 1 and len(cols[0]) > 4 and "STOCK" not in cols[0].upper():
-                    current_fund = re.sub(r"Updated.*$", "", cols[0]).strip()
-                    continue
-                if len(cols) < 2:
-                    continue
-
-                # Check every cell for a ticker link or 'TICKER - Company' pattern
-                sym = None
-                for a_tag in tr.find_all("a", href=True):
-                    m_href = re.search(r"sym=([A-Za-z]{1,5})\b", a_tag["href"])
-                    if m_href:
-                        sym = m_href.group(1).upper()
-                        break
-                if not sym:
-                    cleaned_cell = re.sub(r"^[^A-Z0-9]+", "", cols[0].strip().upper())
-                    m_txt = re.match(r"^([A-Z]{1,5})\s*-", cleaned_cell)
-                    if m_txt:
-                        sym = m_txt.group(1)
-
-                if not sym or sym in NON_TICKERS or len(sym) < 1:
-                    continue
-
-                row_text = " ".join(cols[1:]).upper()
-                if any(w in row_text for w in ["BUY", "ADD"]):
-                    direction = "BUY"
-                elif any(w in row_text for w in ["SELL", "REDUCE"]):
-                    direction = "SELL"
-                else:
-                    continue
-
-                action_desc = cols[1].strip() if len(cols) >= 2 else direction
-                if sym not in results:
-                    results[sym] = {
-                        "signal": direction,
-                        "detail": f"Superinvestor 13F Activity: {current_fund} executed '{action_desc}'.",
-                        "proof": "Dataroma / SEC Form 13F-HR"
-                    }
-    except Exception as e:
-        print(f"[Dataroma] Error: {e}")
-
-    # 3B. Live SEC EDGAR Schedule 13D / 13G (Exact CIK -> Ticker mapping)
     cik_ticker_map = load_sec_cik_ticker_map()
-    for form_type in ("SC 13D", "SC 13G"):
-        rss_url = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type={requests.utils.quote(form_type)}&company=&dateb=&owner=include&start=0&count=80&output=atom"
+    print(f"[SEC CIK Map] Loaded {len(cik_ticker_map)} issuer CIK-to-ticker mappings.")
+    time.sleep(0.25)
+
+    # 3A. Real-Time SEC EDGAR Schedule 13D & Schedule 13G (5%+ Activist & Institutional Stakes)
+    for form_type in ("SCHEDULE 13D", "SCHEDULE 13G"):
+        rss_url = (
+            f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type="
+            f"{requests.utils.quote(form_type)}&company=&dateb=&owner=include&start=0&count=100&output=atom"
+        )
         try:
-            r = requests.get(rss_url, headers=SEC_HEADERS, timeout=15)
+            r = requests.get(rss_url, headers=SEC_HEADERS, timeout=25)
             print(f"[SEC {form_type}] HTTP {r.status_code}")
             if r.status_code != 200:
+                time.sleep(0.25)
                 continue
             soup = BeautifulSoup(r.content, "xml")
-            for entry in soup.find_all("entry"):
+            entries = soup.find_all("entry")
+            matched_cnt = 0
+            for entry in entries:
                 title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
                 updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
                 if "(Subject)" not in title or not within_window(updated):
@@ -441,15 +397,72 @@ def scrape_whales():
                 subject_cik = comp_match.group(2).zfill(10)
                 sym = cik_ticker_map.get(subject_cik)
                 if sym and sym not in results and sym not in NON_TICKERS:
+                    matched_cnt += 1
                     results[sym] = {
                         "signal": "BUY",
                         "detail": f"Real-Time {form_type} 5%+ Institutional Ownership Disclosure for {comp_name} ({updated[:10]}).",
                         "proof": f"SEC EDGAR {form_type} Live Feed | CIK {subject_cik}"
                     }
+            print(f"[SEC {form_type}] Parsed {len(entries)} entries -> {matched_cnt} matched listed tickers.")
         except Exception as e:
             print(f"[SEC {form_type}] Error: {e}")
+        time.sleep(0.25)
 
-    print(f"[Pillar 3 Summary] Active Institutional tickers ({len(results)}): {list(results.keys())[:15]}")
+    # 3B. Superinvestor 13F Holdings & Quarterly Activity (Dataroma Manager Pages)
+    top_managers = [
+        ("BRK", "Berkshire Hathaway (Warren Buffett)"),
+        ("psc", "Pershing Square (Bill Ackman)"),
+        ("BAUPOST", "Baupost Group (Seth Klarman)"),
+        ("AM", "Appaloosa Management (David Tepper)"),
+        ("DUQ", "Duquesne Family Office (Stanley Druckenmiller)"),
+        ("SAM", "Scion Asset Management (Michael Burry)"),
+        ("COAT", "Coatue Management (Philippe Laffont)"),
+        ("GLRE", "Greenlight Capital (David Einhorn)")
+    ]
+    dr_headers = dict(HEADERS)
+    dr_headers["Referer"] = "https://www.dataroma.com/m/home.php"
+
+    for mgr_code, mgr_label in top_managers:
+        try:
+            url = f"https://www.dataroma.com/m/holdings.php?m={mgr_code}"
+            r = requests.get(url, headers=dr_headers, timeout=15)
+            if r.status_code != 200:
+                continue
+            soup = BeautifulSoup(r.text, "lxml")
+            table = soup.find("table", {"id": "grid"})
+            if not table:
+                continue
+            for tr in table.find_all("tr")[1:]:
+                cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+                if len(cols) < 5:
+                    continue
+                sym = None
+                for a_tag in tr.find_all("a", href=True):
+                    m_href = re.search(r"sym=([A-Za-z]{1,5})\b", a_tag["href"])
+                    if m_href:
+                        sym = m_href.group(1).upper()
+                        break
+                if not sym or sym in NON_TICKERS:
+                    continue
+
+                activity_text = cols[3].strip().upper()
+                if any(k in activity_text for k in ["BUY", "ADD"]):
+                    direction = "BUY"
+                elif any(k in activity_text for k in ["SELL", "REDUCE"]):
+                    direction = "SELL"
+                else:
+                    continue
+
+                if sym not in results:
+                    results[sym] = {
+                        "signal": direction,
+                        "detail": f"Superinvestor 13F Filing: {mgr_label} reported '{cols[3].strip()}' ({cols[2].strip()}% of portfolio).",
+                        "proof": f"Dataroma / SEC Form 13F-HR ({mgr_code})"
+                    }
+        except Exception:
+            continue
+
+    print(f"[Pillar 3 Summary] Active Institutional tickers ({len(results)}): {list(results.keys())[:20]}")
     return results
 
 # ==============================================================================
@@ -480,13 +493,13 @@ def build_trump_universe(congress_map, insider_map, whale_map):
     djt_sec_note = "Monitoring SEC EDGAR CIK 0001849635 for Revocable Trust Form 4 & Schedule 13D amendments."
     djt_sec_sig = "NEUTRAL"
     try:
-        r = requests.get("https://data.sec.gov/submissions/CIK0001849635.json", headers=SEC_HEADERS, timeout=12)
+        r = requests.get("https://data.sec.gov/submissions/CIK0001849635.json", headers=SEC_HEADERS, timeout=15)
         if r.status_code == 200:
             recent = r.json().get("filings", {}).get("recent", {})
             forms = recent.get("form", [])
             dates = recent.get("filingDate", [])
             for f_code, f_date in zip(forms[:15], dates[:15]):
-                if f_code in ("4", "SC 13D", "SC 13D/A") and within_window(f_date):
+                if f_code in ("4", "SCHEDULE 13D", "SCHEDULE 13D/A", "SC 13D", "SC 13D/A") and within_window(f_date):
                     djt_sec_note = f"Live SEC Form {f_code} filed on {f_date} under CIK 0001849635."
                     djt_sec_sig = "BUY" if "13D" in f_code else "NEUTRAL"
                     break
@@ -551,7 +564,7 @@ def build_master_universe():
     for sym in all_tickers:
         p1 = congress_map.get(sym, {"signal": "NEUTRAL", "detail": f"No House/Senate STOCK Act PTR filed in last {LOOKBACK_DAYS}d.", "proof": "Official House/Senate PTR Stream"})
         p2 = insider_map.get(sym, {"signal": "NEUTRAL", "detail": f"No SEC Form 4 cluster transaction in last {LOOKBACK_DAYS}d.", "proof": "OpenInsider / SEC Form 4"})
-        p3 = whale_map.get(sym, {"signal": "NEUTRAL", "detail": f"No 13F/13D institutional overweight in last {LOOKBACK_DAYS}d.", "proof": "Dataroma / SEC 13D-13G"})
+        p3 = whale_map.get(sym, {"signal": "NEUTRAL", "detail": f"No 13F/13D institutional overweight in last {LOOKBACK_DAYS}d.", "proof": "SEC 13D-13G / 13F-HR"})
 
         net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
         active_pillars = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
