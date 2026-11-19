@@ -6,6 +6,7 @@ import json
 import os
 import subprocess
 import re
+import base64
 from streamlit_autorefresh import st_autorefresh
 
 # --- PAGE SETUP ---
@@ -18,31 +19,103 @@ st.set_page_config(
 # Auto-refresh session every 30 minutes (1,800,000 ms)
 st_autorefresh(interval=1800000, key="thirty_min_sync")
 
-# --- DATA STORES & REMOTE SYNC DETECTOR ---
+# --- DATA STORES & GITHUB REPO DETECTOR ---
 DB_FILE = "user_watchlists.json"
 CONFLUENCE_FILE = "confluence_live.json"
 TRUMP_FILE = "trump_live.json"
 TRIPLE_HISTORY_FILE = "triple_history.json"
 DEFAULT_DATA = {"Jonathan": {}, "Mark": {}}
 
-def get_remote_repo_base():
-    """Dynamically resolves the GitHub raw URL path from the local git environment."""
+def get_repo_slug():
+    """Extracts 'owner/repo' from git remote origin URL or Streamlit secrets."""
+    try:
+        if "GITHUB_REPO" in st.secrets:
+            return str(st.secrets["GITHUB_REPO"]).strip()
+    except Exception:
+        pass
     try:
         git_url = subprocess.check_output(["git", "config", "--get", "remote.origin.url"], text=True).strip()
         match = re.search(r"github\.com[:/](.+?)(?:\.git)?$", git_url)
         if match:
-            repo_path = match.group(1).rstrip("/")
-            return f"https://raw.githubusercontent.com/{repo_path}/main"
+            return match.group(1).rstrip("/")
     except Exception:
         pass
     return None
 
-REMOTE_RAW_BASE = get_remote_repo_base()
+def get_github_token():
+    """Reads GitHub PAT from Streamlit Cloud Secrets or environment variables."""
+    try:
+        if "GITHUB_TOKEN" in st.secrets:
+            return str(st.secrets["GITHUB_TOKEN"]).strip()
+    except Exception:
+        pass
+    return os.environ.get("GITHUB_TOKEN", "").strip()
 
-# --- PERSISTENT USER STORAGE (SESSION + DISK + BACKUP SYNC) ---
-def load_all_portfolios():
-    if "master_portfolios_cache" in st.session_state:
+REPO_SLUG = get_repo_slug()
+REMOTE_RAW_BASE = f"https://raw.githubusercontent.com/{REPO_SLUG}/main" if REPO_SLUG else None
+
+# --- FULLY AUTOMATED PERSISTENT USER STORAGE (GITHUB API + LOCAL FALLBACK) ---
+def push_watchlists_to_github(all_data, commit_msg="Auto-save Jonathan & Mark watchlists"):
+    """Commits user_watchlists.json directly to GitHub main so holdings/watchlists persist permanently."""
+    token = get_github_token()
+    if not token or not REPO_SLUG:
+        return False, "Missing GITHUB_TOKEN in Streamlit Secrets"
+
+    api_url = f"https://api.github.com/repos/{REPO_SLUG}/contents/{DB_FILE}"
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28"
+    }
+
+    try:
+        sha = None
+        get_resp = requests.get(f"{api_url}?ref=main", headers=headers, timeout=6)
+        if get_resp.status_code == 200:
+            sha = get_resp.json().get("sha")
+
+        content_str = json.dumps(all_data, indent=4)
+        encoded_b64 = base64.b64encode(content_str.encode("utf-8")).decode("utf-8")
+
+        payload = {
+            "message": f"{commit_msg} [skip ci]",
+            "content": encoded_b64,
+            "branch": "main"
+        }
+        if sha:
+            payload["sha"] = sha
+
+        put_resp = requests.put(api_url, headers=headers, json=payload, timeout=8)
+        if put_resp.status_code in (200, 201):
+            return True, "Synced to GitHub"
+        return False, f"GitHub API HTTP {put_resp.status_code}"
+    except Exception as e:
+        return False, str(e)
+
+def load_all_portfolios(force_refresh=False):
+    if not force_refresh and "master_portfolios_cache" in st.session_state:
         return st.session_state["master_portfolios_cache"]
+
+    token = get_github_token()
+    if token and REPO_SLUG:
+        api_url = f"https://api.github.com/repos/{REPO_SLUG}/contents/{DB_FILE}?ref=main"
+        headers = {
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json"
+        }
+        try:
+            r = requests.get(api_url, headers=headers, timeout=5)
+            if r.status_code == 200:
+                raw_b64 = r.json().get("content", "")
+                decoded = json.loads(base64.b64decode(raw_b64).decode("utf-8"))
+                if isinstance(decoded, dict):
+                    for u in ["Jonathan", "Mark"]:
+                        if u not in decoded or not isinstance(decoded[u], dict):
+                            decoded[u] = {}
+                    st.session_state["master_portfolios_cache"] = decoded
+                    return decoded
+        except Exception:
+            pass
 
     if REMOTE_RAW_BASE:
         url = f"{REMOTE_RAW_BASE}/{DB_FILE}?nocache={int(datetime.datetime.now().timestamp())}"
@@ -52,7 +125,7 @@ def load_all_portfolios():
                 remote_data = r.json()
                 if isinstance(remote_data, dict):
                     for u in ["Jonathan", "Mark"]:
-                        if u not in remote_data:
+                        if u not in remote_data or not isinstance(remote_data[u], dict):
                             remote_data[u] = {}
                     st.session_state["master_portfolios_cache"] = remote_data
                     return remote_data
@@ -64,25 +137,33 @@ def load_all_portfolios():
             with open(DB_FILE, "r") as f:
                 disk_data = json.load(f)
                 for u in ["Jonathan", "Mark"]:
-                    if u not in disk_data:
+                    if u not in disk_data or not isinstance(disk_data[u], dict):
                         disk_data[u] = {}
                 st.session_state["master_portfolios_cache"] = disk_data
                 return disk_data
         except Exception:
             pass
 
-    st.session_state["master_portfolios_cache"] = DEFAULT_DATA.copy()
+    st.session_state["master_portfolios_cache"] = {"Jonathan": {}, "Mark": {}}
     return st.session_state["master_portfolios_cache"]
 
 def save_portfolio(user_name, portfolio_dict):
     all_data = load_all_portfolios()
+    for u in ["Jonathan", "Mark"]:
+        if u not in all_data or not isinstance(all_data[u], dict):
+            all_data[u] = {}
     all_data[user_name] = portfolio_dict
     st.session_state["master_portfolios_cache"] = all_data
+
     try:
         with open(DB_FILE, "w") as f:
             json.dump(all_data, f, indent=4)
     except Exception:
         pass
+
+    ok, status_msg = push_watchlists_to_github(all_data, f"Auto-save {user_name} watchlist")
+    st.session_state["last_watchlist_sync_ok"] = ok
+    st.session_state["last_watchlist_sync_msg"] = status_msg
 
 # --- THEME STYLING ---
 st.markdown("""
@@ -251,7 +332,7 @@ def query_yahoo_finance(search_term):
         pass
     return {"valid": False}
 
-# --- DYNAMIC DATA LOADERS (2-MIN TTL SO NEW CHARTS APPEAR IMMEDIATELY) ---
+# --- DYNAMIC DATA LOADERS (2-MIN TTL) ---
 @st.cache_data(ttl=120)
 def fetch_json_list(filename):
     if REMOTE_RAW_BASE:
@@ -318,7 +399,6 @@ for t in trump_data:
             "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
         }
 
-# Ensure any open Triple Signal tracker stays visible even if 45-day score later decayed
 for trk_sym, trk in triple_history.items():
     if trk_sym not in data_dict:
         sig_status = "Triple Buy Greenlight" if trk.get("direction") == "TRIPLE BUY" else "Triple Sell Greenlight"
@@ -371,7 +451,7 @@ def resolve_and_fetch_ticker(user_query):
         }
     return {"Ticker": raw_query, "Name": None, "valid": False}
 
-# --- SIDEBAR NAVIGATION ---
+# --- SIDEBAR NAVIGATION & AUTO-SYNC STATUS ---
 all_users = load_all_portfolios()
 st.sidebar.title("👤 Active Trader Profile")
 current_user = st.sidebar.selectbox("Select User Profile", ["Jonathan", "Mark"])
@@ -379,6 +459,11 @@ current_user = st.sidebar.selectbox("Select User Profile", ["Jonathan", "Mark"])
 if "active_user" not in st.session_state or st.session_state.active_user != current_user:
     st.session_state.active_user = current_user
     st.session_state.user_portfolio = all_users.get(current_user, {})
+
+if get_github_token() and REPO_SLUG:
+    st.sidebar.caption("☁️ Cloud Watchlist Auto-Save: **Active**")
+else:
+    st.sidebar.caption("⚠️ Add `GITHUB_TOKEN` in Streamlit Secrets for permanent cloud auto-save.")
 
 st.sidebar.markdown("---")
 st.sidebar.title("🧭 Navigation")
@@ -435,7 +520,7 @@ def get_badge_and_card(score):
     return card, badge
 
 def render_triple_signal_chart(sym):
-    """Renders daily price progress line chart since initial +3/-3 signal until opposite triple fires."""
+    """Renders a clean day-to-day closing price line chart from signal entry until opposite triple fires."""
     trk = triple_history.get(sym)
     if not trk:
         return
@@ -458,10 +543,10 @@ def render_triple_signal_chart(sym):
 
     st.markdown(
         f'<div class="tracker-banner">'
-        f'<b>{icon} {direction} Signal Performance Tracker (Active Until Opposite Triple Fires)</b><br>'
-        f'Initial Signal Date: <b>{entry_date}</b> ({days_cnt}d elapsed) &nbsp;|&nbsp; '
-        f'Signal Entry Price: <b>${entry_px:,.2f}</b> &nbsp;|&nbsp; '
-        f'Current Price: <b>${curr_px:,.2f}</b> ({sign_dlr}${diff_dlr:,.2f} / {raw_pct:+.2f}%) &nbsp;|&nbsp; '
+        f'<b>{icon} {direction} Daily Performance Tracker (Active Until Opposite Triple Fires)</b><br>'
+        f'Signal Date: <b>{entry_date}</b> ({days_cnt}d elapsed) &nbsp;|&nbsp; '
+        f'Entry Price: <b>${entry_px:,.2f}</b> &nbsp;|&nbsp; '
+        f'Latest Price: <b>${curr_px:,.2f}</b> ({sign_dlr}${diff_dlr:,.2f} / {raw_pct:+.2f}%) &nbsp;|&nbsp; '
         f'Strategy Return: <b style="color:{ret_color};">{sign_ret}{sig_ret:.2f}%</b>'
         f'</div>',
         unsafe_allow_html=True
@@ -481,18 +566,38 @@ def render_triple_signal_chart(sym):
             unsafe_allow_html=True
         )
 
-    if series:
-        chart_df = pd.DataFrame(series)
-        chart_df["Date"] = pd.to_datetime(chart_df["date"])
-        chart_df = chart_df.sort_values("Date").set_index("Date")
-        chart_df["Close Price ($)"] = chart_df["close"]
-        chart_df["Signal Entry Price ($)"] = entry_px
-        st.line_chart(
-            chart_df[["Close Price ($)", "Signal Entry Price ($)"]],
-            color=["#00B347" if direction == "TRIPLE BUY" else "#D72638", "#6B7280"],
-            height=220,
-            use_container_width=True
-        )
+    # Deduplicate to strictly 1 daily point per calendar date (YYYY-MM-DD)
+    daily_map = {}
+    for pt in series:
+        d_key = str(pt.get("date", ""))[:10]
+        if d_key:
+            daily_map[d_key] = float(pt.get("close", entry_px))
+
+    if entry_date and entry_date[:10] not in daily_map:
+        daily_map[entry_date[:10]] = entry_px
+
+    sorted_days = sorted(daily_map.items())
+
+    # On Day 0 (only 1 trading date so far), plot Entry -> Latest so a line renders immediately
+    if len(sorted_days) == 1:
+        d0, c0 = sorted_days[0]
+        plot_rows = [
+            {"Day": f"{d0} (Entry)", "Daily Close ($)": entry_px, "Entry Baseline ($)": entry_px},
+            {"Day": f"{d0} (Latest)", "Daily Close ($)": c0, "Entry Baseline ($)": entry_px},
+        ]
+    else:
+        plot_rows = [
+            {"Day": d_str, "Daily Close ($)": close_val, "Entry Baseline ($)": entry_px}
+            for d_str, close_val in sorted_days
+        ]
+
+    chart_df = pd.DataFrame(plot_rows).set_index("Day")
+    st.line_chart(
+        chart_df[["Daily Close ($)", "Entry Baseline ($)"]],
+        color=["#00B347" if direction == "TRIPLE BUY" else "#D72638", "#6B7280"],
+        height=220,
+        use_container_width=True
+    )
 
 def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (STOCK Act)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F / 13D)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
     sym = item["Ticker"].replace("^", "")
@@ -543,18 +648,28 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (S
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
     with btn_col1:
         if st.button(f"💼 + Holding", key=f"{key_prefix}_hold_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Holding", "Notes": "Added from Radar"}
+            st.session_state.user_portfolio[sym] = {
+                "Type": "Holding",
+                "Notes": f"Added {datetime.datetime.now().strftime('%Y-%m-%d')}"
+            }
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with btn_col2:
         if st.button(f"👀 + Watching", key=f"{key_prefix}_watch_{sym}", use_container_width=True):
-            st.session_state.user_portfolio[sym] = {"Type": "Watching", "Notes": "Added from Radar"}
+            st.session_state.user_portfolio[sym] = {
+                "Type": "Watching",
+                "Notes": f"Added {datetime.datetime.now().strftime('%Y-%m-%d')}"
+            }
             save_portfolio(current_user, st.session_state.user_portfolio)
             st.rerun()
     with status_col:
         if sym in st.session_state.user_portfolio:
             current_status = st.session_state.user_portfolio[sym]["Type"]
-            st.markdown(f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>💾 Saved in <b>{current_user}</b>'s list as: <b>{current_status}</b></span>", unsafe_allow_html=True)
+            sync_badge = "☁️ Auto-Saved to Cloud" if st.session_state.get("last_watchlist_sync_ok", bool(get_github_token())) else "💾 Saved"
+            st.markdown(
+                f"<span style='font-size:0.9rem; line-height:2.4; color:var(--text-color);'>{sync_badge} in <b>{current_user}</b>'s list as: <b>{current_status}</b></span>",
+                unsafe_allow_html=True
+            )
     st.markdown("<div style='margin-bottom: 22px;'></div>", unsafe_allow_html=True)
 
 # --- METRIC CARDS & FILTERS ---
@@ -566,7 +681,7 @@ if nav_selection == "🦅 Trump Confluence Radar":
     st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Policy-Calibrated Stream Ingestion")
 elif nav_selection == f"💼 {current_user}'s Watchlist & Holdings":
     st.title(f"💼 {current_user}'s Watchlist and Holdings")
-    st.caption(f"Active Profile: **{current_user}** | Persistent Tracking Engine | Manual Removal Required")
+    st.caption(f"Active Profile: **{current_user}** | Fully Automated Cloud Persistence | Stays Saved Until Manually Removed")
 else:
     st.title("📡 Live Market Confluence Radar")
     st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Live Stream Ingestion")
@@ -643,7 +758,7 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             '<b>Pillar 1 (Congress):</b> <code>$50,001+</code> STOCK Act bracket &nbsp;|&nbsp; '
             '<b>Pillar 2 (Corporate Insiders):</b> <code>$100,000+</code> multi-insider open-market cluster (<code>$50,000+</code> min per executive leg) &nbsp;|&nbsp; '
             '<b>Pillar 3 (Institutional Whales):</b> <code>$10,000,000+</code> position value (or <code>&ge; 1.0%</code> of fund portfolio) on Form 13F, OR any <code>5%+</code> beneficial ownership stake on SEC Schedule 13D/13G. '
-            '<i>When a Triple (+3 / -3) fires, a daily price line chart tracks performance from the initial signal price until the opposite triple occurs (triggering a Full Round-Trip Telegram alert).</i>'
+            '<i>When a Triple (+3 / -3) fires, a day-to-day closing price line chart tracks performance from the initial signal price until the opposite triple occurs (triggering a Full Round-Trip Telegram alert).</i>'
             '</div>',
             unsafe_allow_html=True
         )
@@ -695,7 +810,7 @@ elif nav_selection == "🦅 Trump Confluence Radar":
             '<b>Pillar 1 (OGE 278-T & Oversight):</b> <code>$15,001+</code> bracket &nbsp;|&nbsp; '
             '<b>Pillar 2 (Revocable Trust & Entity Insiders):</b> <code>$50,000+</code> single or cluster C-suite Form 4 trade (plus any direct <code>DJT</code> Trust filing) &nbsp;|&nbsp; '
             '<b>Pillar 3 (Affiliated Whale Desks):</b> <code>$2,000,000+</code> position value (or <code>&ge; 0.5%</code> of fund portfolio) on Form 13F, OR any <code>5%+</code> Schedule 13D/13G stake. '
-            '<i>Tracks an 18-stock core policy watchlist plus dynamic multi-pillar movers, with daily chart tracking and Full Round-Trip alerts on Triple reversals.</i>'
+            '<i>Tracks an 18-stock core policy watchlist plus dynamic multi-pillar movers, with day-to-day chart tracking and Full Round-Trip alerts on Triple reversals.</i>'
             '</div>',
             unsafe_allow_html=True
         )
@@ -745,33 +860,8 @@ elif nav_selection == "🦅 Trump Confluence Radar":
 else:
     user_dict = st.session_state.user_portfolio
 
-    with st.expander("💾 Backup & Sync Portfolio Data", expanded=False):
-        st.write("Ensure your customized holdings and watchlists persist permanently across cloud container redeployments.")
-        b_col1, b_col2 = st.columns(2)
-        with b_col1:
-            all_ports_json = json.dumps(load_all_portfolios(), indent=4)
-            st.download_button(
-                label="📥 Download user_watchlists.json Backup",
-                data=all_ports_json,
-                file_name="user_watchlists.json",
-                mime="application/json",
-                use_container_width=True
-            )
-        with b_col2:
-            uploaded_backup = st.file_uploader("📤 Restore from Backup File", type=["json"], label_visibility="collapsed")
-            if uploaded_backup is not None:
-                try:
-                    restored_data = json.load(uploaded_backup)
-                    st.session_state["master_portfolios_cache"] = restored_data
-                    st.session_state.user_portfolio = restored_data.get(current_user, {})
-                    save_portfolio(current_user, st.session_state.user_portfolio)
-                    st.success("Successfully synchronized and restored watchlist!")
-                    st.rerun()
-                except Exception as e:
-                    st.error(f"Invalid backup file: {e}")
-
     if not user_dict:
-        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' directly on any card from search or radar.")
+        st.info(f"No custom positions saved yet for **{current_user}**. Click '+ Holding' or '+ Watching' directly on any card from search or radar—your list auto-saves automatically across all refreshes.")
     else:
         holdings_list, watching_list = [], []
         for sym, details in list(user_dict.items()):
