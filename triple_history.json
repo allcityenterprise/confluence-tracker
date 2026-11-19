@@ -14,15 +14,11 @@
     "days_tracked": 1,
     "daily_series": [
       {
-        "date": "2026-11-18",
-        "close": 267.34
-      },
-      {
         "date": "2026-11-19",
         "close": 267.74
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-11-19 00:31 UTC"
+    "last_updated": "2026-11-19 01:01 UTC"
   }
 }
