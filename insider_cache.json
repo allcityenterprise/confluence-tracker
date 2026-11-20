@@ -2416,5 +2416,123 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "GEN": [
+    {
+      "id": "0000849399-26-000087_0",
+      "direction": "SELL",
+      "owner": "DERSE NATALIE MARIE",
+      "role": "CFO",
+      "value": 2204208.57,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BETA": [
+    {
+      "id": "0001193125-26-470598_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 295879.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470598_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 293484.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470598_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 265653.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIND": [
+    {
+      "id": "0000897069-26-001967_0",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 2405135.3,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001967_1",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 1939710.24,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001967_2",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 1281938.26,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001967_3",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 667811.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001967_4",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 124329.92,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "STUB": [
+    {
+      "id": "0001628280-26-075335_0",
+      "direction": "SELL",
+      "owner": "Streams Mark",
+      "role": "See Remarks",
+      "value": 373920.93,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075334_0",
+      "direction": "SELL",
+      "owner": "Fitzgerald Scott Michael",
+      "role": "Principal Accounting Officer",
+      "value": 100776.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
