@@ -524,5 +524,523 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "TJX": [
+    {
+      "id": "0001664921-26-000002_0",
+      "direction": "BUY",
+      "owner": "PINTOFF CRAIG ADAM",
+      "role": "Director",
+      "value": 199822.81,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UPBD": [
+    {
+      "id": "0001193125-26-470347_0",
+      "direction": "BUY",
+      "owner": "LEWIS HAROLD G",
+      "role": "Director",
+      "value": 398565.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BRZE": [
+    {
+      "id": "0001888935-26-000034_0",
+      "direction": "SELL",
+      "owner": "Hyman Jonathan",
+      "role": "Chief Technology Officer",
+      "value": 429431.07,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DTI": [
+    {
+      "id": "0001193125-26-470333_0",
+      "direction": "BUY",
+      "owner": "FURST JACK D",
+      "role": "Director",
+      "value": 81250.95,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470333_1",
+      "direction": "BUY",
+      "owner": "FURST JACK D",
+      "role": "Director",
+      "value": 83749.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RYTM": [
+    {
+      "id": "0001649904-26-000032_4",
+      "direction": "SELL",
+      "owner": "Shulman Joseph",
+      "role": "Chief Technical Officer",
+      "value": 5506152.91,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BFAM": [
+    {
+      "id": "0001193293-26-000004_0",
+      "direction": "SELL",
+      "owner": "TOCIO MARY ANN",
+      "role": "Director",
+      "value": 287319.59,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CWST": [
+    {
+      "id": "0001823513-26-000006_0",
+      "direction": "SELL",
+      "owner": "Sayward Shelley E.",
+      "role": "Executive VP & GENERAL COUNSEL",
+      "value": 700000.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DDD": [
+    {
+      "id": "0001628280-26-075295_0",
+      "direction": "BUY",
+      "owner": "ERICKSON THOMAS W",
+      "role": "Director",
+      "value": 163200.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLBY": [
+    {
+      "id": "0001012975-26-001097_0",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 246867.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001097_1",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 235923.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001097_2",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 221330.8,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HPP": [
+    {
+      "id": "0001191420-26-000018_0",
+      "direction": "BUY",
+      "owner": "COLEMAN VICTOR J",
+      "role": "Chief Executive Officer",
+      "value": 75300.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OFRM": [
+    {
+      "id": "0000905148-26-005096_0",
+      "direction": "BUY",
+      "owner": "Garner Jennifer Anne",
+      "role": "Director",
+      "value": 93584.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DBX": [
+    {
+      "id": "0001734563-26-000028_0",
+      "direction": "SELL",
+      "owner": "Houston Andrew",
+      "role": "Co-CEO",
+      "value": 1033491.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001647550-26-000005_0",
+      "direction": "SELL",
+      "owner": "Parasnis Abhay",
+      "role": "Director",
+      "value": 102110.75,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001807571-26-000013_0",
+      "direction": "SELL",
+      "owner": "Tennenbaum Ross",
+      "role": "Chief Financial Officer",
+      "value": 626536.86,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001807571-26-000013_1",
+      "direction": "SELL",
+      "owner": "Tennenbaum Ross",
+      "role": "Chief Financial Officer",
+      "value": 435776.26,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMZN": [
+    {
+      "id": "0001018724-26-000056_0",
+      "direction": "SELL",
+      "owner": "Huttenlocher Daniel P",
+      "role": "Director",
+      "value": 203290.29,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TGT": [
+    {
+      "id": "0001941816-26-000007_0",
+      "direction": "SELL",
+      "owner": "Lee James",
+      "role": "Executive Officer",
+      "value": 2890629.76,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IMTX": [
+    {
+      "id": "0000950103-26-017950_1",
+      "direction": "SELL",
+      "owner": "Kramer Rainer",
+      "role": "Chief Business Officer",
+      "value": 138580.08,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLMR": [
+    {
+      "id": "0001214659-26-014631_1",
+      "direction": "SELL",
+      "owner": "Uchida T Christopher",
+      "role": "Chief Financial Officer",
+      "value": 122773.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014633_1",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 81901.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FROG": [
+    {
+      "id": "0001707744-26-000026_0",
+      "direction": "SELL",
+      "owner": "Wassenaar Yvonne",
+      "role": "Director",
+      "value": 118349.37,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BWB": [
+    {
+      "id": "0001733123-26-000014_0",
+      "direction": "SELL",
+      "owner": "Urness Todd B.",
+      "role": "Director",
+      "value": 614814.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RLAY": [
+    {
+      "id": "0001193125-26-470277_0",
+      "direction": "SELL",
+      "owner": "Patel Sanjiv",
+      "role": "President and CEO",
+      "value": 777498.26,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470275_0",
+      "direction": "SELL",
+      "owner": "Bergstrom Donald A",
+      "role": "President, R&D",
+      "value": 169541.19,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470274_0",
+      "direction": "SELL",
+      "owner": "Catinazzo Thomas",
+      "role": "Chief Financial Officer",
+      "value": 540157.67,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVEX": [
+    {
+      "id": "0001193125-26-470273_0",
+      "direction": "BUY",
+      "owner": "Morrison Christine M.",
+      "role": "Chief Legal Officer",
+      "value": 102360.51,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEAM": [
+    {
+      "id": "0002051813-26-000014_5",
+      "direction": "SELL",
+      "owner": "DUFFY BRIAN",
+      "role": "Chief Revenue Officer",
+      "value": 80734.46,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_0",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 187381.06,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_1",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 108949.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_2",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 183176.03,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_3",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 85032.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_5",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 395159.93,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_6",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 201403.33,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002122855-26-000009_7",
+      "direction": "SELL",
+      "owner": "CHUONG JAMES",
+      "role": "Chief Financial Officer",
+      "value": 82965.03,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 65740.69,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 889274.24,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 382938.07,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 129592.01,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 180139.04,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 104884.94,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000039_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 93107.98,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EXTR": [
+    {
+      "id": "0001437749-26-037899_0",
+      "direction": "SELL",
+      "owner": "RHODES KEVIN R",
+      "role": "EVP Chief Financial Officer",
+      "value": 599610.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LEGN": [
+    {
+      "id": "0001964342-26-000006_0",
+      "direction": "BUY",
+      "owner": "Zhang Ingrid",
+      "role": "Chief Executive Officer",
+      "value": 163200.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GBCI": [
+    {
+      "id": "0001347688-26-000006_0",
+      "direction": "BUY",
+      "owner": "Langel Craig A",
+      "role": "Director",
+      "value": 53452.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
