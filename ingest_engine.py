@@ -25,6 +25,7 @@ CONFLUENCE_OUT = "confluence_live.json"
 TRUMP_OUT = "trump_live.json"
 TRIPLE_HISTORY_OUT = "triple_history.json"
 HEALTH_STATE_OUT = "health_state.json"
+INSIDER_CACHE_OUT = "insider_cache.json"
 LOOKBACK_DAYS = 45
 
 # Market Radar Calibrated Thresholds
@@ -71,6 +72,12 @@ def within_window(date_str):
     if not dt:
         return False
     return dt >= cutoff_date()
+
+def strip_xml_namespaces(root):
+    for elem in root.iter():
+        if "}" in elem.tag:
+            elem.tag = elem.tag.split("}", 1)[1]
+    return root
 
 def parse_dollar_min(text):
     if not text:
@@ -445,8 +452,204 @@ def scrape_congressional_ptrs():
     return market_congress, trump_congress, len(house_sigs), len(senate_sigs)
 
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS (OPENINSIDER + OFFICIAL SEC EDGAR FORM 4 XML)
+# PILLAR 2: PERSISTENT 45-DAY INSIDER LEDGER + SEC EDGAR FORM 4 XML + OPENINSIDER
 # ==============================================================================
+def load_insider_cache():
+    if os.path.exists(INSIDER_CACHE_OUT):
+        try:
+            with open(INSIDER_CACHE_OUT, "r") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception:
+            pass
+    return {}
+
+def save_insider_cache(cache_dict):
+    try:
+        with open(INSIDER_CACHE_OUT, "w") as f:
+            json.dump(cache_dict, f, indent=2)
+    except Exception as e:
+        print(f"[Insider Cache Save] Error: {e}")
+
+def parse_form4_xml_bytes(xml_bytes, fallback_date, accession_key, cache_dict):
+    """Parses raw SEC Form 4 XML (namespace-stripped) and records >= $50K P/S trades into persistent 45-day cache."""
+    try:
+        root = strip_xml_namespaces(ET.fromstring(xml_bytes))
+    except Exception:
+        return 0
+
+    sym = (root.findtext(".//issuerTradingSymbol") or "").strip().upper()
+    if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
+        return 0
+
+    owner_name = (root.findtext(".//rptOwnerName") or "Insider").strip()
+    officer_title = (root.findtext(".//officerTitle") or "").strip()
+    is_director = (root.findtext(".//isDirector") or "").strip() in ("1", "true", "True")
+    role_label = officer_title if officer_title else ("Director" if is_director else "10% Owner")
+
+    period_date = (root.findtext(".//periodOfReport") or fallback_date or "").strip()[:10]
+    f_date = fallback_date[:10] if fallback_date else period_date
+    if not within_window(f_date):
+        return 0
+
+    added = 0
+    for idx, tx in enumerate(root.findall(".//nonDerivativeTransaction")):
+        tx_code = (tx.findtext(".//transactionCoding/transactionCode") or "").strip().upper()
+        if tx_code not in ("P", "S"):
+            continue
+        shares_str = tx.findtext(".//transactionAmounts/transactionShares/value") or "0"
+        price_str = tx.findtext(".//transactionAmounts/transactionPricePerShare/value") or "0"
+        try:
+            total_val = float(shares_str) * float(price_str)
+        except Exception:
+            total_val = 0.0
+
+        if total_val < TRUMP_INSIDER_MIN:
+            continue
+
+        tx_date = (tx.findtext(".//transactionDate/value") or f_date).strip()[:10]
+        direction = "BUY" if tx_code == "P" else "SELL"
+        dedup_id = f"{accession_key}_{idx}"
+
+        sym_list = cache_dict.setdefault(sym, [])
+        if not any(existing.get("id") == dedup_id for existing in sym_list):
+            sym_list.append({
+                "id": dedup_id,
+                "direction": direction,
+                "owner": owner_name,
+                "role": role_label,
+                "value": round(total_val, 2),
+                "date": f_date,
+                "tx_date": tx_date,
+                "source": "SEC Form 4"
+            })
+            added += 1
+    return added
+
+def ingest_sec_form4_stream(cache_dict):
+    """
+    Fetches up to 240 recent Issuer Form 4 filings directly from SEC EDGAR Atom feed,
+    extracting CIK & accession number directly from the link/id to download XML in 1 hop.
+    """
+    parsed_trades = 0
+    for start_offset in (0, 100):
+        rss_url = (
+            f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=4"
+            f"&company=&dateb=&owner=only&start={start_offset}&count=100&output=atom"
+        )
+        try:
+            r = requests.get(rss_url, headers=SEC_HEADERS, timeout=20)
+            if r.status_code != 200:
+                break
+            soup = BeautifulSoup(r.content, "xml")
+            entries = soup.find_all("entry")
+            if not entries:
+                break
+
+            for entry in entries:
+                title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
+                updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
+                if "(Issuer)" not in title or not within_window(updated):
+                    continue
+
+                link_el = entry.find("link")
+                href = link_el.get("href", "") if link_el else ""
+                # Extract CIK and Accession Number directly from SEC index URL:
+                # e.g. https://www.sec.gov/Archives/edgar/data/123456/000123456726000123/0001234567-26-000123-index.htm
+                m = re.search(r"/Archives/edgar/data/(\d+)/(\d+)/([\d-]+)-index\.htm", href)
+                if not m:
+                    continue
+                cik_int, acc_nodash, acc_dashed = m.group(1), m.group(2), m.group(3)
+
+                # Skip if we already processed this exact accession number on an earlier 30-min run
+                if any(
+                    any(t.get("id", "").startswith(acc_dashed) for t in trades)
+                    for trades in cache_dict.values()
+                ):
+                    continue
+
+                dir_url = f"https://www.sec.gov/Archives/edgar/data/{cik_int}/{acc_nodash}/index.json"
+                try:
+                    dr = requests.get(dir_url, headers=SEC_HEADERS, timeout=10)
+                    time.sleep(0.11)
+                    if dr.status_code != 200:
+                        continue
+                    items = dr.json().get("directory", {}).get("item", [])
+                    xml_name = None
+                    for it in items:
+                        fn = it.get("name", "")
+                        if fn.endswith(".xml") and "xsl" not in fn.lower():
+                            xml_name = fn
+                            break
+                    if not xml_name:
+                        continue
+
+                    xr = requests.get(
+                        f"https://www.sec.gov/Archives/edgar/data/{cik_int}/{acc_nodash}/{xml_name}",
+                        headers=SEC_HEADERS,
+                        timeout=10
+                    )
+                    time.sleep(0.11)
+                    if xr.status_code == 200:
+                        parsed_trades += parse_form4_xml_bytes(xr.content, updated[:10], acc_dashed, cache_dict)
+                except Exception:
+                    continue
+        except Exception as e:
+            print(f"[SEC Form 4 Stream offset={start_offset}] Error: {e}")
+            break
+
+    return parsed_trades
+
+def backfill_sec_daily_form4_index(cache_dict):
+    """
+    If insider_cache.json has sparse coverage (< 25 tickers), scans the most recent SEC EDGAR
+    daily master form.idx files so the 45-day insider database populates immediately.
+    """
+    now = datetime.datetime.now(datetime.timezone.utc)
+    checked_days = 0
+    for day_back in range(0, 10):
+        if checked_days >= 3:
+            break
+        dt = now - datetime.timedelta(days=day_back)
+        if dt.weekday() >= 5:
+            continue
+        qtr = (dt.month - 1) // 3 + 1
+        ymd = dt.strftime("%Y%m%d")
+        f_date_str = dt.strftime("%Y-%m-%d")
+        idx_url = f"https://www.sec.gov/Archives/edgar/daily-index/{dt.year}/QTR{qtr}/form.{ymd}.idx"
+        try:
+            r = requests.get(idx_url, headers=SEC_HEADERS, timeout=15)
+            if r.status_code != 200:
+                continue
+            checked_days += 1
+            form4_paths = []
+            for line in r.text.splitlines():
+                if line.startswith("4 ") or line.startswith("4\t"):
+                    m_path = re.search(r"(edgar/data/\d+/[\d-]+\.txt)", line)
+                    if m_path:
+                        form4_paths.append(m_path.group(1))
+
+            # Sample evenly across the day's Form 4 filings (up to 90 per trading day)
+            step = max(1, len(form4_paths) // 90)
+            for rel_path in form4_paths[::step][:90]:
+                acc_m = re.search(r"/([\d-]+)\.txt$", rel_path)
+                acc_dashed = acc_m.group(1) if acc_m else rel_path
+                if any(any(t.get("id", "").startswith(acc_dashed) for t in trades) for trades in cache_dict.values()):
+                    continue
+                try:
+                    tr = requests.get(f"https://www.sec.gov/Archives/{rel_path}", headers=SEC_HEADERS, timeout=10)
+                    time.sleep(0.11)
+                    if tr.status_code != 200:
+                        continue
+                    xml_match = re.search(r"(<ownershipDocument[\s\S]*?</ownershipDocument>)", tr.text)
+                    if xml_match:
+                        parse_form4_xml_bytes(xml_match.group(1).encode("utf-8"), f_date_str, acc_dashed, cache_dict)
+                except Exception:
+                    continue
+        except Exception:
+            continue
+
 def map_openinsider_headers(table):
     header_row = table.find("tr")
     col_map = {}
@@ -471,185 +674,17 @@ def map_openinsider_headers(table):
                 col_map["value"] = idx
     return col_map
 
-def scrape_sec_edgar_form4_fallback(market_results, trump_results):
-    rss_url = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=4&company=&dateb=&owner=only&start=0&count=100&output=atom"
-    parsed_cnt = 0
-    try:
-        r = requests.get(rss_url, headers=SEC_HEADERS, timeout=20)
-        if r.status_code != 200:
-            return parsed_cnt
-
-        soup = BeautifulSoup(r.content, "xml")
-        entries = soup.find_all("entry")
-        issuer_links = []
-        for entry in entries:
-            title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
-            updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
-            link_el = entry.find("link")
-            href = link_el.get("href", "") if link_el else ""
-            if "(Issuer)" in title and href and within_window(updated):
-                issuer_links.append((updated[:10], href))
-
-        aggregated = {}
-        for f_date, index_url in issuer_links[:60]:
-            try:
-                ir = requests.get(index_url, headers=SEC_HEADERS, timeout=10)
-                if ir.status_code != 200:
-                    time.sleep(0.12)
-                    continue
-                isoup = BeautifulSoup(ir.text, "lxml")
-                xml_href = None
-                for a in isoup.find_all("a", href=True):
-                    h = a["href"]
-                    if h.endswith(".xml") and "xsl" not in h.lower():
-                        xml_href = f"https://www.sec.gov{h}" if h.startswith("/") else h
-                        break
-                if not xml_href:
-                    time.sleep(0.12)
-                    continue
-
-                xr = requests.get(xml_href, headers=SEC_HEADERS, timeout=10)
-                time.sleep(0.12)
-                if xr.status_code != 200:
-                    continue
-
-                root = ET.fromstring(xr.content)
-                sym = (root.findtext(".//issuerTradingSymbol") or "").strip().upper()
-                if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
-                    continue
-
-                owner_name = (root.findtext(".//rptOwnerName") or "Insider").strip()
-                officer_title = (root.findtext(".//officerTitle") or "").strip()
-                is_director = (root.findtext(".//isDirector") or "").strip() in ("1", "true", "True")
-                role_label = officer_title if officer_title else ("Director" if is_director else "10% Owner")
-
-                for tx in root.findall(".//nonDerivativeTransaction"):
-                    tx_code = (tx.findtext(".//transactionCoding/transactionCode") or "").strip().upper()
-                    if tx_code not in ("P", "S"):
-                        continue
-                    shares_str = tx.findtext(".//transactionAmounts/transactionShares/value") or "0"
-                    price_str = tx.findtext(".//transactionAmounts/transactionPricePerShare/value") or "0"
-                    try:
-                        total_val = float(shares_str) * float(price_str)
-                    except Exception:
-                        total_val = 0.0
-
-                    if total_val < TRUMP_INSIDER_MIN:
-                        continue
-
-                    parsed_cnt += 1
-                    direction = "BUY" if tx_code == "P" else "SELL"
-                    aggregated.setdefault(sym, []).append({
-                        "direction": direction,
-                        "owner": owner_name,
-                        "role": role_label,
-                        "value": total_val,
-                        "date": f_date
-                    })
-            except Exception:
-                continue
-
-        for sym, trades in aggregated.items():
-            buys = [t for t in trades if t["direction"] == "BUY"]
-            sells = [t for t in trades if t["direction"] == "SELL"]
-            chosen = buys if len(buys) >= len(sells) else sells
-            if not chosen:
-                continue
-            direction = chosen[0]["direction"]
-            total_dollars = sum(t["value"] for t in chosen)
-            unique_owners = list(dict.fromkeys(f"{t['owner']} ({t['role']})" for t in chosen))
-            latest_dt = max(t["date"] for t in chosen)
-            action_lbl = "P - Purchase" if direction == "BUY" else "S - Sale"
-
-            if sym not in trump_results and total_dollars >= TRUMP_INSIDER_MIN:
-                trump_results[sym] = {
-                    "signal": direction,
-                    "detail": f"[Threshold: >= $50K C-Suite Form 4] {', '.join(unique_owners[:2])} executed {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
-                    "proof": f"SEC EDGAR Form 4 XML (>= $50K) | Filing: {latest_dt}"
-                }
-
-            if sym not in market_results and ((len(unique_owners) >= 2 and total_dollars >= MKT_INSIDER_CLUSTER_MIN) or total_dollars >= 250000):
-                grp_tag = f"{len(unique_owners)} insiders" if len(unique_owners) >= 2 else unique_owners[0]
-                market_results[sym] = {
-                    "signal": direction,
-                    "detail": f"[Threshold: >= $100K Insider Commitment] SEC Form 4 ({grp_tag}): {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
-                    "proof": f"SEC EDGAR Form 4 XML (>= $100K) | Filing: {latest_dt}"
-                }
-    except Exception as e:
-        print(f"[SEC Form 4 Fallback] Error: {e}")
-
-    return parsed_cnt
-
-def scrape_openinsider():
-    market_results = {}
-    trump_results = {}
-
+def ingest_openinsider_into_cache(cache_dict):
     oi_session = requests.Session()
     oi_session.headers.update(HEADERS)
     oi_session.headers["Referer"] = "https://openinsider.com/"
 
-    cluster_endpoints = [
-        ("BUY", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
-        ("SELL", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
-    ]
-
-    for direction, url in cluster_endpoints:
-        try:
-            r = oi_session.get(url, timeout=15)
-            if r.status_code != 200:
-                time.sleep(1.5)
-                continue
-            soup = BeautifulSoup(r.text, "lxml")
-            table = soup.find("table", {"class": "tinytable"})
-            if not table:
-                time.sleep(1.5)
-                continue
-
-            cmap = map_openinsider_headers(table)
-            for tr in table.find_all("tr")[1:]:
-                cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                if len(cols) < 10:
-                    continue
-                filing_date = cols[cmap.get("filing", 1)].split()[0]
-                if not within_window(filing_date):
-                    continue
-                sym = cols[cmap.get("ticker", 3)].strip().upper()
-                if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
-                    continue
-
-                insiders_cnt = cols[cmap.get("insiders_cnt", 6)].strip()
-                trade_type = cols[cmap.get("trade_type", 7)].strip()
-                delta_own = cols[cmap.get("delta_own", 11)].strip() if cmap.get("delta_own", 11) < len(cols) else ""
-
-                val_idx = cmap.get("value", len(cols) - 1)
-                value_str = cols[val_idx].strip() if val_idx < len(cols) else ""
-                if "$" not in value_str:
-                    for c_txt in reversed(cols):
-                        if "$" in c_txt and ("+" in c_txt or "-" in c_txt or "," in c_txt):
-                            value_str = c_txt.strip()
-                            break
-
-                min_val, _ = parse_dollar_min(value_str)
-                if min_val < MKT_INSIDER_CLUSTER_MIN:
-                    continue
-
-                pct_note = f" ({delta_own} stake change)" if delta_own and "%" in delta_own else ""
-                if sym not in market_results:
-                    market_results[sym] = {
-                        "signal": direction,
-                        "detail": f"[Threshold: >= $100K Multi-Insider Cluster] SEC Form 4 ({insiders_cnt} insiders): {trade_type} totaling {value_str}{pct_note} (Filed {filing_date}).",
-                        "proof": f"OpenInsider / SEC Form 4 (>= $100K Cluster) | Filing: {filing_date}"
-                    }
-        except Exception as e:
-            print(f"[OpenInsider Cluster {direction}] Error: {e}")
-        time.sleep(1.5)
-
-    single_endpoints = [
+    endpoints = [
         ("BUY", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
         ("SELL", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
     ]
 
-    for direction, url in single_endpoints:
+    for direction, url in endpoints:
         try:
             r = oi_session.get(url, timeout=15)
             if r.status_code != 200:
@@ -675,9 +710,6 @@ def scrape_openinsider():
 
                 insider_name = cols[cmap.get("insider_name", 5)].strip()
                 insider_title = cols[cmap.get("title", 6)].strip()
-                trade_type = cols[cmap.get("trade_type", 7)].strip()
-                delta_own = cols[cmap.get("delta_own", 11)].strip() if cmap.get("delta_own", 11) < len(cols) else ""
-
                 val_idx = cmap.get("value", len(cols) - 1)
                 value_str = cols[val_idx].strip() if val_idx < len(cols) else ""
                 if "$" not in value_str:
@@ -690,19 +722,83 @@ def scrape_openinsider():
                 if min_val < TRUMP_INSIDER_MIN:
                     continue
 
-                pct_note = f" ({delta_own} stake change)" if delta_own and "%" in delta_own else ""
-                if sym not in trump_results:
-                    trump_results[sym] = {
-                        "signal": direction,
-                        "detail": f"[Threshold: >= $50K C-Suite Form 4] {insider_name} ({insider_title}) executed {trade_type} for {value_str}{pct_note} (Filed {filing_date}).",
-                        "proof": f"OpenInsider / SEC Form 4 (>= $50K) | Filing: {filing_date}"
-                    }
+                dedup_id = f"OI_{sym}_{filing_date}_{insider_name}_{direction}_{min_val}"
+                sym_list = cache_dict.setdefault(sym, [])
+                if not any(existing.get("id") == dedup_id for existing in sym_list):
+                    sym_list.append({
+                        "id": dedup_id,
+                        "direction": direction,
+                        "owner": insider_name,
+                        "role": insider_title or "Executive",
+                        "value": float(min_val),
+                        "date": filing_date,
+                        "tx_date": filing_date,
+                        "source": "OpenInsider / Form 4"
+                    })
         except Exception as e:
-            print(f"[OpenInsider Single {direction}] Error: {e}")
+            print(f"[OpenInsider {direction}] Error: {e}")
         time.sleep(1.5)
 
-    sec_f4_cnt = scrape_sec_edgar_form4_fallback(market_results, trump_results)
-    return market_results, trump_results, sec_f4_cnt
+def scrape_openinsider():
+    """
+    Maintains a persistent 45-day insider ledger (insider_cache.json) fed by both
+    SEC EDGAR Form 4 XMLs and OpenInsider so Pillar 2 NEVER resets to neutral between sweeps.
+    """
+    cache_dict = load_insider_cache()
+
+    # 1. Prune trades older than LOOKBACK_DAYS (45 days)
+    pruned_cache = {}
+    for sym, trades in cache_dict.items():
+        valid_trades = [t for t in trades if within_window(t.get("date", ""))]
+        if valid_trades:
+            pruned_cache[sym] = valid_trades
+    cache_dict = pruned_cache
+
+    # 2. Ingest fresh filings from OpenInsider + SEC EDGAR real-time Form 4 Atom feed
+    ingest_openinsider_into_cache(cache_dict)
+    new_sec_trades = ingest_sec_form4_stream(cache_dict)
+
+    # 3. Backfill from SEC daily master index if cache has fewer than 25 active tickers
+    if len(cache_dict) < 25:
+        backfill_sec_daily_form4_index(cache_dict)
+
+    save_insider_cache(cache_dict)
+
+    # 4. Compile Market Radar (>= $100K cluster or >= $250K executive block) & Trump Radar (>= $50K)
+    market_results = {}
+    trump_results = {}
+
+    for sym, trades in cache_dict.items():
+        buys = [t for t in trades if t["direction"] == "BUY"]
+        sells = [t for t in trades if t["direction"] == "SELL"]
+        if not buys and not sells:
+            continue
+
+        chosen = buys if len(buys) >= len(sells) else sells
+        direction = chosen[0]["direction"]
+        total_dollars = sum(float(t["value"]) for t in chosen)
+        unique_owners = list(dict.fromkeys(f"{t['owner']} ({t['role']})" for t in chosen))
+        latest_dt = max(t["date"] for t in chosen)
+        action_lbl = "P - Purchase" if direction == "BUY" else "S - Sale"
+
+        # Trump Radar: >= $50,000 single or cluster open-market Form 4
+        if total_dollars >= TRUMP_INSIDER_MIN:
+            trump_results[sym] = {
+                "signal": direction,
+                "detail": f"[Threshold: >= $50K C-Suite Form 4] {', '.join(unique_owners[:2])} executed {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
+                "proof": f"SEC Form 4 / Insider Ledger (>= $50K) | Filing: {latest_dt}"
+            }
+
+        # Market Radar: >= $100K multi-insider cluster (2+ insiders) OR >= $250K single executive block
+        if (len(unique_owners) >= 2 and total_dollars >= MKT_INSIDER_CLUSTER_MIN) or total_dollars >= 250000:
+            grp_tag = f"{len(unique_owners)} insiders" if len(unique_owners) >= 2 else unique_owners[0]
+            market_results[sym] = {
+                "signal": direction,
+                "detail": f"[Threshold: >= $100K Insider Commitment] SEC Form 4 ({grp_tag}): {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
+                "proof": f"SEC Form 4 / Insider Ledger (>= $100K) | Filing: {latest_dt}"
+            }
+
+    return market_results, trump_results, len(cache_dict), new_sec_trades
 
 # ==============================================================================
 # PILLAR 3: INSTITUTIONAL WHALES (SEC 13D/13G + DATAROMA + DIRECT SEC 13F-HR XML)
@@ -771,10 +867,7 @@ def scrape_sec_direct_13f_fallback(name_map, market_results, trump_results):
             if xr.status_code != 200:
                 continue
 
-            root = ET.fromstring(xr.content)
-            for elem in root.iter():
-                if "}" in elem.tag:
-                    elem.tag = elem.tag.split("}", 1)[1]
+            root = strip_xml_namespaces(ET.fromstring(xr.content))
 
             holdings = []
             total_aum_dollars = 0
@@ -1233,14 +1326,14 @@ def build_trump_universe(trump_congress, trump_insiders, trump_whales):
 # ==============================================================================
 def build_master_universe():
     mkt_congress, trump_congress, house_cnt, senate_cnt = scrape_congressional_ptrs()
-    mkt_insiders, trump_insiders, sec_f4_cnt = scrape_openinsider()
+    mkt_insiders, trump_insiders, insider_tickers_cnt, new_sec_trades = scrape_openinsider()
     mkt_whales, trump_whales, sec_13f_cnt = scrape_whales()
 
     health_metrics = {
         "pillar_1_congress": len(mkt_congress) + len(trump_congress),
         "pillar_2_insiders": len(mkt_insiders) + len(trump_insiders),
         "pillar_3_whales": len(mkt_whales) + len(trump_whales),
-        "details": f"House:{house_cnt} | Senate:{senate_cnt} | Form4:{sec_f4_cnt} | 13F:{sec_13f_cnt}"
+        "details": f"House:{house_cnt} | Senate:{senate_cnt} | InsiderLedger:{insider_tickers_cnt} (+{new_sec_trades} new) | 13F:{sec_13f_cnt}"
     }
     print(f"[HEALTH CHECK] {health_metrics}")
 
@@ -1250,7 +1343,7 @@ def build_master_universe():
     candidates = []
     for sym in all_tickers:
         p1 = mkt_congress.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $50,001 Bracket] No House/Senate STOCK Act PTR filed in last {LOOKBACK_DAYS}d.", "proof": "Official House/Senate PTR (>= $50,001)"})
-        p2 = mkt_insiders.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $100K Multi-Insider Cluster] No SEC Form 4 cluster in last {LOOKBACK_DAYS}d.", "proof": "OpenInsider / SEC Form 4 (>= $100K Cluster)"})
+        p2 = mkt_insiders.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $100K Insider Commitment] No qualifying SEC Form 4 cluster/block in last {LOOKBACK_DAYS}d.", "proof": "SEC Form 4 / Insider Ledger (>= $100K)"})
         p3 = mkt_whales.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $10M / 1.0% 13F or 5%+ 13D/13G] No institutional overweight in last {LOOKBACK_DAYS}d.", "proof": "SEC 13D-13G / 13F-HR"})
 
         net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
@@ -1276,7 +1369,7 @@ def build_master_universe():
             "Name": meta["Name"],
             "Ticker_Name": f"{sym} - {meta['Name']}",
             "Sector": meta["Sector"],
-            "Description": f"Publicly traded equity ({meta['Sector']}) passing calibrated conviction thresholds (>= $50,001 Congress / >= $100K Insider Cluster / >= $10M or 5%+ Whale).",
+            "Description": f"Publicly traded equity ({meta['Sector']}) passing calibrated conviction thresholds (>= $50,001 Congress / >= $100K Insider / >= $10M or 5%+ Whale).",
             "Quiver": p1["signal"],
             "Quiver_Detail": p1["detail"],
             "Quiver_Proof": p1["proof"],
