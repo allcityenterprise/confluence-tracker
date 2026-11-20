@@ -1554,5 +1554,305 @@
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
     }
+  ],
+  "LPCN": [
+    {
+      "id": "0001493152-26-053570_0",
+      "direction": "BUY",
+      "owner": "Higuchi John W.",
+      "role": "Director",
+      "value": 113392.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-053570_1",
+      "direction": "BUY",
+      "owner": "Higuchi John W.",
+      "role": "Director",
+      "value": 111832.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SLGN": [
+    {
+      "id": "0001628280-26-075324_0",
+      "direction": "SELL",
+      "owner": "LEWIS ROBERT B",
+      "role": "Director",
+      "value": 1157327.59,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075324_1",
+      "direction": "SELL",
+      "owner": "LEWIS ROBERT B",
+      "role": "Director",
+      "value": 1040132.16,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075324_2",
+      "direction": "SELL",
+      "owner": "LEWIS ROBERT B",
+      "role": "Director",
+      "value": 444682.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HD": [
+    {
+      "id": "0000354950-26-000188_1",
+      "direction": "SELL",
+      "owner": "Decker Edward P.",
+      "role": "Chair",
+      "value": 6550555.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SJT": [
+    {
+      "id": "0001104659-26-130695_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 887505.58,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130695_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 938371.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PTON": [
+    {
+      "id": "0001680798-26-000024_0",
+      "direction": "SELL",
+      "owner": "Sanders Dion C.",
+      "role": "Chief Commercial Officer",
+      "value": 519264.66,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRT": [
+    {
+      "id": "0001104659-26-130692_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 66812.64,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TDUP": [
+    {
+      "id": "0001628280-26-075323_0",
+      "direction": "SELL",
+      "owner": "Reinhart James G.",
+      "role": "Chief Executive Officer",
+      "value": 84665.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ICUI": [
+    {
+      "id": "0001645866-26-000002_1",
+      "direction": "SELL",
+      "owner": "Greenberg David C.",
+      "role": "Director",
+      "value": 155513.96,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ECF": [
+    {
+      "id": "0001510281-26-000463_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 162998.55,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TMS": [
+    {
+      "id": "0001628280-26-075322_0",
+      "direction": "BUY",
+      "owner": "Eu Alexander Zai De",
+      "role": "President",
+      "value": 57450.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075322_1",
+      "direction": "BUY",
+      "owner": "Eu Alexander Zai De",
+      "role": "President",
+      "value": 52080.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MXF": [
+    {
+      "id": "0001510281-26-000462_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 258553.34,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MORN": [
+    {
+      "id": "0001324069-26-000057_1",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 111516.61,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000057_3",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 269691.17,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000057_4",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 181639.01,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000057_5",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 582787.3,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000057_6",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 407296.01,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000057_7",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 76293.02,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPOK": [
+    {
+      "id": "0001193125-26-470474_0",
+      "direction": "SELL",
+      "owner": "KELLY VINCENT D",
+      "role": "President & CEO",
+      "value": 212256.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470474_1",
+      "direction": "SELL",
+      "owner": "KELLY VINCENT D",
+      "role": "President & CEO",
+      "value": 214278.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HFRO": [
+    {
+      "id": "0001510281-26-000461_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 375235.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLXS": [
+    {
+      "id": "0001411282-26-000027_0",
+      "direction": "SELL",
+      "owner": "Kelsey Todd P.",
+      "role": "President & CEO",
+      "value": 201106.18,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001411282-26-000027_1",
+      "direction": "SELL",
+      "owner": "Kelsey Todd P.",
+      "role": "President & CEO",
+      "value": 96592.18,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
