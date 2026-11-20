@@ -1,0 +1,438 @@
+{
+  "NTB": [
+    {
+      "id": "0001653242-26-000145_0",
+      "direction": "BUY",
+      "owner": "Lynch Mark T",
+      "role": "Director",
+      "value": 376929.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRMD": [
+    {
+      "id": "0001213900-26-122587_0",
+      "direction": "BUY",
+      "owner": "Lefkowitz Steven W",
+      "role": "Director",
+      "value": 52095.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PEBK": [
+    {
+      "id": "0001654954-26-010035_0",
+      "direction": "SELL",
+      "owner": "ABERNETHY ROBERT C",
+      "role": "Director",
+      "value": 206450.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NEXN": [
+    {
+      "id": "0001178913-26-005310_0",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 152918.32,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005310_1",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 361220.81,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005310_2",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 236436.82,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BOTJ": [
+    {
+      "id": "0001437749-26-037847_0",
+      "direction": "BUY",
+      "owner": "FOSTER WATT R JR",
+      "role": "Director",
+      "value": 50300.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BHRB": [
+    {
+      "id": "0001945031-26-000015_0",
+      "direction": "BUY",
+      "owner": "Poillon Diane",
+      "role": "Director",
+      "value": 106131.45,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-13",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MKSI": [
+    {
+      "id": "0001049502-26-000128_0",
+      "direction": "SELL",
+      "owner": "Donlan Renee Martel",
+      "role": "EVP, GC & CCO",
+      "value": 438040.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NXST": [
+    {
+      "id": "0001193125-26-469534_0",
+      "direction": "SELL",
+      "owner": "WEITMAN GARY",
+      "role": "See Remarks",
+      "value": 205727.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TISI": [
+    {
+      "id": "0001782810-26-000013_0",
+      "direction": "BUY",
+      "owner": "Hill Gary L.",
+      "role": "Chief Executive Officer",
+      "value": 150000.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLH": [
+    {
+      "id": "0001322710-26-000008_0",
+      "direction": "SELL",
+      "owner": "Weber Brian P",
+      "role": "EVP (CHESI)",
+      "value": 1049414.3,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SMG": [
+    {
+      "id": "0001769844-26-000017_0",
+      "direction": "SELL",
+      "owner": "Sandoval Brian E",
+      "role": "Director",
+      "value": 199727.43,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MSA": [
+    {
+      "id": "0001225208-26-009083_1",
+      "direction": "SELL",
+      "owner": "Buck Jonathan D.",
+      "role": "Chief Accounting Officer",
+      "value": 231823.28,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PICS": [
+    {
+      "id": "0001213900-26-122460_0",
+      "direction": "BUY",
+      "owner": "Pruett William Rodney",
+      "role": "Director",
+      "value": 232500.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-122444_0",
+      "direction": "BUY",
+      "owner": "Teixeira Linares Marcio Antonio",
+      "role": "Director",
+      "value": 299400.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SAGT": [
+    {
+      "id": "0001213900-26-122442_0",
+      "direction": "BUY",
+      "owner": "Ng Chen Lok",
+      "role": "Chief Executive Officer",
+      "value": 267800.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ELV": [
+    {
+      "id": "0001192045-26-000006_0",
+      "direction": "BUY",
+      "owner": "PERU RAMIRO G",
+      "role": "Director",
+      "value": 383860.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHH": [
+    {
+      "id": "0001193125-26-469371_0",
+      "direction": "SELL",
+      "owner": "Oaksmith Scott E",
+      "role": "SVP, Chief Financial Officer",
+      "value": 444013.46,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DGICA": [
+    {
+      "id": "0000935596-26-000032_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 123794.8,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000032_1",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 141753.75,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BFH": [
+    {
+      "id": "0001869941-26-000008_0",
+      "direction": "BUY",
+      "owner": "Beberman Perry S",
+      "role": "EVP, Chief Financial Officer",
+      "value": 109250.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869941-26-000008_1",
+      "direction": "BUY",
+      "owner": "Beberman Perry S",
+      "role": "EVP, Chief Financial Officer",
+      "value": 111150.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001843064-26-000006_0",
+      "direction": "SELL",
+      "owner": "Greer Valerie E",
+      "role": "EVP, Chief Commercial Officer",
+      "value": 967800.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AFL": [
+    {
+      "id": "0001104659-26-130427_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1713621.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130427_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 170613.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VANI": [
+    {
+      "id": "0001753926-26-002210_1",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 93365.18,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DRK": [
+    {
+      "id": "0001213900-26-122416_1",
+      "direction": "BUY",
+      "owner": "Block Joel M",
+      "role": "Chief Executive Officer",
+      "value": 50898.27,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CTGO": [
+    {
+      "id": "0001193125-26-469338_0",
+      "direction": "BUY",
+      "owner": "JUNEAU JOHN B",
+      "role": "Director",
+      "value": 97341.15,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-469337_0",
+      "direction": "BUY",
+      "owner": "Nauman Clynton R.",
+      "role": "Director",
+      "value": 75450.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRAB": [
+    {
+      "id": "0001855612-26-000162_0",
+      "direction": "SELL",
+      "owner": "Pierantoni John",
+      "role": "Chief Accounting Officer",
+      "value": 89934.76,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MTDR": [
+    {
+      "id": "0001540655-26-000034_0",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 123050.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BEKE": [
+    {
+      "id": "0001193125-26-469246_0",
+      "direction": "SELL",
+      "owner": "Xu Wangang",
+      "role": "Executive Director",
+      "value": 4596675.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ECX": [
+    {
+      "id": "0001104659-26-130358_0",
+      "direction": "BUY",
+      "owner": "Shen Ziyu",
+      "role": "Chief Executive Officer",
+      "value": 160893.9,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TSM": [
+    {
+      "id": "0002114032-26-000002_0",
+      "direction": "BUY",
+      "owner": "Lu Lee-Chung",
+      "role": "VP",
+      "value": 121140.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002114032-26-000002_1",
+      "direction": "BUY",
+      "owner": "Lu Lee-Chung",
+      "role": "VP",
+      "value": 181710.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SMWB": [
+    {
+      "id": "0001976408-26-000955_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 122936.74,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000955_3",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 402405.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ]
+}
