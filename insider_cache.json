@@ -1854,5 +1854,567 @@
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
     }
+  ],
+  "TNET": [
+    {
+      "id": "0002033056-26-000019_0",
+      "direction": "SELL",
+      "owner": "Treadway Anthony Shea",
+      "role": "SVP, Chief Revenue Officer",
+      "value": 59082.31,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRCT": [
+    {
+      "id": "0001628280-26-075333_0",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 599655.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075333_1",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 579838.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075333_2",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 584017.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UPWK": [
+    {
+      "id": "0001753662-26-000019_3",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 228974.7,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000019_4",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 477938.03,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000019_5",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 1839594.41,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000019_6",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 719774.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000019_7",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 363451.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000019_8",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 590388.75,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001975669-26-000016_2",
+      "direction": "SELL",
+      "owner": "Gessert Erica",
+      "role": "Chief Financial Officer",
+      "value": 225072.64,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NET": [
+    {
+      "id": "0001786951-26-000031_0",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 610717.07,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000031_1",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 328365.81,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000031_2",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 238522.96,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000031_3",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 323047.42,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000031_4",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 143350.33,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_1",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 807777.03,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_2",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1389515.37,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_3",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1370506.59,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_4",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1098632.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_5",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1002289.55,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_6",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1092246.21,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_7",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1402287.67,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_8",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 630595.7,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_9",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 443976.23,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_10",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 254223.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_12",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 548026.29,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_13",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 125387.78,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_14",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 402930.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_15",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1528677.08,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_16",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1908352.07,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_17",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 2063776.62,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_18",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 2612179.18,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_19",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 579024.68,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_20",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 624351.77,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_22",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 843032.57,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_23",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 387705.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_24",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1324409.8,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_25",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 241358.08,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_26",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 713159.09,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_27",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 311571.06,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_28",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1710999.46,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786951-26-000029_29",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 2447488.49,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WEX": [
+    {
+      "id": "0001788329-26-000021_0",
+      "direction": "SELL",
+      "owner": "Deshaies Robert Joseph",
+      "role": "COO,  Benefits",
+      "value": 149835.06,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ZWS": [
+    {
+      "id": "0001439288-26-000143_1",
+      "direction": "SELL",
+      "owner": "Hersil Angela M",
+      "role": "VP, Mktg, Com, Sus & Pub Aff",
+      "value": 284832.86,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001439288-26-000142_0",
+      "direction": "SELL",
+      "owner": "LaMotte Jeremy L",
+      "role": "Vice President, ZEBS",
+      "value": 158362.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DIS": [
+    {
+      "id": "0001628280-26-075329_0",
+      "direction": "SELL",
+      "owner": "Gutierrez Horacio E",
+      "role": "SEVP, CL&GAO",
+      "value": 308160.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075328_1",
+      "direction": "SELL",
+      "owner": "IGER ROBERT A",
+      "role": "Director",
+      "value": 39510457.08,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075327_1",
+      "direction": "SELL",
+      "owner": "Roeder Paul M",
+      "role": "Sr EVP and Chief Comm Officer",
+      "value": 597818.64,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TTMI": [
+    {
+      "id": "0001193125-26-470573_0",
+      "direction": "BUY",
+      "owner": "FRANKLIN PHILIP G",
+      "role": "Director",
+      "value": 291988.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BFLY": [
+    {
+      "id": "0001104659-26-130704_0",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 1883348.59,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130704_1",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 974167.79,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HBCP": [
+    {
+      "id": "0001436425-26-000078_0",
+      "direction": "BUY",
+      "owner": "Hill Darren M",
+      "role": "Chief Risk Officer",
+      "value": 315013.35,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DSM": [
+    {
+      "id": "0001510281-26-000464_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 181720.8,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
