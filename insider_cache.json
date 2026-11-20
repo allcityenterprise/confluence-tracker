@@ -434,5 +434,39 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "SWX": [
+    {
+      "id": "0001769844-26-000018_0",
+      "direction": "SELL",
+      "owner": "Sandoval Brian E",
+      "role": "Director",
+      "value": 99904.15,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MED": [
+    {
+      "id": "0001213900-26-122629_0",
+      "direction": "BUY",
+      "owner": "Kiai Parsa",
+      "role": "Director",
+      "value": 104952.02,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-122629_2",
+      "direction": "BUY",
+      "owner": "Kiai Parsa",
+      "role": "Director",
+      "value": 996237.28,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
