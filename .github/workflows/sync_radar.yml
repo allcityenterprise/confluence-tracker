@@ -43,9 +43,9 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --soft origin/main
-          git add confluence_live.json trump_live.json triple_history.json health_state.json
+          git add confluence_live.json trump_live.json triple_history.json health_state.json insider_cache.json
           if ! git diff --staged --quiet; then
-            git commit -m "Auto-Sync: 30-min market confluence & triple signal tracker update [skip ci]"
+            git commit -m "Auto-Sync: 30-min market confluence & persistent 45d insider ledger [skip ci]"
             git push origin main
           else
             echo "No changes to commit."
