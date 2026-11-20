@@ -24,6 +24,7 @@ SEC_HEADERS = {
 CONFLUENCE_OUT = "confluence_live.json"
 TRUMP_OUT = "trump_live.json"
 TRIPLE_HISTORY_OUT = "triple_history.json"
+HEALTH_STATE_OUT = "health_state.json"
 LOOKBACK_DAYS = 45
 
 # Market Radar Calibrated Thresholds
@@ -47,7 +48,7 @@ NON_TICKERS = {
     "FILING", "STATUS", "ID", "CAP", "GAINS", "DIVIDEND", "NONE", "YES", "NO",
     "BOND", "NOTE", "BILL", "TREASURY", "FUND", "INDEX", "SP", "NYSE", "NASDAQ",
     "ST", "OP", "OT", "DC", "JT", "HN", "US", "UK", "EU", "Q1", "Q2", "Q3", "Q4",
-    "ADD", "REDUCE", "HOLD", "SOLD", "NONE", "NA"
+    "ADD", "REDUCE", "HOLD", "SOLD", "NA"
 }
 
 def cutoff_date():
@@ -109,20 +110,28 @@ def parse_pct_float(pct_str):
     m = re.search(r"([\d.]+)", str(pct_str))
     return float(m.group(1)) if m else 0.0
 
-def load_sec_cik_ticker_map():
+def load_sec_cik_and_name_maps():
     cik_map = {}
+    name_map = {}
     try:
         r = requests.get("https://www.sec.gov/files/company_tickers.json", headers=SEC_HEADERS, timeout=20)
         if r.status_code == 200:
             for _, entry in r.json().items():
                 cik_int = entry.get("cik_str")
                 sym = str(entry.get("ticker", "")).upper().strip()
+                title = str(entry.get("title", "")).upper().strip()
                 if cik_int is not None and sym and "." not in sym and "-" not in sym:
                     cik_padded = str(cik_int).zfill(10)
                     cik_map[cik_padded] = sym
+                    clean_title = re.sub(r"[^A-Z0-9 ]", "", title).strip()
+                    if clean_title and sym not in NON_TICKERS:
+                        name_map[clean_title] = sym
+                        first_two = " ".join(clean_title.split()[:2])
+                        if len(first_two) >= 6 and first_two not in name_map:
+                            name_map[first_two] = sym
     except Exception as e:
         print(f"[SEC CIK Map] Error: {e}")
-    return cik_map
+    return cik_map, name_map
 
 def resolve_ticker_meta(ticker):
     clean = ticker.strip().upper().replace("^", "")
@@ -185,7 +194,7 @@ def fetch_yahoo_price_series(ticker, start_date_str):
     return None, []
 
 # ==============================================================================
-# PILLAR 1: CONGRESSIONAL PTRs
+# PILLAR 1: CONGRESSIONAL PTRs (HOUSE CLERK ZIP + SENATE eFD WITH RETRY)
 # ==============================================================================
 def scrape_house_clerk_ptrs():
     raw_entries = {}
@@ -220,7 +229,7 @@ def scrape_house_clerk_ptrs():
                 recent_ptrs.append((dt, f"{first} {last}".strip(), doc_id, filing_date))
 
         recent_ptrs.sort(key=lambda x: x[0], reverse=True)
-        for _, rep_name, doc_id, f_date in recent_ptrs[:80]:
+        for _, rep_name, doc_id, f_date in recent_ptrs[:140]:
             pdf_url = f"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{current_year}/{doc_id}.pdf"
             try:
                 pr = requests.get(pdf_url, headers=HEADERS, timeout=10)
@@ -269,116 +278,122 @@ def scrape_house_clerk_ptrs():
 
 def scrape_senate_efd_ptrs():
     raw_entries = {}
-    session = requests.Session()
-    session.headers.update(HEADERS)
     home_url = "https://efdsearch.senate.gov/search/home/"
     search_url = "https://efdsearch.senate.gov/search/"
     data_url = "https://efdsearch.senate.gov/search/report/data/"
 
-    try:
-        r1 = session.get(home_url, timeout=12)
-        if r1.status_code != 200:
-            return raw_entries
-        soup = BeautifulSoup(r1.text, "lxml")
-        csrf_input = soup.find("input", {"name": "csrfmiddlewaretoken"})
-        if not csrf_input:
-            return raw_entries
-        csrf_token = csrf_input.get("value", "")
-
-        session.post(
-            home_url,
-            data={"prohibition_agreement": "1", "csrfmiddlewaretoken": csrf_token},
-            headers={"Referer": home_url},
-            timeout=12
-        )
-        csrf_cookie = session.cookies.get("csrftoken", csrf_token)
-        start_str = cutoff_date().strftime("%m/%d/%Y 00:00:00")
-        end_str = datetime.datetime.now(datetime.timezone.utc).strftime("%m/%d/%Y 23:59:59")
-
-        payload = {
-            "draw": "1",
-            "start": "0",
-            "length": "60",
-            "report_types": "[11]",
-            "filer_types": "[]",
-            "submitted_start_date": start_str,
-            "submitted_end_date": end_str,
-            "candidate_state": "",
-            "senator_state": "",
-            "office_id": "",
-            "first_name": "",
-            "last_name": ""
-        }
-        r2 = session.post(
-            data_url,
-            data=payload,
-            headers={
-                "Referer": search_url,
-                "X-CSRFToken": csrf_cookie,
-                "X-Requested-With": "XMLHttpRequest"
-            },
-            timeout=15
-        )
-        if r2.status_code != 200:
-            return raw_entries
-
-        rows = r2.json().get("data", [])
-        for row in rows[:45]:
-            if len(row) < 5:
+    for attempt in range(2):
+        try:
+            session = requests.Session()
+            session.headers.update(HEADERS)
+            r1 = session.get(home_url, timeout=12)
+            if r1.status_code != 200:
+                time.sleep(1.5)
                 continue
-            sen_name = f"{BeautifulSoup(row[0], 'lxml').get_text(strip=True)} {BeautifulSoup(row[1], 'lxml').get_text(strip=True)}".strip()
-            link_tag = BeautifulSoup(row[3], "lxml").find("a")
-            f_date = BeautifulSoup(row[4], "lxml").get_text(strip=True)
-            if not link_tag or not within_window(f_date):
+            soup = BeautifulSoup(r1.text, "lxml")
+            csrf_input = soup.find("input", {"name": "csrfmiddlewaretoken"})
+            if not csrf_input:
+                time.sleep(1.5)
+                continue
+            csrf_token = csrf_input.get("value", "")
+
+            session.post(
+                home_url,
+                data={"prohibition_agreement": "1", "csrfmiddlewaretoken": csrf_token},
+                headers={"Referer": home_url},
+                timeout=12
+            )
+            csrf_cookie = session.cookies.get("csrftoken", csrf_token)
+            start_str = cutoff_date().strftime("%m/%d/%Y 00:00:00")
+            end_str = datetime.datetime.now(datetime.timezone.utc).strftime("%m/%d/%Y 23:59:59")
+
+            payload = {
+                "draw": "1",
+                "start": "0",
+                "length": "80",
+                "report_types": "[11]",
+                "filer_types": "[]",
+                "submitted_start_date": start_str,
+                "submitted_end_date": end_str,
+                "candidate_state": "",
+                "senator_state": "",
+                "office_id": "",
+                "first_name": "",
+                "last_name": ""
+            }
+            r2 = session.post(
+                data_url,
+                data=payload,
+                headers={
+                    "Referer": search_url,
+                    "X-CSRFToken": csrf_cookie,
+                    "X-Requested-With": "XMLHttpRequest"
+                },
+                timeout=15
+            )
+            if r2.status_code != 200:
+                time.sleep(1.5)
                 continue
 
-            href = link_tag.get("href", "")
-            if "/ptr/" not in href:
-                continue
-            report_url = f"https://efdsearch.senate.gov{href}" if href.startswith("/") else href
-            try:
-                rr = session.get(report_url, timeout=10)
-                if rr.status_code != 200:
+            rows = r2.json().get("data", [])
+            for row in rows[:60]:
+                if len(row) < 5:
                     continue
-                rsoup = BeautifulSoup(rr.text, "lxml")
-                table = rsoup.find("table")
-                if not table:
+                sen_name = f"{BeautifulSoup(row[0], 'lxml').get_text(strip=True)} {BeautifulSoup(row[1], 'lxml').get_text(strip=True)}".strip()
+                link_tag = BeautifulSoup(row[3], "lxml").find("a")
+                f_date = BeautifulSoup(row[4], "lxml").get_text(strip=True)
+                if not link_tag or not within_window(f_date):
                     continue
-                for tr in table.find_all("tr")[1:]:
-                    cols = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-                    if len(cols) < 8:
-                        continue
-                    raw_ticker = cols[3].strip().upper()
-                    tx_type = cols[6].strip().upper()
-                    amount_col = cols[7].strip()
 
-                    min_val, amount_label = parse_dollar_min(amount_col)
-                    if min_val < TRUMP_CONGRESS_MIN:
+                href = link_tag.get("href", "")
+                if "/ptr/" not in href:
+                    continue
+                report_url = f"https://efdsearch.senate.gov{href}" if href.startswith("/") else href
+                try:
+                    rr = session.get(report_url, timeout=10)
+                    if rr.status_code != 200:
                         continue
+                    rsoup = BeautifulSoup(rr.text, "lxml")
+                    table = rsoup.find("table")
+                    if not table:
+                        continue
+                    for tr in table.find_all("tr")[1:]:
+                        cols = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
+                        if len(cols) < 8:
+                            continue
+                        raw_ticker = cols[3].strip().upper()
+                        tx_type = cols[6].strip().upper()
+                        amount_col = cols[7].strip()
 
-                    if not raw_ticker or raw_ticker in ("--", "N/A") or len(raw_ticker) > 5 or not raw_ticker.isalpha():
-                        continue
-                    if raw_ticker in NON_TICKERS:
-                        continue
-                    if "PURCHASE" in tx_type:
-                        direction = "BUY"
-                    elif "SALE" in tx_type:
-                        direction = "SELL"
-                    else:
-                        continue
-                    raw_entries.setdefault(raw_ticker, []).append({
-                        "chamber": "Senate",
-                        "politician": sen_name,
-                        "direction": direction,
-                        "amount": amount_label,
-                        "min_val": min_val,
-                        "date": f_date,
-                        "doc_id": href.split("/")[-2] if "/" in href else "eFD"
-                    })
-            except Exception:
-                continue
-    except Exception as e:
-        print(f"[Senate eFD] Error: {e}")
+                        min_val, amount_label = parse_dollar_min(amount_col)
+                        if min_val < TRUMP_CONGRESS_MIN:
+                            continue
+
+                        if not raw_ticker or raw_ticker in ("--", "N/A") or len(raw_ticker) > 5 or not raw_ticker.isalpha():
+                            continue
+                        if raw_ticker in NON_TICKERS:
+                            continue
+                        if "PURCHASE" in tx_type:
+                            direction = "BUY"
+                        elif "SALE" in tx_type:
+                            direction = "SELL"
+                        else:
+                            continue
+                        raw_entries.setdefault(raw_ticker, []).append({
+                            "chamber": "Senate",
+                            "politician": sen_name,
+                            "direction": direction,
+                            "amount": amount_label,
+                            "min_val": min_val,
+                            "date": f_date,
+                            "doc_id": href.split("/")[-2] if "/" in href else "eFD"
+                        })
+                except Exception:
+                    continue
+            break
+        except Exception as e:
+            print(f"[Senate eFD Attempt {attempt+1}] Error: {e}")
+            time.sleep(1.5)
 
     return raw_entries
 
@@ -427,10 +442,10 @@ def scrape_congressional_ptrs():
 
     market_congress = compile_congress_tier(combined, MKT_CONGRESS_MIN, ">= $50,001")
     trump_congress = compile_congress_tier(combined, TRUMP_CONGRESS_MIN, ">= $15,001")
-    return market_congress, trump_congress
+    return market_congress, trump_congress, len(house_sigs), len(senate_sigs)
 
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS (HTTPS OPENINSIDER + DIRECT SEC EDGAR FORM 4 FALLBACK)
+# PILLAR 2: CORPORATE INSIDERS (OPENINSIDER + OFFICIAL SEC EDGAR FORM 4 XML)
 # ==============================================================================
 def map_openinsider_headers(table):
     header_row = table.find("tr")
@@ -457,16 +472,12 @@ def map_openinsider_headers(table):
     return col_map
 
 def scrape_sec_edgar_form4_fallback(market_results, trump_results):
-    """
-    Direct SEC EDGAR Form 4 XML parser: guarantees Pillar 2 populates with official
-    C-suite open-market purchases/sales even if OpenInsider rate-limits GitHub Actions IPs.
-    """
     rss_url = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=4&company=&dateb=&owner=only&start=0&count=100&output=atom"
+    parsed_cnt = 0
     try:
         r = requests.get(rss_url, headers=SEC_HEADERS, timeout=20)
-        print(f"[SEC Form 4 Feed] HTTP {r.status_code}")
         if r.status_code != 200:
-            return
+            return parsed_cnt
 
         soup = BeautifulSoup(r.content, "xml")
         entries = soup.find_all("entry")
@@ -479,10 +490,8 @@ def scrape_sec_edgar_form4_fallback(market_results, trump_results):
             if "(Issuer)" in title and href and within_window(updated):
                 issuer_links.append((updated[:10], href))
 
-        print(f"[SEC Form 4 Feed] Found {len(issuer_links)} recent Issuer Form 4 filings; parsing top 45 XMLs...")
-        aggregated = {} # sym -> list of dicts
-
-        for f_date, index_url in issuer_links[:45]:
+        aggregated = {}
+        for f_date, index_url in issuer_links[:60]:
             try:
                 ir = requests.get(index_url, headers=SEC_HEADERS, timeout=10)
                 if ir.status_code != 200:
@@ -528,6 +537,7 @@ def scrape_sec_edgar_form4_fallback(market_results, trump_results):
                     if total_val < TRUMP_INSIDER_MIN:
                         continue
 
+                    parsed_cnt += 1
                     direction = "BUY" if tx_code == "P" else "SELL"
                     aggregated.setdefault(sym, []).append({
                         "direction": direction,
@@ -551,7 +561,6 @@ def scrape_sec_edgar_form4_fallback(market_results, trump_results):
             latest_dt = max(t["date"] for t in chosen)
             action_lbl = "P - Purchase" if direction == "BUY" else "S - Sale"
 
-            # Populate Trump Radar (>= $50K single or cluster)
             if sym not in trump_results and total_dollars >= TRUMP_INSIDER_MIN:
                 trump_results[sym] = {
                     "signal": direction,
@@ -559,7 +568,6 @@ def scrape_sec_edgar_form4_fallback(market_results, trump_results):
                     "proof": f"SEC EDGAR Form 4 XML (>= $50K) | Filing: {latest_dt}"
                 }
 
-            # Populate Market Radar (>= $100K cluster of 2+ insiders, or single >= $250K high-conviction block)
             if sym not in market_results and ((len(unique_owners) >= 2 and total_dollars >= MKT_INSIDER_CLUSTER_MIN) or total_dollars >= 250000):
                 grp_tag = f"{len(unique_owners)} insiders" if len(unique_owners) >= 2 else unique_owners[0]
                 market_results[sym] = {
@@ -569,6 +577,8 @@ def scrape_sec_edgar_form4_fallback(market_results, trump_results):
                 }
     except Exception as e:
         print(f"[SEC Form 4 Fallback] Error: {e}")
+
+    return parsed_cnt
 
 def scrape_openinsider():
     market_results = {}
@@ -586,7 +596,6 @@ def scrape_openinsider():
     for direction, url in cluster_endpoints:
         try:
             r = oi_session.get(url, timeout=15)
-            print(f"[OpenInsider Cluster {direction}] HTTP {r.status_code}")
             if r.status_code != 200:
                 time.sleep(1.5)
                 continue
@@ -643,7 +652,6 @@ def scrape_openinsider():
     for direction, url in single_endpoints:
         try:
             r = oi_session.get(url, timeout=15)
-            print(f"[OpenInsider Single {direction}] HTTP {r.status_code}")
             if r.status_code != 200:
                 time.sleep(1.5)
                 continue
@@ -693,20 +701,129 @@ def scrape_openinsider():
             print(f"[OpenInsider Single {direction}] Error: {e}")
         time.sleep(1.5)
 
-    # Always supplement with official SEC EDGAR Form 4 XML feed so Pillar 2 never goes empty
-    scrape_sec_edgar_form4_fallback(market_results, trump_results)
-
-    print(f"[Pillar 2 Summary] Market Insiders ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Insiders ({len(trump_results)})")
-    return market_results, trump_results
+    sec_f4_cnt = scrape_sec_edgar_form4_fallback(market_results, trump_results)
+    return market_results, trump_results, sec_f4_cnt
 
 # ==============================================================================
-# PILLAR 3: INSTITUTIONAL WHALES
+# PILLAR 3: INSTITUTIONAL WHALES (SEC 13D/13G + DATAROMA + DIRECT SEC 13F-HR XML)
 # ==============================================================================
+def scrape_sec_direct_13f_fallback(name_map, market_results, trump_results):
+    superinvestor_ciks = [
+        ("0001067983", "Berkshire Hathaway (Warren Buffett)"),
+        ("0001336528", "Pershing Square (Bill Ackman)"),
+        ("0001061768", "Baupost Group (Seth Klarman)"),
+        ("0001656456", "Appaloosa Management (David Tepper)"),
+        ("0001536411", "Duquesne Family Office (Stanley Druckenmiller)"),
+        ("0001649339", "Scion Asset Management (Michael Burry)"),
+        ("0001135730", "Coatue Management (Philippe Laffont)"),
+        ("0001079114", "Greenlight Capital (David Einhorn)"),
+        ("0001647251", "TCI Fund Management (Chris Hohn)"),
+        ("0001603466", "Viking Global Investors (Andreas Halvorsen)")
+    ]
+
+    matched_13f = 0
+    for cik_padded, mgr_label in superinvestor_ciks:
+        try:
+            sub_url = f"https://data.sec.gov/submissions/CIK{cik_padded}.json"
+            r = requests.get(sub_url, headers=SEC_HEADERS, timeout=15)
+            time.sleep(0.15)
+            if r.status_code != 200:
+                continue
+
+            recent = r.json().get("filings", {}).get("recent", {})
+            forms = recent.get("form", [])
+            dates = recent.get("filingDate", [])
+            acc_nums = recent.get("accessionNumber", [])
+
+            target_acc = None
+            target_date = None
+            for f_code, f_date, acc in zip(forms[:20], dates[:20], acc_nums[:20]):
+                if f_code in ("13F-HR", "13F-HR/A") and within_window(f_date):
+                    target_acc = acc
+                    target_date = f_date
+                    break
+
+            if not target_acc:
+                continue
+
+            cik_int_str = str(int(cik_padded))
+            acc_no_dash = target_acc.replace("-", "")
+            idx_url = f"https://www.sec.gov/Archives/edgar/data/{cik_int_str}/{acc_no_dash}/index.json"
+            ir = requests.get(idx_url, headers=SEC_HEADERS, timeout=12)
+            time.sleep(0.15)
+            if ir.status_code != 200:
+                continue
+
+            items = ir.json().get("directory", {}).get("item", [])
+            info_xml = None
+            for it in items:
+                fname = it.get("name", "")
+                if fname.endswith(".xml") and "primary" not in fname.lower():
+                    info_xml = fname
+                    break
+
+            if not info_xml:
+                continue
+
+            xml_url = f"https://www.sec.gov/Archives/edgar/data/{cik_int_str}/{acc_no_dash}/{info_xml}"
+            xr = requests.get(xml_url, headers=SEC_HEADERS, timeout=15)
+            time.sleep(0.15)
+            if xr.status_code != 200:
+                continue
+
+            root = ET.fromstring(xr.content)
+            for elem in root.iter():
+                if "}" in elem.tag:
+                    elem.tag = elem.tag.split("}", 1)[1]
+
+            holdings = []
+            total_aum_dollars = 0
+            for info in root.findall(".//infoTable"):
+                issuer = (info.findtext("nameOfIssuer") or "").upper().strip()
+                val_raw = float(info.findtext("value") or 0)
+                holdings.append((issuer, val_raw))
+                total_aum_dollars += val_raw
+
+            if total_aum_dollars <= 0:
+                continue
+            scale = 1000.0 if total_aum_dollars < 50_000_000 else 1.0
+            total_aum_dollars *= scale
+
+            for issuer, raw_v in holdings:
+                dollars = raw_v * scale
+                pct_port = (dollars / total_aum_dollars) * 100.0
+                if dollars < TRUMP_WHALE_13F_MIN and pct_port < TRUMP_WHALE_PCT_MIN:
+                    continue
+
+                clean_iss = re.sub(r"[^A-Z0-9 ]", "", issuer).strip()
+                sym = name_map.get(clean_iss) or name_map.get(" ".join(clean_iss.split()[:2]))
+                if not sym or sym in NON_TICKERS:
+                    continue
+
+                matched_13f += 1
+                if (dollars >= MKT_WHALE_13F_MIN or pct_port >= MKT_WHALE_PCT_MIN) and sym not in market_results:
+                    market_results[sym] = {
+                        "signal": "BUY",
+                        "detail": f"[Threshold: >= $10M or >= 1.0% Portfolio] {mgr_label} reported ${dollars:,.0f} stake ({pct_port:.2f}% of portfolio) on Form 13F-HR (Filed {target_date}).",
+                        "proof": f"SEC EDGAR Form 13F-HR XML (>= $10M or 1%+) | CIK {cik_padded}"
+                    }
+
+                if (dollars >= TRUMP_WHALE_13F_MIN or pct_port >= TRUMP_WHALE_PCT_MIN) and sym not in trump_results:
+                    trump_results[sym] = {
+                        "signal": "BUY",
+                        "detail": f"[Threshold: >= $2M or >= 0.5% Portfolio] {mgr_label} reported ${dollars:,.0f} stake ({pct_port:.2f}% of portfolio) on Form 13F-HR (Filed {target_date}).",
+                        "proof": f"SEC EDGAR Form 13F-HR XML (>= $2M or 0.5%+) | CIK {cik_padded}"
+                    }
+        except Exception as e:
+            print(f"[SEC 13F Direct {cik_padded}] Error: {e}")
+
+    return matched_13f
+
 def scrape_whales():
     market_results = {}
     trump_results = {}
 
-    cik_ticker_map = load_sec_cik_ticker_map()
+    cik_ticker_map, name_ticker_map = load_sec_cik_and_name_maps()
     time.sleep(0.25)
 
     for form_type in ("SCHEDULE 13D", "SCHEDULE 13G"):
@@ -821,7 +938,8 @@ def scrape_whales():
         except Exception:
             continue
 
-    return market_results, trump_results
+    sec_13f_cnt = scrape_sec_direct_13f_fallback(name_ticker_map, market_results, trump_results)
+    return market_results, trump_results, sec_13f_cnt
 
 # ==============================================================================
 # TRIPLE SIGNAL PERSISTENT DAILY PRICE TRACKER & ROUND-TRIP DETECTOR
@@ -837,10 +955,15 @@ def load_triple_history():
             pass
     return {}
 
-def update_triple_signal_history(universe, trump_universe, history, old_universe):
+def update_triple_signal_history(universe, trump_universe, history, old_universe, old_trump_universe):
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    old_scores = {item["Ticker"]: item.get("NetScore", 0) for item in old_universe}
+    old_scores = {}
+    for item in old_trump_universe + old_universe:
+        sym = item["Ticker"]
+        sc = item.get("NetScore", 0)
+        if sym not in old_scores or abs(sc) > abs(old_scores[sym]):
+            old_scores[sym] = sc
 
     current_triples = {}
     for item in trump_universe + universe:
@@ -1106,12 +1229,20 @@ def build_trump_universe(trump_congress, trump_insiders, trump_whales):
     return output
 
 # ==============================================================================
-# MASTER UNIVERSE BUILDER & TELEGRAM DISPATCHER
+# MASTER UNIVERSE BUILDER, HEALTH WATCHDOG & TELEGRAM DISPATCHER
 # ==============================================================================
 def build_master_universe():
-    mkt_congress, trump_congress = scrape_congressional_ptrs()
-    mkt_insiders, trump_insiders = scrape_openinsider()
-    mkt_whales, trump_whales = scrape_whales()
+    mkt_congress, trump_congress, house_cnt, senate_cnt = scrape_congressional_ptrs()
+    mkt_insiders, trump_insiders, sec_f4_cnt = scrape_openinsider()
+    mkt_whales, trump_whales, sec_13f_cnt = scrape_whales()
+
+    health_metrics = {
+        "pillar_1_congress": len(mkt_congress) + len(trump_congress),
+        "pillar_2_insiders": len(mkt_insiders) + len(trump_insiders),
+        "pillar_3_whales": len(mkt_whales) + len(trump_whales),
+        "details": f"House:{house_cnt} | Senate:{senate_cnt} | Form4:{sec_f4_cnt} | 13F:{sec_13f_cnt}"
+    }
+    print(f"[HEALTH CHECK] {health_metrics}")
 
     all_tickers = set(mkt_congress.keys()) | set(mkt_insiders.keys()) | set(mkt_whales.keys())
     score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
@@ -1160,7 +1291,7 @@ def build_master_universe():
         })
 
     trump_universe = build_trump_universe(trump_congress, trump_insiders, trump_whales)
-    return universe, trump_universe
+    return universe, trump_universe, health_metrics
 
 def format_pillar_lines(item):
     p1 = item.get("Quiver_Detail") or item.get("OGE_Detail", "")
@@ -1168,7 +1299,7 @@ def format_pillar_lines(item):
     p3 = item.get("Whale_Detail", "")
     return f"• Congress/Gov: {p1}\n• Insiders/Trust: {p2}\n• Whales: {p3}"
 
-def send_telegram_alerts(newly_opened_triples, completed_round_trips):
+def send_telegram_alerts(newly_opened_triples, completed_round_trips, health_warnings):
     bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not bot_token or not chat_id:
@@ -1202,6 +1333,9 @@ def send_telegram_alerts(newly_opened_triples, completed_round_trips):
             f"{format_pillar_lines(op['item'])}"
         )
 
+    for hw in health_warnings:
+        sections.append(f"⚠️ *Radar Health Watchdog:* {hw}")
+
     if sections:
         msg = "📡 *Market Confluence Radar Alert*\n\n" + "\n\n".join(sections)
         try:
@@ -1214,20 +1348,47 @@ def send_telegram_alerts(newly_opened_triples, completed_round_trips):
             print(f"[Telegram] Send error: {e}")
 
 def main():
-    old_universe = []
+    old_universe, old_trump_universe = [], []
     if os.path.exists(CONFLUENCE_OUT):
         try:
             with open(CONFLUENCE_OUT, "r") as f:
                 old_universe = json.load(f)
         except Exception:
             pass
+    if os.path.exists(TRUMP_OUT):
+        try:
+            with open(TRUMP_OUT, "r") as f:
+                old_trump_universe = json.load(f)
+        except Exception:
+            pass
+
+    prev_health = {}
+    if os.path.exists(HEALTH_STATE_OUT):
+        try:
+            with open(HEALTH_STATE_OUT, "r") as f:
+                prev_health = json.load(f)
+        except Exception:
+            pass
 
     history = load_triple_history()
-    new_universe, trump_universe = build_master_universe()
+    new_universe, trump_universe, health_metrics = build_master_universe()
+
+    health_warnings = []
+    for p_key, label in [
+        ("pillar_1_congress", "Pillar 1 (Congress)"),
+        ("pillar_2_insiders", "Pillar 2 (Corporate Insiders)"),
+        ("pillar_3_whales", "Pillar 3 (Institutional Whales)")
+    ]:
+        if health_metrics[p_key] == 0 and prev_health.get(p_key, -1) == 0 and not prev_health.get(f"{p_key}_alerted", False):
+            health_warnings.append(f"{label} returned 0 signals on 2 consecutive sweeps ({health_metrics['details']}).")
+            health_metrics[f"{p_key}_alerted"] = True
+        elif health_metrics[p_key] > 0:
+            health_metrics[f"{p_key}_alerted"] = False
+
     history, newly_opened_triples, completed_round_trips = update_triple_signal_history(
-        new_universe, trump_universe, history, old_universe
+        new_universe, trump_universe, history, old_universe, old_trump_universe
     )
-    send_telegram_alerts(newly_opened_triples, completed_round_trips)
+    send_telegram_alerts(newly_opened_triples, completed_round_trips, health_warnings)
 
     with open(CONFLUENCE_OUT, "w") as f:
         json.dump(new_universe, f, indent=2)
@@ -1235,10 +1396,12 @@ def main():
         json.dump(trump_universe, f, indent=2)
     with open(TRIPLE_HISTORY_OUT, "w") as f:
         json.dump(history, f, indent=2)
+    with open(HEALTH_STATE_OUT, "w") as f:
+        json.dump(health_metrics, f, indent=2)
 
     print(
         f"Sync complete: {len(new_universe)} market tickers, {len(trump_universe)} Trump radar tickers, "
-        f"{len(history)} active triple trackers ({len(completed_round_trips)} round-trips closed)."
+        f"{len(history)} active triple trackers."
     )
 
 if __name__ == "__main__":
