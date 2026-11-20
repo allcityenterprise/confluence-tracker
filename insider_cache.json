@@ -512,5 +512,17 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "NXG": [
+    {
+      "id": "0001409147-26-000001_0",
+      "direction": "BUY",
+      "owner": "Bruce Brian R",
+      "role": "Director",
+      "value": 50326.88,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
