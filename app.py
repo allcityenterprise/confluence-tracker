@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import altair as alt
 import datetime
 import requests
 import json
@@ -246,23 +247,22 @@ st.markdown("""
         margin-bottom: 12px;
         font-size: 0.9rem;
     }
-    .tracker-banner {
-        background-color: rgba(16, 185, 129, 0.08);
-        border: 1px solid rgba(16, 185, 129, 0.35);
-        border-radius: 6px;
+    .tracker-stats-panel {
+        background-color: var(--secondary-background-color);
+        border: 1px solid rgba(128, 128, 128, 0.25);
+        border-radius: 8px;
         padding: 10px 14px;
-        margin-top: 10px;
-        margin-bottom: 6px;
-        font-size: 0.88rem;
+        font-size: 0.84rem;
+        line-height: 1.55;
     }
     .roundtrip-banner {
         background-color: rgba(245, 158, 11, 0.1);
         border: 1px solid rgba(245, 158, 11, 0.35);
         border-radius: 6px;
-        padding: 8px 12px;
+        padding: 7px 12px;
         margin-top: 6px;
         margin-bottom: 6px;
-        font-size: 0.84rem;
+        font-size: 0.82rem;
     }
     .company-desc-box {
         background-color: rgba(128, 128, 128, 0.08);
@@ -523,7 +523,10 @@ def get_badge_and_card(score):
     return card, badge
 
 def render_triple_signal_chart(sym):
-    """Renders a clean day-to-day closing price line chart from signal entry until opposite triple fires."""
+    """
+    Renders a compact, centered day-to-day Altair line chart with discrete day markers,
+    dashed signal entry baseline, and interactive hover tooltips.
+    """
     trk = triple_history.get(sym)
     if not trk:
         return
@@ -539,21 +542,12 @@ def render_triple_signal_chart(sym):
     series = trk.get("daily_series", [])
     closed_prev = trk.get("closed_previous")
 
-    icon = "🟢" if direction == "TRIPLE BUY" else "🔴"
+    is_buy = direction == "TRIPLE BUY"
+    line_color = "#00B347" if is_buy else "#D72638"
+    icon = "🟢" if is_buy else "🔴"
     ret_color = "#00B347" if sig_ret >= 0 else "#D72638"
     sign_dlr = "+" if diff_dlr >= 0 else ""
     sign_ret = "+" if sig_ret >= 0 else ""
-
-    st.markdown(
-        f'<div class="tracker-banner">'
-        f'<b>{icon} {direction} Daily Performance Tracker (Active Until Opposite Triple Fires)</b><br>'
-        f'Signal Date: <b>{entry_date}</b> ({days_cnt}d elapsed) &nbsp;|&nbsp; '
-        f'Entry Price: <b>${entry_px:,.2f}</b> &nbsp;|&nbsp; '
-        f'Latest Price: <b>${curr_px:,.2f}</b> ({sign_dlr}${diff_dlr:,.2f} / {raw_pct:+.2f}%) &nbsp;|&nbsp; '
-        f'Strategy Return: <b style="color:{ret_color};">{sign_ret}{sig_ret:.2f}%</b>'
-        f'</div>',
-        unsafe_allow_html=True
-    )
 
     if closed_prev and isinstance(closed_prev, dict):
         rt_ret = float(closed_prev.get("round_trip_return_pct", 0.0))
@@ -564,11 +558,12 @@ def render_triple_signal_chart(sym):
             f'({closed_prev.get("entry_date")} @ ${float(closed_prev.get("entry_price", 0)):,.2f} &rarr; '
             f'{closed_prev.get("exit_date")} @ ${float(closed_prev.get("exit_price", 0)):,.2f}, '
             f'{closed_prev.get("days_held", 0)}d held) &nbsp;|&nbsp; '
-            f'Completed Round-Trip Return: <b>{rt_sign}{rt_ret:.2f}%</b>'
+            f'Completed Return: <b>{rt_sign}{rt_ret:.2f}%</b>'
             f'</div>',
             unsafe_allow_html=True
         )
 
+    # Deduplicate to strictly 1 daily point per trading date (YYYY-MM-DD)
     daily_map = {}
     for pt in series:
         d_key = str(pt.get("date", ""))[:10]
@@ -580,25 +575,126 @@ def render_triple_signal_chart(sym):
 
     sorted_days = sorted(daily_map.items())
 
-    if len(sorted_days) == 1:
-        d0, c0 = sorted_days[0]
+    plot_rows = []
+    for idx, (d_str, close_val) in enumerate(sorted_days):
+        dlr_chg = round(close_val - entry_px, 2)
+        pct_chg = round(((close_val - entry_px) / entry_px) * 100, 2) if entry_px > 0 else 0.0
+        strat_pct = pct_chg if is_buy else round(-pct_chg, 2)
+        plot_rows.append({
+            "DayLabel": f"Day {idx} ({d_str[5:]})",
+            "Date": d_str,
+            "Close": round(close_val, 2),
+            "Entry": round(entry_px, 2),
+            "MoveDollar": f"{'+' if dlr_chg >= 0 else ''}${dlr_chg:,.2f}",
+            "StrategyReturn": f"{'+' if strat_pct >= 0 else ''}{strat_pct:.2f}%"
+        })
+
+    # If only 1 day exists so far, add a Start anchor point so the line sits cleanly in the middle
+    if len(plot_rows) == 1:
+        r0 = plot_rows[0]
         plot_rows = [
-            {"Day": f"{d0} (Entry)", "Daily Close ($)": entry_px, "Entry Baseline ($)": entry_px},
-            {"Day": f"{d0} (Latest)", "Daily Close ($)": c0, "Entry Baseline ($)": entry_px},
-        ]
-    else:
-        plot_rows = [
-            {"Day": d_str, "Daily Close ($)": close_val, "Entry Baseline ($)": entry_px}
-            for d_str, close_val in sorted_days
+            {
+                "DayLabel": f"Entry ({r0['Date'][5:]})",
+                "Date": r0["Date"],
+                "Close": round(entry_px, 2),
+                "Entry": round(entry_px, 2),
+                "MoveDollar": "$0.00",
+                "StrategyReturn": "0.00%"
+            },
+            {
+                "DayLabel": f"Latest ({r0['Date'][5:]})",
+                "Date": r0["Date"],
+                "Close": r0["Close"],
+                "Entry": round(entry_px, 2),
+                "MoveDollar": r0["MoveDollar"],
+                "StrategyReturn": r0["StrategyReturn"]
+            }
         ]
 
-    chart_df = pd.DataFrame(plot_rows).set_index("Day")
-    st.line_chart(
-        chart_df[["Daily Close ($)", "Entry Baseline ($)"]],
-        color=["#00B347" if direction == "TRIPLE BUY" else "#D72638", "#6B7280"],
-        height=220,
-        use_container_width=True
-    )
+    chart_df = pd.DataFrame(plot_rows)
+
+    # Center the line vertically inside the chart with generous symmetric padding around Entry & Close
+    all_vals = list(chart_df["Close"]) + [entry_px]
+    min_v, max_v = min(all_vals), max(all_vals)
+    spread = max(max_v - min_v, entry_px * 0.04) # At least +/- 2% vertical breathing room
+    mid_v = (min_v + max_v) / 2.0
+    y_min = round(mid_v - spread * 0.85, 2)
+    y_max = round(mid_v + spread * 0.85, 2)
+
+    st.markdown("<div style='margin-top:8px;'></div>", unsafe_allow_html=True)
+    chart_col, stats_col = st.columns([2.2, 1.3])
+
+    with chart_col:
+        base = alt.Chart(chart_df).encode(
+            x=alt.X(
+                "DayLabel:N",
+                sort=None,
+                title=None,
+                axis=alt.Axis(labelAngle=0, labelFontSize=11, ticks=False, domainColor="rgba(128,128,128,0.3)")
+            ),
+            y=alt.Y(
+                "Close:Q",
+                title="Price ($)",
+                scale=alt.Scale(domain=[y_min, y_max], zero=False),
+                axis=alt.Axis(format="$,.2f", tickCount=4, labelFontSize=10, titleFontSize=11, gridColor="rgba(128,128,128,0.15)")
+            )
+        )
+
+        # Dashed gray horizontal reference line at Signal Entry Price
+        entry_rule = alt.Chart(pd.DataFrame({"Entry": [entry_px]})).mark_rule(
+            color="#8b949e",
+            strokeDash=[4, 4],
+            strokeWidth=1.4
+        ).encode(y="Entry:Q")
+
+        # Soft translucent area fill under the price curve
+        area = base.mark_area(
+            color=line_color,
+            opacity=0.10,
+            interpolate="monotone"
+        ).encode(
+            y=alt.Y("Close:Q", scale=alt.Scale(domain=[y_min, y_max], zero=False)),
+            y2=alt.value(125)
+        )
+
+        # Main price line
+        line = base.mark_line(
+            color=line_color,
+            strokeWidth=2.5,
+            interpolate="monotone"
+        )
+
+        # Discrete day points with rich hover-over tooltip
+        points = base.mark_circle(
+            color=line_color,
+            size=65,
+            opacity=1.0,
+            stroke="#ffffff",
+            strokeWidth=1.2
+        ).encode(
+            tooltip=[
+                alt.Tooltip("Date:N", title="Trading Date"),
+                alt.Tooltip("Close:Q", title="Close Price", format="$,.2f"),
+                alt.Tooltip("Entry:Q", title="Signal Entry", format="$,.2f"),
+                alt.Tooltip("MoveDollar:N", title="Price Change"),
+                alt.Tooltip("StrategyReturn:N", title="Signal Return")
+            ]
+        )
+
+        layered = (entry_rule + area + line + points).properties(height=125).configure_view(strokeWidth=0)
+        st.altair_chart(layered, use_container_width=True)
+
+    with stats_col:
+        st.markdown(
+            f'<div class="tracker-stats-panel">'
+            f'<b>{icon} {direction} Tracker</b> <span style="opacity:0.75;">(Day {days_cnt})</span><br>'
+            f'• Signal Date: <b>{entry_date}</b><br>'
+            f'• Entry Baseline: <b>${entry_px:,.2f}</b><br>'
+            f'• Latest Close: <b>${curr_px:,.2f}</b> ({sign_dlr}${diff_dlr:,.2f})<br>'
+            f'• Strategy Return: <b style="color:{ret_color};">{sign_ret}{sig_ret:.2f}%</b>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
 
 def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (STOCK Act)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F / 13D)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
     sym = item["Ticker"].replace("^", "")
