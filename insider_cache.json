@@ -1042,5 +1042,517 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "VRSK": [
+    {
+      "id": "0001193125-26-470452_0",
+      "direction": "SELL",
+      "owner": "Shavel Lee",
+      "role": "Chief Executive Officer",
+      "value": 1010350.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PFGC": [
+    {
+      "id": "0001193125-26-470450_0",
+      "direction": "SELL",
+      "owner": "Grant Kimberly",
+      "role": "Director",
+      "value": 83851.76,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SCSC": [
+    {
+      "id": "0001193125-26-470449_0",
+      "direction": "SELL",
+      "owner": "Smith Shana C",
+      "role": "Sr. EVP & Chief Legal Officer",
+      "value": 602470.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HRTG": [
+    {
+      "id": "0001469998-26-000016_0",
+      "direction": "SELL",
+      "owner": "JOHNS TIMOTHY E",
+      "role": "See Remarks",
+      "value": 107091.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VITL": [
+    {
+      "id": "0001193125-26-470435_0",
+      "direction": "SELL",
+      "owner": "OHAYER MATTHEW",
+      "role": "10% Owner",
+      "value": 223897.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KNOP": [
+    {
+      "id": "0001104659-26-130671_0",
+      "direction": "BUY",
+      "owner": "Seglem Trygve",
+      "role": "Director",
+      "value": 34863375.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RSKD": [
+    {
+      "id": "0001601099-26-000069_0",
+      "direction": "SELL",
+      "owner": "Shachar Erez",
+      "role": "Director",
+      "value": 221494.75,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CAR": [
+    {
+      "id": "0001566861-26-000010_0",
+      "direction": "SELL",
+      "owner": "Linnen Edward P",
+      "role": "EVP, Chief HR Officer",
+      "value": 362706.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001566861-26-000010_1",
+      "direction": "SELL",
+      "owner": "Linnen Edward P",
+      "role": "EVP, Chief HR Officer",
+      "value": 114676.52,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001566861-26-000010_2",
+      "direction": "SELL",
+      "owner": "Linnen Edward P",
+      "role": "EVP, Chief HR Officer",
+      "value": 218772.08,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001566861-26-000010_3",
+      "direction": "SELL",
+      "owner": "Linnen Edward P",
+      "role": "EVP, Chief HR Officer",
+      "value": 215107.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LEO": [
+    {
+      "id": "0001510281-26-000460_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 485007.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MTSI": [
+    {
+      "id": "0000904454-26-000638_0",
+      "direction": "SELL",
+      "owner": "Roth Ambra R.",
+      "role": "SVP, GC and Secretary",
+      "value": 130500.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-12",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FIG": [
+    {
+      "id": "0002073590-26-000039_0",
+      "direction": "SELL",
+      "owner": "Melwani Praveer",
+      "role": "CFO and Treasurer",
+      "value": 2147806.04,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002073590-26-000039_1",
+      "direction": "SELL",
+      "owner": "Melwani Praveer",
+      "role": "CFO and Treasurer",
+      "value": 353368.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ORKA": [
+    {
+      "id": "0000907654-26-000120_1",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 310360.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000120_2",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 284319.6,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000120_3",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 239986.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SAIL": [
+    {
+      "id": "0001917246-26-000016_0",
+      "direction": "SELL",
+      "owner": "REZVAN MITRA",
+      "role": "Chief Accounting Officer",
+      "value": 151317.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CSCO": [
+    {
+      "id": "0000858877-26-000200_0",
+      "direction": "SELL",
+      "owner": "Subaiya Thimaya K.",
+      "role": "EVP, Operations",
+      "value": 796081.3,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000200_1",
+      "direction": "SELL",
+      "owner": "Subaiya Thimaya K.",
+      "role": "EVP, Operations",
+      "value": 268878.96,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000200_2",
+      "direction": "SELL",
+      "owner": "Subaiya Thimaya K.",
+      "role": "EVP, Operations",
+      "value": 485533.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000200_3",
+      "direction": "SELL",
+      "owner": "Subaiya Thimaya K.",
+      "role": "EVP, Operations",
+      "value": 333318.66,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000200_4",
+      "direction": "SELL",
+      "owner": "Subaiya Thimaya K.",
+      "role": "EVP, Operations",
+      "value": 158016.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EQPT": [
+    {
+      "id": "0001628280-26-075309_0",
+      "direction": "BUY",
+      "owner": "Schlacks Jabbok",
+      "role": "Founder & CEO",
+      "value": 180364.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRMB": [
+    {
+      "id": "0001665364-26-000009_0",
+      "direction": "SELL",
+      "owner": "PAINTER ROBERT G",
+      "role": "President & CEO",
+      "value": 482580.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RGTI": [
+    {
+      "id": "0001123292-26-001551_0",
+      "direction": "SELL",
+      "owner": "Bestwick Andrew Joseph",
+      "role": "CHIEF TECHNOLOGY OFFICER",
+      "value": 219551.84,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001550_0",
+      "direction": "SELL",
+      "owner": "Rivas David",
+      "role": "CHIEF OPERATING OFFICER",
+      "value": 72148.16,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NXT": [
+    {
+      "id": "0000950103-26-017956_1",
+      "direction": "SELL",
+      "owner": "SHUGAR DANIEL S",
+      "role": "Chief Executive Officer",
+      "value": 2630841.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-017956_2",
+      "direction": "SELL",
+      "owner": "SHUGAR DANIEL S",
+      "role": "Chief Executive Officer",
+      "value": 123391.26,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBIO": [
+    {
+      "id": "0001743881-26-000045_0",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 345692.28,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000045_1",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 2372948.28,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000045_2",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 98318.15,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000045_3",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 678884.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000045_4",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 665977.55,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000045_5",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 118939.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INSM": [
+    {
+      "id": "0001401017-26-000004_2",
+      "direction": "SELL",
+      "owner": "Schaeffer Orlov S Nicole",
+      "role": "Chief People Strategy Officer",
+      "value": 13098772.94,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001401017-26-000004_3",
+      "direction": "SELL",
+      "owner": "Schaeffer Orlov S Nicole",
+      "role": "Chief People Strategy Officer",
+      "value": 1253183.64,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001401017-26-000004_4",
+      "direction": "SELL",
+      "owner": "Schaeffer Orlov S Nicole",
+      "role": "Chief People Strategy Officer",
+      "value": 333645.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLVT": [
+    {
+      "id": "0001764046-26-000128_0",
+      "direction": "SELL",
+      "owner": "Veinstein Bar",
+      "role": "President, A&G",
+      "value": 542208.54,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBOE": [
+    {
+      "id": "0001493848-26-000010_0",
+      "direction": "SELL",
+      "owner": "Froetscher Janet P",
+      "role": "Director",
+      "value": 525681.92,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IBP": [
+    {
+      "id": "0001628280-26-075301_0",
+      "direction": "SELL",
+      "owner": "THOMAS MICHAEL H",
+      "role": "Director",
+      "value": 136672.9,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GFF": [
+    {
+      "id": "0001628280-26-075300_0",
+      "direction": "SELL",
+      "owner": "SIGHT JAMES W",
+      "role": "Director",
+      "value": 311651.65,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GM": [
+    {
+      "id": "0001543655-26-000009_0",
+      "direction": "SELL",
+      "owner": "Jacobson Paul A",
+      "role": "Executive Vice President & CFO",
+      "value": 1180990.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PRMB": [
+    {
+      "id": "0001493152-26-053506_0",
+      "direction": "SELL",
+      "owner": "ORCP III DE TopCo GP, LLC",
+      "role": "10% Owner",
+      "value": 614873915.92,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-053505_0",
+      "direction": "SELL",
+      "owner": "Lee Tony W",
+      "role": "Director",
+      "value": 614873915.92,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
