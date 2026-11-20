@@ -468,5 +468,49 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "SEI": [
+    {
+      "id": "0001628280-26-075234_0",
+      "direction": "BUY",
+      "owner": "Ramachandran Kyle S.",
+      "role": "President",
+      "value": 159750.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075233_0",
+      "direction": "BUY",
+      "owner": "Brock Amanda M",
+      "role": "Co-Chief Executive Officer",
+      "value": 268900.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075232_0",
+      "direction": "BUY",
+      "owner": "Zartler William A",
+      "role": "Chairman and Co-CEO",
+      "value": 212440.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FSTR": [
+    {
+      "id": "0001228393-26-000012_0",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 193691.84,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
