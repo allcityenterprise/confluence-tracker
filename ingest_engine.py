@@ -47,7 +47,7 @@ NON_TICKERS = {
     "FILING", "STATUS", "ID", "CAP", "GAINS", "DIVIDEND", "NONE", "YES", "NO",
     "BOND", "NOTE", "BILL", "TREASURY", "FUND", "INDEX", "SP", "NYSE", "NASDAQ",
     "ST", "OP", "OT", "DC", "JT", "HN", "US", "UK", "EU", "Q1", "Q2", "Q3", "Q4",
-    "ADD", "REDUCE", "HOLD", "SOLD"
+    "ADD", "REDUCE", "HOLD", "SOLD", "NONE", "NA"
 }
 
 def cutoff_date():
@@ -430,7 +430,7 @@ def scrape_congressional_ptrs():
     return market_congress, trump_congress
 
 # ==============================================================================
-# PILLAR 2: CORPORATE INSIDERS
+# PILLAR 2: CORPORATE INSIDERS (HTTPS OPENINSIDER + DIRECT SEC EDGAR FORM 4 FALLBACK)
 # ==============================================================================
 def map_openinsider_headers(table):
     header_row = table.find("tr")
@@ -456,23 +456,144 @@ def map_openinsider_headers(table):
                 col_map["value"] = idx
     return col_map
 
+def scrape_sec_edgar_form4_fallback(market_results, trump_results):
+    """
+    Direct SEC EDGAR Form 4 XML parser: guarantees Pillar 2 populates with official
+    C-suite open-market purchases/sales even if OpenInsider rate-limits GitHub Actions IPs.
+    """
+    rss_url = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=4&company=&dateb=&owner=only&start=0&count=100&output=atom"
+    try:
+        r = requests.get(rss_url, headers=SEC_HEADERS, timeout=20)
+        print(f"[SEC Form 4 Feed] HTTP {r.status_code}")
+        if r.status_code != 200:
+            return
+
+        soup = BeautifulSoup(r.content, "xml")
+        entries = soup.find_all("entry")
+        issuer_links = []
+        for entry in entries:
+            title = entry.find("title").get_text(strip=True) if entry.find("title") else ""
+            updated = entry.find("updated").get_text(strip=True) if entry.find("updated") else ""
+            link_el = entry.find("link")
+            href = link_el.get("href", "") if link_el else ""
+            if "(Issuer)" in title and href and within_window(updated):
+                issuer_links.append((updated[:10], href))
+
+        print(f"[SEC Form 4 Feed] Found {len(issuer_links)} recent Issuer Form 4 filings; parsing top 45 XMLs...")
+        aggregated = {} # sym -> list of dicts
+
+        for f_date, index_url in issuer_links[:45]:
+            try:
+                ir = requests.get(index_url, headers=SEC_HEADERS, timeout=10)
+                if ir.status_code != 200:
+                    time.sleep(0.12)
+                    continue
+                isoup = BeautifulSoup(ir.text, "lxml")
+                xml_href = None
+                for a in isoup.find_all("a", href=True):
+                    h = a["href"]
+                    if h.endswith(".xml") and "xsl" not in h.lower():
+                        xml_href = f"https://www.sec.gov{h}" if h.startswith("/") else h
+                        break
+                if not xml_href:
+                    time.sleep(0.12)
+                    continue
+
+                xr = requests.get(xml_href, headers=SEC_HEADERS, timeout=10)
+                time.sleep(0.12)
+                if xr.status_code != 200:
+                    continue
+
+                root = ET.fromstring(xr.content)
+                sym = (root.findtext(".//issuerTradingSymbol") or "").strip().upper()
+                if not sym or not sym.isalpha() or len(sym) > 5 or sym in NON_TICKERS:
+                    continue
+
+                owner_name = (root.findtext(".//rptOwnerName") or "Insider").strip()
+                officer_title = (root.findtext(".//officerTitle") or "").strip()
+                is_director = (root.findtext(".//isDirector") or "").strip() in ("1", "true", "True")
+                role_label = officer_title if officer_title else ("Director" if is_director else "10% Owner")
+
+                for tx in root.findall(".//nonDerivativeTransaction"):
+                    tx_code = (tx.findtext(".//transactionCoding/transactionCode") or "").strip().upper()
+                    if tx_code not in ("P", "S"):
+                        continue
+                    shares_str = tx.findtext(".//transactionAmounts/transactionShares/value") or "0"
+                    price_str = tx.findtext(".//transactionAmounts/transactionPricePerShare/value") or "0"
+                    try:
+                        total_val = float(shares_str) * float(price_str)
+                    except Exception:
+                        total_val = 0.0
+
+                    if total_val < TRUMP_INSIDER_MIN:
+                        continue
+
+                    direction = "BUY" if tx_code == "P" else "SELL"
+                    aggregated.setdefault(sym, []).append({
+                        "direction": direction,
+                        "owner": owner_name,
+                        "role": role_label,
+                        "value": total_val,
+                        "date": f_date
+                    })
+            except Exception:
+                continue
+
+        for sym, trades in aggregated.items():
+            buys = [t for t in trades if t["direction"] == "BUY"]
+            sells = [t for t in trades if t["direction"] == "SELL"]
+            chosen = buys if len(buys) >= len(sells) else sells
+            if not chosen:
+                continue
+            direction = chosen[0]["direction"]
+            total_dollars = sum(t["value"] for t in chosen)
+            unique_owners = list(dict.fromkeys(f"{t['owner']} ({t['role']})" for t in chosen))
+            latest_dt = max(t["date"] for t in chosen)
+            action_lbl = "P - Purchase" if direction == "BUY" else "S - Sale"
+
+            # Populate Trump Radar (>= $50K single or cluster)
+            if sym not in trump_results and total_dollars >= TRUMP_INSIDER_MIN:
+                trump_results[sym] = {
+                    "signal": direction,
+                    "detail": f"[Threshold: >= $50K C-Suite Form 4] {', '.join(unique_owners[:2])} executed {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
+                    "proof": f"SEC EDGAR Form 4 XML (>= $50K) | Filing: {latest_dt}"
+                }
+
+            # Populate Market Radar (>= $100K cluster of 2+ insiders, or single >= $250K high-conviction block)
+            if sym not in market_results and ((len(unique_owners) >= 2 and total_dollars >= MKT_INSIDER_CLUSTER_MIN) or total_dollars >= 250000):
+                grp_tag = f"{len(unique_owners)} insiders" if len(unique_owners) >= 2 else unique_owners[0]
+                market_results[sym] = {
+                    "signal": direction,
+                    "detail": f"[Threshold: >= $100K Insider Commitment] SEC Form 4 ({grp_tag}): {action_lbl} totaling ${total_dollars:,.0f} (Filed {latest_dt}).",
+                    "proof": f"SEC EDGAR Form 4 XML (>= $100K) | Filing: {latest_dt}"
+                }
+    except Exception as e:
+        print(f"[SEC Form 4 Fallback] Error: {e}")
+
 def scrape_openinsider():
     market_results = {}
     trump_results = {}
 
+    oi_session = requests.Session()
+    oi_session.headers.update(HEADERS)
+    oi_session.headers["Referer"] = "https://openinsider.com/"
+
     cluster_endpoints = [
-        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
-        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
+        ("BUY", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"),
+        ("SELL", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=2&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1")
     ]
 
     for direction, url in cluster_endpoints:
         try:
-            r = requests.get(url, headers=HEADERS, timeout=15)
+            r = oi_session.get(url, timeout=15)
+            print(f"[OpenInsider Cluster {direction}] HTTP {r.status_code}")
             if r.status_code != 200:
+                time.sleep(1.5)
                 continue
             soup = BeautifulSoup(r.text, "lxml")
             table = soup.find("table", {"class": "tinytable"})
             if not table:
+                time.sleep(1.5)
                 continue
 
             cmap = map_openinsider_headers(table)
@@ -512,20 +633,24 @@ def scrape_openinsider():
                     }
         except Exception as e:
             print(f"[OpenInsider Cluster {direction}] Error: {e}")
+        time.sleep(1.5)
 
     single_endpoints = [
-        ("BUY", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
-        ("SELL", "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
+        ("BUY", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1"),
+        ("SELL", "https://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=45&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xs=1&vl=50&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=120&page=1")
     ]
 
     for direction, url in single_endpoints:
         try:
-            r = requests.get(url, headers=HEADERS, timeout=15)
+            r = oi_session.get(url, timeout=15)
+            print(f"[OpenInsider Single {direction}] HTTP {r.status_code}")
             if r.status_code != 200:
+                time.sleep(1.5)
                 continue
             soup = BeautifulSoup(r.text, "lxml")
             table = soup.find("table", {"class": "tinytable"})
             if not table:
+                time.sleep(1.5)
                 continue
 
             cmap = map_openinsider_headers(table)
@@ -566,7 +691,12 @@ def scrape_openinsider():
                     }
         except Exception as e:
             print(f"[OpenInsider Single {direction}] Error: {e}")
+        time.sleep(1.5)
 
+    # Always supplement with official SEC EDGAR Form 4 XML feed so Pillar 2 never goes empty
+    scrape_sec_edgar_form4_fallback(market_results, trump_results)
+
+    print(f"[Pillar 2 Summary] Market Insiders ({len(market_results)}): {list(market_results.keys())[:15]} | Trump Insiders ({len(trump_results)})")
     return market_results, trump_results
 
 # ==============================================================================
@@ -708,12 +838,6 @@ def load_triple_history():
     return {}
 
 def update_triple_signal_history(universe, trump_universe, history, old_universe):
-    """
-    - Starts tracking on the exact date & price when a ticker hits +3 (TRIPLE BUY) or -3 (TRIPLE SELL).
-    - Deduplicates Telegram alerts against BOTH triple_history.json AND previous confluence_live.json scores
-      so repeated 30-min sweeps NEVER spam duplicate alerts.
-    - Continues recording daily closing prices every day thereafter until the opposite triple fires.
-    """
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     old_scores = {item["Ticker"]: item.get("NetScore", 0) for item in old_universe}
@@ -779,7 +903,6 @@ def update_triple_signal_history(universe, trump_universe, history, old_universe
                     completed_round_trips.append(closed_summary)
                 else:
                     closed_summary = None
-                    # Only dispatch a new Telegram alert if it wasn't already at this exact triple score on the previous run
                     if prev_live_score != new_score:
                         newly_opened_triples.append({
                             "ticker": sym,
