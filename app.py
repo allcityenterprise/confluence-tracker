@@ -385,19 +385,22 @@ data = fetch_json_list(CONFLUENCE_FILE)
 trump_data = fetch_json_list(TRUMP_FILE)
 triple_history = fetch_triple_history()
 
+# Merge both radars keeping the strongest active signal per ticker for Search & Watchlists
 data_dict = {}
 for item in data:
     data_dict[item["Ticker"]] = item
 for t in trump_data:
-    if t["Ticker"] not in data_dict:
-        data_dict[t["Ticker"]] = {
-            "Ticker": t["Ticker"], "Name": t["Name"], "Ticker_Name": t.get("Ticker_Name", f"{t['Ticker']} - {t['Name']}"),
-            "Sector": t["Sector"], "Description": t["Description"],
-            "Quiver": t.get("OGE_Desk", "NEUTRAL"), "Quiver_Detail": t.get("OGE_Detail", ""), "Quiver_Proof": t.get("OGE_Proof", "OGE Stream"),
-            "OpenInsider": t.get("Trust_Form4", "NEUTRAL"), "OpenInsider_Detail": t.get("Trust_Detail", ""), "OpenInsider_Proof": t.get("Trust_Proof", "Form 4 Stream"),
-            "WhaleWisdom": t.get("Affiliated_Whales", "NEUTRAL"), "Whale_Detail": t.get("Whale_Detail", ""), "WhaleWisdom_Proof": t.get("Whale_Proof", "13F Stream"),
-            "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
-        }
+    sym = t["Ticker"]
+    normalized_t = {
+        "Ticker": sym, "Name": t["Name"], "Ticker_Name": t.get("Ticker_Name", f"{sym} - {t['Name']}"),
+        "Sector": t["Sector"], "Description": t["Description"],
+        "Quiver": t.get("OGE_Desk", "NEUTRAL"), "Quiver_Detail": t.get("OGE_Detail", ""), "Quiver_Proof": t.get("OGE_Proof", "OGE Stream"),
+        "OpenInsider": t.get("Trust_Form4", "NEUTRAL"), "OpenInsider_Detail": t.get("Trust_Detail", ""), "OpenInsider_Proof": t.get("Trust_Proof", "Form 4 Stream"),
+        "WhaleWisdom": t.get("Affiliated_Whales", "NEUTRAL"), "Whale_Detail": t.get("Whale_Detail", ""), "WhaleWisdom_Proof": t.get("Whale_Proof", "13F Stream"),
+        "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
+    }
+    if sym not in data_dict or abs(normalized_t["NetScore"]) > abs(data_dict[sym].get("NetScore", 0)):
+        data_dict[sym] = normalized_t
 
 for trk_sym, trk in triple_history.items():
     if trk_sym not in data_dict:
@@ -566,7 +569,6 @@ def render_triple_signal_chart(sym):
             unsafe_allow_html=True
         )
 
-    # Deduplicate to strictly 1 daily point per calendar date (YYYY-MM-DD)
     daily_map = {}
     for pt in series:
         d_key = str(pt.get("date", ""))[:10]
@@ -578,7 +580,6 @@ def render_triple_signal_chart(sym):
 
     sorted_days = sorted(daily_map.items())
 
-    # On Day 0 (only 1 trading date so far), plot Entry -> Latest so a line renders immediately
     if len(sorted_days) == 1:
         d0, c0 = sorted_days[0]
         plot_rows = [
@@ -772,7 +773,7 @@ if nav_selection == "🌐 Live Market Confluence Radar":
             """)
         with c_tool2:
             st.markdown("""
-            **👔 Pillar 2: Corporate Insiders (OpenInsider Form 4)**
+            **👔 Pillar 2: Corporate Insiders (OpenInsider & SEC Form 4)**
             * **Minimum Threshold:** **`$100,000+` combined cluster value** across multiple insiders (with at least **`$50,000+` per individual executive leg**).
             * **What We Hunt For:** Discretionary open-market Form 4 purchases (`P - Purchase`) or unscheduled sales (`S - Sale`) by C-suite officers and board directors—excluding automated 10b5-1 plans and stock compensation grants.
             * **Why This Filter:** Requiring multiple insiders to commit `$50K+` each (`$100K+` total) captures mid-cap and large-cap leadership conviction while filtering out token `$5,000–$15,000` buys.
