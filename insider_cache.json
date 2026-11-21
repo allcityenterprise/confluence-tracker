@@ -3678,5 +3678,37 @@
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
     }
+  ],
+  "BOLD": [
+    {
+      "id": "0001178579-26-000026_0",
+      "direction": "BUY",
+      "owner": "TANG KEVIN",
+      "role": "10% Owner",
+      "value": 53354.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178579-26-000026_1",
+      "direction": "BUY",
+      "owner": "TANG KEVIN",
+      "role": "10% Owner",
+      "value": 98262.57,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178579-26-000026_2",
+      "direction": "BUY",
+      "owner": "TANG KEVIN",
+      "role": "10% Owner",
+      "value": 92614.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
