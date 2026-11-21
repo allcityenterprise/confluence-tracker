@@ -2534,5 +2534,431 @@
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
     }
+  ],
+  "SNAP": [
+    {
+      "id": "0001193125-26-470644_0",
+      "direction": "SELL",
+      "owner": "Harris Ronan",
+      "role": "Chief Commercial Officer",
+      "value": 528870.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBRS": [
+    {
+      "id": "0001628280-26-075345_1",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 74948.01,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_6",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 79213.83,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_7",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 222618.06,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_8",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 508883.9,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_9",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 434751.59,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_10",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 140664.32,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_11",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 179587.47,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075345_12",
+      "direction": "SELL",
+      "owner": "Mallick Dhiraj",
+      "role": "Chief Operating Officer",
+      "value": 58005.48,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_1",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 123868.05,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_6",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 130797.24,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_7",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 367846.56,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_8",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 841188.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_9",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 718339.83,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_10",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 232497.48,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_11",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 296824.74,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075344_12",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 95831.06,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075343_7",
+      "direction": "SELL",
+      "owner": "Patel Yagnesh",
+      "role": "Chief Accounting Officer",
+      "value": 75124.98,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075343_8",
+      "direction": "SELL",
+      "owner": "Patel Yagnesh",
+      "role": "Chief Accounting Officer",
+      "value": 171512.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075343_9",
+      "direction": "SELL",
+      "owner": "Patel Yagnesh",
+      "role": "Chief Accounting Officer",
+      "value": 146720.21,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075343_11",
+      "direction": "SELL",
+      "owner": "Patel Yagnesh",
+      "role": "Chief Accounting Officer",
+      "value": 60649.74,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_1",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 155331.58,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_4",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 57669.04,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_6",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 163993.5,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_7",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 460989.72,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_8",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 1054019.2,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_9",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 900315.39,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_10",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 291362.44,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_11",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 372022.86,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075342_12",
+      "direction": "SELL",
+      "owner": "Feldman Andrew D.",
+      "role": "CEO, President",
+      "value": 120140.8,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GKOS": [
+    {
+      "id": "0001193125-26-470627_1",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 746573.85,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_2",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 348794.66,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_3",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 547037.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_4",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 129054.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_5",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 479846.03,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_6",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 283529.4,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_7",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 197843.52,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_8",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 269789.52,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_10",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 89302.56,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_11",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 243422.18,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_12",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 120733.6,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-470627_13",
+      "direction": "SELL",
+      "owner": "Thurman Alex R.",
+      "role": "SVP & CHIEF FINANCIAL OFFICER",
+      "value": 65960.16,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
