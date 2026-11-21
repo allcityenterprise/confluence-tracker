@@ -3710,5 +3710,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "REG": [
+    {
+      "id": "0000910606-26-000075_1",
+      "direction": "SELL",
+      "owner": "Devereaux Terah L",
+      "role": "Principal Accounting Officer",
+      "value": 109539.64,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
