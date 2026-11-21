@@ -3602,5 +3602,81 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "UPST": [
+    {
+      "id": "0001832808-26-000024_0",
+      "direction": "SELL",
+      "owner": "Datta Sanjay",
+      "role": "President, Capital& Enterprise",
+      "value": 139609.56,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558259-26-000024_0",
+      "direction": "SELL",
+      "owner": "Darling Scott",
+      "role": "Chief Legal Officer",
+      "value": 120142.96,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002124464-26-000015_0",
+      "direction": "SELL",
+      "owner": "Blankmeyer Andrea",
+      "role": "Chief Financial Officer",
+      "value": 55050.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832812-26-000016_0",
+      "direction": "BUY",
+      "owner": "Gu Paul",
+      "role": "Chief Executive Officer",
+      "value": 860065.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832805-26-000011_1",
+      "direction": "BUY",
+      "owner": "Girouard Dave",
+      "role": "Director",
+      "value": 950988.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NMIH": [
+    {
+      "id": "0001188413-26-000006_0",
+      "direction": "SELL",
+      "owner": "SCHEID STEVEN",
+      "role": "Director",
+      "value": 601351.33,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DK": [
+    {
+      "id": "0001615515-26-000034_0",
+      "direction": "SELL",
+      "owner": "Spiegel Reuven",
+      "role": "EVP, Delek Logistics",
+      "value": 657200.0,
+      "date": "2026-11-20",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
