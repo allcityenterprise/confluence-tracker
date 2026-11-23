@@ -3722,5 +3722,81 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "PCT": [
+    {
+      "id": "0001642974-26-000005_0",
+      "direction": "BUY",
+      "owner": "Coombs Daniel M",
+      "role": "Director",
+      "value": 88550.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GNL": [
+    {
+      "id": "0001104659-26-130799_0",
+      "direction": "BUY",
+      "owner": "Richardson Leon",
+      "role": "Director",
+      "value": 150238.13,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130797_0",
+      "direction": "BUY",
+      "owner": "Kravel Ori",
+      "role": "Chief Operating Officer",
+      "value": 50016.3,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130796_0",
+      "direction": "BUY",
+      "owner": "Weil Edward M Jr.",
+      "role": "CEO, President",
+      "value": 200221.28,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130792_0",
+      "direction": "BUY",
+      "owner": "Kabnick Lisa",
+      "role": "Director",
+      "value": 60400.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130790_0",
+      "direction": "BUY",
+      "owner": "Galloway Jesse Charles",
+      "role": "See Remarks",
+      "value": 96158.4,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRON": [
+    {
+      "id": "0001493152-26-053616_0",
+      "direction": "SELL",
+      "owner": "SUN Weike",
+      "role": "Director",
+      "value": 115072650.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
