@@ -3910,5 +3910,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "KMT": [
+    {
+      "id": "0001782435-26-000006_0",
+      "direction": "BUY",
+      "owner": "Chowbey Sanjay",
+      "role": "President and CEO",
+      "value": 64440.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
