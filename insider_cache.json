@@ -487,6 +487,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123095_0",
+      "direction": "BUY",
+      "owner": "Kiai Parsa",
+      "role": "Director",
+      "value": 75378.4,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "SEI": [
@@ -4017,6 +4027,26 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002028917-26-000006_0",
+      "direction": "BUY",
+      "owner": "Mariani Gustavo",
+      "role": "Vicepresident",
+      "value": 791467.73,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002028917-26-000006_1",
+      "direction": "BUY",
+      "owner": "Mariani Gustavo",
+      "role": "Vicepresident",
+      "value": 1248000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
     }
   ],
   "BULL": [
@@ -4028,6 +4058,18 @@
       "value": 90000.0,
       "date": "2026-11-23",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WMB": [
+    {
+      "id": "0001405444-26-000008_0",
+      "direction": "BUY",
+      "owner": "Turner Robb E",
+      "role": "Director",
+      "value": 646500.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
   ]
