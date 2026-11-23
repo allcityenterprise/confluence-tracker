@@ -3944,5 +3944,27 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "ZIM": [
+    {
+      "id": "0001976408-26-000961_0",
+      "direction": "SELL",
+      "owner": "Nativ Noam",
+      "role": "EVP General Counsel",
+      "value": 218270.5,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000960_0",
+      "direction": "SELL",
+      "owner": "SEROUSSI YAIR",
+      "role": "Director",
+      "value": 69037.11,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
