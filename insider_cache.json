@@ -3922,5 +3922,27 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "BG": [
+    {
+      "id": "0001628280-26-075421_0",
+      "direction": "BUY",
+      "owner": "Mahoney Christopher",
+      "role": "Director",
+      "value": 700200.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075421_1",
+      "direction": "BUY",
+      "owner": "Mahoney Christopher",
+      "role": "Director",
+      "value": 461450.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
