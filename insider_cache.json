@@ -3874,5 +3874,29 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "BORR": [
+    {
+      "id": "0001628280-26-075382_0",
+      "direction": "BUY",
+      "owner": "Troim Tor Olav",
+      "role": "Director",
+      "value": 30451500.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NCL": [
+    {
+      "id": "0001997103-26-000001_0",
+      "direction": "SELL",
+      "owner": "Li Lin",
+      "role": "10% Owner",
+      "value": 50000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-09-11",
+      "source": "SEC Form 4"
+    }
   ]
 }
