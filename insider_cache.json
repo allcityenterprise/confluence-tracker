@@ -3798,5 +3798,17 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "HOS": [
+    {
+      "id": "0001312482-26-000001_0",
+      "direction": "BUY",
+      "owner": "Fink Benjamin Matthew",
+      "role": "Director",
+      "value": 230300.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
