@@ -295,6 +295,26 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130860_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1634174.36,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-130860_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 311699.36,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -1721,6 +1741,16 @@
       "role": "President",
       "value": 52080.0,
       "date": "2026-11-20",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075377_0",
+      "direction": "BUY",
+      "owner": "Brown Michael Ashby Sutherland",
+      "role": "Chief Executive Officer",
+      "value": 652500.0,
+      "date": "2026-11-23",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
@@ -3828,6 +3858,18 @@
       "owner": "BAIRD W BLAKE",
       "role": "Director",
       "value": 312440.71,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BTU": [
+    {
+      "id": "0001570382-26-000015_0",
+      "direction": "BUY",
+      "owner": "Grech James C.",
+      "role": "President and CEO",
+      "value": 70531.89,
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
