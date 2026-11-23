@@ -3966,5 +3966,69 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "PAM": [
+    {
+      "id": "0002028916-26-000017_0",
+      "direction": "BUY",
+      "owner": "Mindlin Damian Miguel",
+      "role": "Vicepresident",
+      "value": 774139.04,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002028916-26-000017_1",
+      "direction": "BUY",
+      "owner": "Mindlin Damian Miguel",
+      "role": "Vicepresident",
+      "value": 1248000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000020_0",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 2335646.55,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000020_1",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 3744000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000020_2",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 1237097.6,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BULL": [
+    {
+      "id": "0002093135-26-000006_0",
+      "direction": "BUY",
+      "owner": "Wang Haichen",
+      "role": "Chief Financial Officer",
+      "value": 90000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
