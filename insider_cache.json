@@ -4072,5 +4072,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "FCNCA": [
+    {
+      "id": "0001193125-26-471975_0",
+      "direction": "SELL",
+      "owner": "Alemany Ellen R",
+      "role": "Director",
+      "value": 520200.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
   ]
 }
