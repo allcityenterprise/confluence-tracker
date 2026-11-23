@@ -3898,5 +3898,17 @@
       "tx_date": "2026-09-11",
       "source": "SEC Form 4"
     }
+  ],
+  "PGR": [
+    {
+      "id": "0000080661-26-000386_0",
+      "direction": "SELL",
+      "owner": "Broz Steven",
+      "role": "Chief Information Officer",
+      "value": 285902.75,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
