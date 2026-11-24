@@ -5098,5 +5098,17 @@
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
+  ],
+  "YUM": [
+    {
+      "id": "0001041061-26-000217_0",
+      "direction": "SELL",
+      "owner": "Skala Justin",
+      "role": "Director",
+      "value": 2730708.64,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
