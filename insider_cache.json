@@ -5074,5 +5074,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "IBIO": [
+    {
+      "id": "0001104659-26-131477_0",
+      "direction": "BUY",
+      "owner": "Coastlands Capital LP",
+      "role": "10% Owner",
+      "value": 406000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
