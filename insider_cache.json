@@ -879,6 +879,116 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_3",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 93740.91,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_4",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 149059.71,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_5",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 293326.17,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_6",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 275914.34,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_7",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 695337.88,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001557979-26-000010_10",
+      "direction": "SELL",
+      "owner": "Zapolsky David",
+      "role": "Senior Vice President",
+      "value": 2335145.34,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001639902-26-000010_2",
+      "direction": "SELL",
+      "owner": "Olsavsky Brian T",
+      "role": "Senior Vice President and CFO",
+      "value": 1604720.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001018724-26-000058_3",
+      "direction": "SELL",
+      "owner": "Reynolds Shelley",
+      "role": "Vice President",
+      "value": 111347.59,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001018724-26-000058_4",
+      "direction": "SELL",
+      "owner": "Reynolds Shelley",
+      "role": "Vice President",
+      "value": 182875.18,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001018724-26-000058_5",
+      "direction": "SELL",
+      "owner": "Reynolds Shelley",
+      "role": "Vice President",
+      "value": 87402.92,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001018724-26-000058_9",
+      "direction": "SELL",
+      "owner": "Reynolds Shelley",
+      "role": "Vice President",
+      "value": 72735.6,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "TGT": [
@@ -6318,6 +6428,96 @@
       "owner": "Petersen Paula S",
       "role": "Senior Vice President",
       "value": 69049.4,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KRRO": [
+    {
+      "id": "0001030575-26-000019_0",
+      "direction": "SELL",
+      "owner": "FORMELA JEAN FRANCOIS",
+      "role": "Director",
+      "value": 132766.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "YSWY": [
+    {
+      "id": "0001104659-26-131716_2",
+      "direction": "SELL",
+      "owner": "TRKLA THOMAS N.",
+      "role": "See Remarks",
+      "value": 91200000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-131715_2",
+      "direction": "SELL",
+      "owner": "TRKLA THOMAS N.",
+      "role": "See Remarks",
+      "value": 91200000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CTSO": [
+    {
+      "id": "0001104659-26-131710_0",
+      "direction": "BUY",
+      "owner": "Chan Phillip P.",
+      "role": "Chief Executive Officer",
+      "value": 355000.94,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPB": [
+    {
+      "id": "0001365833-26-000004_1",
+      "direction": "SELL",
+      "owner": "Maura David M",
+      "role": "Executive Chairman and CEO",
+      "value": 4064000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001365833-26-000004_2",
+      "direction": "SELL",
+      "owner": "Maura David M",
+      "role": "Executive Chairman and CEO",
+      "value": 158920.72,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001365833-26-000004_3",
+      "direction": "SELL",
+      "owner": "Maura David M",
+      "role": "Executive Chairman and CEO",
+      "value": 1902420.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALG": [
+    {
+      "id": "0000897077-26-000112_0",
+      "direction": "BUY",
+      "owner": "Bauer Robert P",
+      "role": "Director",
+      "value": 132580.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
