@@ -5086,5 +5086,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "DTE": [
+    {
+      "id": "0000936340-26-000176_0",
+      "direction": "SELL",
+      "owner": "Myrick Tracy J",
+      "role": "Chief Accounting Officer",
+      "value": 87741.09,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
