@@ -4942,5 +4942,53 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "OSIS": [
+    {
+      "id": "0001584218-26-000014_1",
+      "direction": "SELL",
+      "owner": "Okawa Cary M.",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 96000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ENLT": [
+    {
+      "id": "0001976408-26-000968_0",
+      "direction": "SELL",
+      "owner": "Paz Amit",
+      "role": "CHIEF INNOVATION OFFICER",
+      "value": 299075.55,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRNT": [
+    {
+      "id": "0001976408-26-000967_0",
+      "direction": "SELL",
+      "owner": "BEN-HAMOU RONEN",
+      "role": "Chief Revenue Officer",
+      "value": 65185.35,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BR": [
+    {
+      "id": "0001225208-26-009123_1",
+      "direction": "SELL",
+      "owner": "Markus Maura A.",
+      "role": "Director",
+      "value": 556552.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
