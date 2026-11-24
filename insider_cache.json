@@ -3501,6 +3501,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784900-26-000014_0",
+      "direction": "SELL",
+      "owner": "Kucharski Brandt Walter",
+      "role": "Chief Accounting Officer",
+      "value": 215217.75,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "LITE": [
@@ -5349,6 +5359,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001041061-26-000219_0",
+      "direction": "SELL",
+      "owner": "Russell David Eric",
+      "role": "Sr. Vice President, Controller",
+      "value": 662920.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "JUSH": [
@@ -6117,6 +6137,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123738_0",
+      "direction": "BUY",
+      "owner": "Juniper Capital IV GP, L.P.",
+      "role": "10% Owner",
+      "value": 232540.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123737_0",
+      "direction": "BUY",
+      "owner": "Geiser Edward",
+      "role": "Director",
+      "value": 232540.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "ORLY": [
@@ -6128,6 +6168,42 @@
       "value": 855315.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IESC": [
+    {
+      "id": "0001048268-26-000178_2",
+      "direction": "SELL",
+      "owner": "Simmes Matthew J",
+      "role": "President and CEO",
+      "value": 6242400.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRX": [
+    {
+      "id": "0001510281-26-000472_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 74994.92,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GDYN": [
+    {
+      "id": "0001628280-26-075781_0",
+      "direction": "SELL",
+      "owner": "Livschitz Leonard",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 278600.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
