@@ -65,6 +65,36 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005341_0",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 65507.67,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005341_1",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 392679.86,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005339_0",
+      "direction": "SELL",
+      "owner": "Kerstein Daniel Yosef",
+      "role": "Director",
+      "value": 98272.89,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "BOTJ": [
