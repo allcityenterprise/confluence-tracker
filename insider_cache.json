@@ -2005,6 +2005,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000474_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 135356.66,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -2100,6 +2110,16 @@
       "value": 375235.2,
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000475_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 265442.22,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -6204,6 +6224,102 @@
       "value": 278600.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHYM": [
+    {
+      "id": "0001318214-26-000015_0",
+      "direction": "SELL",
+      "owner": "Feuille James",
+      "role": "Director",
+      "value": 1633000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QLYS": [
+    {
+      "id": "0001254781-26-000037_0",
+      "direction": "SELL",
+      "owner": "POSEY BRUCE K",
+      "role": "CHIEF LEGAL OFFICER",
+      "value": 250000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VERA": [
+    {
+      "id": "0002108080-26-000005_0",
+      "direction": "SELL",
+      "owner": "Skelton Laurence Matthew",
+      "role": "Chief Commercial Officer",
+      "value": 72967.73,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SCOR": [
+    {
+      "id": "0001853874-26-000018_0",
+      "direction": "BUY",
+      "owner": "McLaughlin Matthew F.",
+      "role": "Chief Executive Officer",
+      "value": 118289.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TILE": [
+    {
+      "id": "0001768695-26-000011_0",
+      "direction": "SELL",
+      "owner": "Hurd Laurel",
+      "role": "President & CEO",
+      "value": 217420.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TSN": [
+    {
+      "id": "0001628280-26-075807_0",
+      "direction": "SELL",
+      "owner": "Deckinger Adam S.",
+      "role": "Chief Legal & Admin Officer",
+      "value": 1322594.29,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RNG": [
+    {
+      "id": "0002057569-26-000043_1",
+      "direction": "SELL",
+      "owner": "Arora Tarun",
+      "role": "Chief Accounting Officer",
+      "value": 75292.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBSH": [
+    {
+      "id": "0000022356-26-000240_0",
+      "direction": "SELL",
+      "owner": "Petersen Paula S",
+      "role": "Senior Vice President",
+      "value": 69049.4,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ]
