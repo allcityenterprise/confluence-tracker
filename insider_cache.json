@@ -885,6 +885,66 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014717_1",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 64533.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014717_2",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 114216.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014717_3",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 295871.58,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014717_4",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 66086.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014716_1",
+      "direction": "SELL",
+      "owner": "Knutzen Jonathan",
+      "role": "Chief Risk Officer",
+      "value": 820271.5,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014716_3",
+      "direction": "SELL",
+      "owner": "Knutzen Jonathan",
+      "role": "Chief Risk Officer",
+      "value": 1650000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "FROG": [
@@ -2400,6 +2460,46 @@
       "value": 2447488.49,
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000028_0",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 300303.91,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000028_1",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 719413.97,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000028_2",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 335189.16,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000028_3",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 81179.59,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -5138,6 +5238,508 @@
       "value": 2730708.64,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JUSH": [
+    {
+      "id": "0001628280-26-075745_1",
+      "direction": "BUY",
+      "owner": "Arsenault Denis J.",
+      "role": "10% Owner",
+      "value": 63840.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMCI": [
+    {
+      "id": "0001094891-26-000320_0",
+      "direction": "BUY",
+      "owner": "Da Shengwei (Sean)",
+      "role": "CEO",
+      "value": 263575.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DASH": [
+    {
+      "id": "0001833552-26-000020_0",
+      "direction": "SELL",
+      "owner": "Yandell Keith",
+      "role": "INTERNATIONAL COO",
+      "value": 86832.59,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833552-26-000020_2",
+      "direction": "SELL",
+      "owner": "Yandell Keith",
+      "role": "INTERNATIONAL COO",
+      "value": 227077.49,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833552-26-000020_3",
+      "direction": "SELL",
+      "owner": "Yandell Keith",
+      "role": "INTERNATIONAL COO",
+      "value": 323335.72,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833552-26-000020_4",
+      "direction": "SELL",
+      "owner": "Yandell Keith",
+      "role": "INTERNATIONAL COO",
+      "value": 376045.03,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833552-26-000020_5",
+      "direction": "SELL",
+      "owner": "Yandell Keith",
+      "role": "INTERNATIONAL COO",
+      "value": 189110.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832614-26-000042_2",
+      "direction": "SELL",
+      "owner": "Tang Stanley",
+      "role": "Director",
+      "value": 61646.47,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832614-26-000042_3",
+      "direction": "SELL",
+      "owner": "Tang Stanley",
+      "role": "Director",
+      "value": 87868.09,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832614-26-000042_4",
+      "direction": "SELL",
+      "owner": "Tang Stanley",
+      "role": "Director",
+      "value": 102155.21,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832614-26-000042_5",
+      "direction": "SELL",
+      "owner": "Tang Stanley",
+      "role": "Director",
+      "value": 51373.15,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_0",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 83912.56,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_2",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 219274.14,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_3",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 312175.37,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_4",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 363077.96,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_5",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 182430.35,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000018_7",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 474581.52,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635648-26-000018_2",
+      "direction": "SELL",
+      "owner": "Lee Gordon S",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 83027.64,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635648-26-000018_3",
+      "direction": "SELL",
+      "owner": "Lee Gordon S",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 118205.38,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635648-26-000018_4",
+      "direction": "SELL",
+      "owner": "Lee Gordon S",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 137419.32,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635648-26-000018_5",
+      "direction": "SELL",
+      "owner": "Lee Gordon S",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 69027.7,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_0",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 212701.42,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_1",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 77971.64,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_2",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 556378.85,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_3",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 792227.52,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_4",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 921136.38,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001849709-26-000024_5",
+      "direction": "SELL",
+      "owner": "Inukonda Ravi",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 463153.6,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_0",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 186882.18,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_1",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 68497.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_2",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 488489.71,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_3",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 695714.09,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_4",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 808860.52,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000022_5",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 406690.85,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832390-26-000031_3",
+      "direction": "SELL",
+      "owner": "Fang Andy",
+      "role": "Director",
+      "value": 65233.02,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832390-26-000031_4",
+      "direction": "SELL",
+      "owner": "Fang Andy",
+      "role": "Director",
+      "value": 75904.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARW": [
+    {
+      "id": "0000007536-26-000160_0",
+      "direction": "SELL",
+      "owner": "Nowak Eric",
+      "role": "President, Global ECS",
+      "value": 704479.44,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MPB": [
+    {
+      "id": "0001557321-26-000006_0",
+      "direction": "BUY",
+      "owner": "Noone John E",
+      "role": "Director",
+      "value": 68058.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBK": [
+    {
+      "id": "0000898432-26-000806_0",
+      "direction": "BUY",
+      "owner": "Yates Charles L.",
+      "role": "Director",
+      "value": 88196.43,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OXSQ": [
+    {
+      "id": "0001213900-26-123688_1",
+      "direction": "BUY",
+      "owner": "COHEN JONATHAN H",
+      "role": "Chief Executive Officer",
+      "value": 57354.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123687_1",
+      "direction": "BUY",
+      "owner": "ROSENTHAL SAUL B",
+      "role": "President and COO",
+      "value": 57354.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OTF": [
+    {
+      "id": "0001193125-26-475725_0",
+      "direction": "BUY",
+      "owner": "Packer Craig",
+      "role": "Chief Executive Officer",
+      "value": 501202.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEN": [
+    {
+      "id": "0001193125-26-475722_0",
+      "direction": "BUY",
+      "owner": "TSAKOS NIKOLAOS",
+      "role": "Chief Executive Officer",
+      "value": 853966.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MDGL": [
+    {
+      "id": "0001628280-26-075729_0",
+      "direction": "SELL",
+      "owner": "Huntsman Carole",
+      "role": "Chief Commercial Officer",
+      "value": 383601.26,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075729_1",
+      "direction": "SELL",
+      "owner": "Huntsman Carole",
+      "role": "Chief Commercial Officer",
+      "value": 385684.66,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MNR": [
+    {
+      "id": "0001213900-26-123678_0",
+      "direction": "BUY",
+      "owner": "McMullen William Wallace",
+      "role": "Director",
+      "value": 100368.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123678_1",
+      "direction": "BUY",
+      "owner": "McMullen William Wallace",
+      "role": "Director",
+      "value": 98875.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123676_0",
+      "direction": "BUY",
+      "owner": "WARD TOM L.",
+      "role": "See Remarks",
+      "value": 1083245.36,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-123676_1",
+      "direction": "BUY",
+      "owner": "WARD TOM L.",
+      "role": "See Remarks",
+      "value": 887620.76,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ]
