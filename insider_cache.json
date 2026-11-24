@@ -4930,5 +4930,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "HURN": [
+    {
+      "id": "0001289848-26-000137_0",
+      "direction": "SELL",
+      "owner": "Roth James H",
+      "role": "Director",
+      "value": 83380.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
   ]
 }
