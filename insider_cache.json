@@ -365,6 +365,36 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-131642_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1235939.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-131642_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 449088.96,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-131642_2",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 277260.99,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -454,6 +484,16 @@
       "value": 123050.0,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000038_0",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 143490.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -1165,6 +1205,56 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000041_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 378540.81,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000041_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 189113.17,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000041_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 304200.42,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000041_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 933187.96,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000041_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 65828.65,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -1631,6 +1721,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001796960-26-000022_2",
+      "direction": "SELL",
+      "owner": "Flammer Martina M.D.",
+      "role": "Chief Medical Officer",
+      "value": 3794912.56,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "CLVT": [
@@ -2022,6 +2122,16 @@
       "value": 96592.18,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001990156-26-000006_0",
+      "direction": "SELL",
+      "owner": "Zycinski Frank",
+      "role": "Regional President - EMEA",
+      "value": 164518.24,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -5740,6 +5850,284 @@
       "value": 887620.76,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RPRX": [
+    {
+      "id": "0001838139-26-000035_0",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 1720850.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DDOG": [
+    {
+      "id": "0001561550-26-000328_1",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 248266.95,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000328_2",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 849934.87,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000328_3",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 1714207.6,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000328_4",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 3062547.14,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000328_5",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 1345097.05,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000328_6",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 273063.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "REYN": [
+    {
+      "id": "0001795339-26-000003_0",
+      "direction": "SELL",
+      "owner": "Buckner Judith K.",
+      "role": "President, Reynolds Cook&Bake",
+      "value": 625000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATEN": [
+    {
+      "id": "0001931555-26-000009_0",
+      "direction": "SELL",
+      "owner": "Wolf Dana Elizabeth",
+      "role": "Director",
+      "value": 85235.28,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MKL": [
+    {
+      "id": "0001857626-26-000006_0",
+      "direction": "BUY",
+      "owner": "Harris Greta J",
+      "role": "Director",
+      "value": 184832.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NPCE": [
+    {
+      "id": "0001856296-26-000009_0",
+      "direction": "BUY",
+      "owner": "Kumar Rakhi",
+      "role": "Director",
+      "value": 97228.57,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QSR": [
+    {
+      "id": "0001337160-26-000015_1",
+      "direction": "SELL",
+      "owner": "DOYLE J PATRICK",
+      "role": "Executive Chairman",
+      "value": 3325731.57,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "STX": [
+    {
+      "id": "0001137789-26-000330_1",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 470011.53,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000328_1",
+      "direction": "SELL",
+      "owner": "Lee James CI",
+      "role": "EVP & CLO",
+      "value": 91327.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000326_1",
+      "direction": "SELL",
+      "owner": "Morris John Christopher",
+      "role": "EVP & CTO",
+      "value": 1427173.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000326_3",
+      "direction": "SELL",
+      "owner": "Morris John Christopher",
+      "role": "EVP & CTO",
+      "value": 120258.11,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000325_1",
+      "direction": "SELL",
+      "owner": "Romano Gianluca",
+      "role": "EVP & CFO",
+      "value": 369589.96,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KIM": [
+    {
+      "id": "0001193125-26-475938_0",
+      "direction": "SELL",
+      "owner": "Preusse Mary Hogan",
+      "role": "Director",
+      "value": 128793.67,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-475938_1",
+      "direction": "SELL",
+      "owner": "Preusse Mary Hogan",
+      "role": "Director",
+      "value": 100582.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "O": [
+    {
+      "id": "0001697749-26-000009_0",
+      "direction": "SELL",
+      "owner": "Preusse Mary Hogan",
+      "role": "Director",
+      "value": 225436.75,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ADUS": [
+    {
+      "id": "0001437749-26-038196_0",
+      "direction": "SELL",
+      "owner": "GAFFNEY SEAN",
+      "role": "EVP, Chief Legal Officer",
+      "value": 571636.98,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CME": [
+    {
+      "id": "0001156375-26-000073_0",
+      "direction": "SELL",
+      "owner": "Suskind Dennis",
+      "role": "Director",
+      "value": 305000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001156375-26-000072_2",
+      "direction": "SELL",
+      "owner": "Sammann Derek",
+      "role": "Sr MD Gl Hd Commodities Mkts",
+      "value": 1622452.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PED": [
+    {
+      "id": "0001654954-26-010105_0",
+      "direction": "SELL",
+      "owner": "Long Robert Joseph",
+      "role": "CFO and Treasurer",
+      "value": 73990.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ORLY": [
+    {
+      "id": "0001903389-26-000006_1",
+      "direction": "SELL",
+      "owner": "MANCINI CHRISTOPHER ANDREW",
+      "role": "SVP OF PROF SALES & STORE OPS",
+      "value": 855315.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
   ]
