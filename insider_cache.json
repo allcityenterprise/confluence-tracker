@@ -241,6 +241,26 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000033_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 142814.25,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000033_1",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 189398.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "BFH": [
@@ -4104,6 +4124,448 @@
       "value": 187500.0,
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XGPU": [
+    {
+      "id": "0001493152-26-053878_0",
+      "direction": "BUY",
+      "owner": "Beyman Mordechai Menachem",
+      "role": "Vice President",
+      "value": 74835.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TWIN": [
+    {
+      "id": "0001437749-26-038118_0",
+      "direction": "SELL",
+      "owner": "Giesselman Janet Plaut",
+      "role": "Director",
+      "value": 50093.34,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FUN": [
+    {
+      "id": "0001999001-26-000124_0",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 2089500.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000124_1",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 552500.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000124_2",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 1644000.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLTR": [
+    {
+      "id": "0001824159-26-000019_1",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 5884843.97,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_2",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 3816804.42,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_3",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 2958666.7,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_4",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 1222858.17,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_5",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 1293867.34,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_6",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 1127641.88,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_7",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 3045097.58,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_8",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 9444144.4,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_9",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 6396937.24,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_10",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 5227236.82,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_11",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 945496.9,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_12",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 3141739.34,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_13",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 3008808.97,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000019_14",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 443256.63,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRWD": [
+    {
+      "id": "0001778564-26-000213_0",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 153619.44,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_1",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 187094.2,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_2",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 410237.52,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_3",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 221254.26,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_4",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 97802.88,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_5",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 117628.2,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_6",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 95731.86,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_7",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 50638.35,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_8",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 210779.83,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_9",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 155855.6,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_10",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 285449.3,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_11",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 267368.18,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_12",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 148420.14,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_13",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 78595.07,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_14",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 237556.2,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_15",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 425711.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_16",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 177913.68,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_17",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 240645.6,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_18",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 531498.8,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_19",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 443422.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_20",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 93696.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_21",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 70689.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000213_22",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 95568.0,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RMIX": [
+    {
+      "id": "0001193125-26-472865_0",
+      "direction": "BUY",
+      "owner": "Edgar Randall W.",
+      "role": "Chief Executive Officer",
+      "value": 100055.52,
+      "date": "2026-11-23",
+      "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
   ]
