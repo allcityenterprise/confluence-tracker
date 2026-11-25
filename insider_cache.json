@@ -5311,6 +5311,26 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001405444-26-000010_0",
+      "direction": "BUY",
+      "owner": "Turner Robb E",
+      "role": "Director",
+      "value": 653900.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001405444-26-000010_1",
+      "direction": "BUY",
+      "owner": "Turner Robb E",
+      "role": "Director",
+      "value": 324750.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "FCNCA": [
@@ -8928,6 +8948,50 @@
       "owner": "Malady Kyle",
       "role": "EVP and Group CEO-VZ Business",
       "value": 51480.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NRGV": [
+    {
+      "id": "0001898769-26-000011_0",
+      "direction": "BUY",
+      "owner": "Piconi Robert",
+      "role": "Chief Executive Officer",
+      "value": 60750.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHMG": [
+    {
+      "id": "0001183768-26-000007_0",
+      "direction": "SELL",
+      "owner": "Dalrymple Robert H",
+      "role": "Director",
+      "value": 80000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183768-26-000007_1",
+      "direction": "SELL",
+      "owner": "Dalrymple Robert H",
+      "role": "Director",
+      "value": 80000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183768-26-000007_2",
+      "direction": "SELL",
+      "owner": "Dalrymple Robert H",
+      "role": "Director",
+      "value": 80061.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
