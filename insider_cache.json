@@ -9138,5 +9138,39 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "ITRI": [
+    {
+      "id": "0000780571-26-000255_0",
+      "direction": "SELL",
+      "owner": "Deitrich Thomas",
+      "role": "President & CEO",
+      "value": 86844.91,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LH": [
+    {
+      "id": "0000920148-26-000232_0",
+      "direction": "SELL",
+      "owner": "Schechter Adam H",
+      "role": "President & CEO",
+      "value": 2506352.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000920148-26-000231_2",
+      "direction": "SELL",
+      "owner": "Summy Amy B.",
+      "role": "EVP, Chief Marketing Officer",
+      "value": 1576150.95,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
