@@ -667,6 +667,16 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-124035_0",
+      "direction": "BUY",
+      "owner": "Kiai Parsa",
+      "role": "Director",
+      "value": 247875.06,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "SEI": [
@@ -5185,6 +5195,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000976_0",
+      "direction": "SELL",
+      "owner": "Dotan Saar",
+      "role": "EVP Countries & BD",
+      "value": 2026006.08,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000975_0",
+      "direction": "SELL",
+      "owner": "Shaul William",
+      "role": "Director",
+      "value": 66692.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "PAM": [
@@ -8864,6 +8894,42 @@
       "value": 103020.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PHVS": [
+    {
+      "id": "0001193125-26-477303_0",
+      "direction": "SELL",
+      "owner": "Nassif David W.",
+      "role": "CFO / CLO",
+      "value": 186825.65,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GOLD": [
+    {
+      "id": "0001104659-26-131976_0",
+      "direction": "BUY",
+      "owner": "Tether Global Investments Fund, S.I.C.A.F., S.A.",
+      "role": "10% Owner",
+      "value": 5745855.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VZ": [
+    {
+      "id": "0001760581-26-000087_0",
+      "direction": "SELL",
+      "owner": "Malady Kyle",
+      "role": "EVP and Group CEO-VZ Business",
+      "value": 51480.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
