@@ -4817,6 +4817,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001908422-26-000026_0",
+      "direction": "SELL",
+      "owner": "Wright Robert G.",
+      "role": "EVP, Chief Financial Officer",
+      "value": 895050.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "BOLD": [
@@ -5422,6 +5432,806 @@
       "value": 443256.63,
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_0",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 188226.56,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_1",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 474830.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_2",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 235958.53,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_3",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 429921.41,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_4",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 354352.23,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_5",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 198740.91,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_6",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 294753.5,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_7",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 402487.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_8",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 134355.85,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_9",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 100389.44,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_10",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 87412.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_11",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 191653.35,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_12",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 1297341.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_13",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 1867242.89,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_14",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 747611.18,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_15",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 209799.38,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823923-26-000017_16",
+      "direction": "SELL",
+      "owner": "Taylor Ryan D.",
+      "role": "See Remarks",
+      "value": 50360.92,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_0",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 247967.41,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_1",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 625729.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_2",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 310990.16,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_3",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 566415.98,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_4",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 467033.88,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_5",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 261882.55,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_6",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 388382.84,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_7",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 530401.09,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_8",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 177030.04,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_9",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 132283.21,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_10",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 115204.33,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_11",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 252619.75,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_12",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 1709694.98,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_13",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 2460603.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_14",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 985140.12,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_15",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 276422.7,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000021_16",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 66289.77,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_1",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 744791.33,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_2",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1633274.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_3",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 11056594.14,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_4",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 15913167.82,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_5",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 6371252.03,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_6",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1787939.16,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000013_7",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 429113.63,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_1",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1603284.41,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_2",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 4046834.08,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_3",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 2010789.65,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_4",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 3663601.92,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_5",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 3020074.1,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_6",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1693586.03,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_7",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 2512039.31,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_8",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 3430436.92,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_9",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1145115.97,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_10",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 855816.19,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_12",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 900242.91,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_13",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1322461.36,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_14",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1925576.66,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_15",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 2229125.56,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_16",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 2397081.02,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_17",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 1327469.4,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_18",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 821055.84,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_19",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 823792.75,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_20",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 783670.68,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823951-26-000011_21",
+      "direction": "SELL",
+      "owner": "Karp Alexander C.",
+      "role": "See Remarks",
+      "value": 668115.8,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_0",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 161786.23,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_1",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 408290.62,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_2",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 202933.03,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_3",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 369630.22,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_4",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 304695.9,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_5",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 170940.84,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_6",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 253455.21,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_7",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 346102.83,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_8",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 115506.83,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_9",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 86265.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_10",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 75146.76,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_11",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 164765.6,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_12",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 1115559.06,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_13",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 1605601.09,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_14",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 642856.46,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000014_15",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 180331.38,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001705189-26-000019_12",
+      "direction": "SELL",
+      "owner": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "value": 61066.16,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001705189-26-000019_13",
+      "direction": "SELL",
+      "owner": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "value": 87952.14,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001705189-26-000019_17",
+      "direction": "SELL",
+      "owner": "Buckley Jeffrey",
+      "role": "See Remarks",
+      "value": 197625.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -7440,6 +8250,102 @@
       "value": 1200524.69,
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UEIC": [
+    {
+      "id": "0001628280-26-075846_0",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 73010.1,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075846_1",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 73791.29,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SNDK": [
+    {
+      "id": "0001242648-26-000059_1",
+      "direction": "SELL",
+      "owner": "Pokorny Michael",
+      "role": "VP, Chief Accounting Officer",
+      "value": 2367206.25,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001242648-26-000055_1",
+      "direction": "SELL",
+      "owner": "Ilkbahar Alper",
+      "role": "EVP, Chief Technology Officer",
+      "value": 192883.68,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMPX": [
+    {
+      "id": "0001940928-26-000028_0",
+      "direction": "SELL",
+      "owner": "Stefan Constantin Ionel",
+      "role": "Chief Technology Officer",
+      "value": 173633.46,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001920996-26-000008_0",
+      "direction": "SELL",
+      "owner": "RODRIGUEZ RICARDO C.",
+      "role": "Chief Financial Officer",
+      "value": 150355.13,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001920996-26-000008_1",
+      "direction": "SELL",
+      "owner": "RODRIGUEZ RICARDO C.",
+      "role": "Chief Financial Officer",
+      "value": 78534.42,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002067233-26-000023_0",
+      "direction": "SELL",
+      "owner": "Stepien Thomas M",
+      "role": "Chief Executive Officer",
+      "value": 137645.51,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001476220-26-000040_0",
+      "direction": "SELL",
+      "owner": "Sun Kang",
+      "role": "Director",
+      "value": 363281.69,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ]
