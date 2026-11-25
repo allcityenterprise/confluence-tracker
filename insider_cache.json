@@ -8554,5 +8554,41 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "KDK": [
+    {
+      "id": "0002080471-26-000003_0",
+      "direction": "BUY",
+      "owner": "Burnette Donald L.",
+      "role": "Chief Executive Officer",
+      "value": 2213400.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VIVO": [
+    {
+      "id": "0001493152-26-054124_0",
+      "direction": "BUY",
+      "owner": "Chin Kevin",
+      "role": "Chairman & CEO",
+      "value": 465859.68,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TMC": [
+    {
+      "id": "0001104659-26-131894_0",
+      "direction": "BUY",
+      "owner": "Karkar Andrei",
+      "role": "Director",
+      "value": 805000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
