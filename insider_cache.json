@@ -33,6 +33,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001654954-26-010138_0",
+      "direction": "SELL",
+      "owner": "ABERNETHY ROBERT C",
+      "role": "Director",
+      "value": 205450.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "NEXN": [
@@ -1894,6 +1904,26 @@
       "value": 221494.75,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001601099-26-000071_0",
+      "direction": "SELL",
+      "owner": "Shachar Erez",
+      "role": "Director",
+      "value": 716690.31,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001601099-26-000071_1",
+      "direction": "SELL",
+      "owner": "Shachar Erez",
+      "role": "Director",
+      "value": 555258.95,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -10299,6 +10329,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000313616-26-000243_1",
+      "direction": "SELL",
+      "owner": "Bouda Christopher",
+      "role": "VP, Chief Accounting Officer",
+      "value": 699426.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000313616-26-000243_3",
+      "direction": "SELL",
+      "owner": "Bouda Christopher",
+      "role": "VP, Chief Accounting Officer",
+      "value": 663509.55,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "ROST": [
@@ -10718,6 +10768,214 @@
       "value": 157791.69,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KODK": [
+    {
+      "id": "0000891839-26-000507_0",
+      "direction": "SELL",
+      "owner": "Lynch Kathleen B.",
+      "role": "Director",
+      "value": 81500.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVLG": [
+    {
+      "id": "0001008886-26-000256_0",
+      "direction": "SELL",
+      "owner": "PARKER DAVID RAY",
+      "role": "Chairman and CEO",
+      "value": 1553085.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVD": [
+    {
+      "id": "0001193125-26-478691_0",
+      "direction": "BUY",
+      "owner": "Gottschalk Patrick E",
+      "role": "Director",
+      "value": 98098.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLW": [
+    {
+      "id": "0001414260-26-000006_0",
+      "direction": "BUY",
+      "owner": "TOELDTE ALEXANDER",
+      "role": "Director",
+      "value": 125688.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SCM": [
+    {
+      "id": "0001104659-26-132174_0",
+      "direction": "BUY",
+      "owner": "Bilger Bruce R",
+      "role": "Director",
+      "value": 191119.17,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PTCT": [
+    {
+      "id": "0001433982-26-000008_1",
+      "direction": "SELL",
+      "owner": "ZELDIS JEROME B",
+      "role": "Director",
+      "value": 711360.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ZYME": [
+    {
+      "id": "0001104659-26-132172_0",
+      "direction": "SELL",
+      "owner": "Rubric Capital Management LP",
+      "role": "10% Owner",
+      "value": 1719184.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132172_1",
+      "direction": "SELL",
+      "owner": "Rubric Capital Management LP",
+      "role": "10% Owner",
+      "value": 1113299.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLXY": [
+    {
+      "id": "0001380615-26-000018_0",
+      "direction": "BUY",
+      "owner": "Novogratz Michael",
+      "role": "Chief Executive Officer",
+      "value": 955521.52,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002052994-26-000005_0",
+      "direction": "BUY",
+      "owner": "Paquette Anthony",
+      "role": "Chief Financial Officer",
+      "value": 268450.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HL": [
+    {
+      "id": "0001866675-26-000009_0",
+      "direction": "BUY",
+      "owner": "Andres Dale",
+      "role": "Director",
+      "value": 54500.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001866675-26-000009_1",
+      "direction": "BUY",
+      "owner": "Andres Dale",
+      "role": "Director",
+      "value": 52750.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TENB": [
+    {
+      "id": "0001651579-26-000014_0",
+      "direction": "SELL",
+      "owner": "Thurmond Mark C.",
+      "role": "Co-Chief Executive Officer",
+      "value": 149287.32,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ZBH": [
+    {
+      "id": "0001864818-26-000010_0",
+      "direction": "SELL",
+      "owner": "VAN ZUILEN WILFRED",
+      "role": "Group Pres, EMEA",
+      "value": 1100000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSM": [
+    {
+      "id": "0001638259-26-000017_0",
+      "direction": "BUY",
+      "owner": "DeWalch D Mark",
+      "role": "Director",
+      "value": 295259.27,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ANIP": [
+    {
+      "id": "0001773152-26-000006_1",
+      "direction": "SELL",
+      "owner": "Leonard Matthew J",
+      "role": "Director",
+      "value": 134064.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AU": [
+    {
+      "id": "0002044892-26-000004_0",
+      "direction": "SELL",
+      "owner": "Briggs Terry",
+      "role": "Chief Development Officer",
+      "value": 473806.34,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002044892-26-000004_1",
+      "direction": "SELL",
+      "owner": "Briggs Terry",
+      "role": "Chief Development Officer",
+      "value": 539671.24,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
