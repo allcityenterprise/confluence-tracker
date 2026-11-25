@@ -6603,6 +6603,56 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075888_0",
+      "direction": "BUY",
+      "owner": "Lo Hoi Chun",
+      "role": "Chief Financial Officer",
+      "value": 88320.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075886_0",
+      "direction": "BUY",
+      "owner": "Yeung Danny Sheng Wu",
+      "role": "Chief Executive Officer",
+      "value": 148200.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075886_1",
+      "direction": "BUY",
+      "owner": "Yeung Danny Sheng Wu",
+      "role": "Chief Executive Officer",
+      "value": 192400.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075886_2",
+      "direction": "BUY",
+      "owner": "Yeung Danny Sheng Wu",
+      "role": "Chief Executive Officer",
+      "value": 142500.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075886_3",
+      "direction": "BUY",
+      "owner": "Yeung Danny Sheng Wu",
+      "role": "Chief Executive Officer",
+      "value": 250000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "TRTX": [
@@ -8620,6 +8670,82 @@
       "owner": "Bowen Krista R.",
       "role": "SVP, GC & Chief Admin Officer",
       "value": 98445.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRL": [
+    {
+      "id": "0001100682-26-000161_1",
+      "direction": "SELL",
+      "owner": "Girshick Birgit",
+      "role": "Chief Executive Officer",
+      "value": 2710702.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TROX": [
+    {
+      "id": "0001140361-26-045598_0",
+      "direction": "BUY",
+      "owner": "Romano John D",
+      "role": "CEO and Director",
+      "value": 139320.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INTA": [
+    {
+      "id": "0001565687-26-000171_0",
+      "direction": "SELL",
+      "owner": "Sedgwick Dustin de Forest",
+      "role": "Chief Marketing Officer",
+      "value": 254115.52,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000170_0",
+      "direction": "SELL",
+      "owner": "Harrison David Benjamin",
+      "role": "President, Industries",
+      "value": 102240.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000169_1",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 131006.7,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000169_3",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 1105030.89,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000169_4",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 254977.96,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
