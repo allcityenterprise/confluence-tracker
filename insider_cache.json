@@ -989,6 +989,256 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_1",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 55339.59,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_2",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 254611.05,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_3",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 336285.28,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_4",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 690102.85,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_5",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 818377.97,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_6",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 2333630.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_7",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 531582.57,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_8",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 55935.25,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001374545-26-000012_9",
+      "direction": "SELL",
+      "owner": "Jassy Andrew R",
+      "role": "President and CEO",
+      "value": 50965.76,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_4",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 111196.98,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_5",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 226929.58,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_6",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 326841.17,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_7",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 679211.83,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_8",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 805985.65,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_9",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 1409998.26,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_11",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 89224.21,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002024813-26-000012_12",
+      "direction": "SELL",
+      "owner": "Garman Matthew S",
+      "role": "CEO Amazon Web Services",
+      "value": 68819.52,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_3",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 141143.41,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_4",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 374851.74,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_5",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 508505.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_6",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 133169.61,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_7",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 61542.41,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_8",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 92787.59,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_9",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 72408.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936006-26-000032_10",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 207993.6,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "TGT": [
@@ -2011,6 +2261,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-131719_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 374573.54,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "PTON": [
@@ -2960,6 +3220,56 @@
       "value": 124329.92,
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001994_0",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 2115015.5,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001994_2",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 323935.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001994_3",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 3753308.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001994_4",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 755808.3,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-001994_5",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 5449314.47,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -6520,6 +6830,140 @@
       "value": 132580.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRWV": [
+    {
+      "id": "0001769628-26-000470_2",
+      "direction": "SELL",
+      "owner": "Baker Jeff",
+      "role": "Principal Accounting Officer",
+      "value": 55729.52,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001769628-26-000468_2",
+      "direction": "SELL",
+      "owner": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "value": 446089.87,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TXG": [
+    {
+      "id": "0001610717-26-000466_0",
+      "direction": "SELL",
+      "owner": "Teichmann Sarah A.",
+      "role": "Director",
+      "value": 223080.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000466_1",
+      "direction": "SELL",
+      "owner": "Teichmann Sarah A.",
+      "role": "Director",
+      "value": 71010.45,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CSQR": [
+    {
+      "id": "0000950142-26-003149_0",
+      "direction": "BUY",
+      "owner": "BROOKFIELD Corp /ON/",
+      "role": "10% Owner",
+      "value": 4299980.22,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SNDA": [
+    {
+      "id": "0000895345-26-000505_0",
+      "direction": "BUY",
+      "owner": "Simanovsky Michael",
+      "role": "Director",
+      "value": 3162130.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000505_1",
+      "direction": "BUY",
+      "owner": "Simanovsky Michael",
+      "role": "Director",
+      "value": 1391370.02,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000505_2",
+      "direction": "BUY",
+      "owner": "Simanovsky Michael",
+      "role": "Director",
+      "value": 496050.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMPY": [
+    {
+      "id": "0001235155-26-000004_0",
+      "direction": "SELL",
+      "owner": "COGHILL CLINT D",
+      "role": "Director",
+      "value": 925649.37,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MIRM": [
+    {
+      "id": "0001974200-26-000015_0",
+      "direction": "SELL",
+      "owner": "Howe Jolanda",
+      "role": "SVP, GLOBAL CONTROLLER",
+      "value": 61600.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPIR": [
+    {
+      "id": "0001628280-26-075837_0",
+      "direction": "SELL",
+      "owner": "Oehme Johann Gabriel",
+      "role": "Chief Technology Officer",
+      "value": 68399.83,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075835_0",
+      "direction": "SELL",
+      "owner": "Condor Theresa",
+      "role": "Chief Executive Officer",
+      "value": 171632.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
   ]
