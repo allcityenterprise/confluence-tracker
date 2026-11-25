@@ -405,6 +405,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132138_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 162977.1,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132138_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1799757.3,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -779,6 +799,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078285-26-000011_0",
+      "direction": "SELL",
+      "owner": "McDonnell Edward M.",
+      "role": "Chief Revenue Officer",
+      "value": 242933.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "DTI": [
@@ -880,6 +910,36 @@
       "value": 221330.8,
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001116_0",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 340912.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001116_1",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 342610.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001116_2",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 1018634.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ],
@@ -2248,6 +2308,16 @@
       "value": 311651.65,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075999_0",
+      "direction": "SELL",
+      "owner": "TURNBULL CHERYL L",
+      "role": "Director",
+      "value": 371455.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -3998,6 +4068,216 @@
       "value": 57540.6,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_3",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 1261756.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_4",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 439740.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_5",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 191086.56,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_9",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 335947.32,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_10",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 313329.15,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_11",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 139683.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_12",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 518130.38,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_13",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 240585.47,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478625_14",
+      "direction": "SELL",
+      "owner": "Gilliam Joseph E",
+      "role": "PRESIDENT & COO",
+      "value": 115546.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478550_1",
+      "direction": "SELL",
+      "owner": "Kliman Gilbert H",
+      "role": "Director",
+      "value": 625000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478550_3",
+      "direction": "SELL",
+      "owner": "Kliman Gilbert H",
+      "role": "Director",
+      "value": 625000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_1",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 2905420.53,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_2",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 3194296.38,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_3",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 2340371.24,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_5",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 3086270.69,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_6",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 1932330.28,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_7",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 1188504.51,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_8",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 1117946.04,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_9",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 4399315.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_10",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 2950324.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478551_11",
+      "direction": "SELL",
+      "owner": "Burns Thomas William",
+      "role": "CHAIRMAN & CEO",
+      "value": 2174425.99,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -8525,6 +8805,76 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000472_0",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 1757546.58,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000471_0",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 892524.72,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000470_0",
+      "direction": "SELL",
+      "owner": "Taich Adam",
+      "role": "Chief Financial Officer",
+      "value": 336325.53,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000470_1",
+      "direction": "SELL",
+      "owner": "Taich Adam",
+      "role": "Chief Financial Officer",
+      "value": 224249.91,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000470_2",
+      "direction": "SELL",
+      "owner": "Taich Adam",
+      "role": "Chief Financial Officer",
+      "value": 114594.68,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000470_3",
+      "direction": "SELL",
+      "owner": "Taich Adam",
+      "role": "Chief Financial Officer",
+      "value": 963917.52,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000469_1",
+      "direction": "SELL",
+      "owner": "SULIMAN SHEHNAAZ",
+      "role": "Director",
+      "value": 110173.06,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "CSQR": [
@@ -9771,6 +10121,126 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478552_0",
+      "direction": "SELL",
+      "owner": "BX Mozart ML-2 Holdco L.P.",
+      "role": "10% Owner",
+      "value": 499076806.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478552_1",
+      "direction": "SELL",
+      "owner": "BX Mozart ML-2 Holdco L.P.",
+      "role": "10% Owner",
+      "value": 230542568.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478552_2",
+      "direction": "SELL",
+      "owner": "BX Mozart ML-2 Holdco L.P.",
+      "role": "10% Owner",
+      "value": 57137667.41,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478552_3",
+      "direction": "SELL",
+      "owner": "BX Mozart ML-2 Holdco L.P.",
+      "role": "10% Owner",
+      "value": 34841124.43,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478553_0",
+      "direction": "SELL",
+      "owner": "BCP 8 Holdings Mozart Manager L.L.C.",
+      "role": "10% Owner",
+      "value": 499076806.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478553_1",
+      "direction": "SELL",
+      "owner": "BCP 8 Holdings Mozart Manager L.L.C.",
+      "role": "10% Owner",
+      "value": 230542568.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478553_2",
+      "direction": "SELL",
+      "owner": "BCP 8 Holdings Mozart Manager L.L.C.",
+      "role": "10% Owner",
+      "value": 57137667.41,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478553_3",
+      "direction": "SELL",
+      "owner": "BCP 8 Holdings Mozart Manager L.L.C.",
+      "role": "10% Owner",
+      "value": 34841124.43,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478548_0",
+      "direction": "SELL",
+      "owner": "Hellman & Friedman Capital Partners X (Parallel), L.P.",
+      "role": "10% Owner",
+      "value": 417345952.63,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478548_1",
+      "direction": "SELL",
+      "owner": "Hellman & Friedman Capital Partners X (Parallel), L.P.",
+      "role": "10% Owner",
+      "value": 19077813.74,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478548_2",
+      "direction": "SELL",
+      "owner": "Hellman & Friedman Capital Partners X (Parallel), L.P.",
+      "role": "10% Owner",
+      "value": 319305751.23,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478548_3",
+      "direction": "SELL",
+      "owner": "Hellman & Friedman Capital Partners X (Parallel), L.P.",
+      "role": "10% Owner",
+      "value": 33791188.25,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "LZB": [
@@ -9806,6 +10276,448 @@
       "value": 223367.76,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DHR": [
+    {
+      "id": "0000313616-26-000242_0",
+      "direction": "SELL",
+      "owner": "Gugino Matthew E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 229445.7,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000313616-26-000242_2",
+      "direction": "SELL",
+      "owner": "Gugino Matthew E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 954118.19,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ROST": [
+    {
+      "id": "0002015841-26-000010_0",
+      "direction": "SELL",
+      "owner": "Fleming Karen",
+      "role": "PRES, CMO ROSS DRESS FOR LESS",
+      "value": 697590.72,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PCB": [
+    {
+      "id": "0001749433-26-000006_0",
+      "direction": "SELL",
+      "owner": "CHO DANIEL",
+      "role": "Director",
+      "value": 581556.34,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVPT": [
+    {
+      "id": "0001437749-26-038307_0",
+      "direction": "SELL",
+      "owner": "Brown Brian Michael",
+      "role": "Chief Legal Officer",
+      "value": 587650.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRSN": [
+    {
+      "id": "0001204816-26-000068_0",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 351694.45,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000068_2",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 272505.79,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000068_3",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 318081.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000068_4",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 63820.98,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NANO": [
+    {
+      "id": "0000950142-26-003161_1",
+      "direction": "BUY",
+      "owner": "Smith Shane",
+      "role": "Pres. of Forge Battery, Inc.",
+      "value": 219607.44,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ENR": [
+    {
+      "id": "0001632790-26-000117_0",
+      "direction": "SELL",
+      "owner": "LaVigne Mark Stephen",
+      "role": "President and CEO",
+      "value": 2234400.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COHR": [
+    {
+      "id": "0000899140-26-001413_0",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 834553.01,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_1",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 1814239.39,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_2",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 2941172.78,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_3",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 2943762.74,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_4",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 1446348.19,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_5",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 2611202.36,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_6",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 1167814.08,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_7",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 652349.7,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_8",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 303032.93,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_9",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 252585.17,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_10",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 1265110.94,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_11",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 3238388.78,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_12",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 2675306.55,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_13",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 4481312.89,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_14",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 3858788.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_15",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 3504381.49,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001413_16",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 662540.47,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PATK": [
+    {
+      "id": "0001189422-26-000034_1",
+      "direction": "BUY",
+      "owner": "WELCH M SCOTT",
+      "role": "Director",
+      "value": 416812.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MTD": [
+    {
+      "id": "0001037646-26-000120_1",
+      "direction": "SELL",
+      "owner": "Wittorf Oliver",
+      "role": "Head of PI, Retail, and GSC",
+      "value": 310396.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WWW": [
+    {
+      "id": "0001628280-26-076005_1",
+      "direction": "SELL",
+      "owner": "GERBER WILLIAM K",
+      "role": "Director",
+      "value": 106739.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076005_3",
+      "direction": "SELL",
+      "owner": "GERBER WILLIAM K",
+      "role": "Director",
+      "value": 125813.1,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076001_0",
+      "direction": "SELL",
+      "owner": "LAUDERBACK BRENDA J",
+      "role": "Director",
+      "value": 264486.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076001_2",
+      "direction": "SELL",
+      "owner": "LAUDERBACK BRENDA J",
+      "role": "Director",
+      "value": 237456.92,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076000_1",
+      "direction": "SELL",
+      "owner": "Long Nicholas T.",
+      "role": "Director",
+      "value": 233638.7,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GGG": [
+    {
+      "id": "0000042888-26-000150_1",
+      "direction": "SELL",
+      "owner": "Merengo Claudio",
+      "role": "Pres, Global Powder Division",
+      "value": 515245.57,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DUK": [
+    {
+      "id": "0002017965-26-000012_0",
+      "direction": "SELL",
+      "owner": "Weintraub Alexander J.",
+      "role": "EVP, Chief Customer Officer",
+      "value": 193230.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AFCG": [
+    {
+      "id": "0001628280-26-076003_0",
+      "direction": "BUY",
+      "owner": "TANNENBAUM LEONARD M",
+      "role": "Director",
+      "value": 254098.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076003_1",
+      "direction": "BUY",
+      "owner": "TANNENBAUM LEONARD M",
+      "role": "Director",
+      "value": 102783.99,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QURE": [
+    {
+      "id": "0000904454-26-000640_0",
+      "direction": "SELL",
+      "owner": "Meek David D.",
+      "role": "Director",
+      "value": 191400.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SUNS": [
+    {
+      "id": "0001628280-26-075998_0",
+      "direction": "BUY",
+      "owner": "TANNENBAUM LEONARD M",
+      "role": "Executive Chairman",
+      "value": 157791.69,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ]
