@@ -721,6 +721,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000014_0",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 164723.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "NXG": [
@@ -9230,6 +9240,94 @@
       "value": 81560.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TWST": [
+    {
+      "id": "0001214659-26-014760_0",
+      "direction": "SELL",
+      "owner": "Green Paula",
+      "role": "SVP of Human Resources",
+      "value": 143385.21,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014759_0",
+      "direction": "SELL",
+      "owner": "Laponis Adam",
+      "role": "Chief Financial Officer",
+      "value": 206999.77,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014758_0",
+      "direction": "SELL",
+      "owner": "WERNER ROBERT F.",
+      "role": "Chief Accounting Officer",
+      "value": 155726.66,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014758_1",
+      "direction": "SELL",
+      "owner": "WERNER ROBERT F.",
+      "role": "Chief Accounting Officer",
+      "value": 122650.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014757_0",
+      "direction": "SELL",
+      "owner": "Leproust Emily M.",
+      "role": "Chief Executive Officer",
+      "value": 711540.69,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ROP": [
+    {
+      "id": "0001193125-26-478412_1",
+      "direction": "SELL",
+      "owner": "Conley Jason",
+      "role": "EVP, Chief Financial Officer",
+      "value": 4750900.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRWG": [
+    {
+      "id": "0001725239-26-000006_0",
+      "direction": "BUY",
+      "owner": "Lampert Darren",
+      "role": "CEO",
+      "value": 99013.33,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BPRE": [
+    {
+      "id": "0001398344-26-020608_0",
+      "direction": "BUY",
+      "owner": "MacDonald Ryan S",
+      "role": "Director",
+      "value": 109056.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
