@@ -143,6 +143,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-476462_0",
+      "direction": "SELL",
+      "owner": "McMillen Charles Thomas",
+      "role": "Director",
+      "value": 410620.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -7406,6 +7416,30 @@
       "value": 946050.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MGM": [
+    {
+      "id": "0000789570-26-000108_0",
+      "direction": "SELL",
+      "owner": "McManus John",
+      "role": "CHIEF LEGAL ADMIN OFC AND SECY",
+      "value": 685938.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MNTS": [
+    {
+      "id": "0000905148-26-005172_0",
+      "direction": "BUY",
+      "owner": "BURKLE RONALD W",
+      "role": "10% Owner",
+      "value": 1200524.69,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
   ]
