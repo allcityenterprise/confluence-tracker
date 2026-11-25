@@ -1785,6 +1785,96 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 520698.04,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 129916.98,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 71731.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 324729.41,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 271255.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 98007.98,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 69429.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_7",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 316617.31,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000043_8",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 58176.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -4483,6 +4573,36 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001489550-26-000018_0",
+      "direction": "SELL",
+      "owner": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "value": 281535.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001489550-26-000018_1",
+      "direction": "SELL",
+      "owner": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "value": 263745.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001489550-26-000018_2",
+      "direction": "SELL",
+      "owner": "Wupen Yuen",
+      "role": "PRESIDENT, GLOBAL BUS. UNITS",
+      "value": 51479.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "ANET": [
@@ -4964,6 +5084,26 @@
       "value": 65902.92,
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000295_0",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 591674.56,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000295_1",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 334703.7,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -8573,6 +8713,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000480_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 54159.36,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "GDYN": [
@@ -11184,6 +11334,132 @@
       "value": 4329495.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AAPL": [
+    {
+      "id": "0001140361-26-045775_0",
+      "direction": "SELL",
+      "owner": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "value": 833448.88,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PAYC": [
+    {
+      "id": "0001193125-26-478761_0",
+      "direction": "SELL",
+      "owner": "Hadlock Terrell Shane",
+      "role": "President/Chief Client Officer",
+      "value": 351555.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EXFY": [
+    {
+      "id": "0001231919-26-001646_0",
+      "direction": "SELL",
+      "owner": "McLaughlin Steven J.",
+      "role": "10% Owner",
+      "value": 237462.15,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001646_1",
+      "direction": "SELL",
+      "owner": "McLaughlin Steven J.",
+      "role": "10% Owner",
+      "value": 223750.44,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIF": [
+    {
+      "id": "0001581760-26-000191_1",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 4244435.37,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000191_2",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 1059073.48,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000191_4",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 1962500.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AII": [
+    {
+      "id": "0001193125-26-478736_0",
+      "direction": "SELL",
+      "owner": "Ritchie Robert C",
+      "role": "Chief Executive Officer",
+      "value": 697851.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SYK": [
+    {
+      "id": "0001738369-26-000004_0",
+      "direction": "SELL",
+      "owner": "Menon Viju",
+      "role": "Group President",
+      "value": 1999140.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BKE": [
+    {
+      "id": "0001192952-26-000010_0",
+      "direction": "SELL",
+      "owner": "FAIRFIELD BILL L",
+      "role": "Director",
+      "value": 54531.25,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVX": [
+    {
+      "id": "0000093410-26-000206_0",
+      "direction": "SELL",
+      "owner": "Pate R. Hewitt",
+      "role": "Chief Legal Officer",
+      "value": 985350.9,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ]
