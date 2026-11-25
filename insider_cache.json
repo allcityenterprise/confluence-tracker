@@ -7161,6 +7161,106 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_0",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 92861.49,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_1",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 234804.8,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_2",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 484911.45,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_3",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 1287598.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_4",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 854648.56,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_5",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 492639.83,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_6",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 305976.82,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_7",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 71787.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_8",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 97519.31,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000237_9",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 194324.76,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "BKV": [
@@ -8992,6 +9092,18 @@
       "owner": "Dalrymple Robert H",
       "role": "Director",
       "value": 80061.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GSBC": [
+    {
+      "id": "0001214659-26-014737_0",
+      "direction": "SELL",
+      "owner": "TURNER WILLIAM V",
+      "role": "Director",
+      "value": 79286.19,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
