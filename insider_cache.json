@@ -9184,5 +9184,41 @@
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
+  ],
+  "ZD": [
+    {
+      "id": "0001214659-26-014741_0",
+      "direction": "SELL",
+      "owner": "Shah Vivek",
+      "role": "Chief Executive Officer",
+      "value": 131493.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBT": [
+    {
+      "id": "0001628280-26-075923_0",
+      "direction": "BUY",
+      "owner": "Pustake Sumant S",
+      "role": "Chief Operating Officer",
+      "value": 50034.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MPWR": [
+    {
+      "id": "0001214659-26-014740_0",
+      "direction": "SELL",
+      "owner": "Balow Frank Anthony III",
+      "role": "Chief Financial Officer",
+      "value": 56981.76,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
