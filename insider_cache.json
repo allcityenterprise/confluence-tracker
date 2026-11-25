@@ -2571,6 +2571,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000479_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 70219.28,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "TMS": [
@@ -3408,6 +3418,36 @@
       "value": 265653.0,
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478719_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 257880.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478719_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 233970.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478719_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 235290.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ],
@@ -5512,6 +5552,16 @@
       "value": 461450.0,
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076025_0",
+      "direction": "BUY",
+      "owner": "Zenuk Mark N",
+      "role": "Director",
+      "value": 229956.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -10976,6 +11026,164 @@
       "value": 539671.24,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INFQ": [
+    {
+      "id": "0001012975-26-001118_1",
+      "direction": "SELL",
+      "owner": "MAVERICK CAPITAL LTD",
+      "role": "Director",
+      "value": 491736.8,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001118_2",
+      "direction": "SELL",
+      "owner": "MAVERICK CAPITAL LTD",
+      "role": "Director",
+      "value": 1277441.25,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SYM": [
+    {
+      "id": "0001877346-26-000030_1",
+      "direction": "SELL",
+      "owner": "Kuffner James",
+      "role": "Chief Technology Officer",
+      "value": 134152.21,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HSY": [
+    {
+      "id": "0000950142-26-003165_0",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 407709.31,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_1",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 974901.74,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_2",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 314552.64,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_7",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 74380.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_8",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 977197.61,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_9",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 292898.1,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_10",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 313509.74,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_11",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 105467.99,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_14",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 101443.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_15",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 1035626.57,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003165_16",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 510830.07,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LTH": [
+    {
+      "id": "0001884062-26-000019_1",
+      "direction": "SELL",
+      "owner": "Javaheri Parham",
+      "role": "EVP, PRESIDENT REAL ESTATE",
+      "value": 4329495.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
