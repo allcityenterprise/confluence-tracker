@@ -30,11 +30,15 @@
         "close": 255.39
       },
       {
+        "date": "2026-11-24",
+        "close": 252.29
+      },
+      {
         "date": "2026-11-25",
         "close": 252.29
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-11-25 02:01 UTC"
+    "last_updated": "2026-11-25 02:31 UTC"
   }
 }

@@ -8402,5 +8402,17 @@
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
+  ],
+  "ALKS": [
+    {
+      "id": "0001520262-26-000135_2",
+      "direction": "SELL",
+      "owner": "Parisi Samuel Joseph",
+      "role": "VP, Finance & PAO",
+      "value": 811324.4,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
