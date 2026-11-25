@@ -1331,6 +1331,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001288709-26-000016_0",
+      "direction": "SELL",
+      "owner": "Cornell Brian C",
+      "role": "Executive Officer",
+      "value": 4387735.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "IMTX": [
@@ -1436,6 +1446,16 @@
       "value": 118349.37,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596281-26-000008_0",
+      "direction": "SELL",
+      "owner": "Steele Elisa",
+      "role": "Director",
+      "value": 57998.26,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -1903,6 +1923,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002073591-26-000040_0",
+      "direction": "SELL",
+      "owner": "Voskanian Shaunt",
+      "role": "Chief Revenue Officer",
+      "value": 368493.89,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "ORKA": [
@@ -2307,6 +2337,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075987_0",
+      "direction": "SELL",
+      "owner": "LEWIS ROBERT B",
+      "role": "Director",
+      "value": 958144.11,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "HD": [
@@ -2318,6 +2358,26 @@
       "value": 6550555.5,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354950-26-000192_1",
+      "direction": "SELL",
+      "owner": "Campbell Ann Marie",
+      "role": "President & COO",
+      "value": 4277584.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354950-26-000191_0",
+      "direction": "SELL",
+      "owner": "Roseborough Teresa Wynn",
+      "role": "EVP, Gen. Counsel & Corp. Sec.",
+      "value": 1040040.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
   ],
@@ -9326,6 +9386,424 @@
       "owner": "MacDonald Ryan S",
       "role": "Director",
       "value": 109056.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ROOT": [
+    {
+      "id": "0001628280-26-075996_0",
+      "direction": "SELL",
+      "owner": "Timm Alexander E.",
+      "role": "Chief Executive Officer",
+      "value": 198114.67,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RKLB": [
+    {
+      "id": "0002001011-26-000157_1",
+      "direction": "SELL",
+      "owner": "Spice Adam C.",
+      "role": "Chief Financial Officer",
+      "value": 207450.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000157_2",
+      "direction": "SELL",
+      "owner": "Spice Adam C.",
+      "role": "Chief Financial Officer",
+      "value": 207729.38,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000155_0",
+      "direction": "SELL",
+      "owner": "Clevenger Marvin Bradford",
+      "role": "President, Rocket Lab USA, Inc",
+      "value": 51120.25,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000155_1",
+      "direction": "SELL",
+      "owner": "Clevenger Marvin Bradford",
+      "role": "President, Rocket Lab USA, Inc",
+      "value": 322650.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000155_2",
+      "direction": "SELL",
+      "owner": "Clevenger Marvin Bradford",
+      "role": "President, Rocket Lab USA, Inc",
+      "value": 323140.22,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000154_1",
+      "direction": "SELL",
+      "owner": "Kampani Arjun",
+      "role": "SVP & General Counsel",
+      "value": 166200.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000154_2",
+      "direction": "SELL",
+      "owner": "Kampani Arjun",
+      "role": "SVP & General Counsel",
+      "value": 166456.97,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000153_0",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 155219.67,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000153_1",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 979550.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000153_2",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 980966.81,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000153_3",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 116689.49,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WMT": [
+    {
+      "id": "0002110643-26-000023_0",
+      "direction": "SELL",
+      "owner": "Milum Dwayne M",
+      "role": "SVP & Controller",
+      "value": 750771.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002110643-26-000023_1",
+      "direction": "SELL",
+      "owner": "Milum Dwayne M",
+      "role": "SVP & Controller",
+      "value": 248825.64,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CPAY": [
+    {
+      "id": "0001193125-26-478533_0",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 3623767.94,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_1",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 21014676.45,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_2",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 12160602.93,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_3",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 13696609.02,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_4",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 9907670.77,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_5",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 7503810.73,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_6",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 10713233.82,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_7",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 6037972.31,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_8",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 523355.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478533_9",
+      "direction": "SELL",
+      "owner": "Clarke Ronald",
+      "role": "CEO & Chairman of BOD",
+      "value": 69603.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ENVA": [
+    {
+      "id": "0001193125-26-478529_1",
+      "direction": "SELL",
+      "owner": "Fisher David",
+      "role": "Executive Chairman",
+      "value": 5608742.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-478529_3",
+      "direction": "SELL",
+      "owner": "Fisher David",
+      "role": "Executive Chairman",
+      "value": 4654312.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EXLS": [
+    {
+      "id": "0001628280-26-075992_0",
+      "direction": "SELL",
+      "owner": "Kapoor Rohit",
+      "role": "Chairman & CEO",
+      "value": 4378000.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-075989_0",
+      "direction": "SELL",
+      "owner": "Kini Narasimha",
+      "role": "Executive Vice President",
+      "value": 476293.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CORZ": [
+    {
+      "id": "0000905148-26-005183_0",
+      "direction": "SELL",
+      "owner": "DUCHENE TODD M",
+      "role": "See remarks",
+      "value": 119934.65,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RBLX": [
+    {
+      "id": "0001315098-26-000217_0",
+      "direction": "SELL",
+      "owner": "BUCKLEY SEAN JACK",
+      "role": "Chief People & Systems Officer",
+      "value": 245155.44,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLTK": [
+    {
+      "id": "0001971511-26-000008_0",
+      "direction": "SELL",
+      "owner": "Sandler Ariel",
+      "role": "Chief Operations Officer",
+      "value": 558144.48,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ILMN": [
+    {
+      "id": "0001110803-26-000219_0",
+      "direction": "SELL",
+      "owner": "Pegels Kevin Carl",
+      "role": "Chief of Global Operations",
+      "value": 794352.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MDLN": [
+    {
+      "id": "0001493152-26-054235_0",
+      "direction": "SELL",
+      "owner": "Carlyle Group Inc.",
+      "role": "10% Owner",
+      "value": 384576795.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054236_0",
+      "direction": "SELL",
+      "owner": "Carlyle Mozart Coinvestment Holdings, L.P.",
+      "role": "10% Owner",
+      "value": 384576795.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054234_0",
+      "direction": "SELL",
+      "owner": "CP Circle ML Holdco GP, LLC",
+      "role": "10% Owner",
+      "value": 384576795.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054231_0",
+      "direction": "SELL",
+      "owner": "TC Group Cayman Investment Holdings, L.P.",
+      "role": "10% Owner",
+      "value": 384576795.75,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LZB": [
+    {
+      "id": "0001945552-26-000006_0",
+      "direction": "SELL",
+      "owner": "Linz Terrence James",
+      "role": "President, Wholesale Brands",
+      "value": 90899.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RL": [
+    {
+      "id": "0000950142-26-003160_0",
+      "direction": "SELL",
+      "owner": "Alagoz Halide",
+      "role": "Chief Product & Merch. Officer",
+      "value": 755040.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COIN": [
+    {
+      "id": "0001851432-26-000004_0",
+      "direction": "SELL",
+      "owner": "Jones Jennifer N.",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 223367.76,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
