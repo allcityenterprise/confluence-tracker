@@ -6233,6 +6233,36 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211060-26-000012_0",
+      "direction": "BUY",
+      "owner": "THIEL PETER",
+      "role": "Director",
+      "value": 30502751.23,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211060-26-000012_1",
+      "direction": "BUY",
+      "owner": "THIEL PETER",
+      "role": "Director",
+      "value": 49057056.47,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211060-26-000012_2",
+      "direction": "BUY",
+      "owner": "THIEL PETER",
+      "role": "Director",
+      "value": 42693711.63,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
     }
   ],
   "CRWD": [
@@ -8346,6 +8376,30 @@
       "value": 363281.69,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TLN": [
+    {
+      "id": "0001628280-26-075858_0",
+      "direction": "SELL",
+      "owner": "Plagens Anthony J",
+      "role": "SVP & Chief Accounting Officer",
+      "value": 685921.48,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SAFTX": [
+    {
+      "id": "0001628280-26-075849_0",
+      "direction": "BUY",
+      "owner": "ASSURED GUARANTY LTD",
+      "role": "10% Owner",
+      "value": 5000000.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-19",
       "source": "SEC Form 4"
     }
   ]
