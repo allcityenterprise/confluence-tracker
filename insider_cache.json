@@ -8498,5 +8498,29 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "DELL": [
+    {
+      "id": "0001662205-26-000025_1",
+      "direction": "SELL",
+      "owner": "Radakovich Lynn Vojvodich",
+      "role": "Director",
+      "value": 766338.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SHMD": [
+    {
+      "id": "0002125667-26-000005_0",
+      "direction": "BUY",
+      "owner": "Schuetz Arthur Josef Hermann",
+      "role": "CFO Schmid Group N.V.",
+      "value": 103885740000.0,
+      "date": "2026-11-25",
+      "tx_date": "2006-11-25",
+      "source": "SEC Form 4"
+    }
   ]
 }
