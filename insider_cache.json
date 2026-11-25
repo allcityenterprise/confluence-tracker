@@ -8414,5 +8414,79 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "AJG": [
+    {
+      "id": "0000354190-26-000229_0",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 899302.54,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000229_1",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 288498.15,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000229_2",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 85003.01,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000229_3",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 142724.5,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000229_4",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 1416320.0,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LEE": [
+    {
+      "id": "0001183010-26-000071_1",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 54194.2,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000071_2",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 55330.53,
+      "date": "2026-11-24",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
