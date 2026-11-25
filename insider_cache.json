@@ -9220,5 +9220,17 @@
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
+  ],
+  "EXE": [
+    {
+      "id": "0001730935-26-000015_0",
+      "direction": "BUY",
+      "owner": "Teunissen Marcel",
+      "role": "EVP & CFO",
+      "value": 81560.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
