@@ -583,6 +583,46 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000970_0",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 564921.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000970_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 1116438.36,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000970_4",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 1034604.02,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000970_5",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 596838.54,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -5105,6 +5145,46 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000974_0",
+      "direction": "SELL",
+      "owner": "Epstein Nir",
+      "role": "Director",
+      "value": 67050.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000973_0",
+      "direction": "SELL",
+      "owner": "Kalinski Hani",
+      "role": "EVP Pacific BU",
+      "value": 150870.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000973_1",
+      "direction": "SELL",
+      "owner": "Kalinski Hani",
+      "role": "EVP Pacific BU",
+      "value": 175140.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000971_0",
+      "direction": "SELL",
+      "owner": "SEROUSSI YAIR",
+      "role": "Director",
+      "value": 67050.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
     }
   ],
   "PAM": [
@@ -8760,6 +8840,30 @@
       "value": 132600.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBCI": [
+    {
+      "id": "0001493152-26-054146_1",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 93600.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MLI": [
+    {
+      "id": "0001422094-26-000007_0",
+      "direction": "SELL",
+      "owner": "GOLDMAN SCOTT JAY",
+      "role": "Director",
+      "value": 103020.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
