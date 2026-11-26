@@ -12032,5 +12032,29 @@
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
     }
+  ],
+  "ADMA": [
+    {
+      "id": "0001140361-26-045780_0",
+      "direction": "SELL",
+      "owner": "Kestenberg-Messina Kaitlin M.",
+      "role": "COO and SVP, Compliance",
+      "value": 416100.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HG": [
+    {
+      "id": "0001394399-26-000013_0",
+      "direction": "SELL",
+      "owner": "BROWN DAVID A",
+      "role": "Director",
+      "value": 1952460.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
