@@ -11914,5 +11914,69 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "ADPT": [
+    {
+      "id": "0001780649-26-000018_1",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 6144388.28,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000018_3",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 1529949.94,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000018_4",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 5446017.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000018_5",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 6288061.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000018_6",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 491318.85,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SITE": [
+    {
+      "id": "0001104659-26-132210_1",
+      "direction": "SELL",
+      "owner": "Elema Eric J",
+      "role": "EVP, CFO and Assistant Sec.",
+      "value": 276276.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
