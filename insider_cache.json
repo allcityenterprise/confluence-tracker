@@ -2703,6 +2703,26 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076029_0",
+      "direction": "BUY",
+      "owner": "Moore Evan Charles",
+      "role": "Director",
+      "value": 128348.64,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076029_1",
+      "direction": "BUY",
+      "owner": "Moore Evan Charles",
+      "role": "Director",
+      "value": 128057.6,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "MXF": [
@@ -2724,6 +2744,16 @@
       "value": 135356.66,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000481_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 149888.98,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ],
@@ -7215,6 +7245,176 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_0",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 51914.76,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_1",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 51242.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_2",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 144662.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_3",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 323252.2,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_4",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 260087.04,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_5",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 435487.41,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_6",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 92063.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_7",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 333840.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_8",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 85808.9,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_11",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 262408.62,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_12",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 161913.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_13",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 363791.36,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_14",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 539149.66,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_15",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 418768.14,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_16",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 290237.22,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_17",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 220572.14,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000215_18",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 120864.84,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "RMIX": [
@@ -11460,6 +11660,114 @@
       "value": 985350.9,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAX": [
+    {
+      "id": "0001818383-26-000290_3",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 108735.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000290_4",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 110765.04,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000290_5",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 107633.19,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "META": [
+    {
+      "id": "0000950103-26-018246_0",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 502200.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018246_4",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 244800.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSEM": [
+    {
+      "id": "0001193125-26-478792_2",
+      "direction": "SELL",
+      "owner": "Matuszewski Jason",
+      "role": "Chief Executive Officer",
+      "value": 67167.96,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MHO": [
+    {
+      "id": "0001204731-26-000008_1",
+      "direction": "SELL",
+      "owner": "SCHOTTENSTEIN ROBERT H",
+      "role": "Chairman, CEO & President",
+      "value": 1604011.8,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204731-26-000008_2",
+      "direction": "SELL",
+      "owner": "SCHOTTENSTEIN ROBERT H",
+      "role": "Chairman, CEO & President",
+      "value": 698676.84,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204731-26-000008_3",
+      "direction": "SELL",
+      "owner": "SCHOTTENSTEIN ROBERT H",
+      "role": "Chairman, CEO & President",
+      "value": 3056078.65,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204731-26-000008_4",
+      "direction": "SELL",
+      "owner": "SCHOTTENSTEIN ROBERT H",
+      "role": "Chairman, CEO & President",
+      "value": 879206.24,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
