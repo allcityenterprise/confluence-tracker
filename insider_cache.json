@@ -2817,6 +2817,126 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_0",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 1089229.26,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_1",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 446456.77,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_2",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 155350.22,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_4",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 85155.55,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_5",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 153124.4,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_6",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 73318.48,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_7",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 1260200.48,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_8",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 136042.72,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_9",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 315922.97,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_10",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 980967.03,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_11",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 220910.65,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000059_12",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 211920.35,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "SPOK": [
@@ -11768,6 +11888,30 @@
       "value": 879206.24,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PIPR": [
+    {
+      "id": "0001796882-26-000010_0",
+      "direction": "SELL",
+      "owner": "Doyle Jonathan J",
+      "role": "Hd of Financial Services Group",
+      "value": 939450.0,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DXYZ": [
+    {
+      "id": "0001510281-26-000482_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 5062769.5,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
