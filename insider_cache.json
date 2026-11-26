@@ -12056,5 +12056,17 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "ASPI": [
+    {
+      "id": "0001477932-26-007320_0",
+      "direction": "SELL",
+      "owner": "Wider Todd",
+      "role": "Director",
+      "value": 195683.12,
+      "date": "2026-11-25",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
   ]
 }
