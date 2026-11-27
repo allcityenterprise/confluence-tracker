@@ -2999,6 +2999,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-479865_0",
+      "direction": "SELL",
+      "owner": "WALLACE MICHAEL W",
+      "role": "Chief Operating Officer",
+      "value": 211863.96,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "HFRO": [
@@ -10621,6 +10631,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076067_0",
+      "direction": "SELL",
+      "owner": "Kini Narasimha",
+      "role": "Executive Vice President",
+      "value": 597457.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "CORZ": [
@@ -12288,6 +12308,84 @@
       "value": 88237.72,
       "date": "2026-11-27",
       "tx_date": "2026-11-26",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LENZ": [
+    {
+      "id": "0001373604-26-000085_0",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 145190.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000085_1",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 250386.95,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VCEL": [
+    {
+      "id": "0001140361-26-045861_1",
+      "direction": "SELL",
+      "owner": "Hagen Heidi",
+      "role": "Director",
+      "value": 605300.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-045859_1",
+      "direction": "SELL",
+      "owner": "ZERBE ROBERT L MD",
+      "role": "Director",
+      "value": 264862.5,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-045857_1",
+      "direction": "SELL",
+      "owner": "Mara Joseph Anthony Jr",
+      "role": "Chief Financial Officer",
+      "value": 1512016.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RELY": [
+    {
+      "id": "0001872886-26-000011_1",
+      "direction": "SELL",
+      "owner": "Mehta Vikas D",
+      "role": "Chief Financial Officer",
+      "value": 541750.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARDT": [
+    {
+      "id": "0000905148-26-005186_0",
+      "direction": "SELL",
+      "owner": "CHAI TRUST CO LLC",
+      "role": "10% Owner",
+      "value": 14668635.87,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
