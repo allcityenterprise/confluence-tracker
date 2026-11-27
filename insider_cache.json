@@ -5305,6 +5305,56 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000299_0",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 597303.22,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000299_1",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 672727.3,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000299_2",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 530895.45,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000299_3",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 328748.62,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000299_4",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 52952.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "SNOW": [
