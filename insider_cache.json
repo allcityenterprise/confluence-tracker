@@ -7651,6 +7651,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-124534_0",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 55180.72,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-124534_1",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 201773.2,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
