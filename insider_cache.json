@@ -11989,6 +11989,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-124289_0",
+      "direction": "SELL",
+      "owner": "LO WILLIAM WING YAN DR",
+      "role": "Director",
+      "value": 55870.64,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "CBLL": [
@@ -12066,6 +12076,30 @@
       "value": 195683.12,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EDU": [
+    {
+      "id": "0001686218-26-000006_0",
+      "direction": "SELL",
+      "owner": "Hsieh Louis",
+      "role": "Director",
+      "value": 491070.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPCB": [
+    {
+      "id": "0001178913-26-005389_0",
+      "direction": "BUY",
+      "owner": "Trabelsi Arie",
+      "role": "Director",
+      "value": 62824.73,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
