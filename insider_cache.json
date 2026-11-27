@@ -12254,5 +12254,29 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "KMB": [
+    {
+      "id": "0001225208-26-009172_0",
+      "direction": "SELL",
+      "owner": "Perry Kirk",
+      "role": "Director",
+      "value": 5240352.19,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAN": [
+    {
+      "id": "0001188179-26-000011_0",
+      "direction": "SELL",
+      "owner": "PAYNE ULICE JR",
+      "role": "Director",
+      "value": 79628.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
