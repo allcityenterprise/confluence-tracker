@@ -9059,6 +9059,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002028332-26-000004_1",
+      "direction": "SELL",
+      "owner": "ODEMS RAMON PARISES",
+      "role": "SVP NORTHEAST STORE OPS &SALES",
+      "value": 2865000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001983979-26-000004_1",
+      "direction": "SELL",
+      "owner": "CONN TAMARA F.",
+      "role": "SVP OF LEGAL & GENERAL COUNSEL",
+      "value": 217023.35,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "IESC": [
@@ -12386,6 +12406,18 @@
       "value": 14668635.87,
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DXCM": [
+    {
+      "id": "0001093557-26-000211_0",
+      "direction": "SELL",
+      "owner": "Malady Kyle",
+      "role": "Director",
+      "value": 89892.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
