@@ -12278,5 +12278,17 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "CMCL": [
+    {
+      "id": "0002118951-26-000002_0",
+      "direction": "BUY",
+      "owner": "Wildeschutt Geralda",
+      "role": "Director",
+      "value": 88237.72,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-26",
+      "source": "SEC Form 4"
+    }
   ]
 }
