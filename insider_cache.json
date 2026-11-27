@@ -12442,5 +12442,17 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "QTRX": [
+    {
+      "id": "0001207928-26-000012_0",
+      "direction": "BUY",
+      "owner": "DONNELLY WILLIAM P",
+      "role": "Director",
+      "value": 542500.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
