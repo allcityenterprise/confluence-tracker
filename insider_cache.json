@@ -455,6 +455,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132480_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 812222.66,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132480_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 767389.16,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -8685,6 +8705,86 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000020_0",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 191727.17,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000020_1",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 80750.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899688-26-000020_2",
+      "direction": "SELL",
+      "owner": "Sherringham Tia",
+      "role": "GENERAL COUNSEL AND SECRETARY",
+      "value": 65010.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635648-26-000020_0",
+      "direction": "SELL",
+      "owner": "Lee Gordon S",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 390982.85,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000024_0",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 859962.38,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000024_1",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 715999.01,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000024_2",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 470653.57,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001832612-26-000024_3",
+      "direction": "SELL",
+      "owner": "Adarkar Prabir",
+      "role": "PRESIDENT AND COO",
+      "value": 585700.99,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "ARW": [
@@ -9334,6 +9434,26 @@
       "value": 91200000.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132492_2",
+      "direction": "SELL",
+      "owner": "TRKLA THOMAS N.",
+      "role": "See Remarks",
+      "value": 13680000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132490_2",
+      "direction": "SELL",
+      "owner": "TRKLA THOMAS N.",
+      "role": "See Remarks",
+      "value": 13680000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ],
@@ -12520,6 +12640,168 @@
       "owner": "DONNELLY WILLIAM P",
       "role": "Director",
       "value": 542500.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NAMS": [
+    {
+      "id": "0001193125-26-480324_1",
+      "direction": "SELL",
+      "owner": "Kastelein Johannes Jacob Pieter",
+      "role": "Chief Scientific Officer",
+      "value": 620343.52,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LNSR": [
+    {
+      "id": "0001193125-26-480323_0",
+      "direction": "SELL",
+      "owner": "O'Farrell Elizabeth G.",
+      "role": "Director",
+      "value": 90640.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEM": [
+    {
+      "id": "0002024169-26-000027_0",
+      "direction": "SELL",
+      "owner": "Polovin Andrew",
+      "role": "EVP, Chief Legal Officer",
+      "value": 148193.01,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBD": [
+    {
+      "id": "0001292814-26-005416_0",
+      "direction": "SELL",
+      "owner": "de Minas Mauricio Machado",
+      "role": "Director",
+      "value": 1292000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-26",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001292814-26-005414_0",
+      "direction": "SELL",
+      "owner": "de Souza Cintia Scovine Barcelos",
+      "role": "Executive Officer",
+      "value": 602770.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-26",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CCG": [
+    {
+      "id": "0001493152-26-054493_0",
+      "direction": "BUY",
+      "owner": "Zhang Lei",
+      "role": "Chief Executive Officer",
+      "value": 1243200.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLUG": [
+    {
+      "id": "0001104659-26-132479_0",
+      "direction": "SELL",
+      "owner": "MIDDLETON PAUL B",
+      "role": "CFO, CAO & Executive VP",
+      "value": 66476.08,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CB": [
+    {
+      "id": "0001193125-26-480255_1",
+      "direction": "SELL",
+      "owner": "O'Brien Frances D.",
+      "role": "Chief Risk Officer",
+      "value": 1642569.29,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-480255_3",
+      "direction": "SELL",
+      "owner": "O'Brien Frances D.",
+      "role": "Chief Risk Officer",
+      "value": 1624699.59,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JELD": [
+    {
+      "id": "0000905148-26-005188_0",
+      "direction": "SELL",
+      "owner": "Turtle Creek Asset Management Inc.",
+      "role": "10% Owner",
+      "value": 176859.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005188_2",
+      "direction": "SELL",
+      "owner": "Turtle Creek Asset Management Inc.",
+      "role": "10% Owner",
+      "value": 173854.14,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CTSH": [
+    {
+      "id": "0001872870-26-000021_0",
+      "direction": "SELL",
+      "owner": "Singisetti Ravi Kumar",
+      "role": "Chief Executive Officer",
+      "value": 503281.53,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEVA": [
+    {
+      "id": "0001193125-26-480243_0",
+      "direction": "SELL",
+      "owner": "Francis Richard D",
+      "role": "President and CEO",
+      "value": 9942000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SKYD": [
+    {
+      "id": "0000895345-26-000510_0",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 100120.39,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
