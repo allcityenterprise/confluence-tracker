@@ -9619,6 +9619,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000789570-26-000109_0",
+      "direction": "SELL",
+      "owner": "McManus John",
+      "role": "CHIEF LEGAL ADMIN OFC AND SECY",
+      "value": 695722.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "MNTS": [
@@ -12416,6 +12426,18 @@
       "owner": "Malady Kyle",
       "role": "Director",
       "value": 89892.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARTNA": [
+    {
+      "id": "0000863110-26-000119_0",
+      "direction": "SELL",
+      "owner": "TAYLOR DIAN C",
+      "role": "Director",
+      "value": 63554.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
