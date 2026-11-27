@@ -12904,5 +12904,317 @@
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
+  ],
+  "DLB": [
+    {
+      "id": "0001193125-26-480443_0",
+      "direction": "SELL",
+      "owner": "Couling John D",
+      "role": "SVP, Entertainment",
+      "value": 166881.57,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KYMR": [
+    {
+      "id": "0001451612-26-000024_0",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 59882045.08,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_1",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 7677757.5,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_2",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 367971.04,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_4",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 9087101.46,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_5",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 367437.58,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_6",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 11762518.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_7",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1493091.25,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_8",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 70169.66,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_10",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1766468.4,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_11",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 71878.8,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_12",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 6071223.6,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_13",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 8432437.42,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_14",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 5953236.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_15",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 160917.12,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_16",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1198730.52,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_17",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1647946.52,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_18",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1162146.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_25",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 5140573.8,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_26",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 7432480.65,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_27",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 1942201.1,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001451612-26-000024_28",
+      "direction": "SELL",
+      "owner": "Booth Bruce",
+      "role": "Director",
+      "value": 640025.39,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALRM": [
+    {
+      "id": "0001193125-26-480358_1",
+      "direction": "SELL",
+      "owner": "Ramos Daniel",
+      "role": "See Remarks",
+      "value": 134600.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-480358_3",
+      "direction": "SELL",
+      "owner": "Ramos Daniel",
+      "role": "See Remarks",
+      "value": 279300.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-480358_5",
+      "direction": "SELL",
+      "owner": "Ramos Daniel",
+      "role": "See Remarks",
+      "value": 277200.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FICO": [
+    {
+      "id": "0001214659-26-014813_0",
+      "direction": "SELL",
+      "owner": "LANSING WILLIAM J",
+      "role": "President and CEO",
+      "value": 2315713.36,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014813_1",
+      "direction": "SELL",
+      "owner": "LANSING WILLIAM J",
+      "role": "President and CEO",
+      "value": 301578.39,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ABEV": [
+    {
+      "id": "0001193125-26-480350_0",
+      "direction": "SELL",
+      "owner": "Moreira Ricardo Manuel Frangatos Pires",
+      "role": "Director",
+      "value": 536000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-480350_1",
+      "direction": "SELL",
+      "owner": "Moreira Ricardo Manuel Frangatos Pires",
+      "role": "Director",
+      "value": 7644000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WM": [
+    {
+      "id": "0001225208-26-009176_1",
+      "direction": "SELL",
+      "owner": "DeSantis Christopher P.",
+      "role": "SVP Operations - East",
+      "value": 620757.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
   ]
 }
