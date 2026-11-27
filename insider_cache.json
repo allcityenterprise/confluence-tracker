@@ -311,6 +311,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000034_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 190572.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000034_1",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 190247.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "BFH": [
@@ -12186,6 +12206,30 @@
       "owner": "Han Tony Xu",
       "role": "Chairman and CEO",
       "value": 593911.95,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KSS": [
+    {
+      "id": "0000885639-26-000193_0",
+      "direction": "SELL",
+      "owner": "Timm Jill",
+      "role": "Chief Financial Officer",
+      "value": 325000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLBS": [
+    {
+      "id": "0001104659-26-132362_0",
+      "direction": "BUY",
+      "owner": "Feidakis Georgios",
+      "role": "Director",
+      "value": 220500.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
