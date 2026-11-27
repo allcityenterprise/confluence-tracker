@@ -3883,6 +3883,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076088_0",
+      "direction": "SELL",
+      "owner": "Streams Mark",
+      "role": "See Remarks",
+      "value": 60000.53,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "SNAP": [
@@ -9261,6 +9271,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001048268-26-000191_0",
+      "direction": "BUY",
+      "owner": "Gendell David B.",
+      "role": "Director",
+      "value": 489000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001048268-26-000191_1",
+      "direction": "BUY",
+      "owner": "Gendell David B.",
+      "role": "Director",
+      "value": 164000.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
     }
   ],
   "GRX": [
@@ -12804,6 +12834,74 @@
       "value": 100120.39,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TYL": [
+    {
+      "id": "0002130035-26-000012_3",
+      "direction": "SELL",
+      "owner": "Diaz-Pedrosa Abigail Marshall",
+      "role": "Chief Administrative Officer",
+      "value": 1304940.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ES": [
+    {
+      "id": "0000072741-26-000099_0",
+      "direction": "SELL",
+      "owner": "Hunt James W III",
+      "role": "EVP-Corp Rel & Sustainability",
+      "value": 312053.62,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000072741-26-000098_1",
+      "direction": "SELL",
+      "owner": "Moreira John M.",
+      "role": "EVP, CFO and Treasurer",
+      "value": 189150.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ETR": [
+    {
+      "id": "0000065984-26-000329_0",
+      "direction": "SELL",
+      "owner": "FALSTAD DANIEL T.",
+      "role": "SVP, GENERAL COUNSEL & SEC",
+      "value": 499535.61,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALMR": [
+    {
+      "id": "0001231919-26-001649_1",
+      "direction": "SELL",
+      "owner": "Qiming Corporate GP VI, Ltd.",
+      "role": "10% Owner",
+      "value": 55795.2,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001648_1",
+      "direction": "SELL",
+      "owner": "Qiming Corporate GP VI, Ltd.",
+      "role": "10% Owner",
+      "value": 55795.2,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
