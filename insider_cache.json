@@ -12303,6 +12303,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000487_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 3947084.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "ADPT": [
@@ -13360,6 +13370,52 @@
       "value": 427581.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JD": [
+    {
+      "id": "0001104659-26-132548_0",
+      "direction": "SELL",
+      "owner": "Hsieh Louis",
+      "role": "Director",
+      "value": 384420.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132548_1",
+      "direction": "SELL",
+      "owner": "Hsieh Louis",
+      "role": "Director",
+      "value": 412650.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GF": [
+    {
+      "id": "0001510281-26-000486_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 96729.3,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ENPH": [
+    {
+      "id": "0001183967-26-000007_0",
+      "direction": "SELL",
+      "owner": "Rodgers Thurman J",
+      "role": "Director",
+      "value": 3503296.02,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
   ]
