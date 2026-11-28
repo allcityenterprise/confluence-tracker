@@ -10803,6 +10803,86 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_0",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 524900.04,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_1",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 135109.78,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_2",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 138534.04,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_3",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 114479.25,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_4",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 598162.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000159_5",
+      "direction": "SELL",
+      "owner": "Klein Frank",
+      "role": "Chief Operations Officer",
+      "value": 147458.01,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000158_0",
+      "direction": "SELL",
+      "owner": "Kampani Arjun",
+      "role": "SVP & General Counsel",
+      "value": 93877.08,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002001011-26-000158_4",
+      "direction": "SELL",
+      "owner": "Kampani Arjun",
+      "role": "SVP & General Counsel",
+      "value": 110484.75,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "WMT": [
