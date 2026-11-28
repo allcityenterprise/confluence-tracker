@@ -13530,5 +13530,259 @@
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
     }
+  ],
+  "IOT": [
+    {
+      "id": "0001895111-26-000023_0",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 505876.83,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_1",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 2611066.92,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_2",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 271498.16,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_3",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 254873.67,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_4",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 157219.79,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_5",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 232814.18,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_6",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 930259.18,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_7",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1075889.63,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_8",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 641088.45,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_9",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 2582068.36,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_11",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 395890.93,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000023_12",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 155550.94,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_0",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 510561.69,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_1",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 2611014.77,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_2",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 273245.78,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_3",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 165596.57,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_4",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 246447.15,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_5",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 299283.97,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_6",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 855441.17,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_7",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 1067715.67,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_8",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 661755.78,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_9",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 2580309.22,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_11",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 364349.26,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000025_12",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 196646.43,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BJRI": [
+    {
+      "id": "0001193125-26-480493_2",
+      "direction": "SELL",
+      "owner": "DAL POZZO JAMES",
+      "role": "Director",
+      "value": 545910.0,
+      "date": "2026-11-27",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
