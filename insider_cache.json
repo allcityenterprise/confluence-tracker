@@ -13928,5 +13928,39 @@
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
+  ],
+  "EL": [
+    {
+      "id": "0001923467-26-000010_2",
+      "direction": "SELL",
+      "owner": "Nunez Arturo",
+      "role": "Director",
+      "value": 549050.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AUGO": [
+    {
+      "id": "0002117905-26-000054_0",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 54391.04,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000054_1",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 1968389.52,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
