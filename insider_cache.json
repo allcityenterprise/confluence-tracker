@@ -5895,6 +5895,16 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132575_0",
+      "direction": "BUY",
+      "owner": "Monahan Michael J. U.",
+      "role": "Director",
+      "value": 64990.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "TRON": [
@@ -13782,6 +13792,30 @@
       "value": 545910.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KEYS": [
+    {
+      "id": "0001712648-26-000017_0",
+      "direction": "SELL",
+      "owner": "Dhanasekaran Satish",
+      "role": "President and CEO",
+      "value": 3854872.1,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IPWR": [
+    {
+      "id": "0001437749-26-038400_0",
+      "direction": "BUY",
+      "owner": "SOMO DAVID M",
+      "role": "President and CEO",
+      "value": 59500.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
   ]
