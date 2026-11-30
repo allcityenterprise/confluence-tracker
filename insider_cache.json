@@ -10191,6 +10191,16 @@
       "date": "2026-11-25",
       "tx_date": "2006-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001881975-26-000005_0",
+      "direction": "BUY",
+      "owner": "Speth Ralf",
+      "role": "Director",
+      "value": 115277.09,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "HAS": [
