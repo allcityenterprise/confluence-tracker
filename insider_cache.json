@@ -14014,5 +14014,29 @@
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
+  ],
+  "REPX": [
+    {
+      "id": "0001628280-26-076179_0",
+      "direction": "SELL",
+      "owner": "Riley Bobby",
+      "role": "CEO",
+      "value": 996520.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TBI": [
+    {
+      "id": "0001816171-26-000015_0",
+      "direction": "SELL",
+      "owner": "Ferencz Garrett",
+      "role": "EVP, Chief Legal Officer",
+      "value": 139523.34,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
   ]
 }
