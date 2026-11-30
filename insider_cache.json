@@ -3689,6 +3689,26 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-481512_0",
+      "direction": "SELL",
+      "owner": "Walsh James P",
+      "role": "Chief Operating Officer",
+      "value": 169850.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-481512_1",
+      "direction": "SELL",
+      "owner": "Walsh James P",
+      "role": "Chief Operating Officer",
+      "value": 138005.79,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "BFLY": [
@@ -10589,6 +10609,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000780571-26-000275_1",
+      "direction": "SELL",
+      "owner": "Hooper Joan S",
+      "role": "SVP & CFO",
+      "value": 713500.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000780571-26-000273_1",
+      "direction": "SELL",
+      "owner": "Reeves Donald L. III",
+      "role": "SVP, Outcomes",
+      "value": 510000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "LH": [
@@ -14034,6 +14074,18 @@
       "owner": "Ferencz Garrett",
       "role": "EVP, Chief Legal Officer",
       "value": 139523.34,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WEC": [
+    {
+      "id": "0001875170-26-000007_1",
+      "direction": "SELL",
+      "owner": "Mulroy Molly A",
+      "role": "EVP & Chief Admin Officer",
+      "value": 517610.29,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
