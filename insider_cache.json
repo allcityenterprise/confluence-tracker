@@ -4081,6 +4081,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002002_0",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 973955.2,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002002_1",
+      "direction": "SELL",
+      "owner": "Lindblad Sven-Olof",
+      "role": "Director",
+      "value": 742864.32,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "STUB": [
@@ -9569,6 +9589,26 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002029122-26-000004_1",
+      "direction": "SELL",
+      "owner": "KALE JUSTIN CHRISTOPHER",
+      "role": "SVP CENTRAL STORE OPS & SALES",
+      "value": 774158.25,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010700-26-000004_1",
+      "direction": "SELL",
+      "owner": "REAVES SHARI LYNNE",
+      "role": "SVP OF HR AND TRAINING",
+      "value": 127551.6,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "IESC": [
@@ -11953,6 +11993,76 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_1",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 138541.18,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_2",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 310081.52,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_3",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 283692.45,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_4",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 417423.63,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_5",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 380068.83,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_6",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 315768.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001416_7",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 261900.01,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "PATK": [
@@ -12529,6 +12639,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482183_0",
+      "direction": "SELL",
+      "owner": "Hadlock Terrell Shane",
+      "role": "President/Chief Client Officer",
+      "value": 319136.96,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "EXFY": [
@@ -13004,6 +13124,16 @@
       "value": 336052.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132837_0",
+      "direction": "SELL",
+      "owner": "Hodgson 2015 Grandchild Trust",
+      "role": "10% Owner",
+      "value": 491040.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -13707,6 +13837,46 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482201_0",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 24399036.2,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482201_1",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 425601082.83,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482201_2",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 49999979.81,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482201_3",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 124999874.34,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "ALRM": [
@@ -14171,6 +14341,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895101-26-000022_0",
+      "direction": "SELL",
+      "owner": "Eltoukhy Adam",
+      "role": "SEE REMARKS",
+      "value": 265490.8,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "BJRI": [
@@ -14600,6 +14780,162 @@
       "value": 56626.5,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TPST": [
+    {
+      "id": "0001213900-26-124971_0",
+      "direction": "BUY",
+      "owner": "Angel Matthew",
+      "role": "President and CEO",
+      "value": 999999.93,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JLL": [
+    {
+      "id": "0001037976-26-000195_0",
+      "direction": "SELL",
+      "owner": "MCANENY DEBORAH H",
+      "role": "Director",
+      "value": 319500.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ONC": [
+    {
+      "id": "0001675628-26-000007_0",
+      "direction": "SELL",
+      "owner": "Ball Titus B.",
+      "role": "Principal Accounting Officer",
+      "value": 200654.3,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "USAC": [
+    {
+      "id": "0001779172-26-000008_0",
+      "direction": "BUY",
+      "owner": "Whitehurst Bradford D.",
+      "role": "Director",
+      "value": 119900.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LINC": [
+    {
+      "id": "0001286613-26-000102_0",
+      "direction": "BUY",
+      "owner": "BURKE JAMES J JR",
+      "role": "Director",
+      "value": 318750.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBY": [
+    {
+      "id": "0001225208-26-009215_1",
+      "direction": "SELL",
+      "owner": "Hartman Todd G.",
+      "role": "Chief Legal and Risk Officer",
+      "value": 682014.48,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NX": [
+    {
+      "id": "0001423221-26-000074_3",
+      "direction": "SELL",
+      "owner": "Wilson George Laverne",
+      "role": "President & CEO",
+      "value": 334559.24,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IRON": [
+    {
+      "id": "0001193125-26-482139_0",
+      "direction": "SELL",
+      "owner": "Savage William Jacob",
+      "role": "Chief Medical Officer",
+      "value": 1443169.24,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PENG": [
+    {
+      "id": "0001855880-26-000024_0",
+      "direction": "SELL",
+      "owner": "Kuykendall Anne",
+      "role": "SVP and Chief Legal Officer",
+      "value": 54825.28,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FA": [
+    {
+      "id": "0001210677-26-000063_0",
+      "direction": "SELL",
+      "owner": "Nairne Douglas",
+      "role": "Global Chief Operating Officer",
+      "value": 165000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLOB": [
+    {
+      "id": "0001628280-26-076246_0",
+      "direction": "SELL",
+      "owner": "Rojo Patricio Pablo",
+      "role": "General Counsel",
+      "value": 257375.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PLUS": [
+    {
+      "id": "0001022408-26-000133_1",
+      "direction": "SELL",
+      "owner": "RAIGUEL DARREN S",
+      "role": "CHIEF OPERATING OFFICER",
+      "value": 82602.4,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EQH": [
+    {
+      "id": "0001628280-26-076244_1",
+      "direction": "SELL",
+      "owner": "HURD JEFFREY J",
+      "role": "Chief Operating Officer",
+      "value": 1423102.78,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ]
