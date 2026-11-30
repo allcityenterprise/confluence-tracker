@@ -713,6 +713,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000982_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 163616.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -5984,6 +5994,16 @@
       "value": 3937300.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076150_0",
+      "direction": "BUY",
+      "owner": "Troim Tor Olav",
+      "role": "Director",
+      "value": 2087850.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ],
