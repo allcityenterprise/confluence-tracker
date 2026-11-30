@@ -8437,6 +8437,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000936340-26-000178_0",
+      "direction": "SELL",
+      "owner": "Muschong Lisa A.",
+      "role": "VP, Corp Sec & Chief of Staff",
+      "value": 69102.5,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "YUM": [
@@ -13838,6 +13848,30 @@
       "value": 105000.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHE": [
+    {
+      "id": "0001193125-26-481136_0",
+      "direction": "SELL",
+      "owner": "WALSH GEORGE J III",
+      "role": "Director",
+      "value": 167829.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BFC": [
+    {
+      "id": "0001104659-26-132657_0",
+      "direction": "BUY",
+      "owner": "Kantamneni SriRaj",
+      "role": "Director",
+      "value": 69080.32,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-06",
       "source": "SEC Form 4"
     }
   ]
