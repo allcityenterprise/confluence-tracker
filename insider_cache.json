@@ -14090,5 +14090,17 @@
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
+  ],
+  "AVA": [
+    {
+      "id": "0000104918-26-000075_1",
+      "direction": "SELL",
+      "owner": "Thackston Jason R",
+      "role": "Senior Vice President",
+      "value": 191176.88,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
   ]
 }
