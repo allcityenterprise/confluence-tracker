@@ -13828,5 +13828,17 @@
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
     }
+  ],
+  "LUMN": [
+    {
+      "id": "0000018926-26-000080_0",
+      "direction": "BUY",
+      "owner": "Hinshaw John M",
+      "role": "Director",
+      "value": 105000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
   ]
 }
