@@ -8249,6 +8249,26 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001850971-26-000008_0",
+      "direction": "SELL",
+      "owner": "McIntosh Kim",
+      "role": "GVP, CONTROLLER & CAO",
+      "value": 173667.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001850971-26-000008_1",
+      "direction": "SELL",
+      "owner": "McIntosh Kim",
+      "role": "GVP, CONTROLLER & CAO",
+      "value": 155818.95,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "ENOV": [
@@ -11665,6 +11685,76 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003177_0",
+      "direction": "SELL",
+      "owner": "Louvet Patrice",
+      "role": "President and CEO",
+      "value": 4000000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_1",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 384393.6,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_2",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 899091.2,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_3",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 499273.6,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_4",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 419837.6,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_5",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 647248.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003176_6",
+      "direction": "SELL",
+      "owner": "BENNACK FRANK A JR",
+      "role": "Director",
+      "value": 350541.25,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "COIN": [
@@ -13190,6 +13280,16 @@
       "value": 325000.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000885639-26-000195_0",
+      "direction": "SELL",
+      "owner": "Timm Jill",
+      "role": "Chief Financial Officer",
+      "value": 350000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ],
@@ -14934,6 +15034,98 @@
       "owner": "HURD JEFFREY J",
       "role": "Chief Operating Officer",
       "value": 1423102.78,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APLD": [
+    {
+      "id": "0001900445-26-000008_0",
+      "direction": "BUY",
+      "owner": "Zhang Jason Gechen",
+      "role": "President",
+      "value": 968250.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HOOD": [
+    {
+      "id": "0001104659-26-132872_0",
+      "direction": "BUY",
+      "owner": "Malka Meyer",
+      "role": "Director",
+      "value": 14658541.08,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132872_1",
+      "direction": "BUY",
+      "owner": "Malka Meyer",
+      "role": "Director",
+      "value": 338429.39,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ET": [
+    {
+      "id": "0001193125-26-482256_0",
+      "direction": "BUY",
+      "owner": "WARREN KELCY L",
+      "role": "Director",
+      "value": 7452000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-482256_1",
+      "direction": "BUY",
+      "owner": "WARREN KELCY L",
+      "role": "Director",
+      "value": 11364000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LILA": [
+    {
+      "id": "0001091974-26-000020_0",
+      "direction": "SELL",
+      "owner": "BRACKEN CHARLES H R",
+      "role": "Director",
+      "value": 472240.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SBCF": [
+    {
+      "id": "0000730708-26-000156_0",
+      "direction": "SELL",
+      "owner": "FOGAL CHRISTOPHER E",
+      "role": "Director",
+      "value": 108860.96,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EVER": [
+    {
+      "id": "0001193125-26-482207_0",
+      "direction": "SELL",
+      "owner": "Sanborn Joseph",
+      "role": "CFO and Chief Admin Officer",
+      "value": 556200.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
