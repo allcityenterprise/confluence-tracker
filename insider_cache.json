@@ -13894,5 +13894,39 @@
       "tx_date": "2026-11-06",
       "source": "SEC Form 4"
     }
+  ],
+  "SRTS": [
+    {
+      "id": "0002097345-26-000020_0",
+      "direction": "BUY",
+      "owner": "Sachetta Eric",
+      "role": "Director",
+      "value": 89783.62,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NYAX": [
+    {
+      "id": "0001976408-26-000987_0",
+      "direction": "SELL",
+      "owner": "Aharon Yaron",
+      "role": "COO",
+      "value": 100000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000986_0",
+      "direction": "SELL",
+      "owner": "Omer Gal",
+      "role": "CLO",
+      "value": 329669.1,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
