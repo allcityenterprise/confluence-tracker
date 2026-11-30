@@ -10423,6 +10423,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054611_0",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 90535.05,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054611_1",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 121638.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "MLI": [
@@ -12695,6 +12715,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-132712_0",
+      "direction": "SELL",
+      "owner": "Hodgson 2015 Grandchild Trust",
+      "role": "10% Owner",
+      "value": 336052.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "JHX": [
@@ -13970,6 +14000,18 @@
       "value": 1968389.52,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEX": [
+    {
+      "id": "0002051619-26-000024_0",
+      "direction": "SELL",
+      "owner": "CARROLL PATRICK S",
+      "role": "Pres., Environmental Solutions",
+      "value": 1728600.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
