@@ -10315,6 +10315,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001242648-26-000063_6",
+      "direction": "SELL",
+      "owner": "Ilkbahar Alper",
+      "role": "EVP & Chief Technology Officer",
+      "value": 95447.26,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "AMPX": [
@@ -15222,6 +15232,114 @@
       "owner": "JENSON WARREN",
       "role": "Director",
       "value": 99461.4,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PDX": [
+    {
+      "id": "0001510281-26-000489_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 554381.76,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ANF": [
+    {
+      "id": "0001225208-26-009224_0",
+      "direction": "SELL",
+      "owner": "TRAVIS NIGEL",
+      "role": "Director",
+      "value": 529326.9,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009223_0",
+      "direction": "SELL",
+      "owner": "Nunez Arturo",
+      "role": "Director",
+      "value": 136414.2,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009222_0",
+      "direction": "SELL",
+      "owner": "Lipesky Scott D.",
+      "role": "EVP and COO",
+      "value": 1817600.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009221_1",
+      "direction": "SELL",
+      "owner": "Frericks Joseph",
+      "role": "GVP, Corporate Controller",
+      "value": 295472.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009220_0",
+      "direction": "SELL",
+      "owner": "Desai Samir",
+      "role": "EVP;Chief Digital&Tech Officer",
+      "value": 3649680.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009219_0",
+      "direction": "SELL",
+      "owner": "Ball Robert J.",
+      "role": "EVP, CFO",
+      "value": 546000.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COLM": [
+    {
+      "id": "0001050797-26-000168_1",
+      "direction": "SELL",
+      "owner": "Wasson Malia H",
+      "role": "Director",
+      "value": 89939.64,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RDDT": [
+    {
+      "id": "0001713445-26-000131_0",
+      "direction": "SELL",
+      "owner": "Puntambekar Amit",
+      "role": "Chief Technology Officer",
+      "value": 52020.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001713445-26-000131_3",
+      "direction": "SELL",
+      "owner": "Puntambekar Amit",
+      "role": "Chief Technology Officer",
+      "value": 80844.75,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
