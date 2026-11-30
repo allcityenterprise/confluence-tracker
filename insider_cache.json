@@ -9749,6 +9749,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001329632-26-000007_0",
+      "direction": "SELL",
+      "owner": "Hank Jeffrey P",
+      "role": "Director",
+      "value": 185440.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "VERA": [
@@ -10466,6 +10476,36 @@
       "value": 55330.53,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000072_0",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 56204.63,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000072_1",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 61624.05,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000072_2",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 70604.16,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -15049,6 +15089,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001166816-26-000011_0",
+      "direction": "SELL",
+      "owner": "Nottenburg Richard N",
+      "role": "Director",
+      "value": 1172812.5,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "HOOD": [
@@ -15128,6 +15178,52 @@
       "value": 556200.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LOOP": [
+    {
+      "id": "0001733547-26-000004_1",
+      "direction": "BUY",
+      "owner": "GEYGAN JEFFREY RICHART",
+      "role": "Director",
+      "value": 3226448505.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001733547-26-000004_2",
+      "direction": "BUY",
+      "owner": "GEYGAN JEFFREY RICHART",
+      "role": "Director",
+      "value": 121021.5,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AGL": [
+    {
+      "id": "0001628280-26-076297_0",
+      "direction": "SELL",
+      "owner": "Zamore Denise",
+      "role": "Chief Legal Officer",
+      "value": 109170.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DOCN": [
+    {
+      "id": "0001193846-26-000015_0",
+      "direction": "BUY",
+      "owner": "JENSON WARREN",
+      "role": "Director",
+      "value": 99461.4,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
