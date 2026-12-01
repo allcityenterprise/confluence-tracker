@@ -951,6 +951,56 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000020_0",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 458111.6,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000018_0",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 69875.42,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000018_1",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 112409.68,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000018_2",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 61608.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000018_3",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 321640.62,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "NXG": [
@@ -15263,6 +15313,86 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_1",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 3631255.32,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_2",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 368026.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_3",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 232580.14,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_4",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 1330437.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_5",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 5924651.88,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000251_6",
+      "direction": "SELL",
+      "owner": "COLTHARP DOUGLAS E",
+      "role": "EVP & Chief Financial Officer",
+      "value": 496142.85,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000250_0",
+      "direction": "SELL",
+      "owner": "Tarr Mark J",
+      "role": "President & CEO",
+      "value": 8369224.92,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000785161-26-000250_1",
+      "direction": "SELL",
+      "owner": "Tarr Mark J",
+      "role": "President & CEO",
+      "value": 339984.08,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "PAYS": [
@@ -16718,6 +16848,18 @@
       "value": 4922420.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VIAV": [
+    {
+      "id": "0000912093-26-000118_0",
+      "direction": "SELL",
+      "owner": "Petrucci Anthony Michael",
+      "role": "SVP, Chief Operations Officer",
+      "value": 352000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
