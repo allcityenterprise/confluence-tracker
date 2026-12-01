@@ -763,6 +763,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000991_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 310464.29,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000991_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 734814.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -11237,6 +11257,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-014915_1",
+      "direction": "SELL",
+      "owner": "Maples Mark A",
+      "role": "10% Owner",
+      "value": 93204.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "ITRI": [
@@ -16496,6 +16526,40 @@
       "value": 67800.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RDWR": [
+    {
+      "id": "0001976408-26-000990_0",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 1007200.33,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000990_1",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 129543.23,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PFS": [
+    {
+      "id": "0001553855-26-000005_0",
+      "direction": "SELL",
+      "owner": "MacDougall Bennett",
+      "role": "EVP, General Counsel, Sec",
+      "value": 104761.8,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
   ]
