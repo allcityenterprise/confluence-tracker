@@ -13269,6 +13269,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001128_0",
+      "direction": "SELL",
+      "owner": "MAVERICK CAPITAL LTD",
+      "role": "Director",
+      "value": 492167.16,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001128_1",
+      "direction": "SELL",
+      "owner": "MAVERICK CAPITAL LTD",
+      "role": "Director",
+      "value": 335406.76,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001128_2",
+      "direction": "SELL",
+      "owner": "MAVERICK CAPITAL LTD",
+      "role": "Director",
+      "value": 148255.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "SYM": [
@@ -13530,6 +13560,16 @@
       "value": 223750.44,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001663_0",
+      "direction": "SELL",
+      "owner": "McLaughlin Steven J.",
+      "role": "10% Owner",
+      "value": 254702.76,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ],
@@ -17942,6 +17982,154 @@
       "owner": "Novack Jeffrey Adam",
       "role": "Secretary and General Counsel",
       "value": 184415.25,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GAM": [
+    {
+      "id": "0000040417-26-000058_0",
+      "direction": "BUY",
+      "owner": "DAVIDSON SPENCER",
+      "role": "10% Owner",
+      "value": 220000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VREX": [
+    {
+      "id": "0001592005-26-000009_0",
+      "direction": "SELL",
+      "owner": "Kunkel Jay K.",
+      "role": "Director",
+      "value": 149770.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CWBC": [
+    {
+      "id": "0001628280-26-076549_0",
+      "direction": "BUY",
+      "owner": "BARTLEIN ROBERT",
+      "role": "Director",
+      "value": 71700.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BANC": [
+    {
+      "id": "0001984782-26-000008_0",
+      "direction": "BUY",
+      "owner": "Kauder Joseph",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 100030.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FLNC": [
+    {
+      "id": "0001104659-26-133458_0",
+      "direction": "BUY",
+      "owner": "BULLS HERMAN E",
+      "role": "Director",
+      "value": 131750.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CDRE": [
+    {
+      "id": "0001104659-26-133457_0",
+      "direction": "SELL",
+      "owner": "KANDERS WARREN B",
+      "role": "CEO AND CHAIRMAN",
+      "value": 35477985.6,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133457_1",
+      "direction": "SELL",
+      "owner": "KANDERS WARREN B",
+      "role": "CEO AND CHAIRMAN",
+      "value": 7600750.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRMD": [
+    {
+      "id": "0000919574-26-008320_0",
+      "direction": "BUY",
+      "owner": "Smith Simon Mackenzie",
+      "role": "Director",
+      "value": 100491.16,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VYX": [
+    {
+      "id": "0001876169-26-000008_0",
+      "direction": "SELL",
+      "owner": "Sterrett Kelli",
+      "role": "EVP, General Counsel & Secrtry",
+      "value": 170509.44,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ROK": [
+    {
+      "id": "0001862211-26-000006_1",
+      "direction": "SELL",
+      "owner": "Perducat Cyril",
+      "role": "SVP, Chief Technology Officer",
+      "value": 247030.77,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001862211-26-000006_2",
+      "direction": "SELL",
+      "owner": "Perducat Cyril",
+      "role": "SVP, Chief Technology Officer",
+      "value": 319932.64,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001862211-26-000006_3",
+      "direction": "SELL",
+      "owner": "Perducat Cyril",
+      "role": "SVP, Chief Technology Officer",
+      "value": 273375.23,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001862211-26-000006_5",
+      "direction": "SELL",
+      "owner": "Perducat Cyril",
+      "role": "SVP, Chief Technology Officer",
+      "value": 305861.12,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
