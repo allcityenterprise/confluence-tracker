@@ -14915,6 +14915,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001621346-26-000016_0",
+      "direction": "SELL",
+      "owner": "Estrada Ingrid A",
+      "role": "SVP",
+      "value": 2379850.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "IPWR": [
@@ -16363,6 +16373,52 @@
       "role": "10% Owner",
       "value": 38816972.02,
       "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "YSG": [
+    {
+      "id": "0001193125-26-482797_1",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 60671.8,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BZUN": [
+    {
+      "id": "0001104659-26-132998_0",
+      "direction": "BUY",
+      "owner": "Wu Junhua",
+      "role": "Chief Strategy Officer",
+      "value": 77280.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "YUMC": [
+    {
+      "id": "0001673358-26-000171_0",
+      "direction": "BUY",
+      "owner": "DIMITRIEF ALEXANDER",
+      "role": "Director",
+      "value": 132662.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001673358-26-000171_1",
+      "direction": "BUY",
+      "owner": "DIMITRIEF ALEXANDER",
+      "role": "Director",
+      "value": 68958.12,
+      "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
