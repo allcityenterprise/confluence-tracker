@@ -16708,5 +16708,17 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "LEVI": [
+    {
+      "id": "0001493152-26-054829_1",
+      "direction": "SELL",
+      "owner": "Haas Robert D.",
+      "role": "10% Owner",
+      "value": 4922420.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
