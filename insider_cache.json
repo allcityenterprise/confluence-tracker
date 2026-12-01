@@ -16697,6 +16697,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483498_0",
+      "direction": "BUY",
+      "owner": "TUCHMAN MARTIN",
+      "role": "Director",
+      "value": 250757.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ]
 }
