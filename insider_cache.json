@@ -16422,5 +16422,17 @@
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
+  ],
+  "LFS": [
+    {
+      "id": "0001829126-26-012977_0",
+      "direction": "SELL",
+      "owner": "Ito Kiyotaka",
+      "role": "Chief Executive Officer",
+      "value": 10296140.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
