@@ -16282,5 +16282,27 @@
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
+  ],
+  "WKHS": [
+    {
+      "id": "0000941542-26-000004_0",
+      "direction": "BUY",
+      "owner": "MAGNESS GARY D",
+      "role": "10% Owner",
+      "value": 50243.41,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000941542-26-000004_1",
+      "direction": "BUY",
+      "owner": "MAGNESS GARY D",
+      "role": "10% Owner",
+      "value": 53765.51,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
