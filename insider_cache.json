@@ -16862,5 +16862,17 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "WTRG": [
+    {
+      "id": "0000078128-26-000082_0",
+      "direction": "SELL",
+      "owner": "Arnold Colleen",
+      "role": "President - Aqua",
+      "value": 150800.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
   ]
 }
