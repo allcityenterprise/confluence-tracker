@@ -10545,6 +10545,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000231_1",
+      "direction": "SELL",
+      "owner": "Bay Walter D.",
+      "role": "General Counsel",
+      "value": 5112700.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "LEE": [
@@ -15946,6 +15956,30 @@
       "owner": "Ellison Douglas T",
       "role": "Chief Commercial Officer",
       "value": 71350.0,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRAX": [
+    {
+      "id": "0001478916-26-000017_3",
+      "direction": "SELL",
+      "owner": "Schmid John P.",
+      "role": "Director",
+      "value": 1156329.6,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TVTX": [
+    {
+      "id": "0001763494-26-000010_1",
+      "direction": "SELL",
+      "owner": "Dube Eric M",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 3099790.77,
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
