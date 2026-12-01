@@ -4229,6 +4229,36 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483960_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 255520.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483960_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 268131.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483960_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 278728.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "LIND": [
@@ -10733,6 +10763,46 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001197350-26-000012_0",
+      "direction": "SELL",
+      "owner": "BJERKHOLT ERIC",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 309706.56,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001197350-26-000012_1",
+      "direction": "SELL",
+      "owner": "BJERKHOLT ERIC",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 148973.8,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001197350-26-000012_2",
+      "direction": "SELL",
+      "owner": "BJERKHOLT ERIC",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 82657.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001650131-26-000012_0",
+      "direction": "SELL",
+      "owner": "Radovich Peter",
+      "role": "PRESIDENT AND COO",
+      "value": 483120.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "SPIR": [
@@ -12882,6 +12952,16 @@
       "value": 261900.01,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001425_1",
+      "direction": "SELL",
+      "owner": "Beard Robert P",
+      "role": "Chief Strategy & Legal Officer",
+      "value": 485990.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -18130,6 +18210,130 @@
       "owner": "Perducat Cyril",
       "role": "SVP, Chief Technology Officer",
       "value": 305861.12,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VAL": [
+    {
+      "id": "0001193125-26-483985_0",
+      "direction": "SELL",
+      "owner": "Luca Gilles",
+      "role": "Senior Vice President and COO",
+      "value": 5374485.9,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483983_0",
+      "direction": "SELL",
+      "owner": "Vukadin Davor",
+      "role": "SVP & General Counsel",
+      "value": 698711.51,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483983_1",
+      "direction": "SELL",
+      "owner": "Vukadin Davor",
+      "role": "SVP & General Counsel",
+      "value": 203049.7,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483981_0",
+      "direction": "SELL",
+      "owner": "Lyne Matthew",
+      "role": "SVP - CCO",
+      "value": 1545313.38,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483980_0",
+      "direction": "SELL",
+      "owner": "Weber Christopher T",
+      "role": "SVP - CFO",
+      "value": 1927287.41,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483980_1",
+      "direction": "SELL",
+      "owner": "Weber Christopher T",
+      "role": "SVP - CFO",
+      "value": 1910961.89,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483979_0",
+      "direction": "SELL",
+      "owner": "Dibowitz Anton",
+      "role": "President & CEO",
+      "value": 12431360.76,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483979_1",
+      "direction": "SELL",
+      "owner": "Dibowitz Anton",
+      "role": "President & CEO",
+      "value": 3382551.3,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483979_2",
+      "direction": "SELL",
+      "owner": "Dibowitz Anton",
+      "role": "President & CEO",
+      "value": 218719.66,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483979_3",
+      "direction": "SELL",
+      "owner": "Dibowitz Anton",
+      "role": "President & CEO",
+      "value": 444122.08,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483979_4",
+      "direction": "SELL",
+      "owner": "Dibowitz Anton",
+      "role": "President & CEO",
+      "value": 131406.08,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RMD": [
+    {
+      "id": "0000943819-26-000144_0",
+      "direction": "SELL",
+      "owner": "Leong Justin",
+      "role": "Chief Product Officer",
+      "value": 604325.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
