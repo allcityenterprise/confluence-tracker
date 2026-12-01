@@ -495,6 +495,26 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133106_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1327600.05,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133106_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 585779.6,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -11097,6 +11117,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483046_1",
+      "direction": "SELL",
+      "owner": "Glassman Robert",
+      "role": "Director",
+      "value": 518154.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "GOLD": [
@@ -13974,6 +14004,16 @@
       "value": 66476.08,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133110_0",
+      "direction": "BUY",
+      "owner": "Crespo Jose Luis",
+      "role": "CEO & President",
+      "value": 108500.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
