@@ -16664,5 +16664,27 @@
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
+  ],
+  "KO": [
+    {
+      "id": "0000021344-26-000179_1",
+      "direction": "SELL",
+      "owner": "Braun Henrique",
+      "role": "CEO",
+      "value": 3728441.02,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000021344-26-000179_3",
+      "direction": "SELL",
+      "owner": "Braun Henrique",
+      "role": "CEO",
+      "value": 5405300.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
   ]
 }
