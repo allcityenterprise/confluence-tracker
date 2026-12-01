@@ -3093,6 +3093,46 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076521_0",
+      "direction": "BUY",
+      "owner": "Moore Evan Charles",
+      "role": "Director",
+      "value": 122048.48,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076517_0",
+      "direction": "BUY",
+      "owner": "Shiiba Kevin Rikio",
+      "role": "Chief Technology Officer",
+      "value": 145950.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076517_2",
+      "direction": "BUY",
+      "owner": "Shiiba Kevin Rikio",
+      "role": "Chief Technology Officer",
+      "value": 129336.96,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076517_3",
+      "direction": "BUY",
+      "owner": "Shiiba Kevin Rikio",
+      "role": "Chief Technology Officer",
+      "value": 201630.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "MXF": [
@@ -3412,6 +3452,16 @@
       "value": 164518.24,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001707073-26-000009_1",
+      "direction": "SELL",
+      "owner": "Rapp Karen Marie",
+      "role": "Director",
+      "value": 99275.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -10565,6 +10615,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000473_0",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 230266.82,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000473_1",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 299461.3,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000473_2",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 62836.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "CSQR": [
@@ -11875,6 +11955,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001781198-26-000010_0",
+      "direction": "SELL",
+      "owner": "Kumar Suresh",
+      "role": "Chief Technology Officer",
+      "value": 4386718.48,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "CPAY": [
@@ -12422,6 +12512,26 @@
       "value": 581556.34,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001749433-26-000008_0",
+      "direction": "SELL",
+      "owner": "CHO DANIEL",
+      "role": "Director",
+      "value": 51539.03,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001749433-26-000008_1",
+      "direction": "SELL",
+      "owner": "CHO DANIEL",
+      "role": "Director",
+      "value": 107844.29,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -14164,6 +14274,16 @@
       "value": 620343.52,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483775_1",
+      "direction": "SELL",
+      "owner": "Kastelein Johannes Jacob Pieter",
+      "role": "Chief Scientific Officer",
+      "value": 1251748.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -17338,6 +17458,366 @@
       "value": 797624.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ABEO": [
+    {
+      "id": "0001493152-26-054863_0",
+      "direction": "SELL",
+      "owner": "Alland Leila",
+      "role": "Director",
+      "value": 66827.51,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BMNR": [
+    {
+      "id": "0001493152-26-054862_0",
+      "direction": "BUY",
+      "owner": "Lee Thomas Jong",
+      "role": "Executive Chairman",
+      "value": 98879.78,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ADM": [
+    {
+      "id": "0001225208-26-009251_0",
+      "direction": "SELL",
+      "owner": "Jones Regina",
+      "role": "Senior Vice President",
+      "value": 96678.57,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BKD": [
+    {
+      "id": "0001332349-26-000076_0",
+      "direction": "BUY",
+      "owner": "Stengle Nikolas W",
+      "role": "Chief Executive Officer",
+      "value": 95550.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARQT": [
+    {
+      "id": "0001628280-26-076522_0",
+      "direction": "SELL",
+      "owner": "Matsuda Masaru",
+      "role": "EVP, Chief Legal Officer",
+      "value": 266910.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CYTK": [
+    {
+      "id": "0001061983-26-000120_0",
+      "direction": "SELL",
+      "owner": "Harrington Robert Arthur",
+      "role": "Director",
+      "value": 121760.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ETON": [
+    {
+      "id": "0001437749-26-038583_1",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 232514.05,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038583_2",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 301375.14,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038583_3",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 431014.78,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CWK": [
+    {
+      "id": "0001210393-26-000002_0",
+      "direction": "SELL",
+      "owner": "JOHNSTON NEIL O",
+      "role": "See Remarks",
+      "value": 143100.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LYFT": [
+    {
+      "id": "0001780227-26-000008_0",
+      "direction": "SELL",
+      "owner": "Hope Stephen W.",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 96804.16,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ECL": [
+    {
+      "id": "0001628280-26-076508_1",
+      "direction": "SELL",
+      "owner": "Brown Darrell R",
+      "role": "Co-COO - Global Markets",
+      "value": 5322910.55,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NLY": [
+    {
+      "id": "0001994436-26-000005_0",
+      "direction": "BUY",
+      "owner": "Wede Scott",
+      "role": "Director",
+      "value": 875000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BANF": [
+    {
+      "id": "0000760498-26-000060_0",
+      "direction": "SELL",
+      "owner": "Harlow David R",
+      "role": "Cheif Executive Officer",
+      "value": 240097.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NU": [
+    {
+      "id": "0000950103-26-018582_0",
+      "direction": "SELL",
+      "owner": "Junqueira Cristina Helena Zingaretti",
+      "role": "US CEO & Chief Growth Officer",
+      "value": 3240000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EPRT": [
+    {
+      "id": "0001242824-26-000007_0",
+      "direction": "SELL",
+      "owner": "ESTES SCOTT A",
+      "role": "Director",
+      "value": 293200.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NAT": [
+    {
+      "id": "0000919574-26-008314_0",
+      "direction": "BUY",
+      "owner": "Hansson Alexander",
+      "role": "Director",
+      "value": 1374000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "URBN": [
+    {
+      "id": "0001193125-26-483781_0",
+      "direction": "SELL",
+      "owner": "ANTOIAN EDWARD N",
+      "role": "Director",
+      "value": 799490.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ZBRA": [
+    {
+      "id": "0001628280-26-076493_0",
+      "direction": "SELL",
+      "owner": "Hudson Richard Edward",
+      "role": "Chief Revenue Officer",
+      "value": 815477.35,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PI": [
+    {
+      "id": "0001677721-26-000024_0",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 69312.84,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_1",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 302949.73,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_2",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 159582.13,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_3",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 708251.36,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_4",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 280308.6,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_6",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 344985.48,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_7",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 864264.72,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_8",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 367046.82,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001677721-26-000024_9",
+      "direction": "SELL",
+      "owner": "DIORIO CHRIS PH.D.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 60842.07,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ANT": [
+    {
+      "id": "0002158002-26-000003_1",
+      "direction": "SELL",
+      "owner": "Rao Krishna",
+      "role": "Chief Financial Officer",
+      "value": 50760902.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002158002-26-000003_2",
+      "direction": "SELL",
+      "owner": "Rao Krishna",
+      "role": "Chief Financial Officer",
+      "value": 24437473.2,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BHR": [
+    {
+      "id": "0001104659-26-133376_0",
+      "direction": "BUY",
+      "owner": "Stockton Richard J",
+      "role": "President and CEO",
+      "value": 140800.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133376_1",
+      "direction": "BUY",
+      "owner": "Stockton Richard J",
+      "role": "President and CEO",
+      "value": 88000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ]
