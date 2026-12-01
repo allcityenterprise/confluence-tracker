@@ -15601,6 +15601,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001733547-26-000006_0",
+      "direction": "BUY",
+      "owner": "GEYGAN JEFFREY RICHART",
+      "role": "Director",
+      "value": 3226448.51,
+      "date": "2026-11-30",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "AGL": [
