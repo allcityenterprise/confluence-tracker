@@ -197,6 +197,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001611303-26-000005_0",
+      "direction": "SELL",
+      "owner": "Welch John R.",
+      "role": "Director",
+      "value": 133308.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "SMG": [
@@ -15127,6 +15137,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000993_0",
+      "direction": "SELL",
+      "owner": "Aharon Yaron",
+      "role": "COO",
+      "value": 50133.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-000992_1",
+      "direction": "SELL",
+      "owner": "Erel Tami",
+      "role": "CBO",
+      "value": 130958.75,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "EL": [
@@ -16610,6 +16640,28 @@
       "value": 104761.8,
       "date": "2026-12-01",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHRN": [
+    {
+      "id": "0001493152-26-054803_0",
+      "direction": "BUY",
+      "owner": "Cummins Wes",
+      "role": "Director",
+      "value": 404400.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054803_1",
+      "direction": "BUY",
+      "owner": "Cummins Wes",
+      "role": "Director",
+      "value": 589800.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ]
