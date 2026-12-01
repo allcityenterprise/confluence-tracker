@@ -2115,6 +2115,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000045_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 665249.87,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000045_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 881954.56,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000045_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 362862.54,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -11065,6 +11095,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001100682-26-000165_1",
+      "direction": "SELL",
+      "owner": "Creamer Victoria L",
+      "role": "EVP & Chief People Officer",
+      "value": 1213815.78,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001100682-26-000165_3",
+      "direction": "SELL",
+      "owner": "Creamer Victoria L",
+      "role": "EVP & Chief People Officer",
+      "value": 750485.29,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001100682-26-000163_1",
+      "direction": "SELL",
+      "owner": "Andrews Nancy C",
+      "role": "Director",
+      "value": 70876.55,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "TROX": [
@@ -12441,6 +12501,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001632790-26-000119_0",
+      "direction": "SELL",
+      "owner": "BRINKLEY CYNTHIA J",
+      "role": "Director",
+      "value": 115120.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "COHR": [
@@ -13224,6 +13294,16 @@
       "value": 4329495.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001884996-26-000025_2",
+      "direction": "SELL",
+      "owner": "Singh Ritadhwaja Jebens",
+      "role": "EVP & CHIEF DIGITAL OFFICER",
+      "value": 11056032.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ],
@@ -14018,6 +14098,16 @@
       "value": 89892.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001093557-26-000213_0",
+      "direction": "SELL",
+      "owner": "Stern Sadie",
+      "role": "EVP Chief People & Culture Off",
+      "value": 219230.55,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
   ],
@@ -15219,6 +15309,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070938-26-000031_0",
+      "direction": "SELL",
+      "owner": "FRIBOURG PAUL J",
+      "role": "Director",
+      "value": 1627179.18,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070938-26-000031_1",
+      "direction": "SELL",
+      "owner": "FRIBOURG PAUL J",
+      "role": "Director",
+      "value": 3446285.12,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "AUGO": [
@@ -15998,6 +16108,16 @@
       "value": 546000.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009244_0",
+      "direction": "SELL",
+      "owner": "Nunez Arturo",
+      "role": "Director",
+      "value": 92195.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -16870,6 +16990,352 @@
       "owner": "Arnold Colleen",
       "role": "President - Aqua",
       "value": 150800.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "POOL": [
+    {
+      "id": "0000945841-26-000129_0",
+      "direction": "SELL",
+      "owner": "NEIL JENNIFER M",
+      "role": "Sr VP, Sec & Chief Legal Off",
+      "value": 204035.7,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BNY": [
+    {
+      "id": "0001193125-26-483758_0",
+      "direction": "SELL",
+      "owner": "Minaya Jose",
+      "role": "Senior Executive VP",
+      "value": 503273.24,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GWRE": [
+    {
+      "id": "0001784996-26-000115_0",
+      "direction": "SELL",
+      "owner": "Rosenbaum Michael George",
+      "role": "Chief Executive Officer",
+      "value": 177480.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SKWD": [
+    {
+      "id": "0001936023-26-000010_0",
+      "direction": "SELL",
+      "owner": "Burkhart John A III",
+      "role": "President, US P&C",
+      "value": 718736.48,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936023-26-000010_1",
+      "direction": "SELL",
+      "owner": "Burkhart John A III",
+      "role": "President, US P&C",
+      "value": 93814.56,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211319-26-000010_0",
+      "direction": "SELL",
+      "owner": "HAUSHILL MARK W",
+      "role": "CFO - Skyward Group",
+      "value": 4028430.9,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211319-26-000010_1",
+      "direction": "SELL",
+      "owner": "HAUSHILL MARK W",
+      "role": "CFO - Skyward Group",
+      "value": 2011558.68,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "REGN": [
+    {
+      "id": "0001225471-26-000008_0",
+      "direction": "SELL",
+      "owner": "SING GEORGE L",
+      "role": "Director",
+      "value": 1139075.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "YELP": [
+    {
+      "id": "0001349334-26-000016_0",
+      "direction": "SELL",
+      "owner": "Schwarzbach David A",
+      "role": "Chief Financial Officer",
+      "value": 176200.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACT": [
+    {
+      "id": "0001572983-26-000025_0",
+      "direction": "SELL",
+      "owner": "Genworth Holdings, Inc.",
+      "role": "10% Owner",
+      "value": 45185441.81,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSY": [
+    {
+      "id": "0001104659-26-133353_0",
+      "direction": "SELL",
+      "owner": "BENTLEY GREGORY S",
+      "role": "Executive Chair & President",
+      "value": 8584707.35,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133353_1",
+      "direction": "SELL",
+      "owner": "BENTLEY GREGORY S",
+      "role": "Executive Chair & President",
+      "value": 9561309.04,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133353_2",
+      "direction": "SELL",
+      "owner": "BENTLEY GREGORY S",
+      "role": "Executive Chair & President",
+      "value": 128236.42,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MASS": [
+    {
+      "id": "0002115341-26-000014_1",
+      "direction": "SELL",
+      "owner": "McCallion Kevin J.",
+      "role": "SVP, Products and Production",
+      "value": 69300.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FTNT": [
+    {
+      "id": "0001821008-26-000009_0",
+      "direction": "SELL",
+      "owner": "Napolitano Janet",
+      "role": "Director",
+      "value": 94230.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RDNT": [
+    {
+      "id": "0001683168-26-009213_0",
+      "direction": "SELL",
+      "owner": "Katz David Jeffrey",
+      "role": "EVP and Chief Legal Officer",
+      "value": 1000824.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UVV": [
+    {
+      "id": "0001193125-26-483738_0",
+      "direction": "BUY",
+      "owner": "Wigner Preston Douglas",
+      "role": "Chairman, President & CEO",
+      "value": 200861.41,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRTX": [
+    {
+      "id": "0000875320-26-000303_1",
+      "direction": "SELL",
+      "owner": "Garber Alan M",
+      "role": "Director",
+      "value": 667563.19,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HIMS": [
+    {
+      "id": "0001837817-26-000027_0",
+      "direction": "SELL",
+      "owner": "Boughton Soleil",
+      "role": "Chief Legal Officer",
+      "value": 51870.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KIDS": [
+    {
+      "id": "0001425450-26-000100_0",
+      "direction": "SELL",
+      "owner": "Gerritzen Daniel J",
+      "role": "General Counsel and Secretary",
+      "value": 870220.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001425450-26-000099_0",
+      "direction": "SELL",
+      "owner": "Throdahl Mark C",
+      "role": "Director",
+      "value": 334900.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001425450-26-000098_0",
+      "direction": "SELL",
+      "owner": "Bailey David R",
+      "role": "President and CEO",
+      "value": 334900.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UMAC": [
+    {
+      "id": "0001683168-26-009210_0",
+      "direction": "BUY",
+      "owner": "Evans Allan Thomas",
+      "role": "Chief Executive Officer",
+      "value": 991590.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVLN": [
+    {
+      "id": "0001193125-26-483691_1",
+      "direction": "SELL",
+      "owner": "Lazarus Howard",
+      "role": "Chief Medical Officer",
+      "value": 376630.46,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483691_3",
+      "direction": "SELL",
+      "owner": "Lazarus Howard",
+      "role": "Chief Medical Officer",
+      "value": 331398.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483689_1",
+      "direction": "SELL",
+      "owner": "Rhodes Melissa",
+      "role": "Chief Operating Officer",
+      "value": 386868.64,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483689_3",
+      "direction": "SELL",
+      "owner": "Rhodes Melissa",
+      "role": "Chief Operating Officer",
+      "value": 321088.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483688_1",
+      "direction": "SELL",
+      "owner": "Carlson Douglas R",
+      "role": "See Remarks",
+      "value": 385705.1,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483688_3",
+      "direction": "SELL",
+      "owner": "Carlson Douglas R",
+      "role": "See Remarks",
+      "value": 407447.7,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CMP": [
+    {
+      "id": "0001193125-26-483684_0",
+      "direction": "SELL",
+      "owner": "KM&T Investment Holdings, LLC",
+      "role": "10% Owner",
+      "value": 460503.93,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483684_1",
+      "direction": "SELL",
+      "owner": "KM&T Investment Holdings, LLC",
+      "role": "10% Owner",
+      "value": 797624.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
