@@ -1191,6 +1191,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001130_0",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 195289.62,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001130_1",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 352605.53,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001130_2",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 325006.34,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "HPP": [
@@ -16147,6 +16177,46 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001591747-26-000011_0",
+      "direction": "SELL",
+      "owner": "Bitterman Kevin",
+      "role": "Director",
+      "value": 1310483.84,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001591747-26-000011_1",
+      "direction": "SELL",
+      "owner": "Bitterman Kevin",
+      "role": "Director",
+      "value": 1090688.64,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001591747-26-000011_3",
+      "direction": "SELL",
+      "owner": "Bitterman Kevin",
+      "role": "Director",
+      "value": 901740.48,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001591747-26-000011_4",
+      "direction": "SELL",
+      "owner": "Bitterman Kevin",
+      "role": "Director",
+      "value": 750490.08,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "PENG": [
@@ -18439,6 +18509,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002018307-26-000007_0",
+      "direction": "SELL",
+      "owner": "Menendez Sergio Mauricio",
+      "role": "President of Cemex Mexico",
+      "value": 1999827.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "IMVT": [
@@ -18450,6 +18530,52 @@
       "value": 233539.02,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WD": [
+    {
+      "id": "0001104659-26-133491_1",
+      "direction": "SELL",
+      "owner": "THEOBALD STEPHEN P",
+      "role": "EVP & Chief Operating Officer",
+      "value": 363538.9,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SCHW": [
+    {
+      "id": "0001879974-26-000020_1",
+      "direction": "SELL",
+      "owner": "Hathi Neesha",
+      "role": "MD, Head Wealth Adv, Bnk, Tst",
+      "value": 472138.5,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EPSN": [
+    {
+      "id": "0001104659-26-133488_0",
+      "direction": "BUY",
+      "owner": "Stabell Jason",
+      "role": "Chief Executive Officer",
+      "value": 67521.6,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133488_1",
+      "direction": "BUY",
+      "owner": "Stabell Jason",
+      "role": "Chief Executive Officer",
+      "value": 67105.05,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ]
