@@ -15725,6 +15725,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001891656-26-000008_0",
+      "direction": "SELL",
+      "owner": "NARAYANAN KAILASH",
+      "role": "SVP",
+      "value": 2010960.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "IPWR": [
