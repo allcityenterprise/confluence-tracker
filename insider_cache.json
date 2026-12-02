@@ -587,6 +587,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002303_0",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 202374.8,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002303_1",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 84051.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "DRK": [
@@ -10143,6 +10163,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001838139-26-000037_0",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 1531740.28,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001838139-26-000037_1",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 225501.94,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "DDOG": [
@@ -12579,6 +12619,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485291_0",
+      "direction": "SELL",
+      "owner": "Chartier Kirk",
+      "role": "Chief Strategy Officer",
+      "value": 3106809.62,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "EXLS": [
@@ -12622,6 +12672,16 @@
       "value": 119934.65,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005201_0",
+      "direction": "SELL",
+      "owner": "DUCHENE TODD M",
+      "role": "See remarks",
+      "value": 121328.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -16059,6 +16119,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076772_0",
+      "direction": "SELL",
+      "owner": "de la Faverie Stephane",
+      "role": "President and CEO",
+      "value": 702960.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "AUGO": [
@@ -19272,6 +19342,310 @@
       "owner": "Davies Philip D",
       "role": "Corp. VP-Global Sales & Mktg.",
       "value": 62393.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AFG": [
+    {
+      "id": "0001193125-26-485294_0",
+      "direction": "SELL",
+      "owner": "VON LEHMAN JOHN I",
+      "role": "Director",
+      "value": 401457.18,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PGNY": [
+    {
+      "id": "0001551306-26-000185_1",
+      "direction": "SELL",
+      "owner": "Swartz Allison",
+      "role": "EVP, GC",
+      "value": 67372.03,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VTOL": [
+    {
+      "id": "0000902664-26-004735_0",
+      "direction": "SELL",
+      "owner": "Solus Alternative Asset Management LP",
+      "role": "10% Owner",
+      "value": 1582561.29,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004735_1",
+      "direction": "SELL",
+      "owner": "Solus Alternative Asset Management LP",
+      "role": "10% Owner",
+      "value": 2310819.9,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004735_2",
+      "direction": "SELL",
+      "owner": "Solus Alternative Asset Management LP",
+      "role": "10% Owner",
+      "value": 1770529.3,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PANW": [
+    {
+      "id": "0001219231-26-000010_0",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 19335530.5,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_1",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 343217.77,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_2",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 2475331.25,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_3",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 1566042.07,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_4",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 1221438.21,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_5",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 4121767.27,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_6",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 4182926.34,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_7",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 2009729.31,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_8",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 1153161.5,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_9",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 1079506.04,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_10",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 511070.37,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_11",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 96817.61,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001219231-26-000010_12",
+      "direction": "SELL",
+      "owner": "GOETZ JAMES J",
+      "role": "Director",
+      "value": 129386.4,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OKLO": [
+    {
+      "id": "0002021786-26-000025_0",
+      "direction": "SELL",
+      "owner": "Cochran Caroline",
+      "role": "Co-Founder, COO",
+      "value": 327059.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021786-26-000025_1",
+      "direction": "SELL",
+      "owner": "Cochran Caroline",
+      "role": "Co-Founder, COO",
+      "value": 593040.75,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021786-26-000025_2",
+      "direction": "SELL",
+      "owner": "Cochran Caroline",
+      "role": "Co-Founder, COO",
+      "value": 327059.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021786-26-000025_3",
+      "direction": "SELL",
+      "owner": "Cochran Caroline",
+      "role": "Co-Founder, COO",
+      "value": 593040.75,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021433-26-000025_0",
+      "direction": "SELL",
+      "owner": "DeWitte Jacob",
+      "role": "Co-Founder, CEO",
+      "value": 327059.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021433-26-000025_1",
+      "direction": "SELL",
+      "owner": "DeWitte Jacob",
+      "role": "Co-Founder, CEO",
+      "value": 593040.75,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021433-26-000025_2",
+      "direction": "SELL",
+      "owner": "DeWitte Jacob",
+      "role": "Co-Founder, CEO",
+      "value": 327059.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002021433-26-000025_3",
+      "direction": "SELL",
+      "owner": "DeWitte Jacob",
+      "role": "Co-Founder, CEO",
+      "value": 593040.75,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHTR": [
+    {
+      "id": "0001340406-26-000007_0",
+      "direction": "SELL",
+      "owner": "Ramos Mauricio",
+      "role": "Director",
+      "value": 149780.5,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TKR": [
+    {
+      "id": "0001507947-26-000022_0",
+      "direction": "SELL",
+      "owner": "Kyle Richard G",
+      "role": "Director",
+      "value": 1319652.6,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001507947-26-000022_1",
+      "direction": "SELL",
+      "owner": "Kyle Richard G",
+      "role": "Director",
+      "value": 558427.68,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
