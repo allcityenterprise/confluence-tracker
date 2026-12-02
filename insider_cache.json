@@ -8751,6 +8751,46 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-125728_0",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 498508.67,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-125728_1",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 195343.85,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-125728_2",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 295940.68,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-125728_3",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 1886384.16,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
@@ -18847,6 +18887,18 @@
       "role": "10% Owner",
       "value": 414160000.0,
       "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GXO": [
+    {
+      "id": "0001767492-26-000006_0",
+      "direction": "SELL",
+      "owner": "Colucci Marlene M",
+      "role": "Director",
+      "value": 177684.36,
+      "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
