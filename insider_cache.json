@@ -11707,6 +11707,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-484438_0",
+      "direction": "SELL",
+      "owner": "Schikan Johannes Gerardus Christiaan Petrus",
+      "role": "Director",
+      "value": 1029268.16,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "GOLD": [
@@ -18900,6 +18910,30 @@
       "value": 177684.36,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CADL": [
+    {
+      "id": "0001494695-26-000022_0",
+      "direction": "BUY",
+      "owner": "Manning Paul B",
+      "role": "Director",
+      "value": 300000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATRC": [
+    {
+      "id": "0001861996-26-000008_0",
+      "direction": "SELL",
+      "owner": "Dahlquist Karl S.",
+      "role": "Chief Legal Officer",
+      "value": 329928.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ]
