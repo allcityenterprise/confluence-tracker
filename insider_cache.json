@@ -18818,5 +18818,17 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "BLKB": [
+    {
+      "id": "0000905148-26-005194_0",
+      "direction": "SELL",
+      "owner": "CLEARLAKE CAPITAL GROUP, L.P.",
+      "role": "10% Owner",
+      "value": 414160000.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
   ]
 }
