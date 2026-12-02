@@ -3185,6 +3185,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000495_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 822327.94,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -10695,6 +10705,36 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000474_0",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 237500.83,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000474_1",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 347914.95,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000474_2",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 68602.56,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "CSQR": [
@@ -11652,6 +11692,16 @@
       "value": 1228150.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483992_2",
+      "direction": "SELL",
+      "owner": "Cromwell Thomas G",
+      "role": "EVP and COO",
+      "value": 1049400.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -13872,6 +13922,16 @@
       "value": 3947084.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000496_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 173989.54,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -16327,6 +16387,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000494_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1281603.06,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "ANF": [
@@ -18325,6 +18395,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483993_0",
+      "direction": "SELL",
+      "owner": "Hughes Catherine",
+      "role": "Director",
+      "value": 239160.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-483986_0",
+      "direction": "SELL",
+      "owner": "Barron Melissa",
+      "role": "Controller",
+      "value": 228990.0,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
     }
   ],
   "RMD": [
@@ -18336,6 +18426,30 @@
       "value": 604325.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CX": [
+    {
+      "id": "0002018307-26-000006_0",
+      "direction": "SELL",
+      "owner": "Menendez Sergio Mauricio",
+      "role": "President of Cemex Mexico",
+      "value": 1999827.4,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IMVT": [
+    {
+      "id": "0001764013-26-000132_0",
+      "direction": "SELL",
+      "owner": "Fromkin Andrew J.",
+      "role": "Director",
+      "value": 233539.02,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
