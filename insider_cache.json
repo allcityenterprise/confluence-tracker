@@ -1041,6 +1041,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000022_0",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 140553.03,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001215503-26-000022_1",
+      "direction": "SELL",
+      "owner": "LIPPARD GREGORY W",
+      "role": "SVP -Special Rail Projects",
+      "value": 377276.08,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "NXG": [
@@ -19166,6 +19186,72 @@
       "owner": "PARKER ANTHONY W",
       "role": "Director",
       "value": 100364.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RAKR": [
+    {
+      "id": "0001493152-26-054980_0",
+      "direction": "BUY",
+      "owner": "Viva Industries Inc.",
+      "role": "10% Owner",
+      "value": 120000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PEG": [
+    {
+      "id": "0001225208-26-009276_0",
+      "direction": "SELL",
+      "owner": "LaRossa Ralph A",
+      "role": "Chair, President and CEO",
+      "value": 156297.28,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VICR": [
+    {
+      "id": "0001193125-26-485056_2",
+      "direction": "SELL",
+      "owner": "Davies Philip D",
+      "role": "Corp. VP-Global Sales & Mktg.",
+      "value": 69138.42,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485056_3",
+      "direction": "SELL",
+      "owner": "Davies Philip D",
+      "role": "Corp. VP-Global Sales & Mktg.",
+      "value": 118179.04,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485056_4",
+      "direction": "SELL",
+      "owner": "Davies Philip D",
+      "role": "Corp. VP-Global Sales & Mktg.",
+      "value": 59485.12,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485056_10",
+      "direction": "SELL",
+      "owner": "Davies Philip D",
+      "role": "Corp. VP-Global Sales & Mktg.",
+      "value": 62393.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
