@@ -2223,6 +2223,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-484051_1",
+      "direction": "SELL",
+      "owner": "Shavel Lee",
+      "role": "Chief Executive Officer",
+      "value": 710440.02,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "PFGC": [
@@ -18756,6 +18766,42 @@
       "owner": "Janedis John",
       "role": "Chief Financial Officer",
       "value": 211305.43,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SE": [
+    {
+      "id": "0001193125-26-484054_0",
+      "direction": "SELL",
+      "owner": "Wang Yanjun",
+      "role": "CCO and GC",
+      "value": 54679.68,
+      "date": "2026-12-01",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WHWK": [
+    {
+      "id": "0001909734-26-000015_1",
+      "direction": "SELL",
+      "owner": "Dugan Margaret",
+      "role": "Chief Medical Officer",
+      "value": 71169.95,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMAL": [
+    {
+      "id": "0001823608-26-000223_0",
+      "direction": "SELL",
+      "owner": "Graham Tyrone",
+      "role": "EVP, Chief HR Officer",
+      "value": 121155.02,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
