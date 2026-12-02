@@ -17631,6 +17631,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001553855-26-000007_0",
+      "direction": "SELL",
+      "owner": "MacDougall Bennett",
+      "role": "EVP, General Counsel, Sec",
+      "value": 104761.8,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "CHRN": [
@@ -19046,6 +19056,42 @@
       "owner": "DeNinno David L",
       "role": "Exec VP, General Counsel, Sec.",
       "value": 155297.94,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BWA": [
+    {
+      "id": "0001225208-26-009259_0",
+      "direction": "SELL",
+      "owner": "McKenzie Isabelle",
+      "role": "Vice President",
+      "value": 253955.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GPRE": [
+    {
+      "id": "0002066643-26-000004_0",
+      "direction": "BUY",
+      "owner": "Sweeney Patrick Francis",
+      "role": "Director",
+      "value": 105840.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AESI": [
+    {
+      "id": "0001104659-26-133706_0",
+      "direction": "SELL",
+      "owner": "SHEPARD GREGORY M",
+      "role": "10% Owner",
+      "value": 51450.0,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
