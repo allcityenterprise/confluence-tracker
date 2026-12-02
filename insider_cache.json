@@ -11683,6 +11683,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054932_0",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 131600.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-054932_1",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 157950.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "MLI": [
@@ -11864,6 +11884,16 @@
       "value": 178717.18,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183768-26-000016_0",
+      "direction": "SELL",
+      "owner": "Dalrymple Robert H",
+      "role": "Director",
+      "value": 369737.39,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
