@@ -11845,6 +11845,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183768-26-000014_0",
+      "direction": "SELL",
+      "owner": "Dalrymple Robert H",
+      "role": "Director",
+      "value": 178717.18,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "GSBC": [
@@ -15951,6 +15961,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000055_1",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 801376.74,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000055_2",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 1204728.47,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "TEX": [
@@ -18934,6 +18964,18 @@
       "value": 329928.48,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XBIT": [
+    {
+      "id": "0001193125-26-484492_1",
+      "direction": "BUY",
+      "owner": "Kuendig Thomas Martin",
+      "role": "Director",
+      "value": 93201.29,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
