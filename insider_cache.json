@@ -813,6 +813,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001002_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 329952.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001002_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 411850.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -19114,6 +19134,30 @@
       "value": 51450.0,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GWRS": [
+    {
+      "id": "0001628280-26-076662_0",
+      "direction": "BUY",
+      "owner": "Cohn Andrew M.",
+      "role": "Director",
+      "value": 73416.0,
+      "date": "2026-12-02",
+      "tx_date": "2023-07-13",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GOOD": [
+    {
+      "id": "0001238286-26-000006_0",
+      "direction": "SELL",
+      "owner": "PARKER ANTHONY W",
+      "role": "Director",
+      "value": 100364.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
