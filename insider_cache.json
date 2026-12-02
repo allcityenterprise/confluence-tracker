@@ -2675,6 +2675,56 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000122_1",
+      "direction": "SELL",
+      "owner": "Klein Lawrence Otto",
+      "role": "Chief Executive Officer",
+      "value": 674741.89,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000122_2",
+      "direction": "SELL",
+      "owner": "Klein Lawrence Otto",
+      "role": "Chief Executive Officer",
+      "value": 653612.35,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000122_3",
+      "direction": "SELL",
+      "owner": "Klein Lawrence Otto",
+      "role": "Chief Executive Officer",
+      "value": 754457.05,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000122_4",
+      "direction": "SELL",
+      "owner": "Klein Lawrence Otto",
+      "role": "Chief Executive Officer",
+      "value": 491015.78,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000122_5",
+      "direction": "SELL",
+      "owner": "Klein Lawrence Otto",
+      "role": "Chief Executive Officer",
+      "value": 79071.28,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "SAIL": [
@@ -5106,6 +5156,36 @@
       "value": 408820.92,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076865_2",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 2146920.51,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076865_3",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 279840.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076865_4",
+      "direction": "SELL",
+      "owner": "Lie Sean",
+      "role": "Chief Technology Officer",
+      "value": 4525654.98,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -17907,6 +17987,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001196198-26-000007_0",
+      "direction": "SELL",
+      "owner": "Geeslin Keith",
+      "role": "Director",
+      "value": 379287.09,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001196198-26-000007_1",
+      "direction": "SELL",
+      "owner": "Geeslin Keith",
+      "role": "Director",
+      "value": 551873.74,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
     }
   ],
   "MOBI": [
@@ -18032,6 +18132,26 @@
       "value": 53765.51,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000941542-26-000007_0",
+      "direction": "BUY",
+      "owner": "MAGNESS GARY D",
+      "role": "10% Owner",
+      "value": 172989.11,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000941542-26-000007_1",
+      "direction": "BUY",
+      "owner": "MAGNESS GARY D",
+      "role": "10% Owner",
+      "value": 77313.6,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -20896,6 +21016,114 @@
       "value": 9900000.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NPWR": [
+    {
+      "id": "0001104659-26-133913_1",
+      "direction": "SELL",
+      "owner": "8 Rivers Capital, LLC",
+      "role": "10% Owner",
+      "value": 128163.78,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GH": [
+    {
+      "id": "0001752968-26-000020_0",
+      "direction": "SELL",
+      "owner": "Eltoukhy Helmy",
+      "role": "Co-Chief Executive Officer",
+      "value": 3450745.85,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001752968-26-000020_1",
+      "direction": "SELL",
+      "owner": "Eltoukhy Helmy",
+      "role": "Co-Chief Executive Officer",
+      "value": 3596722.12,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001752968-26-000020_2",
+      "direction": "SELL",
+      "owner": "Eltoukhy Helmy",
+      "role": "Co-Chief Executive Officer",
+      "value": 881431.74,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001752968-26-000020_3",
+      "direction": "SELL",
+      "owner": "Eltoukhy Helmy",
+      "role": "Co-Chief Executive Officer",
+      "value": 181247.99,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HALO": [
+    {
+      "id": "0001159036-26-000151_1",
+      "direction": "SELL",
+      "owner": "Posard Matthew L.",
+      "role": "Director",
+      "value": 66670.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000151_2",
+      "direction": "SELL",
+      "owner": "Posard Matthew L.",
+      "role": "Director",
+      "value": 250283.8,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000151_3",
+      "direction": "SELL",
+      "owner": "Posard Matthew L.",
+      "role": "Director",
+      "value": 135917.6,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DOCU": [
+    {
+      "id": "0001842656-26-000020_0",
+      "direction": "SELL",
+      "owner": "Hansen Paula",
+      "role": "Chief Revenue Officer",
+      "value": 252351.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001180610-26-000013_1",
+      "direction": "SELL",
+      "owner": "Wilderotter Mary Agnes",
+      "role": "Director",
+      "value": 85992.16,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
