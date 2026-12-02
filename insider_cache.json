@@ -17357,6 +17357,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001984784-26-000034_0",
+      "direction": "SELL",
+      "owner": "Gupta Vikram",
+      "role": "See Remarks",
+      "value": 298186.39,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "MOBI": [
@@ -18570,6 +18580,16 @@
       "value": 71700.0,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076658_0",
+      "direction": "BUY",
+      "owner": "GILL JAGROOP",
+      "role": "Director",
+      "value": 155675.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
