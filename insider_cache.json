@@ -18806,5 +18806,17 @@
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
     }
+  ],
+  "SG": [
+    {
+      "id": "0001712044-26-000004_0",
+      "direction": "SELL",
+      "owner": "Bornstein Julie",
+      "role": "Director",
+      "value": 459896.17,
+      "date": "2026-12-01",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
   ]
 }
