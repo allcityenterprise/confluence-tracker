@@ -13267,6 +13267,66 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001624651-26-000061_0",
+      "direction": "SELL",
+      "owner": "Indelicarto Thomas C",
+      "role": "EVP, Gen Counsel & Secretary",
+      "value": 161250.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000070_0",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 386927.76,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000070_1",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 77532.41,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000070_2",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 90995.21,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000070_3",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 391232.76,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000070_4",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 124336.42,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "NANO": [
@@ -14426,6 +14486,16 @@
       "value": 1999140.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001886518-26-000008_2",
+      "direction": "SELL",
+      "owner": "Pierce James Andrew",
+      "role": "Group President",
+      "value": 315745.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -17246,6 +17316,16 @@
       "value": 1281603.06,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000497_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1491492.6,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -20530,6 +20610,292 @@
       "value": 684545.87,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMPL": [
+    {
+      "id": "0001610717-26-000475_1",
+      "direction": "SELL",
+      "owner": "Liu Curtis",
+      "role": "Chief Technology Officer",
+      "value": 1929576.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000475_2",
+      "direction": "SELL",
+      "owner": "Liu Curtis",
+      "role": "Chief Technology Officer",
+      "value": 1405096.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RS": [
+    {
+      "id": "0001123292-26-001585_0",
+      "direction": "SELL",
+      "owner": "Smith William A II",
+      "role": "SVP, General Counsel, Corp Sec",
+      "value": 639904.85,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001583_0",
+      "direction": "SELL",
+      "owner": "Koch Stephen Paul",
+      "role": "Exec. VP, COO",
+      "value": 1217861.19,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001581_0",
+      "direction": "SELL",
+      "owner": "Lewis Karla R",
+      "role": "President, CEO",
+      "value": 1520257.64,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001581_1",
+      "direction": "SELL",
+      "owner": "Lewis Karla R",
+      "role": "President, CEO",
+      "value": 674529.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SIBN": [
+    {
+      "id": "0001035986-26-000012_1",
+      "direction": "SELL",
+      "owner": "DUNN JEFFREY W",
+      "role": "Director",
+      "value": 505710.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001853089-26-000016_0",
+      "direction": "SELL",
+      "owner": "Maheshwari Anshul",
+      "role": "Chief Op & Financial Officer",
+      "value": 50230.28,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FIX": [
+    {
+      "id": "0002141345-26-000006_0",
+      "direction": "SELL",
+      "owner": "Sasser Craig",
+      "role": "Chief Operating Officer",
+      "value": 221592.65,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PYPL": [
+    {
+      "id": "0001193125-26-485513_2",
+      "direction": "SELL",
+      "owner": "Bedi Ratinder Paul Singh",
+      "role": "Interim Global Chief Risk Ofcr",
+      "value": 50598.16,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WDAY": [
+    {
+      "id": "0002060774-26-000019_0",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 86563.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_1",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 104909.4,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_2",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 193827.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_3",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 1329186.53,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_4",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 1629019.31,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_5",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 190852.13,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000019_6",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 509024.73,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 1346634.37,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 9101427.97,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 4818024.51,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_4",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 2535889.85,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_5",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 85944.74,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000069_6",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 263065.05,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001787944-26-000015_0",
+      "direction": "SELL",
+      "owner": "Sauer Richard Harry",
+      "role": "Chief Legal Officer & Secty",
+      "value": 1725777.55,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GNRC": [
+    {
+      "id": "0001437749-26-038704_0",
+      "direction": "SELL",
+      "owner": "Raabe Kyle Andrew",
+      "role": "President, Home Power Gen.",
+      "value": 89752.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038700_0",
+      "direction": "SELL",
+      "owner": "Jagdfeld Aaron",
+      "role": "Chief Executive Officer",
+      "value": 1121900.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LAKEX": [
+    {
+      "id": "0001193125-26-485500_0",
+      "direction": "BUY",
+      "owner": "Clearlake Capital RIC Management, LLC",
+      "role": "10% Owner",
+      "value": 9900000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
