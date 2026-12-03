@@ -19413,6 +19413,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-055168_0",
+      "direction": "BUY",
+      "owner": "Sechan II Robert J",
+      "role": "Director",
+      "value": 99886.99,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ADM": [
@@ -20441,6 +20451,36 @@
       "role": "Director",
       "value": 105840.0,
       "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076934_0",
+      "direction": "BUY",
+      "owner": "GRASSI CARL J.",
+      "role": "Director",
+      "value": 116900.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076933_0",
+      "direction": "BUY",
+      "owner": "Havasi Imre",
+      "role": "SVP Trading and Commercial Ops",
+      "value": 105460.42,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-076930_0",
+      "direction": "BUY",
+      "owner": "Anderson James D",
+      "role": "Director",
+      "value": 59350.0,
+      "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
@@ -22162,6 +22202,16 @@
       "value": 315429.52,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486041_0",
+      "direction": "SELL",
+      "owner": "Schlachet Amir",
+      "role": "CEO",
+      "value": 945099.69,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
