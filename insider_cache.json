@@ -21950,5 +21950,47 @@
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
+  ],
+  "KNTK": [
+    {
+      "id": "0000905148-26-005207_0",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 48110125.51,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005207_2",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 58000000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005207_4",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 23769811.27,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005207_5",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 370482.82,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
   ]
 }
