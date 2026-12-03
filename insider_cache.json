@@ -22300,5 +22300,119 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "SONY": [
+    {
+      "id": "0001193125-26-486401_1",
+      "direction": "SELL",
+      "owner": "Platt Jonathan J.",
+      "role": "See Remarks",
+      "value": 4198494.3,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486387_1",
+      "direction": "SELL",
+      "owner": "Totoki Hiroki",
+      "role": "President and CEO",
+      "value": 585429.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486380_3",
+      "direction": "SELL",
+      "owner": "Ito Yasuhiro",
+      "role": "Chief People Officer (CPO)",
+      "value": 121854.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486374_1",
+      "direction": "SELL",
+      "owner": "Kodera Tsuyoshi",
+      "role": "Chief Digital Officer (CDO)",
+      "value": 177483.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486358_3",
+      "direction": "SELL",
+      "owner": "Sashida Shinji",
+      "role": "See Remarks",
+      "value": 360528.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486358_4",
+      "direction": "SELL",
+      "owner": "Sashida Shinji",
+      "role": "See Remarks",
+      "value": 312582.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486335_1",
+      "direction": "SELL",
+      "owner": "Mitomo Toshimoto",
+      "role": "Chief Strategy Officer (CSO)",
+      "value": 233112.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486325_4",
+      "direction": "SELL",
+      "owner": "Nishino Hideaki",
+      "role": "See Remarks",
+      "value": 1243249.15,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486325_5",
+      "direction": "SELL",
+      "owner": "Nishino Hideaki",
+      "role": "See Remarks",
+      "value": 1126575.08,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486313_3",
+      "direction": "SELL",
+      "owner": "Imaizumi Lin",
+      "role": "Chief Financial Officer (CFO)",
+      "value": 336423.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MATW": [
+    {
+      "id": "0000063296-26-000156_0",
+      "direction": "SELL",
+      "owner": "Gackenbach Steven D",
+      "role": "Sr Advisor, Memorialization",
+      "value": 266892.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
   ]
 }
