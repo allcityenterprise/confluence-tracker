@@ -22414,5 +22414,29 @@
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
+  ],
+  "ESP": [
+    {
+      "id": "0001174947-26-001024_0",
+      "direction": "SELL",
+      "owner": "HELMETAG CARL",
+      "role": "Director",
+      "value": 68720.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SECZ": [
+    {
+      "id": "0001628280-26-076973_0",
+      "direction": "SELL",
+      "owner": "Domingo Soriano Carlos Francisco",
+      "role": "Executive Chairman and CEO",
+      "value": 3501603.55,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
   ]
 }
