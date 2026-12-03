@@ -4431,6 +4431,36 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133921_0",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 430615.51,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133921_1",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 2135702.89,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133921_2",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 1542055.27,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "HBCP": [
@@ -12353,6 +12383,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485621_1",
+      "direction": "SELL",
+      "owner": "COHN JOHN D",
+      "role": "Director",
+      "value": 709280.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "ZD": [
@@ -16208,6 +16248,26 @@
       "value": 277200.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485633_2",
+      "direction": "SELL",
+      "owner": "Bradley Kevin Christopher",
+      "role": "Chief Financial Officer",
+      "value": 1235799.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485625_3",
+      "direction": "SELL",
+      "owner": "Kerzner Daniel",
+      "role": "See Remarks",
+      "value": 3161125.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ],
@@ -21502,6 +21562,52 @@
       "owner": "O'Day Daniel Patrick",
       "role": "Chairman & CEO",
       "value": 1258698.41,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FCPT": [
+    {
+      "id": "0001193125-26-485647_0",
+      "direction": "BUY",
+      "owner": "Lenehan William H",
+      "role": "President and CEO",
+      "value": 150000.74,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AGLT": [
+    {
+      "id": "0001104659-26-133926_0",
+      "direction": "SELL",
+      "owner": "DCVC V GP, LLC",
+      "role": "10% Owner",
+      "value": 2493000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133926_1",
+      "direction": "SELL",
+      "owner": "DCVC V GP, LLC",
+      "role": "10% Owner",
+      "value": 2553000.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAR": [
+    {
+      "id": "0001225208-26-009304_0",
+      "direction": "SELL",
+      "owner": "Roe Peggy",
+      "role": "EVP & Chf. Customer Officer",
+      "value": 1007981.73,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
