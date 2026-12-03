@@ -13455,6 +13455,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001579299-26-000031_0",
+      "direction": "SELL",
+      "owner": "Bartlett Daniel J",
+      "role": "Executive Vice President",
+      "value": 416458.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "CPAY": [
@@ -14042,6 +14052,26 @@
       "value": 107844.29,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001749433-26-000010_0",
+      "direction": "SELL",
+      "owner": "CHO DANIEL",
+      "role": "Director",
+      "value": 127507.25,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001749433-26-000010_1",
+      "direction": "SELL",
+      "owner": "CHO DANIEL",
+      "role": "Director",
+      "value": 727869.18,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -19141,6 +19171,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000131_0",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 2648900.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "WKHS": [
@@ -19460,6 +19500,16 @@
       "value": 352000.0,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912093-26-000120_0",
+      "direction": "SELL",
+      "owner": "BARNES KEITH",
+      "role": "Director",
+      "value": 484666.37,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -21921,6 +21971,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001044_1",
+      "direction": "SELL",
+      "owner": "Wampler Kira Scherer",
+      "role": "Director",
+      "value": 57800.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "AMPL": [
@@ -23309,6 +23369,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487112_0",
+      "direction": "SELL",
+      "owner": "KDT Ibotta Holdings, LLC",
+      "role": "10% Owner",
+      "value": 2410967.76,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487112_1",
+      "direction": "SELL",
+      "owner": "KDT Ibotta Holdings, LLC",
+      "role": "10% Owner",
+      "value": 17553000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "MSI": [
@@ -23432,6 +23512,638 @@
       "value": 3057400.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TALO": [
+    {
+      "id": "0001140361-26-046838_0",
+      "direction": "SELL",
+      "owner": "Control Empresarial de Capitales S.A. de C.V.",
+      "role": "10% Owner",
+      "value": 29313988.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-046838_1",
+      "direction": "SELL",
+      "owner": "Control Empresarial de Capitales S.A. de C.V.",
+      "role": "10% Owner",
+      "value": 23875800.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AON": [
+    {
+      "id": "0001193125-26-487124_0",
+      "direction": "SELL",
+      "owner": "Marcell Andy",
+      "role": "Deputy CEO & Sr Exec VP",
+      "value": 1099265.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CNXN": [
+    {
+      "id": "0001317600-26-000004_0",
+      "direction": "SELL",
+      "owner": "Ferguson Jack L",
+      "role": "Director",
+      "value": 320000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UTHR": [
+    {
+      "id": "0001231589-26-000025_1",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 98058.67,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_2",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 297889.79,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_3",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 140162.69,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_6",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 746610.62,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_7",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 616442.18,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_8",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 242632.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_9",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 560990.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_10",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 788975.19,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_11",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 931784.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231589-26-000025_12",
+      "direction": "SELL",
+      "owner": "MAHON PAUL A",
+      "role": "EVP & GENERAL COUNSEL",
+      "value": 88331.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALAB": [
+    {
+      "id": "0001134727-26-000015_0",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 308817.78,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_1",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 564069.24,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_2",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 796119.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_3",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 896142.3,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_4",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 1032280.46,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_5",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 562737.24,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_6",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 2514414.42,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_7",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 10466739.09,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_8",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 6162750.87,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_9",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 3851925.59,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_10",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 2559427.76,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_11",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 2649619.37,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_12",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 1016032.22,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_13",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 600004.12,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_14",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 68333.37,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_15",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 123713.56,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_16",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 174952.17,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_17",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 196751.86,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_18",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 226696.42,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_19",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 124106.69,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_20",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 552137.11,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_21",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 2301093.55,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_22",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 1358158.75,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_23",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 846894.29,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_24",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 563372.07,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_25",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 583468.55,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_26",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 223425.73,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001134727-26-000015_27",
+      "direction": "SELL",
+      "owner": "ALBA MANUEL",
+      "role": "Director",
+      "value": 132793.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MBUU": [
+    {
+      "id": "0001599097-26-000011_0",
+      "direction": "SELL",
+      "owner": "Lanigan Mark W.",
+      "role": "Director",
+      "value": 409200.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SLGL": [
+    {
+      "id": "0001178913-26-005504_1",
+      "direction": "SELL",
+      "owner": "Ben-Or Eyal",
+      "role": "Chief Financial Officer",
+      "value": 150000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005500_1",
+      "direction": "SELL",
+      "owner": "Kochan Sharon",
+      "role": "Director",
+      "value": 450000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005500_2",
+      "direction": "SELL",
+      "owner": "Kochan Sharon",
+      "role": "Director",
+      "value": 223200.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005496_3",
+      "direction": "SELL",
+      "owner": "Levy-Hacham Ofra",
+      "role": "VP Clinical, Reg & Quality",
+      "value": 2557250.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NPO": [
+    {
+      "id": "0001225208-26-009384_0",
+      "direction": "SELL",
+      "owner": "Bower Steven R.",
+      "role": "SVP, Controller and CAO",
+      "value": 196939.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TTEC": [
+    {
+      "id": "0001490940-26-000007_1",
+      "direction": "SELL",
+      "owner": "McLean Margaret B",
+      "role": "Chief Legal & Risk Officer",
+      "value": 85230.79,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TMO": [
+    {
+      "id": "0001216055-26-000014_1",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 194608.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_3",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 360788.04,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_4",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 417978.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_5",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 976766.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_6",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 548660.05,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_7",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 671175.33,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_8",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 507104.97,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_9",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 589405.89,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_10",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1310676.39,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_11",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1071022.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000014_12",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 558811.44,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EXPE": [
+    {
+      "id": "0001530267-26-000005_0",
+      "direction": "SELL",
+      "owner": "Soliday Lance A",
+      "role": "SVP & Chief Accounting Officer",
+      "value": 376753.16,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
