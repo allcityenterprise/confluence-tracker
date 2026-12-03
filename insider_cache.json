@@ -9673,6 +9673,36 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008336_0",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 233721.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008336_1",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 346368.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008336_2",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 747813.5,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ABNB": [
@@ -21906,6 +21936,18 @@
       "value": 1504400.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ONEW": [
+    {
+      "id": "0001654954-26-010313_0",
+      "direction": "SELL",
+      "owner": "Troiano John",
+      "role": "Director",
+      "value": 163095.39,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ]
