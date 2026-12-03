@@ -22117,6 +22117,40 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485925_0",
+      "direction": "SELL",
+      "owner": "Helgren Erin Claire",
+      "role": "Director",
+      "value": 64077.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NBIS": [
+    {
+      "id": "0001513845-26-000158_0",
+      "direction": "SELL",
+      "owner": "Boynton John Wilson IV",
+      "role": "Director",
+      "value": 830600.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MMSI": [
+    {
+      "id": "0001836958-26-000010_0",
+      "direction": "SELL",
+      "owner": "Voigt Michel J.",
+      "role": "CHIEF HUMAN RESOURCES OFFICER",
+      "value": 651735.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ]
 }
