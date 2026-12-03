@@ -963,6 +963,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001004_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 742948.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001004_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 854098.61,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -22242,6 +22262,30 @@
       "value": 945099.69,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CIEN": [
+    {
+      "id": "0001032553-26-000052_0",
+      "direction": "SELL",
+      "owner": "SMITH GARY B",
+      "role": "President & CEO",
+      "value": 859935.31,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HMN": [
+    {
+      "id": "0001214659-26-015045_0",
+      "direction": "SELL",
+      "owner": "ZURAITIS MARITA",
+      "role": "President & CEO",
+      "value": 388365.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
