@@ -2425,6 +2425,46 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000047_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 1499791.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000047_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 248901.93,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000047_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 59115.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000047_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 145506.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -3554,6 +3594,16 @@
       "value": 628710.72,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000503_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 77545.44,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -11525,6 +11575,36 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077268_0",
+      "direction": "SELL",
+      "owner": "Gryzlov Yury",
+      "role": "CHIEF OPERATING OFFICER",
+      "value": 237090.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077266_0",
+      "direction": "SELL",
+      "owner": "Doradla Anil",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 958110.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077264_0",
+      "direction": "SELL",
+      "owner": "Livschitz Leonard",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 150000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "CHYM": [
@@ -12262,6 +12342,26 @@
       "value": 73791.29,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077275_0",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 165563.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077275_1",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 223036.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -15473,6 +15573,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000197_0",
+      "direction": "SELL",
+      "owner": "COGHLAN JOHN PHILIP",
+      "role": "Director",
+      "value": 100724.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000197_1",
+      "direction": "SELL",
+      "owner": "COGHLAN JOHN PHILIP",
+      "role": "Director",
+      "value": 55552.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000195_1",
+      "direction": "SELL",
+      "owner": "Burke Russell John",
+      "role": "Chief Financial Officer",
+      "value": 332720.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "AII": [
@@ -15752,6 +15882,16 @@
       "value": 1861155.24,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000505_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 2909330.26,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -17294,6 +17434,16 @@
       "value": 63037.28,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000504_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 54490.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -21349,6 +21499,36 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001551306-26-000189_1",
+      "direction": "SELL",
+      "owner": "Anevski Peter",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 5565192.6,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001551306-26-000189_3",
+      "direction": "SELL",
+      "owner": "Anevski Peter",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1591376.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001551306-26-000187_2",
+      "direction": "SELL",
+      "owner": "Schlanger David J",
+      "role": "Executive Chairman",
+      "value": 3534180.29,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "VTOL": [
@@ -23032,6 +23212,16 @@
       "owner": "Mateen Justin",
       "role": "Director",
       "value": 4038592.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487358_0",
+      "direction": "BUY",
+      "owner": "Busch Richard",
+      "role": "Director",
+      "value": 269082.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
@@ -25220,6 +25410,208 @@
       "value": 2067233.58,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BLLN": [
+    {
+      "id": "0001104659-26-134449_2",
+      "direction": "SELL",
+      "owner": "Ileri Firat",
+      "role": "Director",
+      "value": 182817.81,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134448_3",
+      "direction": "SELL",
+      "owner": "Hummingbird Ventures Management NV",
+      "role": "10% Owner",
+      "value": 182817.81,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134448_4",
+      "direction": "SELL",
+      "owner": "Hummingbird Ventures Management NV",
+      "role": "10% Owner",
+      "value": 90907.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ULS": [
+    {
+      "id": "0000905148-26-005219_0",
+      "direction": "SELL",
+      "owner": "Scanlon Jennifer F.",
+      "role": "President and CEO",
+      "value": 217660.52,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005219_1",
+      "direction": "SELL",
+      "owner": "Scanlon Jennifer F.",
+      "role": "President and CEO",
+      "value": 172528.18,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005218_0",
+      "direction": "SELL",
+      "owner": "Genovesi John A",
+      "role": "See Remarks",
+      "value": 469631.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005218_3",
+      "direction": "SELL",
+      "owner": "Genovesi John A",
+      "role": "See Remarks",
+      "value": 167576.07,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JAZZ": [
+    {
+      "id": "0001193210-26-000034_0",
+      "direction": "SELL",
+      "owner": "COZADD BRUCE C",
+      "role": "Director",
+      "value": 1488120.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CSHR": [
+    {
+      "id": "0000905148-26-005217_0",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 132952.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005217_1",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 128295.38,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005217_2",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 107238.81,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PACS": [
+    {
+      "id": "0002014386-26-000034_0",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 870045.88,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000034_2",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 1285570.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000034_4",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 500682.08,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000034_5",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 929569.59,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DNTH": [
+    {
+      "id": "0001992260-26-000012_3",
+      "direction": "SELL",
+      "owner": "Randhawa Simrat",
+      "role": "EVP, Head of R&D",
+      "value": 386868.79,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001992260-26-000012_4",
+      "direction": "SELL",
+      "owner": "Randhawa Simrat",
+      "role": "EVP, Head of R&D",
+      "value": 1379252.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001992260-26-000012_5",
+      "direction": "SELL",
+      "owner": "Randhawa Simrat",
+      "role": "EVP, Head of R&D",
+      "value": 391661.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001992260-26-000012_6",
+      "direction": "SELL",
+      "owner": "Randhawa Simrat",
+      "role": "EVP, Head of R&D",
+      "value": 109527.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
