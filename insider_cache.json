@@ -9,6 +9,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653242-26-000171_0",
+      "direction": "BUY",
+      "owner": "Lynch Mark T",
+      "role": "Director",
+      "value": 268500.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "CRMD": [
