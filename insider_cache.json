@@ -22106,5 +22106,17 @@
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
+  ],
+  "SKY": [
+    {
+      "id": "0001193125-26-485915_0",
+      "direction": "SELL",
+      "owner": "Robinette Gary E",
+      "role": "Director",
+      "value": 294870.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
   ]
 }
