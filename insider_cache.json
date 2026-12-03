@@ -7481,6 +7481,36 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000127_0",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 602500.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000127_1",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 1767000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000127_2",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 1709550.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "PLTR": [
@@ -12447,6 +12477,36 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000074_1",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 71607.06,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000074_2",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 71506.77,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000074_3",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 70102.71,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "DELL": [
@@ -13665,6 +13725,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000221_0",
+      "direction": "SELL",
+      "owner": "Baszucki Gregory",
+      "role": "Director",
+      "value": 483351.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000221_1",
+      "direction": "SELL",
+      "owner": "Baszucki Gregory",
+      "role": "Director",
+      "value": 483351.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "PLTK": [
@@ -14700,6 +14780,16 @@
       "value": 711360.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001288952-26-000018_1",
+      "direction": "SELL",
+      "owner": "SCHMERTZLER MICHAEL",
+      "role": "Director",
+      "value": 1465680.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -18958,6 +19048,36 @@
       "value": 4223000.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001602_0",
+      "direction": "SELL",
+      "owner": "Banon Shay",
+      "role": "Chief Technology Officer",
+      "value": 3346121.68,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001602_1",
+      "direction": "SELL",
+      "owner": "Banon Shay",
+      "role": "Chief Technology Officer",
+      "value": 1045280.29,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001602_2",
+      "direction": "SELL",
+      "owner": "Banon Shay",
+      "role": "Chief Technology Officer",
+      "value": 68224.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -24142,6 +24262,438 @@
       "owner": "Soliday Lance A",
       "role": "SVP & Chief Accounting Officer",
       "value": 376753.16,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WHD": [
+    {
+      "id": "0001628280-26-077184_4",
+      "direction": "SELL",
+      "owner": "Bender Joel",
+      "role": "President",
+      "value": 6328600.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077183_4",
+      "direction": "SELL",
+      "owner": "Bender Scott",
+      "role": "Chairman and CEO",
+      "value": 6328600.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PRCH": [
+    {
+      "id": "0001837336-26-000056_0",
+      "direction": "SELL",
+      "owner": "Neagle Matthew",
+      "role": "Chief Operating Officer",
+      "value": 1217349.31,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVCO": [
+    {
+      "id": "0001628280-26-077151_0",
+      "direction": "SELL",
+      "owner": "KERLEY RICHARD A",
+      "role": "Director",
+      "value": 140590.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BAND": [
+    {
+      "id": "0001804735-26-000032_0",
+      "direction": "SELL",
+      "owner": "Bottorff Rebecca",
+      "role": "Chief People Officer",
+      "value": 1586980.64,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001967808-26-000036_0",
+      "direction": "SELL",
+      "owner": "Krupka Devin M",
+      "role": "Controller, PAO",
+      "value": 202469.13,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001967808-26-000036_1",
+      "direction": "SELL",
+      "owner": "Krupka Devin M",
+      "role": "Controller, PAO",
+      "value": 125777.61,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001807759-26-000026_0",
+      "direction": "SELL",
+      "owner": "Ross Kade",
+      "role": "Chief Information Officer",
+      "value": 84297.79,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001807759-26-000026_1",
+      "direction": "SELL",
+      "owner": "Ross Kade",
+      "role": "Chief Information Officer",
+      "value": 72836.17,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MANE": [
+    {
+      "id": "0001628280-26-077150_2",
+      "direction": "SELL",
+      "owner": "Neumann Mark",
+      "role": "Chief Commercial Officer",
+      "value": 174980.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077150_3",
+      "direction": "SELL",
+      "owner": "Neumann Mark",
+      "role": "Chief Commercial Officer",
+      "value": 675909.72,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077150_4",
+      "direction": "SELL",
+      "owner": "Neumann Mark",
+      "role": "Chief Commercial Officer",
+      "value": 438076.73,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_0",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 111412.26,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_1",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 118266.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_2",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 272922.76,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_3",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 155164.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_4",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 110734.47,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_5",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 55058.05,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_6",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 153181.85,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_7",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 364872.48,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_8",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 378866.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077149_9",
+      "direction": "SELL",
+      "owner": "Durso Timothy August",
+      "role": "Chief Technical Officer",
+      "value": 204285.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_0",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 127660.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_1",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 231156.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_2",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 414016.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_3",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 273756.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_4",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 131680.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_5",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 79548.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_6",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 267120.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_7",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 592108.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_8",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 536241.48,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077147_9",
+      "direction": "SELL",
+      "owner": "Waldman Reid Alexander",
+      "role": "Chief Executive Officer",
+      "value": 333169.66,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JOBY": [
+    {
+      "id": "0001819848-26-000545_0",
+      "direction": "SELL",
+      "owner": "Sciarra Paul Cahill",
+      "role": "Director",
+      "value": 249375.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001819848-26-000544_1",
+      "direction": "SELL",
+      "owner": "Brumana Rodrigo",
+      "role": "Chief Financial Officer",
+      "value": 152872.86,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMWL": [
+    {
+      "id": "0001193125-26-487202_0",
+      "direction": "SELL",
+      "owner": "HIRSCHHORN MARK",
+      "role": "Chief Financial Officer",
+      "value": 153256.13,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FRSH": [
+    {
+      "id": "0001544522-26-000186_1",
+      "direction": "SELL",
+      "owner": "Lawrence Philippa",
+      "role": "Chief Accounting Officer",
+      "value": 149627.61,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CHWY": [
+    {
+      "id": "0001766502-26-000076_1",
+      "direction": "SELL",
+      "owner": "Singh Sumit",
+      "role": "Chief Executive Officer",
+      "value": 1165651.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IRDM": [
+    {
+      "id": "0001123292-26-001601_1",
+      "direction": "SELL",
+      "owner": "McBride Suzanne E.",
+      "role": "Chief Operations Officer",
+      "value": 231143.44,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001598_1",
+      "direction": "SELL",
+      "owner": "Morgan Kathleen A.",
+      "role": "Chief Legal Officer",
+      "value": 125711.36,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRCL": [
+    {
+      "id": "0001876042-26-000324_1",
+      "direction": "SELL",
+      "owner": "Fox-Geen Jeremy",
+      "role": "Chief Financial Officer",
+      "value": 4999000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000324_3",
+      "direction": "SELL",
+      "owner": "Fox-Geen Jeremy",
+      "role": "Chief Financial Officer",
+      "value": 390328.4,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
