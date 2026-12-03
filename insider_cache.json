@@ -635,6 +635,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134141_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1631106.25,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134141_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 91263.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -12600,6 +12620,16 @@
       "value": 1576150.95,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000920148-26-000235_2",
+      "direction": "SELL",
+      "owner": "Vaughn Bryan T",
+      "role": "EVP and President, Diagnostics",
+      "value": 92608.16,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
