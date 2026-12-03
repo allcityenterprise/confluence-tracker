@@ -22288,5 +22288,17 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "BELFB": [
+    {
+      "id": "0001437749-26-038754_0",
+      "direction": "SELL",
+      "owner": "NOWLING ERIC M",
+      "role": "Director",
+      "value": 70415.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
   ]
 }
