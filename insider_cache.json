@@ -3475,6 +3475,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000500_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 628710.72,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -3656,6 +3666,26 @@
       "value": 211920.35,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000061_1",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 1249774.22,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001324069-26-000061_2",
+      "direction": "SELL",
+      "owner": "Mansueto Joseph D",
+      "role": "Executive Chairman",
+      "value": 126515.92,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -6714,6 +6744,16 @@
       "value": 2553010.68,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001052831-26-000025_2",
+      "direction": "SELL",
+      "owner": "SHUSTER BRADLEY M",
+      "role": "Executive Chairman",
+      "value": 1991033.22,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -10929,6 +10969,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002057569-26-000046_0",
+      "direction": "SELL",
+      "owner": "Arora Tarun",
+      "role": "Chief Accounting Officer",
+      "value": 211463.82,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "CBSH": [
@@ -13693,6 +13743,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000899140-26-001431_0",
+      "direction": "SELL",
+      "owner": "Eng Julie Sheridan",
+      "role": "Chief Technology Officer",
+      "value": 151750.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "PATK": [
@@ -14655,6 +14715,46 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018755_0",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 528138.63,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018755_1",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 51741.18,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018755_3",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 51741.18,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018755_4",
+      "direction": "SELL",
+      "owner": "Olivan Javier",
+      "role": "Chief Operating Officer",
+      "value": 257443.92,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "BSEM": [
@@ -14752,6 +14852,26 @@
       "value": 173989.54,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000498_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 2527720.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000498_1",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1861155.24,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -15917,6 +16037,146 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_1",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 317524.45,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_2",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 78608.56,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_3",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 92315.2,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_4",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 112290.82,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_5",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 402888.2,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_6",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 402032.03,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485598_7",
+      "direction": "SELL",
+      "owner": "Mainolfi Nello",
+      "role": "Chief Executive Officer",
+      "value": 73066.82,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_1",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 234684.56,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_2",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 58012.43,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_3",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 68112.71,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_4",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 82914.43,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_5",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 297573.96,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_6",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 296955.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-485595_7",
+      "direction": "SELL",
+      "owner": "Jacobs Bruce N.",
+      "role": "Chief Financial Officer",
+      "value": 54005.91,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ALRM": [
@@ -16124,6 +16384,16 @@
       "value": 195971.56,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000501_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 63037.28,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -19559,6 +19829,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002097368-26-000006_0",
+      "direction": "SELL",
+      "owner": "Martinez Merla Jaime",
+      "role": "Chief Comptroller",
+      "value": 222345.03,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "IMVT": [
@@ -21029,6 +21309,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-133914_1",
+      "direction": "SELL",
+      "owner": "NPEH, LLC",
+      "role": "10% Owner",
+      "value": 128163.78,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "GH": [
@@ -21124,6 +21414,96 @@
       "value": 85992.16,
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ENSG": [
+    {
+      "id": "0001764784-26-000014_0",
+      "direction": "SELL",
+      "owner": "Blouin Ann Scott",
+      "role": "Director",
+      "value": 83259.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRU": [
+    {
+      "id": "0001879101-26-000034_0",
+      "direction": "SELL",
+      "owner": "Skinner Todd C.",
+      "role": "President, International",
+      "value": 76540.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001776865-26-000030_0",
+      "direction": "SELL",
+      "owner": "CHAOUKI STEVEN M",
+      "role": "President, US Markets",
+      "value": 76540.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TOST": [
+    {
+      "id": "0001193125-26-485593_0",
+      "direction": "SELL",
+      "owner": "Bennett Richard Kent",
+      "role": "Director",
+      "value": 179124.48,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LRN": [
+    {
+      "id": "0001213900-26-126134_0",
+      "direction": "BUY",
+      "owner": "Haggart Dylan G.",
+      "role": "Director",
+      "value": 5069350.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-126134_1",
+      "direction": "BUY",
+      "owner": "Haggart Dylan G.",
+      "role": "Director",
+      "value": 4638309.62,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GILD": [
+    {
+      "id": "0001638643-26-000042_0",
+      "direction": "SELL",
+      "owner": "O'Day Daniel Patrick",
+      "role": "Chairman & CEO",
+      "value": 1342539.1,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001638643-26-000042_1",
+      "direction": "SELL",
+      "owner": "O'Day Daniel Patrick",
+      "role": "Chairman & CEO",
+      "value": 1258698.41,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
