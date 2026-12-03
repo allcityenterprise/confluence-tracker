@@ -1889,6 +1889,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001018724-26-000060_0",
+      "direction": "SELL",
+      "owner": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores",
+      "value": 254520.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "TGT": [
@@ -10927,6 +10937,336 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000336_0",
+      "direction": "SELL",
+      "owner": "Lee James CI",
+      "role": "EVP & CLO",
+      "value": 270000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000335_0",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 548445.65,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000335_1",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 732818.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000335_2",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 704607.03,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000335_3",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 1118859.01,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000335_4",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 1472426.11,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_1",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 335575.98,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_2",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 695237.99,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_3",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 786038.96,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_4",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 337537.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_5",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 514048.71,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_6",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 637015.44,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_7",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 539049.87,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_8",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 480174.55,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_9",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 477460.79,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_10",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 364441.98,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_11",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 774979.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_12",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 687158.76,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_13",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 870736.41,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_14",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 413117.21,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_15",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 161058.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_16",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 253487.78,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_17",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 612320.39,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_18",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 750876.3,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_19",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 115746.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_20",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 92846.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_21",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 118731.08,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_22",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 254303.98,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_23",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 372861.43,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_24",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 420988.95,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_25",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 752093.76,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_26",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 634499.57,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000334_27",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 300275.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "KIM": [
@@ -14995,6 +15335,16 @@
       "role": "Group President",
       "value": 315745.0,
       "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002104636-26-000006_0",
+      "direction": "SELL",
+      "owner": "Crotty Dylan Bram",
+      "role": "Group President",
+      "value": 284130.0,
+      "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
@@ -19213,6 +19563,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001992352-26-000012_1",
+      "direction": "SELL",
+      "owner": "Guarini Kathryn",
+      "role": "Director",
+      "value": 400000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "YELP": [
@@ -22684,6 +23044,394 @@
       "value": 165000.06,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPT": [
+    {
+      "id": "0001791816-26-000029_0",
+      "direction": "SELL",
+      "owner": "Howard Justyn Russell",
+      "role": "Executive Chair",
+      "value": 120414.95,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VMRK": [
+    {
+      "id": "0000906107-26-000087_0",
+      "direction": "SELL",
+      "owner": "O'Shea Kevin P.",
+      "role": "Executive Vice President & CFO",
+      "value": 480225.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000087_1",
+      "direction": "SELL",
+      "owner": "O'Shea Kevin P.",
+      "role": "Executive Vice President & CFO",
+      "value": 483675.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SN": [
+    {
+      "id": "0000908834-26-000595_0",
+      "direction": "SELL",
+      "owner": "Shah Neil B.",
+      "role": "Chief Commercial Officer",
+      "value": 1215738.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000595_1",
+      "direction": "SELL",
+      "owner": "Shah Neil B.",
+      "role": "Chief Commercial Officer",
+      "value": 3532343.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARHS": [
+    {
+      "id": "0001888118-26-000006_1",
+      "direction": "SELL",
+      "owner": "Reed John P",
+      "role": "CEO and Chairman",
+      "value": 707448.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001888118-26-000006_2",
+      "direction": "SELL",
+      "owner": "Reed John P",
+      "role": "CEO and Chairman",
+      "value": 664648.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001889614-26-000007_1",
+      "direction": "SELL",
+      "owner": "2018 Reed Dynasty Trust",
+      "role": "10% Owner",
+      "value": 614013.43,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001889614-26-000007_2",
+      "direction": "SELL",
+      "owner": "2018 Reed Dynasty Trust",
+      "role": "10% Owner",
+      "value": 576918.36,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PWP": [
+    {
+      "id": "0001777835-26-000117_0",
+      "direction": "SELL",
+      "owner": "STEEL ROBERT K",
+      "role": "Director",
+      "value": 783191.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001777835-26-000117_1",
+      "direction": "SELL",
+      "owner": "STEEL ROBERT K",
+      "role": "Director",
+      "value": 193967.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MDB": [
+    {
+      "id": "0001628280-26-077121_0",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 451059.84,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_1",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 1181931.36,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_2",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 559700.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_3",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 354250.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_4",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 65786.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_5",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 647052.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_6",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 269678.72,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_7",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 63350.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_8",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 158172.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_9",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 746304.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077121_10",
+      "direction": "SELL",
+      "owner": "MERRIMAN DWIGHT A",
+      "role": "Director",
+      "value": 767312.63,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IBTA": [
+    {
+      "id": "0001628280-26-077118_2",
+      "direction": "SELL",
+      "owner": "Shapiro David T",
+      "role": "CHIEF LEGAL OFFICER",
+      "value": 519150.95,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077113_1",
+      "direction": "SELL",
+      "owner": "Swanson Luke Roy",
+      "role": "CHIEF TECHNOLOGY OFFICER",
+      "value": 344520.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077113_2",
+      "direction": "SELL",
+      "owner": "Swanson Luke Roy",
+      "role": "CHIEF TECHNOLOGY OFFICER",
+      "value": 344520.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MSI": [
+    {
+      "id": "0001750793-26-000014_0",
+      "direction": "SELL",
+      "owner": "YAZDI CYNTHIA",
+      "role": "SVP, COS to the Chairman & CEO",
+      "value": 206389.88,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001750793-26-000014_1",
+      "direction": "SELL",
+      "owner": "YAZDI CYNTHIA",
+      "role": "SVP, COS to the Chairman & CEO",
+      "value": 354906.84,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_1",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 1325107.39,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_2",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 5794846.33,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_3",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 5220789.34,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_4",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 1953968.35,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_5",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 921664.84,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_6",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 2991717.67,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_7",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 621448.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_8",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 261189.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001201232-26-000033_9",
+      "direction": "SELL",
+      "owner": "BROWN GREGORY Q",
+      "role": "Chairman and CEO",
+      "value": 108608.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRT": [
+    {
+      "id": "0001628280-26-077115_1",
+      "direction": "SELL",
+      "owner": "MONSER EDWARD L",
+      "role": "Director",
+      "value": 3057400.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
