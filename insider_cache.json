@@ -12705,6 +12705,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015062_0",
+      "direction": "SELL",
+      "owner": "Shah Vivek",
+      "role": "Chief Executive Officer",
+      "value": 133083.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "BBT": [
@@ -20489,6 +20499,56 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767799-26-000009_4",
+      "direction": "SELL",
+      "owner": "Santana Rafael",
+      "role": "President and CEO",
+      "value": 110868.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767799-26-000009_5",
+      "direction": "SELL",
+      "owner": "Santana Rafael",
+      "role": "President and CEO",
+      "value": 128840.08,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767799-26-000009_7",
+      "direction": "SELL",
+      "owner": "Santana Rafael",
+      "role": "President and CEO",
+      "value": 92352.72,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767799-26-000009_8",
+      "direction": "SELL",
+      "owner": "Santana Rafael",
+      "role": "President and CEO",
+      "value": 149823.25,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767799-26-000009_9",
+      "direction": "SELL",
+      "owner": "Santana Rafael",
+      "role": "President and CEO",
+      "value": 68793.05,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "BWA": [
@@ -22468,6 +22528,40 @@
       "value": 511546.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RBA": [
+    {
+      "id": "0001193125-26-486807_0",
+      "direction": "SELL",
+      "owner": "KESSLER JAMES FRANCIS",
+      "role": "Chief Executive Officer",
+      "value": 489295.84,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486806_0",
+      "direction": "SELL",
+      "owner": "KESSLER JAMES FRANCIS",
+      "role": "Chief Executive Officer",
+      "value": 3535256.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATR": [
+    {
+      "id": "0000896622-26-000196_1",
+      "direction": "SELL",
+      "owner": "Prieur Marc",
+      "role": "Segment President",
+      "value": 638680.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
