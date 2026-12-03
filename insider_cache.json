@@ -193,6 +193,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-486824_0",
+      "direction": "SELL",
+      "owner": "Russell Blake",
+      "role": "EVP, Operations",
+      "value": 220848.75,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -22562,6 +22572,72 @@
       "value": 638680.5,
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MNPR": [
+    {
+      "id": "0001437749-26-038796_1",
+      "direction": "SELL",
+      "owner": "STARR CHRISTOPHER M",
+      "role": "Director",
+      "value": 50408.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038796_2",
+      "direction": "SELL",
+      "owner": "STARR CHRISTOPHER M",
+      "role": "Director",
+      "value": 156217.12,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038796_3",
+      "direction": "SELL",
+      "owner": "STARR CHRISTOPHER M",
+      "role": "Director",
+      "value": 373000.86,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038796_4",
+      "direction": "SELL",
+      "owner": "STARR CHRISTOPHER M",
+      "role": "Director",
+      "value": 120690.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NTZ": [
+    {
+      "id": "0001193125-26-486834_0",
+      "direction": "BUY",
+      "owner": "NATUZZI PASQUALE",
+      "role": "Director",
+      "value": 20196462.19,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OFG": [
+    {
+      "id": "0001963953-26-000015_0",
+      "direction": "SELL",
+      "owner": "Haggarty Patrick J.",
+      "role": "Managing Director Comm. Bankin",
+      "value": 381999.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
