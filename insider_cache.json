@@ -11567,6 +11567,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001241526-26-000026_0",
+      "direction": "SELL",
+      "owner": "FRANKEL ADAM B",
+      "role": "General Counsel",
+      "value": 124234.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001241526-26-000026_2",
+      "direction": "SELL",
+      "owner": "FRANKEL ADAM B",
+      "role": "General Counsel",
+      "value": 280000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "QLYS": [
@@ -15359,6 +15379,36 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487298_0",
+      "direction": "SELL",
+      "owner": "Richison Chad R.",
+      "role": "CEO and Chairman",
+      "value": 3600499.65,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487298_1",
+      "direction": "SELL",
+      "owner": "Richison Chad R.",
+      "role": "CEO and Chairman",
+      "value": 3866307.36,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487298_2",
+      "direction": "SELL",
+      "owner": "Richison Chad R.",
+      "role": "CEO and Chairman",
+      "value": 2387832.24,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "EXFY": [
@@ -17839,6 +17889,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001789300-26-000007_1",
+      "direction": "SELL",
+      "owner": "Reese Anthony",
+      "role": "Vice President and Treasurer",
+      "value": 381530.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "AVA": [
@@ -18556,6 +18616,16 @@
       "value": 1491492.6,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000502_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1088418.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -22067,6 +22137,56 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869814-26-000011_0",
+      "direction": "SELL",
+      "owner": "Altschuler Randolph",
+      "role": "Director",
+      "value": 172550.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869814-26-000011_1",
+      "direction": "SELL",
+      "owner": "Altschuler Randolph",
+      "role": "Director",
+      "value": 156144.72,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869814-26-000011_2",
+      "direction": "SELL",
+      "owner": "Altschuler Randolph",
+      "role": "Director",
+      "value": 141150.49,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869814-26-000011_3",
+      "direction": "SELL",
+      "owner": "Altschuler Randolph",
+      "role": "Director",
+      "value": 492407.53,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869814-26-000011_4",
+      "direction": "SELL",
+      "owner": "Altschuler Randolph",
+      "role": "Director",
+      "value": 206311.33,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "IBEX": [
@@ -22482,6 +22602,96 @@
       "value": 135917.6,
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_1",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 1218968.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_2",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 648351.6,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_4",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 63597.86,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_5",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 194977.52,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_6",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 747207.62,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_7",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 875930.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_10",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 615317.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_11",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 245363.11,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001159036-26-000152_12",
+      "direction": "SELL",
+      "owner": "Torley Helen",
+      "role": "PRESIDENT AND CEO",
+      "value": 97005.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -24694,6 +24904,320 @@
       "owner": "Fox-Geen Jeremy",
       "role": "Chief Financial Officer",
       "value": 390328.4,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRND": [
+    {
+      "id": "0001833678-26-000013_0",
+      "direction": "SELL",
+      "owner": "Zage George Raymond III",
+      "role": "Director",
+      "value": 66192.12,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833678-26-000013_1",
+      "direction": "SELL",
+      "owner": "Zage George Raymond III",
+      "role": "Director",
+      "value": 3967183.53,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833678-26-000013_2",
+      "direction": "SELL",
+      "owner": "Zage George Raymond III",
+      "role": "Director",
+      "value": 3423713.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GDDY": [
+    {
+      "id": "0001609711-26-000138_0",
+      "direction": "SELL",
+      "owner": "Palitwanon Phontip",
+      "role": "Chief Accounting Officer",
+      "value": 54469.98,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000137_0",
+      "direction": "SELL",
+      "owner": "Sine Jared F.",
+      "role": "Chief Strategy & Legal Officer",
+      "value": 102430.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000137_1",
+      "direction": "SELL",
+      "owner": "Sine Jared F.",
+      "role": "Chief Strategy & Legal Officer",
+      "value": 119300.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000135_0",
+      "direction": "SELL",
+      "owner": "Bhutani Amanpal Singh",
+      "role": "Chief Executive Officer",
+      "value": 460935.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000135_1",
+      "direction": "SELL",
+      "owner": "Bhutani Amanpal Singh",
+      "role": "Chief Executive Officer",
+      "value": 840437.94,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000134_0",
+      "direction": "SELL",
+      "owner": "McCaffrey Mark",
+      "role": "Chief Financial Officer",
+      "value": 204860.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001609711-26-000134_1",
+      "direction": "SELL",
+      "owner": "McCaffrey Mark",
+      "role": "Chief Financial Officer",
+      "value": 397292.34,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ETSY": [
+    {
+      "id": "0002068229-26-000020_2",
+      "direction": "SELL",
+      "owner": "Colburn Richard Edward III",
+      "role": "Chief Product & Tech Officer",
+      "value": 65677.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002068229-26-000020_4",
+      "direction": "SELL",
+      "owner": "Colburn Richard Edward III",
+      "role": "Chief Product & Tech Officer",
+      "value": 69597.99,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002068229-26-000020_5",
+      "direction": "SELL",
+      "owner": "Colburn Richard Edward III",
+      "role": "Chief Product & Tech Officer",
+      "value": 73053.69,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVNA": [
+    {
+      "id": "0001700540-26-000026_4",
+      "direction": "SELL",
+      "owner": "JENKINS MARK W.",
+      "role": "Chief Financial Officer",
+      "value": 220224.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700540-26-000026_5",
+      "direction": "SELL",
+      "owner": "JENKINS MARK W.",
+      "role": "Chief Financial Officer",
+      "value": 579360.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700540-26-000026_6",
+      "direction": "SELL",
+      "owner": "JENKINS MARK W.",
+      "role": "Chief Financial Officer",
+      "value": 3097652.58,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700540-26-000026_7",
+      "direction": "SELL",
+      "owner": "JENKINS MARK W.",
+      "role": "Chief Financial Officer",
+      "value": 766017.63,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CAI": [
+    {
+      "id": "0002071953-26-000009_0",
+      "direction": "SELL",
+      "owner": "Spetzler David Baxley",
+      "role": "President",
+      "value": 2075418.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002071953-26-000009_1",
+      "direction": "SELL",
+      "owner": "Spetzler David Baxley",
+      "role": "President",
+      "value": 924483.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ON": [
+    {
+      "id": "0001225208-26-009388_0",
+      "direction": "SELL",
+      "owner": "KIDDOO BRUCE E",
+      "role": "Director",
+      "value": 248500.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ERAS": [
+    {
+      "id": "0001193125-26-487289_1",
+      "direction": "SELL",
+      "owner": "Garner Ebun",
+      "role": "Chief Legal Officer",
+      "value": 2470964.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487288_1",
+      "direction": "SELL",
+      "owner": "Hambleton Julie",
+      "role": "Director",
+      "value": 1470827.45,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487288_2",
+      "direction": "SELL",
+      "owner": "Hambleton Julie",
+      "role": "Director",
+      "value": 108000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487286_1",
+      "direction": "SELL",
+      "owner": "Morris Shannon",
+      "role": "Chief Medical Officer",
+      "value": 5551193.36,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_6",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 951050.35,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_7",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 1377343.75,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_8",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 2454642.53,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_9",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 1288858.78,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_10",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 4546999.47,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487284_11",
+      "direction": "SELL",
+      "owner": "Chacko David M.",
+      "role": "CFO and CBO",
+      "value": 2067233.58,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
