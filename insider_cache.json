@@ -18755,6 +18755,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001539497-26-003145_0",
+      "direction": "SELL",
+      "owner": "ICAHN CARL C",
+      "role": "10% Owner",
+      "value": 7939090.72,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "YSG": [
@@ -21815,6 +21825,36 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001310204-26-000035_3",
+      "direction": "SELL",
+      "owner": "Dickinson Andrew D",
+      "role": "Chief Financial Officer",
+      "value": 15909648.18,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001310204-26-000035_4",
+      "direction": "SELL",
+      "owner": "Dickinson Andrew D",
+      "role": "Chief Financial Officer",
+      "value": 16839283.75,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001310204-26-000035_5",
+      "direction": "SELL",
+      "owner": "Dickinson Andrew D",
+      "role": "Chief Financial Officer",
+      "value": 175651.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "FCPT": [
@@ -21990,6 +22030,18 @@
       "value": 370482.82,
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DRS": [
+    {
+      "id": "0002107246-26-000015_0",
+      "direction": "SELL",
+      "owner": "Rinsky Jason",
+      "role": "EVP Chief Tax and Treasury",
+      "value": 227500.0,
+      "date": "2026-12-02",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
