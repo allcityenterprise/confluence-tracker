@@ -675,6 +675,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134601_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1767945.6,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134601_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 134616.7,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -7484,6 +7504,16 @@
       "value": 66692.4,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001010_0",
+      "direction": "SELL",
+      "owner": "Elimelech Arik",
+      "role": "EVP HR & Organization",
+      "value": 330391.6,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -20209,6 +20239,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001011_0",
+      "direction": "SELL",
+      "owner": "Goldriech Rivkah",
+      "role": "Chief People Officer",
+      "value": 189010.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "PFS": [
@@ -27172,6 +27212,18 @@
       "value": 80920.8,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PTEN": [
+    {
+      "id": "0001628280-26-077335_0",
+      "direction": "SELL",
+      "owner": "CEPAK TIFFANY THOM",
+      "role": "Director",
+      "value": 326263.48,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
