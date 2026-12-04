@@ -3967,6 +3967,36 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077281_0",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 642495.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077281_1",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 650930.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077281_2",
+      "direction": "SELL",
+      "owner": "Ashish Arora",
+      "role": "Chief Executive Officer",
+      "value": 634438.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "UPWK": [
@@ -6766,6 +6796,36 @@
       "value": 762980.22,
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001979088-26-000024_0",
+      "direction": "SELL",
+      "owner": "Kleinerman Christian",
+      "role": "EVP, Product Management",
+      "value": 1454700.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001979088-26-000024_1",
+      "direction": "SELL",
+      "owner": "Kleinerman Christian",
+      "role": "EVP, Product Management",
+      "value": 1500000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001821737-26-000020_1",
+      "direction": "SELL",
+      "owner": "Dageville Benoit",
+      "role": "Director",
+      "value": 14900000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -15121,6 +15181,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001203561-26-000034_3",
+      "direction": "SELL",
+      "owner": "KANE CHARLES",
+      "role": "Director",
+      "value": 58372.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "HSY": [
@@ -15446,6 +15516,16 @@
       "value": 19594300.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-046868_0",
+      "direction": "SELL",
+      "owner": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "value": 841530.14,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -17468,6 +17548,36 @@
       "value": 29582000.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635088-26-000161_1",
+      "direction": "SELL",
+      "owner": "Torti Frank",
+      "role": "President and Vant Chair",
+      "value": 2000968.63,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635088-26-000161_3",
+      "direction": "SELL",
+      "owner": "Torti Frank",
+      "role": "President and Vant Chair",
+      "value": 25340534.37,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001635088-26-000161_4",
+      "direction": "SELL",
+      "owner": "Torti Frank",
+      "role": "President and Vant Chair",
+      "value": 4735649.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -20377,6 +20487,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002034826-26-000012_0",
+      "direction": "SELL",
+      "owner": "Llewellyn Lindsay Catherine",
+      "role": "SEE REMARKS",
+      "value": 117181.23,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "ECL": [
@@ -22423,6 +22543,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000478_1",
+      "direction": "SELL",
+      "owner": "Skates Spenser",
+      "role": "CEO and President",
+      "value": 509590.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000478_3",
+      "direction": "SELL",
+      "owner": "Skates Spenser",
+      "role": "CEO and President",
+      "value": 2420426.18,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "RS": [
@@ -23060,6 +23200,16 @@
       "value": 1007981.73,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009415_0",
+      "direction": "SELL",
+      "owner": "Jones Neal",
+      "role": "President, EMEA",
+      "value": 654726.6,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -24076,6 +24226,36 @@
       "owner": "Ferguson Jack L",
       "role": "Director",
       "value": 320000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000013_0",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 455156.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000013_1",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 281701.92,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000013_3",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 522112.36,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
@@ -25612,6 +25792,86 @@
       "value": 109527.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DGII": [
+    {
+      "id": "0001540299-26-000012_0",
+      "direction": "SELL",
+      "owner": "Sampsell David H.",
+      "role": "VP, CORP. DEV, GC & CORP. SEC.",
+      "value": 328843.54,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540299-26-000012_1",
+      "direction": "SELL",
+      "owner": "Sampsell David H.",
+      "role": "VP, CORP. DEV, GC & CORP. SEC.",
+      "value": 287750.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SBGI": [
+    {
+      "id": "0001254012-26-000006_0",
+      "direction": "SELL",
+      "owner": "SMITH FREDERICK G",
+      "role": "Vice President",
+      "value": 1575900.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FOX": [
+    {
+      "id": "0001628280-26-077282_0",
+      "direction": "SELL",
+      "owner": "Ryan Paul D",
+      "role": "Director",
+      "value": 350609.44,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LUNG": [
+    {
+      "id": "0001805624-26-000006_1",
+      "direction": "SELL",
+      "owner": "French Glendon E. III",
+      "role": "President and CEO",
+      "value": 101831.11,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001670118-26-000002_0",
+      "direction": "SELL",
+      "owner": "Sung Derrick",
+      "role": "COO and CFO",
+      "value": 431249.92,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AI": [
+    {
+      "id": "0001577526-26-000188_1",
+      "direction": "SELL",
+      "owner": "SIEBEL THOMAS M",
+      "role": "CEO and Chairman of the Board",
+      "value": 183676.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
