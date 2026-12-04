@@ -1501,6 +1501,36 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001142_0",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 560891.7,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001142_1",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 527189.7,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001142_2",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 516257.1,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "HPP": [
@@ -8011,6 +8041,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999001-26-000129_0",
+      "direction": "BUY",
+      "owner": "JAFFER REHAN",
+      "role": "Director",
+      "value": 1841400.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "PLTR": [
@@ -9971,6 +10011,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-126941_0",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 1397900.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-126941_1",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 542869.24,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
@@ -11695,6 +11755,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001908102-26-000021_1",
+      "direction": "SELL",
+      "owner": "Fulton Duncan",
+      "role": "Chief Corporate Officer",
+      "value": 4685562.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001908102-26-000021_2",
+      "direction": "SELL",
+      "owner": "Fulton Duncan",
+      "role": "Chief Corporate Officer",
+      "value": 1171477.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "STX": [
@@ -12395,6 +12475,16 @@
       "role": "General Counsel",
       "value": 280000.0,
       "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002061219-26-000029_1",
+      "direction": "SELL",
+      "owner": "King Ryan A",
+      "role": "Co-Founder",
+      "value": 12525098.42,
+      "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
@@ -15691,6 +15781,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001808968-26-000019_0",
+      "direction": "SELL",
+      "owner": "Klein Matthew B.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 191695.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ZYME": [
@@ -15836,6 +15936,16 @@
       "value": 539671.24,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002043715-26-000006_0",
+      "direction": "SELL",
+      "owner": "Marwick Lizelle",
+      "role": "Chief Legal Officer",
+      "value": 407900.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -16442,6 +16552,26 @@
       "value": 332720.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000203_0",
+      "direction": "SELL",
+      "owner": "Haro Alex",
+      "role": "Director",
+      "value": 3009000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000203_1",
+      "direction": "SELL",
+      "owner": "Haro Alex",
+      "role": "Director",
+      "value": 3096750.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -17354,6 +17484,16 @@
       "value": 351200.0,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001321591-26-000007_0",
+      "direction": "BUY",
+      "owner": "Smyth Margaret Mary",
+      "role": "Director",
+      "value": 99955.2,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -23473,6 +23613,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000396_0",
+      "direction": "SELL",
+      "owner": "Bergman Artur",
+      "role": "Chief Technology Officer",
+      "value": 138355.52,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "URGN": [
@@ -26197,6 +26347,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005536_3",
+      "direction": "SELL",
+      "owner": "Ben-Or Eyal",
+      "role": "Chief Financial Officer",
+      "value": 73900.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005536_5",
+      "direction": "SELL",
+      "owner": "Ben-Or Eyal",
+      "role": "Chief Financial Officer",
+      "value": 127200.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "NPO": [
@@ -26344,6 +26514,16 @@
       "value": 376753.16,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001549041-26-000005_0",
+      "direction": "SELL",
+      "owner": "Dzielak Robert J",
+      "role": "Chief Legal Officer & Sec'y",
+      "value": 894030.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -28770,6 +28950,98 @@
       "value": 97648.08,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALEC": [
+    {
+      "id": "0001193125-26-488556_0",
+      "direction": "SELL",
+      "owner": "Rosenthal Arnon",
+      "role": "Chief Executive Officer",
+      "value": 121764.61,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488554_0",
+      "direction": "SELL",
+      "owner": "Berkley Neil Lindsay",
+      "role": "CFO & Chief Business Officer",
+      "value": 57659.12,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LOMA": [
+    {
+      "id": "0002022936-26-000021_0",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 28999917.9,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000021_1",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 2441248.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COSO": [
+    {
+      "id": "0001193125-26-488535_0",
+      "direction": "SELL",
+      "owner": "Stone Stephen R.",
+      "role": "PRESIDENT AND CEO",
+      "value": 167319.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CG": [
+    {
+      "id": "0001810761-26-000019_0",
+      "direction": "SELL",
+      "owner": "Jenkins Mark David",
+      "role": "Co-President",
+      "value": 1033500.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TMQ": [
+    {
+      "id": "0000912282-26-001611_1",
+      "direction": "SELL",
+      "owner": "Hensley William L. Iggiagruk",
+      "role": "Director",
+      "value": 82500.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GMRS": [
+    {
+      "id": "0001104659-26-134843_0",
+      "direction": "SELL",
+      "owner": "Jacoba Lisa",
+      "role": "EVP & CHRO",
+      "value": 1130696.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-09-14",
       "source": "SEC Form 4"
     }
   ]
