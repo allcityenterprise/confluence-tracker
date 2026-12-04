@@ -18661,6 +18661,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000104918-26-000076_0",
+      "direction": "SELL",
+      "owner": "MORRIS SCOTT L",
+      "role": "Director",
+      "value": 680000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "EHC": [
@@ -27496,6 +27506,28 @@
       "value": 522960.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PKOH": [
+    {
+      "id": "0001628280-26-077419_0",
+      "direction": "SELL",
+      "owner": "WERT JAMES W",
+      "role": "Director",
+      "value": 135000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077418_0",
+      "direction": "SELL",
+      "owner": "ROMNEY RONNA",
+      "role": "Director",
+      "value": 93670.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
