@@ -27390,5 +27390,17 @@
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
+  ],
+  "SR": [
+    {
+      "id": "0002009638-26-000008_0",
+      "direction": "SELL",
+      "owner": "Hyman Ryan L",
+      "role": "SVP, CCIO",
+      "value": 171654.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
   ]
 }
