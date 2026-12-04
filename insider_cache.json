@@ -26696,5 +26696,47 @@
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
+  ],
+  "CORT": [
+    {
+      "id": "0001193125-26-487504_2",
+      "direction": "SELL",
+      "owner": "Maduck Sean",
+      "role": "10% Owner",
+      "value": 432634.24,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487504_3",
+      "direction": "SELL",
+      "owner": "Maduck Sean",
+      "role": "10% Owner",
+      "value": 1273043.52,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487503_1",
+      "direction": "SELL",
+      "owner": "Guyer William",
+      "role": "Chief Development Officer",
+      "value": 144772.28,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487503_2",
+      "direction": "SELL",
+      "owner": "Guyer William",
+      "role": "Chief Development Officer",
+      "value": 1226865.91,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
   ]
 }
