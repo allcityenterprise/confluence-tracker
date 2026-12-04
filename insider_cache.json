@@ -8713,6 +8713,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001840244-26-000025_0",
+      "direction": "SELL",
+      "owner": "Stat Lauren Elaina Friedman",
+      "role": "Director",
+      "value": 250020.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001824159-26-000023_1",
+      "direction": "SELL",
+      "owner": "Sankar Shyam",
+      "role": "See Remarks",
+      "value": 20182937.38,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "CRWD": [
@@ -9928,6 +9948,16 @@
       "value": 155818.95,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001649404-26-000006_2",
+      "direction": "SELL",
+      "owner": "Spinks Mark Gregory",
+      "role": "President Beauty Systems Group",
+      "value": 2434367.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-11-18",
       "source": "SEC Form 4"
     }
   ],
@@ -14168,6 +14198,16 @@
       "value": 794352.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001110803-26-000221_0",
+      "direction": "SELL",
+      "owner": "Leckman Patricia",
+      "role": "SVP, Chief People Officer",
+      "value": 278925.12,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ],
@@ -26618,6 +26658,42 @@
       "value": 256627.09,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "STEP": [
+    {
+      "id": "0001821978-26-000005_1",
+      "direction": "SELL",
+      "owner": "Keck Thomas",
+      "role": "Director",
+      "value": 2789519.81,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MMS": [
+    {
+      "id": "0001193125-26-487472_2",
+      "direction": "SELL",
+      "owner": "Link Michelle F.",
+      "role": "Chief of Human Resources",
+      "value": 170702.78,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FBDT": [
+    {
+      "id": "0001213900-26-126592_1",
+      "direction": "BUY",
+      "owner": "BASOLIS ELBERT G JR",
+      "role": "Director",
+      "value": 2000000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-11-30",
       "source": "SEC Form 4"
     }
   ]
