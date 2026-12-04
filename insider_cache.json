@@ -10045,6 +10045,86 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_0",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 1447235.58,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_1",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 5846468.34,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_2",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 5800855.43,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_3",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 4973985.02,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_4",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 1857718.48,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_5",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 6446118.58,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_6",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 15247935.84,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487451_7",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 2622212.52,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "PCOR": [
@@ -20527,6 +20607,86 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487464_1",
+      "direction": "SELL",
+      "owner": "Baranowski Lyn",
+      "role": "Chief Executive Officer",
+      "value": 109442.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487464_2",
+      "direction": "SELL",
+      "owner": "Baranowski Lyn",
+      "role": "Chief Executive Officer",
+      "value": 663593.2,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487464_4",
+      "direction": "SELL",
+      "owner": "Baranowski Lyn",
+      "role": "Chief Executive Officer",
+      "value": 487048.99,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487464_5",
+      "direction": "SELL",
+      "owner": "Baranowski Lyn",
+      "role": "Chief Executive Officer",
+      "value": 1083981.29,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487464_6",
+      "direction": "SELL",
+      "owner": "Baranowski Lyn",
+      "role": "Chief Executive Officer",
+      "value": 890796.18,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487461_2",
+      "direction": "SELL",
+      "owner": "Lazarus Howard",
+      "role": "Chief Medical Officer",
+      "value": 387898.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487459_2",
+      "direction": "SELL",
+      "owner": "Rhodes Melissa",
+      "role": "Chief Operating Officer",
+      "value": 387963.6,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487446_2",
+      "direction": "SELL",
+      "owner": "Carlson Douglas R",
+      "role": "See Remarks",
+      "value": 432346.88,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "CMP": [
@@ -26388,6 +26548,76 @@
       "value": 15475979.92,
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NN": [
+    {
+      "id": "0001554855-26-002464_0",
+      "direction": "SELL",
+      "owner": "Sorond Mariam",
+      "role": "CEO, President and Director",
+      "value": 781536.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FLGT": [
+    {
+      "id": "0001193125-26-487453_0",
+      "direction": "SELL",
+      "owner": "Xie Jian",
+      "role": "President and COO",
+      "value": 52771.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RAPP": [
+    {
+      "id": "0001193125-26-487452_0",
+      "direction": "SELL",
+      "owner": "Ceesay Abraham",
+      "role": "Chief Executive Officer",
+      "value": 81086.49,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VTMX": [
+    {
+      "id": "0002124256-26-000009_0",
+      "direction": "SELL",
+      "owner": "BERHO CORONA LORENZO MANUEL",
+      "role": "Executive Chairman Board",
+      "value": 736000.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002124256-26-000009_1",
+      "direction": "SELL",
+      "owner": "BERHO CORONA LORENZO MANUEL",
+      "role": "Executive Chairman Board",
+      "value": 1863735.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TNGX": [
+    {
+      "id": "0001193125-26-487423_1",
+      "direction": "SELL",
+      "owner": "Crystal Adam",
+      "role": "President, R&D",
+      "value": 256627.09,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
