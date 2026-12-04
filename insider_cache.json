@@ -27162,5 +27162,17 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "NTHI": [
+    {
+      "id": "0001213900-26-126624_0",
+      "direction": "BUY",
+      "owner": "Heshmatpour Amir F",
+      "role": "CEO, President",
+      "value": 80920.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
   ]
 }
