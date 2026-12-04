@@ -1251,6 +1251,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001228393-26-000018_0",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 87332.63,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001228393-26-000018_1",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 109517.86,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "NXG": [
@@ -26837,6 +26857,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002118015-26-000010_0",
+      "direction": "SELL",
+      "owner": "Berho Carranza Diego",
+      "role": "10% Owner",
+      "value": 61950.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002118015-26-000010_1",
+      "direction": "SELL",
+      "owner": "Berho Carranza Diego",
+      "role": "10% Owner",
+      "value": 53550.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "TNGX": [
@@ -27442,6 +27482,18 @@
       "owner": "He Zhitao",
       "role": "Director",
       "value": 635976.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIN": [
+    {
+      "id": "0001628280-26-077410_0",
+      "direction": "SELL",
+      "owner": "Pfann Oliver",
+      "role": "Senior Vice President, EMEA",
+      "value": 522960.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
