@@ -16477,6 +16477,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007397_0",
+      "direction": "SELL",
+      "owner": "Mann Paul Elliot",
+      "role": "Chairman and CEO",
+      "value": 139123.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007397_1",
+      "direction": "SELL",
+      "owner": "Mann Paul Elliot",
+      "role": "Chairman and CEO",
+      "value": 178739.57,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007397_2",
+      "direction": "SELL",
+      "owner": "Mann Paul Elliot",
+      "role": "Chairman and CEO",
+      "value": 194737.35,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "EDU": [
@@ -26988,6 +27018,148 @@
       "value": 105008.1,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002108300-26-000002_2",
+      "direction": "SELL",
+      "owner": "Tutundjian Andre G.",
+      "role": "Chief Operating Officer",
+      "value": 100892.15,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002108300-26-000002_5",
+      "direction": "SELL",
+      "owner": "Tutundjian Andre G.",
+      "role": "Chief Operating Officer",
+      "value": 57077.52,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SYRE": [
+    {
+      "id": "0001636282-26-000135_0",
+      "direction": "SELL",
+      "owner": "Turtle Cameron",
+      "role": "Chief Executive Officer",
+      "value": 162688.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000135_1",
+      "direction": "SELL",
+      "owner": "Turtle Cameron",
+      "role": "Chief Executive Officer",
+      "value": 225830.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000135_2",
+      "direction": "SELL",
+      "owner": "Turtle Cameron",
+      "role": "Chief Executive Officer",
+      "value": 1028700.27,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000135_3",
+      "direction": "SELL",
+      "owner": "Turtle Cameron",
+      "role": "Chief Executive Officer",
+      "value": 1679000.8,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000134_1",
+      "direction": "SELL",
+      "owner": "Burrows Scott L",
+      "role": "Chief Financial Officer",
+      "value": 153255.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000134_2",
+      "direction": "SELL",
+      "owner": "Burrows Scott L",
+      "role": "Chief Financial Officer",
+      "value": 93042.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000134_3",
+      "direction": "SELL",
+      "owner": "Burrows Scott L",
+      "role": "Chief Financial Officer",
+      "value": 1254480.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000134_4",
+      "direction": "SELL",
+      "owner": "Burrows Scott L",
+      "role": "Chief Financial Officer",
+      "value": 63186.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000133_1",
+      "direction": "SELL",
+      "owner": "King-Jones Heidy",
+      "role": "See Remarks",
+      "value": 122136.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000133_2",
+      "direction": "SELL",
+      "owner": "King-Jones Heidy",
+      "role": "See Remarks",
+      "value": 123216.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000133_3",
+      "direction": "SELL",
+      "owner": "King-Jones Heidy",
+      "role": "See Remarks",
+      "value": 830584.32,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001636282-26-000133_4",
+      "direction": "SELL",
+      "owner": "King-Jones Heidy",
+      "role": "See Remarks",
+      "value": 849447.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
   ]
