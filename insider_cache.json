@@ -16471,6 +16471,56 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487973_3",
+      "direction": "SELL",
+      "owner": "Woo Raymond",
+      "role": "Chief Technology Officer",
+      "value": 174876.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487973_5",
+      "direction": "SELL",
+      "owner": "Woo Raymond",
+      "role": "Chief Technology Officer",
+      "value": 157462.47,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487969_0",
+      "direction": "SELL",
+      "owner": "Chao Xingjuan",
+      "role": "President and CEO",
+      "value": 169830.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487969_1",
+      "direction": "SELL",
+      "owner": "Chao Xingjuan",
+      "role": "President and CEO",
+      "value": 352737.54,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487966_3",
+      "direction": "SELL",
+      "owner": "Blumberg Scott",
+      "role": "Chief Financial Officer",
+      "value": 215501.81,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ADMA": [
@@ -26377,6 +26427,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001600353-26-000008_0",
+      "direction": "SELL",
+      "owner": "Weisbord Robert",
+      "role": "COO & President of Local Media",
+      "value": 659744.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "FOX": [
@@ -27286,6 +27346,38 @@
       "value": 56802.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TDY": [
+    {
+      "id": "0001555594-26-000010_1",
+      "direction": "SELL",
+      "owner": "Cibik Melanie Susan",
+      "role": "EVP, GenCounsel, CCO & Sec.",
+      "value": 1073511.43,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001555594-26-000010_2",
+      "direction": "SELL",
+      "owner": "Cibik Melanie Susan",
+      "role": "EVP, GenCounsel, CCO & Sec.",
+      "value": 120506.32,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001555594-26-000010_3",
+      "direction": "SELL",
+      "owner": "Cibik Melanie Susan",
+      "role": "EVP, GenCounsel, CCO & Sec.",
+      "value": 345406.32,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
