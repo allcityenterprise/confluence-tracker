@@ -27266,5 +27266,27 @@
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
+  ],
+  "DCOM": [
+    {
+      "id": "0001194348-26-000010_0",
+      "direction": "SELL",
+      "owner": "NIELSEN RAYMOND A",
+      "role": "Director",
+      "value": 75658.05,
+      "date": "2026-12-04",
+      "tx_date": "2026-10-26",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001194348-26-000009_0",
+      "direction": "SELL",
+      "owner": "NIELSEN RAYMOND A",
+      "role": "Director",
+      "value": 56802.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
   ]
 }
