@@ -757,6 +757,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002340_1",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 216849.28,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "DRK": [
@@ -2855,6 +2865,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899771-26-000008_0",
+      "direction": "SELL",
+      "owner": "Kishon Eyal",
+      "role": "Director",
+      "value": 2919560.81,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899771-26-000008_1",
+      "direction": "SELL",
+      "owner": "Kishon Eyal",
+      "role": "Director",
+      "value": 2616971.93,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "CAR": [
@@ -3166,6 +3196,16 @@
       "value": 123391.26,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018873_0",
+      "direction": "SELL",
+      "owner": "BOYNTON CHARLES D",
+      "role": "Chief Financial Officer",
+      "value": 349965.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -4630,6 +4670,26 @@
       "value": 81179.59,
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000030_0",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 769598.34,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366574-26-000030_1",
+      "direction": "SELL",
+      "owner": "Ledbetter Carl",
+      "role": "Director",
+      "value": 1070390.86,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -18941,6 +19001,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-018874_0",
+      "direction": "BUY",
+      "owner": "Fenn Richmond Lee",
+      "role": "Director",
+      "value": 67530.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
     }
   ],
   "TEX": [
@@ -21483,6 +21553,36 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038940_3",
+      "direction": "SELL",
+      "owner": "Radosavljevic Danka",
+      "role": "Chief Operating Officer",
+      "value": 1747197.95,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038940_4",
+      "direction": "SELL",
+      "owner": "Radosavljevic Danka",
+      "role": "Chief Operating Officer",
+      "value": 3792922.79,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-038940_5",
+      "direction": "SELL",
+      "owner": "Radosavljevic Danka",
+      "role": "Chief Operating Officer",
+      "value": 1116146.8,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "CWK": [
@@ -22992,6 +23092,46 @@
       "value": 2517437.5,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001403161-26-000170_0",
+      "direction": "SELL",
+      "owner": "Fabara Paul D",
+      "role": "CHIEF RISK & CLIENT SVCS OFC",
+      "value": 2926378.98,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001403161-26-000169_0",
+      "direction": "SELL",
+      "owner": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY",
+      "value": 4613446.4,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001403161-26-000169_1",
+      "direction": "SELL",
+      "owner": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY",
+      "value": 1784834.36,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001403161-26-000169_2",
+      "direction": "SELL",
+      "owner": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY",
+      "value": 1780901.64,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -26047,6 +26187,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005532_1",
+      "direction": "SELL",
+      "owner": "Lerman Hanna",
+      "role": "Director",
+      "value": 455573.61,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "NPO": [
@@ -27897,6 +28047,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134824_0",
+      "direction": "BUY",
+      "owner": "ARES MANAGEMENT LLC",
+      "role": "10% Owner",
+      "value": 4100000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134821_0",
+      "direction": "BUY",
+      "owner": "ARES MANAGEMENT LLC",
+      "role": "10% Owner",
+      "value": 4100000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "LFTO": [
@@ -28496,6 +28666,110 @@
       "value": 1811435.92,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MTCH": [
+    {
+      "id": "0000891103-26-000169_0",
+      "direction": "SELL",
+      "owner": "MCDANIEL ANN",
+      "role": "Director",
+      "value": 133932.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XRN": [
+    {
+      "id": "0001628280-26-077486_0",
+      "direction": "BUY",
+      "owner": "Fitzgerald Charles",
+      "role": "Director",
+      "value": 1003016.6,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077486_2",
+      "direction": "BUY",
+      "owner": "Fitzgerald Charles",
+      "role": "Director",
+      "value": 299208.75,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077478_0",
+      "direction": "BUY",
+      "owner": "Decker Mark Okey Jr",
+      "role": "CEO and President",
+      "value": 96551.4,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QBTS": [
+    {
+      "id": "0002129321-26-000020_0",
+      "direction": "SELL",
+      "owner": "AMES SOPHIE C",
+      "role": "Exec. Vice President & CHRO",
+      "value": 175835.32,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HST": [
+    {
+      "id": "0001070750-26-000166_0",
+      "direction": "SELL",
+      "owner": "OTTINGER JOSEPH",
+      "role": "SVP & Corp. Controller",
+      "value": 393272.2,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MOH": [
+    {
+      "id": "0001267043-26-000006_0",
+      "direction": "SELL",
+      "owner": "HEBERT MAURICE",
+      "role": "Chief Accounting Officer",
+      "value": 125100.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NEM": [
+    {
+      "id": "0001600664-26-000012_0",
+      "direction": "SELL",
+      "owner": "Tabolt Brian",
+      "role": "Chief Financial Officer",
+      "value": 652621.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMSS": [
+    {
+      "id": "0001140361-26-047036_0",
+      "direction": "SELL",
+      "owner": "Lewis Michael V",
+      "role": "10% Owner",
+      "value": 97648.08,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
