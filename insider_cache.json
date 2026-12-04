@@ -4743,6 +4743,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834871-26-000013_0",
+      "direction": "SELL",
+      "owner": "Drew Ann Elena",
+      "role": "Chief Risk and Compliance",
+      "value": 453600.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ZWS": [
@@ -5068,6 +5078,36 @@
       "value": 278728.5,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488581_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 275985.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488581_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 280308.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488581_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 279706.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -15091,6 +15131,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002045675-26-000010_0",
+      "direction": "SELL",
+      "owner": "Sykes Karen",
+      "role": "PRESIDENT, CMO DD'S DISCOUNTS",
+      "value": 733710.3,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "PCB": [
@@ -18371,6 +18421,26 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015112_0",
+      "direction": "SELL",
+      "owner": "Scadina Mark R",
+      "role": "EVP, Gen. Counsel & Sec.",
+      "value": 5784100.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015112_1",
+      "direction": "SELL",
+      "owner": "Scadina Mark R",
+      "role": "EVP, Gen. Counsel & Sec.",
+      "value": 166291.05,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "ABEV": [
@@ -21638,6 +21708,46 @@
       "value": 266910.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077518_1",
+      "direction": "SELL",
+      "owner": "Burnett Patrick",
+      "role": "EVP, Chief Medical Officer",
+      "value": 1427664.72,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077518_2",
+      "direction": "SELL",
+      "owner": "Burnett Patrick",
+      "role": "EVP, Chief Medical Officer",
+      "value": 80861.04,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077518_3",
+      "direction": "SELL",
+      "owner": "Burnett Patrick",
+      "role": "EVP, Chief Medical Officer",
+      "value": 105081.81,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077518_4",
+      "direction": "SELL",
+      "owner": "Burnett Patrick",
+      "role": "EVP, Chief Medical Officer",
+      "value": 425199.66,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -29042,6 +29152,30 @@
       "value": 1130696.0,
       "date": "2026-12-04",
       "tx_date": "2026-09-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JCTC": [
+    {
+      "id": "0001536588-26-000055_0",
+      "direction": "BUY",
+      "owner": "AJB Investment Fund II, LP",
+      "role": "10% Owner",
+      "value": 99842.52,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AXON": [
+    {
+      "id": "0001628280-26-077515_0",
+      "direction": "SELL",
+      "owner": "Williams Jeri",
+      "role": "Director",
+      "value": 75672.47,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
