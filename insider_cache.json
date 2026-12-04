@@ -26738,5 +26738,257 @@
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
     }
+  ],
+  "XENE": [
+    {
+      "id": "0001193125-26-487547_2",
+      "direction": "SELL",
+      "owner": "KENNEY CHRISTOPHER JOHN",
+      "role": "Chief Medical Officer",
+      "value": 219054.15,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487546_2",
+      "direction": "SELL",
+      "owner": "DiFabio Andrea",
+      "role": "Chief Legal Officer",
+      "value": 213882.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACEL": [
+    {
+      "id": "0001794567-26-000017_0",
+      "direction": "SELL",
+      "owner": "Phelan Mark T.",
+      "role": "President and CEO",
+      "value": 339750.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000036_0",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 429171.19,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000036_1",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 171403.24,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JBS": [
+    {
+      "id": "0001213900-26-126614_4",
+      "direction": "BUY",
+      "owner": "Batista Wesley Mendonca",
+      "role": "Director",
+      "value": 4746105.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-126612_4",
+      "direction": "BUY",
+      "owner": "Batista Joesley Mendonca",
+      "role": "Director",
+      "value": 4746105.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RXT": [
+    {
+      "id": "0001810019-26-000123_0",
+      "direction": "SELL",
+      "owner": "Marino Mark A.",
+      "role": "Chief Financial Officer",
+      "value": 99105.9,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001810019-26-000122_0",
+      "direction": "SELL",
+      "owner": "TEAL-GUESS KELLIE",
+      "role": "Chief Human Resources Officer",
+      "value": 144462.7,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CTEV": [
+    {
+      "id": "0001193125-26-487530_0",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 10260311.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487530_1",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 4604833.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487530_2",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 870204.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487530_3",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 269144.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487530_5",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 3572822.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487530_6",
+      "direction": "SELL",
+      "owner": "H&F Corporate Investors VIII, Ltd.",
+      "role": "10% Owner",
+      "value": 877420.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_0",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 10260311.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_1",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 4604833.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_2",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 870204.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_3",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 269144.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_5",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 3572822.0,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-487527_6",
+      "direction": "SELL",
+      "owner": "Music Investments, L.P.",
+      "role": "10% Owner",
+      "value": 877420.5,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LFTO": [
+    {
+      "id": "0001850351-26-000003_2",
+      "direction": "SELL",
+      "owner": "Bondy Jeremy N.",
+      "role": "Chief Executive Officer",
+      "value": 697170.66,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002108317-26-000002_1",
+      "direction": "SELL",
+      "owner": "Kutrieh Tarek A.",
+      "role": "See Remarks",
+      "value": 367668.55,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002108317-26-000002_3",
+      "direction": "SELL",
+      "owner": "Kutrieh Tarek A.",
+      "role": "See Remarks",
+      "value": 105008.1,
+      "date": "2026-12-03",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
   ]
 }
