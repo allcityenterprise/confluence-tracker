@@ -27379,6 +27379,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001186676-26-000007_0",
+      "direction": "SELL",
+      "owner": "SMITH MICHAEL T",
+      "role": "Director",
+      "value": 2023500.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ]
 }
