@@ -7,10 +7,10 @@
     "entry_date": "2026-11-18",
     "entry_timestamp": "2026-11-18 20:51 UTC",
     "entry_price": 267.34,
-    "current_price": 258.78,
-    "price_change_dollar": -8.56,
-    "price_change_pct": -3.2,
-    "signal_return_pct": 3.2,
+    "current_price": 256.81,
+    "price_change_dollar": -10.53,
+    "price_change_pct": -3.94,
+    "signal_return_pct": 3.94,
     "days_tracked": 16,
     "daily_series": [
       {
@@ -59,10 +59,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 258.78
+        "close": 256.81
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-04 14:01 UTC"
+    "last_updated": "2026-12-04 14:31 UTC"
   }
 }
