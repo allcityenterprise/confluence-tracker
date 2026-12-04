@@ -20249,6 +20249,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001012_1",
+      "direction": "SELL",
+      "owner": "Tauman Yair",
+      "role": "Director",
+      "value": 109322.48,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001012_2",
+      "direction": "SELL",
+      "owner": "Tauman Yair",
+      "role": "Director",
+      "value": 164817.19,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "PFS": [
