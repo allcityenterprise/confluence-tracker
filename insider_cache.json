@@ -24263,6 +24263,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000896622-26-000198_0",
+      "direction": "SELL",
+      "owner": "Vinczeller Shiela",
+      "role": "Chief Human Resources Officer",
+      "value": 130407.59,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "MNPR": [
@@ -27398,6 +27408,18 @@
       "owner": "Hyman Ryan L",
       "role": "SVP, CCIO",
       "value": 171654.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NBBK": [
+    {
+      "id": "0001104659-26-134740_0",
+      "direction": "BUY",
+      "owner": "CAMPANELLI JOSEPH P",
+      "role": "President & CEO",
+      "value": 103600.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
