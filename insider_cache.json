@@ -18451,6 +18451,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000065984-26-000355_0",
+      "direction": "SELL",
+      "owner": "FISACKERLY HALEY",
+      "role": "10% Owner",
+      "value": 163905.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "ALMR": [
@@ -20728,6 +20738,16 @@
       "value": 92195.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009460_0",
+      "direction": "SELL",
+      "owner": "McCluskey Helen",
+      "role": "Director",
+      "value": 1232418.56,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -30312,6 +30332,18 @@
       "value": 1837500.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HSIC": [
+    {
+      "id": "0001193125-26-488362_0",
+      "direction": "BUY",
+      "owner": "DANIEL WILLIAM K",
+      "role": "Director",
+      "value": 833130.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
