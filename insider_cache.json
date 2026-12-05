@@ -3915,6 +3915,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000508_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 419055.26,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -7115,6 +7125,56 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000316_0",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 8820536.35,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000316_1",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 8820536.35,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000316_2",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 185089.41,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000316_3",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 185089.41,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000316_4",
+      "direction": "SELL",
+      "owner": "Ullal Jayshree",
+      "role": "CEO and Chairperson",
+      "value": 41885992.01,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "SNOW": [
@@ -7378,6 +7438,76 @@
       "value": 510249.87,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134902_0",
+      "direction": "SELL",
+      "owner": "SCHEINBERG DAVID A",
+      "role": "Director",
+      "value": 162604.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134902_1",
+      "direction": "SELL",
+      "owner": "SCHEINBERG DAVID A",
+      "role": "Director",
+      "value": 87926.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134901_0",
+      "direction": "SELL",
+      "owner": "VAN NOSTRAND ROBERT L",
+      "role": "Director",
+      "value": 202875.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134900_0",
+      "direction": "SELL",
+      "owner": "Varian John",
+      "role": "Director",
+      "value": 203255.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134899_0",
+      "direction": "SELL",
+      "owner": "Stergiou Angelos M.",
+      "role": "President and CEO",
+      "value": 3542922.99,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134898_0",
+      "direction": "SELL",
+      "owner": "Burns John Thomas",
+      "role": "CFO",
+      "value": 1021939.42,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-134897_0",
+      "direction": "SELL",
+      "owner": "CICIC DRAGAN",
+      "role": "SVP, Chief Development Officer",
+      "value": 1092824.47,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ],
@@ -13433,6 +13563,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001520262-26-000137_1",
+      "direction": "SELL",
+      "owner": "Gaffin David Joseph",
+      "role": "EVP, CLO, Alkermes, Inc.",
+      "value": 2215181.71,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "AJG": [
@@ -18705,6 +18845,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000507_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 72276.12,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "ENPH": [
@@ -20272,6 +20422,56 @@
       "owner": "Ezekowitz Alan",
       "role": "Director",
       "value": 912045.15,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488628_1",
+      "direction": "SELL",
+      "owner": "Finer Jeffrey",
+      "role": "Chief Executive Officer",
+      "value": 143175.6,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488628_2",
+      "direction": "SELL",
+      "owner": "Finer Jeffrey",
+      "role": "Chief Executive Officer",
+      "value": 183308.33,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488628_3",
+      "direction": "SELL",
+      "owner": "Finer Jeffrey",
+      "role": "Chief Executive Officer",
+      "value": 279984.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488628_4",
+      "direction": "SELL",
+      "owner": "Finer Jeffrey",
+      "role": "Chief Executive Officer",
+      "value": 407295.2,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488628_5",
+      "direction": "SELL",
+      "owner": "Finer Jeffrey",
+      "role": "Chief Executive Officer",
+      "value": 263955.02,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
@@ -29454,6 +29654,130 @@
       "value": 12791790.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLYD": [
+    {
+      "id": "0001104659-26-134905_0",
+      "direction": "SELL",
+      "owner": "Hooftman Leon",
+      "role": "Chief Medical Officer",
+      "value": 83788.98,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AME": [
+    {
+      "id": "0001262305-26-000007_1",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 587141.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_2",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 536897.4,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_3",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1511951.7,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_4",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 61262.5,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_6",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 2241450.12,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_7",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 3499884.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_8",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1583841.96,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_9",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 239234.32,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_10",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1056947.2,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_11",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 2417460.24,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001262305-26-000007_12",
+      "direction": "SELL",
+      "owner": "ZAPICO DAVID A",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1096700.58,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
