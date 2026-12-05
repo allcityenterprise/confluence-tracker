@@ -30166,5 +30166,39 @@
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
+  ],
+  "SPSC": [
+    {
+      "id": "0001628280-26-077527_0",
+      "direction": "SELL",
+      "owner": "Rosini Eduardo",
+      "role": "EVP, Chief Commercial Officer",
+      "value": 1205976.95,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077527_1",
+      "direction": "SELL",
+      "owner": "Rosini Eduardo",
+      "role": "EVP, Chief Commercial Officer",
+      "value": 1160899.08,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TXRH": [
+    {
+      "id": "0001833605-26-000007_0",
+      "direction": "SELL",
+      "owner": "Morgan Gerald L.",
+      "role": "CEO, EXECUTIVE VICE CHAIRMAN",
+      "value": 990000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
   ]
 }
