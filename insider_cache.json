@@ -17747,6 +17747,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007428_0",
+      "direction": "SELL",
+      "owner": "Kiessling Heather",
+      "role": "Chief Financial Officer",
+      "value": 83702.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
     }
   ],
   "EDU": [
@@ -19502,6 +19512,16 @@
       "value": 545910.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488720_1",
+      "direction": "SELL",
+      "owner": "Pinsak Christopher P",
+      "role": "EVP & Chief Operating Officer",
+      "value": 108030.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -30248,6 +30268,48 @@
       "owner": "Chen Ruoxi",
       "role": "Director",
       "value": 1350658.32,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RDVT": [
+    {
+      "id": "0001193125-26-488722_0",
+      "direction": "SELL",
+      "owner": "DELL JEFFREY ALAN",
+      "role": "Chief Information Officer",
+      "value": 404250.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488721_0",
+      "direction": "SELL",
+      "owner": "MacLachlan Daniel",
+      "role": "Chief Financial Officer",
+      "value": 1837500.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488719_0",
+      "direction": "SELL",
+      "owner": "Dubner Derek",
+      "role": "Chief Executive Officer",
+      "value": 1837500.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488717_0",
+      "direction": "SELL",
+      "owner": "Reilly James Patrick",
+      "role": "President",
+      "value": 1837500.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
