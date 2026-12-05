@@ -5027,6 +5027,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001911039-26-000004_0",
+      "direction": "SELL",
+      "owner": "Vlcek Ondrej",
+      "role": "Director",
+      "value": 7950021.2,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "BETA": [
