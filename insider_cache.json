@@ -20265,6 +20265,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488626_0",
+      "direction": "SELL",
+      "owner": "Ezekowitz Alan",
+      "role": "Director",
+      "value": 912045.15,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "U": [
@@ -28643,6 +28653,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-126988_0",
+      "direction": "BUY",
+      "owner": "Heshmatpour Amir F",
+      "role": "CEO, President",
+      "value": 106608.37,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "PTEN": [
@@ -29376,6 +29396,64 @@
       "value": 276000.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MARA": [
+    {
+      "id": "0001493152-26-055468_0",
+      "direction": "SELL",
+      "owner": "Thiel Frederick G",
+      "role": "Chief Executive Officer",
+      "value": 165030.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PTGX": [
+    {
+      "id": "0001104659-26-134896_2",
+      "direction": "SELL",
+      "owner": "Williams Lewis T",
+      "role": "Director",
+      "value": 1107760.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RKT": [
+    {
+      "id": "0000950157-26-001315_0",
+      "direction": "SELL",
+      "owner": "Gilbert Jennifer L.",
+      "role": "10% Owner",
+      "value": 600000000.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LI": [
+    {
+      "id": "0001818599-26-000001_0",
+      "direction": "SELL",
+      "owner": "Wang Xing",
+      "role": "Director",
+      "value": 16637483.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818599-26-000001_1",
+      "direction": "SELL",
+      "owner": "Wang Xing",
+      "role": "Director",
+      "value": 12791790.0,
+      "date": "2026-12-04",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
