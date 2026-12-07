@@ -391,6 +391,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000035_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 175741.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000035_1",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 159363.9,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "BFH": [
