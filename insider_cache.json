@@ -24421,6 +24421,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-055505_0",
+      "direction": "BUY",
+      "owner": "Jiang David T",
+      "role": "Director",
+      "value": 388512.66,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "FSLY": [
@@ -30408,6 +30418,18 @@
       "value": 2844897.03,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GDEV": [
+    {
+      "id": "0001104659-26-135005_0",
+      "direction": "SELL",
+      "owner": "Sheppard Andrew Jeremy",
+      "role": "Director",
+      "value": 63219.18,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ]
