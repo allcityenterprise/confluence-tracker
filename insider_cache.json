@@ -14933,6 +14933,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015141_0",
+      "direction": "SELL",
+      "owner": "WERNER ROBERT F.",
+      "role": "Chief Accounting Officer",
+      "value": 298107.61,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "ROP": [
@@ -14968,6 +14978,26 @@
       "value": 109056.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021490_0",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 878369.53,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021490_1",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 1062126.1,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
