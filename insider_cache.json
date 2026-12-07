@@ -30746,5 +30746,17 @@
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
+  ],
+  "WIX": [
+    {
+      "id": "0001628280-26-077659_0",
+      "direction": "SELL",
+      "owner": "Bloch Allon",
+      "role": "Director",
+      "value": 286650.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
   ]
 }
