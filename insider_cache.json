@@ -19649,6 +19649,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000018926-26-000082_0",
+      "direction": "BUY",
+      "owner": "Fowler James",
+      "role": "EVP, Chief Tech & Product Off.",
+      "value": 99971.65,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "CHE": [
@@ -25508,6 +25518,16 @@
       "value": 163095.39,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001772921-26-000061_0",
+      "direction": "BUY",
+      "owner": "Singleton Philip Austin Jr.",
+      "role": "Executive Chairman",
+      "value": 61165.8,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
