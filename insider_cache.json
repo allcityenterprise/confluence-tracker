@@ -225,6 +225,56 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141866-26-000008_1",
+      "direction": "BUY",
+      "owner": "Roeder Clinton William",
+      "role": "Chief Financial Officer",
+      "value": 70879.4,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141866-26-000008_2",
+      "direction": "BUY",
+      "owner": "Roeder Clinton William",
+      "role": "Chief Financial Officer",
+      "value": 234600.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141866-26-000008_7",
+      "direction": "BUY",
+      "owner": "Roeder Clinton William",
+      "role": "Chief Financial Officer",
+      "value": 125000.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141866-26-000008_10",
+      "direction": "BUY",
+      "owner": "Roeder Clinton William",
+      "role": "Chief Financial Officer",
+      "value": 177800.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141866-26-000008_11",
+      "direction": "BUY",
+      "owner": "Roeder Clinton William",
+      "role": "Chief Financial Officer",
+      "value": 148980.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "CLH": [
@@ -30766,6 +30816,16 @@
       "owner": "Becker Amy C",
       "role": "Chief Legal Officer",
       "value": 1721020.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029644-26-000136_1",
+      "direction": "SELL",
+      "owner": "Carpenter Tod E.",
+      "role": "Chairman, President and CEO",
+      "value": 12086165.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
