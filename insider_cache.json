@@ -17893,6 +17893,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000513_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 988912.75,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "ADPT": [
@@ -21126,6 +21136,16 @@
       "value": 1002867.84,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000512_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 835615.12,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -24459,6 +24479,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001551306-26-000197_1",
+      "direction": "SELL",
+      "owner": "Anevski Peter",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 189682.03,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "VTOL": [
@@ -24954,6 +24984,16 @@
       "value": 76680.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366050-26-000014_15",
+      "direction": "SELL",
+      "owner": "Mhatre Ravi",
+      "role": "Director",
+      "value": 253764.79,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -31700,6 +31740,54 @@
       "value": 63153.46,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VIRT": [
+    {
+      "id": "0001298598-26-000014_0",
+      "direction": "SELL",
+      "owner": "Gambale Virginia",
+      "role": "Director",
+      "value": 206500.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OFIX": [
+    {
+      "id": "0001794034-26-000009_1",
+      "direction": "BUY",
+      "owner": "Juniper Investment Company, LLC",
+      "role": "10% Owner",
+      "value": 1990516.5,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LMND": [
+    {
+      "id": "0001232142-26-000013_0",
+      "direction": "SELL",
+      "owner": "BIXBY TIMOTHY E",
+      "role": "Chief Financial Officer",
+      "value": 86259.67,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INSW": [
+    {
+      "id": "0001679049-26-000173_0",
+      "direction": "SELL",
+      "owner": "Zabrocky Lois K",
+      "role": "President & CEO",
+      "value": 2612880.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ]
