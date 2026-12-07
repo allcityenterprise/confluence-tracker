@@ -4061,6 +4061,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000516_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 207777.96,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "TMS": [
@@ -4264,6 +4274,16 @@
       "value": 419055.26,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000515_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 252908.15,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -26213,6 +26233,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001792769-26-000015_0",
+      "direction": "SELL",
+      "owner": "Kreindl Torsten",
+      "role": "Director",
+      "value": 357517.5,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "TYRA": [
@@ -29111,6 +29141,56 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000036_0",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 200208.07,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000036_1",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 183521.84,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000036_2",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 1062315.07,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000036_3",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 358473.8,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014386-26-000036_4",
+      "direction": "SELL",
+      "owner": "Murray Jason Hulse",
+      "role": "Co-Founder, CEO & Chairman",
+      "value": 187768.08,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "DNTH": [
@@ -31786,6 +31866,18 @@
       "owner": "Zabrocky Lois K",
       "role": "President & CEO",
       "value": 2612880.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FWONK": [
+    {
+      "id": "0001225208-26-009499_4",
+      "direction": "SELL",
+      "owner": "Wendling Brian J",
+      "role": "CAO/PFO",
+      "value": 2560335.75,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
