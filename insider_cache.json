@@ -203,6 +203,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-489205_0",
+      "direction": "SELL",
+      "owner": "Lanzano Dan",
+      "role": "See Remarks",
+      "value": 59422.5,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -30688,6 +30698,30 @@
       "value": 1312567.5,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RNST": [
+    {
+      "id": "0001741547-26-000012_0",
+      "direction": "SELL",
+      "owner": "Suggs Sean M.",
+      "role": "Director",
+      "value": 340909.22,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CUBI": [
+    {
+      "id": "0001749894-26-000009_0",
+      "direction": "BUY",
+      "owner": "Sidhu Samvir S.",
+      "role": "CEO",
+      "value": 359845.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
