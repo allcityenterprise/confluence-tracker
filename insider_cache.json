@@ -30724,5 +30724,27 @@
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
+  ],
+  "KR": [
+    {
+      "id": "0001703359-26-000008_1",
+      "direction": "SELL",
+      "owner": "FIKE CARIN L",
+      "role": "Vice President and Treasurer",
+      "value": 445901.33,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002014240-26-000008_0",
+      "direction": "SELL",
+      "owner": "Nichols Brian W",
+      "role": "Group VP & Controller",
+      "value": 75578.4,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
   ]
 }
