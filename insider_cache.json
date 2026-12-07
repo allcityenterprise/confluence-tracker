@@ -5377,6 +5377,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001800741-26-000002_0",
+      "direction": "SELL",
+      "owner": "KO BRYAN SEUK",
+      "role": "COO, CLO and Secretary",
+      "value": 1035347.88,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "BETA": [
@@ -22449,6 +22459,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784996-26-000117_0",
+      "direction": "SELL",
+      "owner": "Rosenbaum Michael George",
+      "role": "Chief Executive Officer",
+      "value": 167460.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "SKWD": [
@@ -25264,6 +25284,26 @@
       "value": 122776.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000098_0",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 100774.75,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000098_1",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 93613.52,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -28947,6 +28987,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784606-26-000020_1",
+      "direction": "SELL",
+      "owner": "Carr Patricia",
+      "role": "SVP, Chief Accounting Officer",
+      "value": 254490.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "CSHR": [
@@ -29174,6 +29224,26 @@
       "value": 2336149.14,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077740_1",
+      "direction": "SELL",
+      "owner": "Norbeck Jack Hunter",
+      "role": "Chief Technology Officer",
+      "value": 1466003.79,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077740_2",
+      "direction": "SELL",
+      "owner": "Norbeck Jack Hunter",
+      "role": "Chief Technology Officer",
+      "value": 966612.35,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -31570,6 +31640,64 @@
       "owner": "BIENAIME JEAN JACQUES",
       "role": "Director",
       "value": 477423.75,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAIN": [
+    {
+      "id": "0001437113-26-000025_1",
+      "direction": "SELL",
+      "owner": "Beauvais Jason B",
+      "role": "EVP, GC, SECRETARY",
+      "value": 1194425.75,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BIIB": [
+    {
+      "id": "0000875045-26-000100_0",
+      "direction": "SELL",
+      "owner": "Keeney Adam",
+      "role": "Head of Corporate Development",
+      "value": 446600.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RELL": [
+    {
+      "id": "0001193125-26-489893_0",
+      "direction": "SELL",
+      "owner": "PELOQUIN GREGORY J",
+      "role": "EVP PMT",
+      "value": 314268.05,
+      "date": "2026-12-07",
+      "tx_date": "2026-08-13",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-489893_1",
+      "direction": "SELL",
+      "owner": "PELOQUIN GREGORY J",
+      "role": "EVP PMT",
+      "value": 316356.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-08-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NNE": [
+    {
+      "id": "0001493152-26-055684_0",
+      "direction": "SELL",
+      "owner": "Law Tsun Yee",
+      "role": "Director",
+      "value": 63153.46,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
