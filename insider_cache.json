@@ -813,6 +813,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001199552-26-000004_0",
+      "direction": "BUY",
+      "owner": "TISHMAN STEVEN",
+      "role": "Director",
+      "value": 100260.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "MTDR": [
@@ -25642,6 +25652,16 @@
       "value": 945099.69,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-488916_0",
+      "direction": "SELL",
+      "owner": "Tamari Shahar",
+      "role": "COO",
+      "value": 928717.85,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
