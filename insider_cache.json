@@ -30644,5 +30644,29 @@
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
+  ],
+  "APD": [
+    {
+      "id": "0001225208-26-009489_0",
+      "direction": "SELL",
+      "owner": "Schaeffer Melissa N.",
+      "role": "Exec Vice President and CFO",
+      "value": 762919.83,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AORT": [
+    {
+      "id": "0001628280-26-077627_0",
+      "direction": "SELL",
+      "owner": "Horton Amy",
+      "role": "VP, Chief Accounting Officer",
+      "value": 125401.62,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
   ]
 }
