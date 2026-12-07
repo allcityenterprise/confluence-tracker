@@ -25507,6 +25507,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-489020_0",
+      "direction": "BUY",
+      "owner": "Lenehan William H",
+      "role": "President and CEO",
+      "value": 99998.55,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "AGLT": [
@@ -30588,6 +30598,18 @@
       "owner": "Sheppard Andrew Jeremy",
       "role": "Director",
       "value": 63219.18,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RBC": [
+    {
+      "id": "0001828128-26-000002_0",
+      "direction": "SELL",
+      "owner": "Feeney John J.",
+      "role": "Vice President and Secretary",
+      "value": 78771.75,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
