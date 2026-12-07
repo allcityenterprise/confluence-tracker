@@ -3843,6 +3843,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077551_0",
+      "direction": "BUY",
+      "owner": "Brown Michael Ashby Sutherland",
+      "role": "Chief Executive Officer",
+      "value": 94862.04,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077551_1",
+      "direction": "BUY",
+      "owner": "Brown Michael Ashby Sutherland",
+      "role": "Chief Executive Officer",
+      "value": 99803.28,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "MXF": [
@@ -8064,6 +8084,16 @@
       "value": 330391.6,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001023_0",
+      "direction": "SELL",
+      "owner": "Metanes Abdallah",
+      "role": "VP of the Intra-Asia BU",
+      "value": 287034.56,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -21477,6 +21507,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000929638-26-004570_0",
+      "direction": "SELL",
+      "owner": "Yerdessov Azamat",
+      "role": "Freedom Life Chief Exec. Ofc.",
+      "value": 1312500.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000929638-26-004570_1",
+      "direction": "SELL",
+      "owner": "Yerdessov Azamat",
+      "role": "Freedom Life Chief Exec. Ofc.",
+      "value": 850000.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
     }
   ],
   "MATX": [
@@ -21778,6 +21828,56 @@
       "value": 164817.19,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001026_0",
+      "direction": "SELL",
+      "owner": "Goldriech Rivkah",
+      "role": "Chief People Officer",
+      "value": 269022.68,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001025_0",
+      "direction": "SELL",
+      "owner": "Tauman Yair",
+      "role": "Director",
+      "value": 81887.21,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001024_0",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 467236.01,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001024_1",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 343975.52,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001024_2",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 420586.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
