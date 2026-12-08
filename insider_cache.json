@@ -21835,6 +21835,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003323_1",
+      "direction": "BUY",
+      "owner": "BIGLARI, SARDAR",
+      "role": "Chairman and CEO",
+      "value": 667869.18,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "SYNA": [
@@ -23676,6 +23686,16 @@
       "value": 220000.0,
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000040417-26-000059_0",
+      "direction": "BUY",
+      "owner": "Stark Eugene S",
+      "role": "VP Administration",
+      "value": 216500.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -31880,6 +31900,18 @@
       "value": 2560335.75,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AEIS": [
+    {
+      "id": "0001193125-26-489976_0",
+      "direction": "SELL",
+      "owner": "DelSanto Anne",
+      "role": "Director",
+      "value": 57628.8,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
