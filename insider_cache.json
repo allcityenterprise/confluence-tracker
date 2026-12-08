@@ -3849,6 +3849,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000054_1",
+      "direction": "SELL",
+      "owner": "HOMCY CHARLES J",
+      "role": "Director",
+      "value": 3518001.92,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000054_2",
+      "direction": "SELL",
+      "owner": "HOMCY CHARLES J",
+      "role": "Director",
+      "value": 137594.86,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "INSM": [
@@ -8446,6 +8466,26 @@
       "value": 235200.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001246215-26-000004_1",
+      "direction": "SELL",
+      "owner": "GARRETT MARK",
+      "role": "Director",
+      "value": 29359623.65,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001246215-26-000004_3",
+      "direction": "SELL",
+      "owner": "GARRETT MARK",
+      "role": "Director",
+      "value": 652800.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -26339,6 +26379,66 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001567160-26-000013_2",
+      "direction": "SELL",
+      "owner": "Gano Kyle",
+      "role": "Chief Executive Officer",
+      "value": 4057075.54,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001567160-26-000013_3",
+      "direction": "SELL",
+      "owner": "Gano Kyle",
+      "role": "Chief Executive Officer",
+      "value": 3324307.95,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001567160-26-000013_4",
+      "direction": "SELL",
+      "owner": "Gano Kyle",
+      "role": "Chief Executive Officer",
+      "value": 1543534.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001724097-26-000012_1",
+      "direction": "SELL",
+      "owner": "ABERNETHY MATT",
+      "role": "Chief Financial Officer",
+      "value": 946371.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001724097-26-000012_2",
+      "direction": "SELL",
+      "owner": "ABERNETHY MATT",
+      "role": "Chief Financial Officer",
+      "value": 2155179.47,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001724097-26-000012_3",
+      "direction": "SELL",
+      "owner": "ABERNETHY MATT",
+      "role": "Chief Financial Officer",
+      "value": 1440080.37,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "NTRP": [
@@ -27215,6 +27315,46 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001796825-26-000020_0",
+      "direction": "SELL",
+      "owner": "GRAYSON BLAKE JEFFREY",
+      "role": "Chief Financial Officer",
+      "value": 287370.88,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001796825-26-000020_1",
+      "direction": "SELL",
+      "owner": "GRAYSON BLAKE JEFFREY",
+      "role": "Chief Financial Officer",
+      "value": 996502.71,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001796825-26-000020_2",
+      "direction": "SELL",
+      "owner": "GRAYSON BLAKE JEFFREY",
+      "role": "Chief Financial Officer",
+      "value": 313864.98,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001796825-26-000020_3",
+      "direction": "SELL",
+      "owner": "GRAYSON BLAKE JEFFREY",
+      "role": "Chief Financial Officer",
+      "value": 201199.53,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "ENSG": [
@@ -27260,6 +27400,26 @@
       "value": 179124.48,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001650164-26-000241_2",
+      "direction": "SELL",
+      "owner": "Vassil Jonathan",
+      "role": "Chief Revenue Officer",
+      "value": 2422647.68,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001650164-26-000241_5",
+      "direction": "SELL",
+      "owner": "Vassil Jonathan",
+      "role": "Chief Revenue Officer",
+      "value": 151540.84,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -28338,6 +28498,26 @@
       "value": 17553000.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077968_1",
+      "direction": "SELL",
+      "owner": "Leach Bryan",
+      "role": "CEO AND PRESIDENT",
+      "value": 1087853.41,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077968_2",
+      "direction": "SELL",
+      "owner": "Leach Bryan",
+      "role": "CEO AND PRESIDENT",
+      "value": 1150967.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -33932,6 +34112,228 @@
       "value": 366158.25,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PEGA": [
+    {
+      "id": "0001480560-26-000026_2",
+      "direction": "SELL",
+      "owner": "Trefler Leon",
+      "role": "Chief of Clients and Markets",
+      "value": 94256.96,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001480560-26-000026_3",
+      "direction": "SELL",
+      "owner": "Trefler Leon",
+      "role": "Chief of Clients and Markets",
+      "value": 110314.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SAMG": [
+    {
+      "id": "0001013594-26-001252_1",
+      "direction": "BUY",
+      "owner": "Equinox Partners Investment Management LLC",
+      "role": "10% Owner",
+      "value": 301200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001013594-26-001252_3",
+      "direction": "BUY",
+      "owner": "Equinox Partners Investment Management LLC",
+      "role": "10% Owner",
+      "value": 129779.1,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CTRN": [
+    {
+      "id": "0001104659-26-135635_0",
+      "direction": "BUY",
+      "owner": "Kvitko Michael S",
+      "role": "Director",
+      "value": 75484.4,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KMI": [
+    {
+      "id": "0001506307-26-000151_0",
+      "direction": "SELL",
+      "owner": "Schlosser John W",
+      "role": "V.P. (President, Terminals)",
+      "value": 205796.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "S": [
+    {
+      "id": "0001866222-26-000047_0",
+      "direction": "SELL",
+      "owner": "Weingarten Tomer",
+      "role": "President, CEO",
+      "value": 1284062.01,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001333280-26-000021_0",
+      "direction": "SELL",
+      "owner": "Conder Keenan Michael",
+      "role": "Chief Legal Officer & Sec'y",
+      "value": 275322.88,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001608511-26-000023_0",
+      "direction": "SELL",
+      "owner": "TOMASELLO ROBIN",
+      "role": "Chief Accounting Officer",
+      "value": 470587.11,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATI": [
+    {
+      "id": "0001193125-26-491112_0",
+      "direction": "SELL",
+      "owner": "Carlisle Herbert J",
+      "role": "Director",
+      "value": 1923885.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PMT": [
+    {
+      "id": "0001464423-26-000091_0",
+      "direction": "SELL",
+      "owner": "Jones Doug",
+      "role": "Director, President & CMBO",
+      "value": 284651.53,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EXR": [
+    {
+      "id": "0001628280-26-077963_0",
+      "direction": "SELL",
+      "owner": "KUNDE GRACE",
+      "role": "CAO",
+      "value": 910633.24,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NTSK": [
+    {
+      "id": "0001231919-26-001688_17",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select, L.P.",
+      "role": "10% Owner",
+      "value": 158556.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001686_17",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners IX, L.P.",
+      "role": "10% Owner",
+      "value": 158556.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AAON": [
+    {
+      "id": "0001999560-26-000009_0",
+      "direction": "SELL",
+      "owner": "Tobolski Matthew Joseph",
+      "role": "Chief Executive Officer",
+      "value": 533625.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBNX": [
+    {
+      "id": "0002051384-26-000012_0",
+      "direction": "SELL",
+      "owner": "Russell Steven Jon",
+      "role": "Chief Medical Officer",
+      "value": 66527.03,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048500-26-000018_0",
+      "direction": "SELL",
+      "owner": "Mensinger Mike",
+      "role": "Chief Product Officer",
+      "value": 68986.33,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048588-26-000022_0",
+      "direction": "SELL",
+      "owner": "Feider Stephen",
+      "role": "Chief Financial Officer",
+      "value": 105245.14,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048593-26-000013_0",
+      "direction": "SELL",
+      "owner": "Saint Sean",
+      "role": "President & CEO",
+      "value": 265934.72,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048497-26-000032_0",
+      "direction": "SELL",
+      "owner": "Hopman Mark",
+      "role": "Chief Commercial Officer",
+      "value": 83978.56,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
       "source": "SEC Form 4"
     }
   ]
