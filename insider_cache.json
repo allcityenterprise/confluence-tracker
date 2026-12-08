@@ -32704,5 +32704,37 @@
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
+  ],
+  "NAVN": [
+    {
+      "id": "0001628280-26-077798_3",
+      "direction": "SELL",
+      "owner": "Sindicich Michael Eric",
+      "role": "President",
+      "value": 7801665.68,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077798_5",
+      "direction": "SELL",
+      "owner": "Sindicich Michael Eric",
+      "role": "President",
+      "value": 340554.75,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077793_0",
+      "direction": "SELL",
+      "owner": "Cohen Ariel M.",
+      "role": "Chairperson and CEO",
+      "value": 958926.5,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
   ]
 }
