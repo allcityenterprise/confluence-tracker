@@ -33106,5 +33106,27 @@
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
+  ],
+  "CNOB": [
+    {
+      "id": "0001619964-26-000039_0",
+      "direction": "BUY",
+      "owner": "Boswell Stephen T.",
+      "role": "Director",
+      "value": 139944.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-11-05",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001619964-26-000039_1",
+      "direction": "BUY",
+      "owner": "Boswell Stephen T.",
+      "role": "Director",
+      "value": 76659.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-11-05",
+      "source": "SEC Form 4"
+    }
   ]
 }
