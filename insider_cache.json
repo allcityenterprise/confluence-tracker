@@ -20911,6 +20911,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000059_1",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 4935694.4,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "TEX": [
@@ -32938,6 +32948,140 @@
       "value": 227681.54,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ESE": [
+    {
+      "id": "0001783201-26-000008_0",
+      "direction": "BUY",
+      "owner": "Abson Jeremy",
+      "role": "Director",
+      "value": 299990.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783201-26-000008_1",
+      "direction": "BUY",
+      "owner": "Abson Jeremy",
+      "role": "Director",
+      "value": 81453.05,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SPOT": [
+    {
+      "id": "0001628280-26-077875_1",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 280887.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_2",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 683210.28,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_3",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 448878.34,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_4",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 613226.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_5",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 1635111.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_6",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 3395749.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_7",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 1112982.42,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_8",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 2564243.76,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_9",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 837178.65,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_10",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 1371946.55,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077875_11",
+      "direction": "SELL",
+      "owner": "Soderstrom Gustav",
+      "role": "Co-Chief Executive Officer",
+      "value": 525058.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
