@@ -20765,6 +20765,46 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150162-26-000001_0",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 432586.25,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150162-26-000001_1",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 603123.95,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150162-26-000001_3",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 1098900.99,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150162-26-000001_5",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 795967.99,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "TBI": [
@@ -22272,6 +22312,16 @@
       "value": 275053.75,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001371285-26-000287_0",
+      "direction": "SELL",
+      "owner": "Qureshi Fawwad",
+      "role": "Chief Financial Officer",
+      "value": 136190.88,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
       "source": "SEC Form 4"
     }
   ],
@@ -32380,6 +32430,78 @@
       "owner": "DelSanto Anne",
       "role": "Director",
       "value": 57628.8,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BATRK": [
+    {
+      "id": "0002036380-26-000004_1",
+      "direction": "SELL",
+      "owner": "Heller Gregory John",
+      "role": "EVP, CLO & Secretary",
+      "value": 332701.92,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036189-26-000010_1",
+      "direction": "SELL",
+      "owner": "Robinson Jill L.",
+      "role": "EVP, CFO & Treasurer",
+      "value": 332617.11,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001825383-26-000004_1",
+      "direction": "SELL",
+      "owner": "Schiller Derek Gordon",
+      "role": "EVP, Business",
+      "value": 482093.26,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001232631-26-000002_1",
+      "direction": "SELL",
+      "owner": "MCGUIRK TERENCE F",
+      "role": "Chairman, President & CEO",
+      "value": 4155920.2,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002035944-26-000002_1",
+      "direction": "SELL",
+      "owner": "Rhodes DeRetta C.",
+      "role": "EVP, Chief Culture Officer",
+      "value": 81734.25,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036190-26-000006_1",
+      "direction": "SELL",
+      "owner": "Plant Michael P.",
+      "role": "EVP, Development",
+      "value": 1088196.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036190-26-000006_3",
+      "direction": "SELL",
+      "owner": "Plant Michael P.",
+      "role": "EVP, Development",
+      "value": 491686.93,
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
