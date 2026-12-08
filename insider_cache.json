@@ -11733,6 +11733,36 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008383_0",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 598119.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008383_1",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 397383.87,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008383_2",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 602418.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "ABNB": [
@@ -26885,6 +26915,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-490049_1",
+      "direction": "SELL",
+      "owner": "Rueb Yuliya",
+      "role": "Vice President, Finance (PAO)",
+      "value": 201550.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
     }
   ],
   "MRVL": [
@@ -26994,6 +27034,26 @@
       "value": 269082.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-490050_0",
+      "direction": "BUY",
+      "owner": "Mateen Justin",
+      "role": "Director",
+      "value": 2000398.5,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-490050_1",
+      "direction": "BUY",
+      "owner": "Mateen Justin",
+      "role": "Director",
+      "value": 118620.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -32552,6 +32612,82 @@
       "owner": "Plant Michael P.",
       "role": "EVP, Development",
       "value": 491686.93,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LASR": [
+    {
+      "id": "0001628280-26-077789_0",
+      "direction": "SELL",
+      "owner": "Corso Joseph John",
+      "role": "Chief Financial Officer",
+      "value": 173331.72,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077789_1",
+      "direction": "SELL",
+      "owner": "Corso Joseph John",
+      "role": "Chief Financial Officer",
+      "value": 142808.96,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077787_0",
+      "direction": "SELL",
+      "owner": "Keeney Scott H",
+      "role": "President and CEO",
+      "value": 403285.96,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077787_1",
+      "direction": "SELL",
+      "owner": "Keeney Scott H",
+      "role": "President and CEO",
+      "value": 450674.9,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077787_2",
+      "direction": "SELL",
+      "owner": "Keeney Scott H",
+      "role": "President and CEO",
+      "value": 165884.29,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PTRN": [
+    {
+      "id": "0001193125-26-490041_0",
+      "direction": "SELL",
+      "owner": "KL Pattern Holdings LP",
+      "role": "10% Owner",
+      "value": 110850000.0,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FSBC": [
+    {
+      "id": "0001628280-26-077780_0",
+      "direction": "BUY",
+      "owner": "Perry-Smith Robert Truxtun",
+      "role": "Director",
+      "value": 198450.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
