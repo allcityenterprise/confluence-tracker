@@ -32692,5 +32692,17 @@
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
+  ],
+  "GCT": [
+    {
+      "id": "0002004299-26-000012_0",
+      "direction": "SELL",
+      "owner": "SCHROCK IMAN AJ",
+      "role": "President",
+      "value": 216243.9,
+      "date": "2026-12-07",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
   ]
 }
