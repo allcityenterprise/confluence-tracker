@@ -32245,6 +32245,36 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001694418-26-000010_1",
+      "direction": "SELL",
+      "owner": "COSSET YAEL",
+      "role": "Executive Vice President",
+      "value": 5872127.53,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001694418-26-000010_3",
+      "direction": "SELL",
+      "owner": "COSSET YAEL",
+      "role": "Executive Vice President",
+      "value": 3300802.49,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001694418-26-000010_5",
+      "direction": "SELL",
+      "owner": "COSSET YAEL",
+      "role": "Executive Vice President",
+      "value": 2990695.19,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "WIX": [
