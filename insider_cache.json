@@ -9011,6 +9011,36 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001917558-26-000008_0",
+      "direction": "SELL",
+      "owner": "Larsen Larry C",
+      "role": "Executive Vice President & COO",
+      "value": 948220.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001703388-26-000030_0",
+      "direction": "SELL",
+      "owner": "Wilson Terrance Lane",
+      "role": "SVP & General Counsel",
+      "value": 290240.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001757747-26-000007_0",
+      "direction": "SELL",
+      "owner": "PICKLE DEBBIE L.",
+      "role": "SVP & Chief HR Officer",
+      "value": 2147549.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "FCNCA": [
@@ -26379,6 +26409,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001448240-26-000025_0",
+      "direction": "SELL",
+      "owner": "Lane Brian E.",
+      "role": "CHIEF EXECUTIVE OFF.",
+      "value": 5656432.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "PYPL": [
@@ -32277,6 +32317,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077907_0",
+      "direction": "SELL",
+      "owner": "Berry Lance A",
+      "role": "EVP, COO, CFO & Treasurer",
+      "value": 373995.39,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "CHD": [
@@ -33146,6 +33196,18 @@
       "value": 76659.0,
       "date": "2026-12-08",
       "tx_date": "2026-11-05",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CFBK": [
+    {
+      "id": "0001193125-26-490884_0",
+      "direction": "SELL",
+      "owner": "O'Dell Timothy T",
+      "role": "CEO",
+      "value": 483607.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
