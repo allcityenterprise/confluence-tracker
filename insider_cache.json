@@ -30873,6 +30873,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127428_0",
+      "direction": "BUY",
+      "owner": "Heshmatpour Amir F",
+      "role": "CEO, President",
+      "value": 78878.28,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "PTEN": [
