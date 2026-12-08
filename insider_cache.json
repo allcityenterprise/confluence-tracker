@@ -21355,6 +21355,46 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127748_0",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 432586.25,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127748_1",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 603123.95,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127748_3",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 1098900.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127748_5",
+      "direction": "SELL",
+      "owner": "Estate of Alvin Libin",
+      "role": "10% Owner",
+      "value": 795967.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "TBI": [
@@ -27062,6 +27102,266 @@
       "value": 1725777.55,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_1",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 244309.98,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_2",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 662136.37,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_3",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 792525.16,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_4",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 227419.43,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_5",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 84182.53,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_6",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 268050.64,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_7",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 62804.17,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_8",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 56780.77,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_9",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 172989.82,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_10",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 213673.52,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001928908-26-000019_11",
+      "direction": "SELL",
+      "owner": "Enslin Robert",
+      "role": "President, CCO",
+      "value": 66687.04,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000021_2",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 121143.96,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000021_3",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 157071.96,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060774-26-000021_4",
+      "direction": "SELL",
+      "owner": "Kazmaier Gerrit S",
+      "role": "President, Prod. and Tech.",
+      "value": 281324.48,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3506658.54,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 6136443.69,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 619423.44,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_4",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 1664008.57,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_5",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 2816972.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_6",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3348984.28,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000071_7",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 716104.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444158-26-000022_2",
+      "direction": "SELL",
+      "owner": "Rowe Zane",
+      "role": "Chief Financial Officer",
+      "value": 86270.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444158-26-000022_3",
+      "direction": "SELL",
+      "owner": "Rowe Zane",
+      "role": "Chief Financial Officer",
+      "value": 173292.9,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444158-26-000022_4",
+      "direction": "SELL",
+      "owner": "Rowe Zane",
+      "role": "Chief Financial Officer",
+      "value": 209410.08,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444158-26-000022_5",
+      "direction": "SELL",
+      "owner": "Rowe Zane",
+      "role": "Chief Financial Officer",
+      "value": 509779.4,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444158-26-000022_6",
+      "direction": "SELL",
+      "owner": "Rowe Zane",
+      "role": "Chief Financial Officer",
+      "value": 52941.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -34334,6 +34634,180 @@
       "value": 83978.56,
       "date": "2026-12-08",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XBP": [
+    {
+      "id": "0000902664-26-004782_0",
+      "direction": "BUY",
+      "owner": "Gates Capital Management, Inc.",
+      "role": "10% Owner",
+      "value": 119188.1,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004782_1",
+      "direction": "BUY",
+      "owner": "Gates Capital Management, Inc.",
+      "role": "10% Owner",
+      "value": 1065874.19,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BALL": [
+    {
+      "id": "0000009389-26-000132_1",
+      "direction": "SELL",
+      "owner": "Carey Nate C",
+      "role": "Vice President & Controller",
+      "value": 575547.15,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RPC": [
+    {
+      "id": "0001193125-26-491161_0",
+      "direction": "SELL",
+      "owner": "Williams Mel",
+      "role": "10% Owner",
+      "value": 1021200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491161_1",
+      "direction": "SELL",
+      "owner": "Williams Mel",
+      "role": "10% Owner",
+      "value": 1010100.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491161_2",
+      "direction": "SELL",
+      "owner": "Williams Mel",
+      "role": "10% Owner",
+      "value": 1011200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BUKS": [
+    {
+      "id": "0001171520-26-000348_0",
+      "direction": "SELL",
+      "owner": "Zeff Capital, LP",
+      "role": "10% Owner",
+      "value": 59998.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001171520-26-000348_1",
+      "direction": "SELL",
+      "owner": "Zeff Capital, LP",
+      "role": "10% Owner",
+      "value": 72387.74,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RYAN": [
+    {
+      "id": "0001869960-26-000009_4",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 1775645.73,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869960-26-000009_5",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 92057.57,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869960-26-000009_8",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 1725515.33,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869960-26-000009_9",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 130857.22,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869960-26-000009_10",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 668674.31,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869960-26-000009_11",
+      "direction": "SELL",
+      "owner": "KATZ MARK STEPHEN",
+      "role": "EVP & General Counsel",
+      "value": 84882.36,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HNST": [
+    {
+      "id": "0001628280-26-077971_0",
+      "direction": "SELL",
+      "owner": "Sternweis Thomas",
+      "role": "SVP, Enterprise Dev. & Strat.",
+      "value": 58266.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DLTR": [
+    {
+      "id": "0000935703-26-000139_2",
+      "direction": "SELL",
+      "owner": "Beebe Brent A.",
+      "role": "Chief Merchandising Officer",
+      "value": 305600.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
