@@ -1163,6 +1163,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001035_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 532701.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001035_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 247041.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
