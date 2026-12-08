@@ -31069,6 +31069,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077824_0",
+      "direction": "SELL",
+      "owner": "FOGARTY PATRICK W",
+      "role": "VP & CFO",
+      "value": 81135.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "NP": [
