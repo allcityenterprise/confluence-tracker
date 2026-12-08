@@ -18925,6 +18925,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-135429_0",
+      "direction": "SELL",
+      "owner": "Hodgson 2015 Grandchild Trust",
+      "role": "10% Owner",
+      "value": 488235.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "JHX": [
@@ -23000,6 +23010,16 @@
       "value": 104761.8,
       "date": "2026-12-02",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001256421-26-000011_0",
+      "direction": "SELL",
+      "owner": "LISTA GEORGE",
+      "role": "Pres/CEO Prov Protection Plus",
+      "value": 95384.68,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
