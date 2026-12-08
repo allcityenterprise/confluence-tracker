@@ -2995,6 +2995,66 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 69521.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 490116.9,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 397210.41,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_4",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 82446.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_5",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 108383.36,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000035_6",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 282984.45,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -8266,6 +8326,76 @@
       "value": 14900000.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_0",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 112840.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_1",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 3632440.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_2",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 235200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_3",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 9521400.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_4",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 235200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_5",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 235200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001433644-26-000021_6",
+      "direction": "SELL",
+      "owner": "Speiser Michael L",
+      "role": "Director",
+      "value": 235200.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -14905,6 +15035,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000354190-26-000235_0",
+      "direction": "SELL",
+      "owner": "HOWELL DOUGLAS K",
+      "role": "VP & Chief Financial Officer",
+      "value": 1460775.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "LEE": [
@@ -20251,6 +20391,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001759632-26-000013_0",
+      "direction": "SELL",
+      "owner": "HARPER BRADLY A",
+      "role": "SVP, CHIEF ACCTING OFFCR - LOA",
+      "value": 235322.55,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "JD": [
@@ -23254,6 +23404,16 @@
       "value": 204035.7,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000945841-26-000131_0",
+      "direction": "SELL",
+      "owner": "STOKELY JOHN E",
+      "role": "Director",
+      "value": 542858.94,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -32639,6 +32799,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002124755-26-000017_0",
+      "direction": "SELL",
+      "owner": "Chin Peter Scott",
+      "role": "Chief Medical Officer",
+      "value": 155604.72,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "TXO": [
@@ -33208,6 +33378,162 @@
       "value": 483607.5,
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FIVN": [
+    {
+      "id": "0001886762-26-000016_0",
+      "direction": "SELL",
+      "owner": "Meriweather Tiffany N.",
+      "role": "Chief Admin. & Legal Officer",
+      "value": 190991.34,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001886762-26-000016_1",
+      "direction": "SELL",
+      "owner": "Meriweather Tiffany N.",
+      "role": "Chief Admin. & Legal Officer",
+      "value": 77492.52,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001886762-26-000016_2",
+      "direction": "SELL",
+      "owner": "Meriweather Tiffany N.",
+      "role": "Chief Admin. & Legal Officer",
+      "value": 77272.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002063775-26-000020_0",
+      "direction": "SELL",
+      "owner": "Lee Bryan M",
+      "role": "Chief Financial Officer",
+      "value": 254181.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002063775-26-000020_1",
+      "direction": "SELL",
+      "owner": "Lee Bryan M",
+      "role": "Chief Financial Officer",
+      "value": 90916.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001846877-26-000015_0",
+      "direction": "SELL",
+      "owner": "Mansharamani Leena",
+      "role": "SVP, Chief Accounting Officer",
+      "value": 59667.79,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001846877-26-000015_2",
+      "direction": "SELL",
+      "owner": "Mansharamani Leena",
+      "role": "SVP, Chief Accounting Officer",
+      "value": 70145.32,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002000932-26-000022_0",
+      "direction": "SELL",
+      "owner": "Dignan Andy",
+      "role": "President",
+      "value": 111795.12,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002000932-26-000022_1",
+      "direction": "SELL",
+      "owner": "Dignan Andy",
+      "role": "President",
+      "value": 69927.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002000932-26-000022_2",
+      "direction": "SELL",
+      "owner": "Dignan Andy",
+      "role": "President",
+      "value": 65702.72,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HAWK": [
+    {
+      "id": "0001695566-26-000015_1",
+      "direction": "SELL",
+      "owner": "Winnefeld James A Jr",
+      "role": "Director",
+      "value": 400826.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TWLO": [
+    {
+      "id": "0001447669-26-000112_0",
+      "direction": "SELL",
+      "owner": "Viggiano Aidan",
+      "role": "Chief Financial Officer",
+      "value": 559180.07,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001447669-26-000112_1",
+      "direction": "SELL",
+      "owner": "Viggiano Aidan",
+      "role": "Chief Financial Officer",
+      "value": 861593.53,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001447669-26-000112_2",
+      "direction": "SELL",
+      "owner": "Viggiano Aidan",
+      "role": "Chief Financial Officer",
+      "value": 334102.43,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001447669-26-000112_3",
+      "direction": "SELL",
+      "owner": "Viggiano Aidan",
+      "role": "Chief Financial Officer",
+      "value": 74562.81,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ]
