@@ -3055,6 +3055,56 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000050_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 380817.14,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000050_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 804548.42,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000050_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 175531.98,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000050_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 267448.94,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000050_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 174009.55,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -8756,6 +8806,16 @@
       "value": 115072650.0,
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-055861_0",
+      "direction": "SELL",
+      "owner": "SUN Weike",
+      "role": "Director",
+      "value": 108083800.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -16445,6 +16505,46 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000223_0",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 3366416.19,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000223_1",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 4913249.05,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000223_5",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 7442151.19,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000223_6",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 10864051.38,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "PLTK": [
@@ -17608,6 +17708,16 @@
       "value": 149287.32,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001585799-26-000010_0",
+      "direction": "SELL",
+      "owner": "Zecher Linda Kay",
+      "role": "Director",
+      "value": 99999.98,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -18900,6 +19010,26 @@
       "value": 215501.81,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491069_1",
+      "direction": "SELL",
+      "owner": "Woo Raymond",
+      "role": "Chief Technology Officer",
+      "value": 156462.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491067_0",
+      "direction": "SELL",
+      "owner": "Chao Xingjuan",
+      "role": "President and CEO",
+      "value": 500649.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -21501,6 +21631,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000749251-26-000351_0",
+      "direction": "SELL",
+      "owner": "Safian Craig",
+      "role": "EVP & CFO",
+      "value": 480537.39,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "KWR": [
@@ -21596,6 +21736,66 @@
       "value": 200654.3,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_0",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 123139.52,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_1",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 88239.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_2",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 281615.65,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_4",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 123137.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_5",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 141179.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001980648-26-000033_6",
+      "direction": "SELL",
+      "owner": "Lee Chan Henry",
+      "role": "SVP, General Counsel",
+      "value": 375487.62,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -21928,6 +22128,16 @@
       "value": 556200.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491098_1",
+      "direction": "SELL",
+      "owner": "Sanborn Joseph",
+      "role": "CFO and Chief Admin Officer",
+      "value": 446600.72,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -29237,6 +29447,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-077956_1",
+      "direction": "BUY",
+      "owner": "Rosenthal Gary L",
+      "role": "Director",
+      "value": 821612.22,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "PRCH": [
@@ -33534,6 +33754,184 @@
       "value": 74562.81,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBIO": [
+    {
+      "id": "0001104659-26-135620_0",
+      "direction": "BUY",
+      "owner": "Fairmount Funds Management LLC",
+      "role": "Director",
+      "value": 9999990.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RIG": [
+    {
+      "id": "0001729638-26-000007_0",
+      "direction": "BUY",
+      "owner": "Mohn Frederik Wilhelm",
+      "role": "Director",
+      "value": 4890000.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMH": [
+    {
+      "id": "0001699226-26-000010_1",
+      "direction": "SELL",
+      "owner": "Lau Christopher",
+      "role": "CFO and Sr. EVP",
+      "value": 83562.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DRH": [
+    {
+      "id": "0001938537-26-000008_0",
+      "direction": "SELL",
+      "owner": "Leonard Justin L.",
+      "role": "President & COO",
+      "value": 594595.4,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ETD": [
+    {
+      "id": "0001437749-26-039145_0",
+      "direction": "BUY",
+      "owner": "OReilly Lindsay",
+      "role": "Director",
+      "value": 71975.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KNSA": [
+    {
+      "id": "0001464583-26-000014_1",
+      "direction": "SELL",
+      "owner": "Megna Michael R",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 1239646.64,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SJM": [
+    {
+      "id": "0000091419-26-000118_2",
+      "direction": "SELL",
+      "owner": "SMUCKER RICHARD K",
+      "role": "10% Owner",
+      "value": 2806837.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000118_3",
+      "direction": "SELL",
+      "owner": "SMUCKER RICHARD K",
+      "role": "10% Owner",
+      "value": 3638681.2,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000117_3",
+      "direction": "SELL",
+      "owner": "Knudsen Jeannette L",
+      "role": "Chief Legal Officer",
+      "value": 1575403.06,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000117_4",
+      "direction": "SELL",
+      "owner": "Knudsen Jeannette L",
+      "role": "Chief Legal Officer",
+      "value": 2227878.62,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000117_5",
+      "direction": "SELL",
+      "owner": "Knudsen Jeannette L",
+      "role": "Chief Legal Officer",
+      "value": 1398235.44,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000116_1",
+      "direction": "SELL",
+      "owner": "SMUCKER MARK T",
+      "role": "CEO, Chair of Board",
+      "value": 8293403.13,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000115_2",
+      "direction": "SELL",
+      "owner": "Ferguson Robert D",
+      "role": "Chief Product Supply Officer",
+      "value": 507324.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000091419-26-000115_3",
+      "direction": "SELL",
+      "owner": "Ferguson Robert D",
+      "role": "Chief Product Supply Officer",
+      "value": 569098.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HRB": [
+    {
+      "id": "0001225208-26-009510_0",
+      "direction": "SELL",
+      "owner": "Cohan Sean",
+      "role": "Director",
+      "value": 208516.13,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CON": [
+    {
+      "id": "0002030161-26-000003_0",
+      "direction": "SELL",
+      "owner": "deLorimier John A.",
+      "role": "See Remarks",
+      "value": 366158.25,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
