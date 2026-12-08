@@ -877,6 +877,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002351_1",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 121312.88,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "DRK": [
@@ -11370,6 +11380,36 @@
       "value": 542869.24,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127453_0",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 469250.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127453_1",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 288900.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-127453_2",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 678202.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
