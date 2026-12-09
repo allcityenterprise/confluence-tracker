@@ -4267,6 +4267,26 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078189_0",
+      "direction": "SELL",
+      "owner": "HIRE WILLIAM JEFFREY",
+      "role": "President of External Affairs",
+      "value": 1407774.96,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078189_1",
+      "direction": "SELL",
+      "owner": "HIRE WILLIAM JEFFREY",
+      "role": "President of External Affairs",
+      "value": 167632.64,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "GFF": [
@@ -9567,6 +9587,26 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000022_0",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 104569.92,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022936-26-000022_1",
+      "direction": "BUY",
+      "owner": "Mindlin Marcos Marcelo",
+      "role": "Director",
+      "value": 447491.52,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "BULL": [
@@ -13772,6 +13812,36 @@
       "value": 225501.94,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001814238-26-000024_0",
+      "direction": "SELL",
+      "owner": "Hite Christopher",
+      "role": "EVP & Chairman, Partnering",
+      "value": 3582470.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001838139-26-000039_0",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 1635106.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001838139-26-000039_1",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 163219.5,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -19293,6 +19363,46 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000209_1",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 1234692.06,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000209_2",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 78674.4,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000209_3",
+      "direction": "BUY",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 167058.43,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000209_4",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 2546155.36,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "AII": [
@@ -19304,6 +19414,16 @@
       "value": 697851.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492161_0",
+      "direction": "SELL",
+      "owner": "Ritchie Robert C",
+      "role": "Chief Executive Officer",
+      "value": 823735.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -25268,6 +25388,16 @@
       "value": 425199.66,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078192_0",
+      "direction": "SELL",
+      "owner": "Curran Terrie",
+      "role": "Director",
+      "value": 290763.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -35005,6 +35135,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036190-26-000008_1",
+      "direction": "SELL",
+      "owner": "Plant Michael P.",
+      "role": "EVP, Development",
+      "value": 1539000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "LASR": [
@@ -35158,6 +35298,16 @@
       "value": 227681.54,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794012-26-000014_0",
+      "direction": "SELL",
+      "owner": "Tahir Jamil A.",
+      "role": "Director",
+      "value": 152509.36,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -35660,6 +35810,26 @@
       "value": 208516.13,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009549_1",
+      "direction": "SELL",
+      "owner": "Redler Dara S",
+      "role": "Chief Legal & Admin. Officer",
+      "value": 82680.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009548_0",
+      "direction": "SELL",
+      "owner": "Mends Mia",
+      "role": "Director",
+      "value": 209438.4,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -36882,6 +37052,244 @@
       "value": 58480.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MGNI": [
+    {
+      "id": "0001865116-26-000015_1",
+      "direction": "SELL",
+      "owner": "Buckley Sean Patrick",
+      "role": "See Remarks",
+      "value": 863673.27,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HRL": [
+    {
+      "id": "0001196024-26-000004_0",
+      "direction": "SELL",
+      "owner": "LACY STEPHEN M",
+      "role": "Director",
+      "value": 1529671.64,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001196024-26-000004_1",
+      "direction": "SELL",
+      "owner": "LACY STEPHEN M",
+      "role": "Director",
+      "value": 198744.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRM": [
+    {
+      "id": "0001108524-26-000264_1",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 3563083.41,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000264_2",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 6306581.67,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000264_3",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 11665918.06,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000264_4",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 2407824.34,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000264_5",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 899091.37,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000264_6",
+      "direction": "SELL",
+      "owner": "Harris Parker",
+      "role": "Co-Founder",
+      "value": 534760.35,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NVDA": [
+    {
+      "id": "0001818224-26-000008_0",
+      "direction": "SELL",
+      "owner": "Dabiri John",
+      "role": "Director",
+      "value": 56947.08,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ULTA": [
+    {
+      "id": "0000897069-26-002041_0",
+      "direction": "SELL",
+      "owner": "Steelman Kecia",
+      "role": "President and CEO",
+      "value": 3494865.42,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002041_1",
+      "direction": "SELL",
+      "owner": "Steelman Kecia",
+      "role": "President and CEO",
+      "value": 291086.4,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002039_3",
+      "direction": "SELL",
+      "owner": "Ryan Anita Jane",
+      "role": "Chief Human Resources Officer",
+      "value": 1350341.28,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002039_4",
+      "direction": "SELL",
+      "owner": "Ryan Anita Jane",
+      "role": "Chief Human Resources Officer",
+      "value": 2154994.04,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002039_5",
+      "direction": "SELL",
+      "owner": "Ryan Anita Jane",
+      "role": "Chief Human Resources Officer",
+      "value": 159112.8,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000897069-26-002037_0",
+      "direction": "SELL",
+      "owner": "Nagler Lorna",
+      "role": "Director",
+      "value": 536800.08,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NRXP": [
+    {
+      "id": "0001437749-26-039260_0",
+      "direction": "BUY",
+      "owner": "Javitt Jonathan C",
+      "role": "CEO and Chairman",
+      "value": 50820.7,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LOB": [
+    {
+      "id": "0001036743-26-000043_0",
+      "direction": "SELL",
+      "owner": "MAHAN JAMES S III",
+      "role": "Chief Executive Officer",
+      "value": 306191.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001036743-26-000043_1",
+      "direction": "SELL",
+      "owner": "MAHAN JAMES S III",
+      "role": "Chief Executive Officer",
+      "value": 306652.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HTLM": [
+    {
+      "id": "0001493152-26-056031_0",
+      "direction": "BUY",
+      "owner": "Phua Yong Pin",
+      "role": "Director",
+      "value": 213600.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056026_0",
+      "direction": "BUY",
+      "owner": "Phua Yong Tat",
+      "role": "Director",
+      "value": 214490.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INGM": [
+    {
+      "id": "0001104659-26-135963_0",
+      "direction": "SELL",
+      "owner": "PLATINUM EQUITY, LLC",
+      "role": "10% Owner",
+      "value": 344559000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
