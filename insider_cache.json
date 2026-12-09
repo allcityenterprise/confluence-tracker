@@ -21665,6 +21665,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001300111-26-000007_0",
+      "direction": "BUY",
+      "owner": "Sardano Joseph C",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 52572.5,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "NYAX": [
@@ -24642,6 +24652,16 @@
       "value": 334900.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001425450-26-000102_0",
+      "direction": "SELL",
+      "owner": "Hite Fred",
+      "role": "COO and CFO",
+      "value": 331800.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
