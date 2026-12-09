@@ -35774,5 +35774,29 @@
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
+  ],
+  "TSLA": [
+    {
+      "id": "0001104659-26-135696_1",
+      "direction": "SELL",
+      "owner": "Taneja Vaibhav",
+      "role": "Chief Financial Officer",
+      "value": 1056781.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MNRO": [
+    {
+      "id": "0001539497-26-003273_0",
+      "direction": "SELL",
+      "owner": "ICAHN CARL C",
+      "role": "10% Owner",
+      "value": 19600000.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
   ]
 }
