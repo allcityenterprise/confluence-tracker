@@ -12801,6 +12801,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000241_1",
+      "direction": "SELL",
+      "owner": "Sweetnam Jordan Douglas Bradley",
+      "role": "SVP, Chief Commercial Officer",
+      "value": 3942095.08,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "BKV": [
@@ -29205,6 +29215,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007474_0",
+      "direction": "BUY",
+      "owner": "Siokas Grigorios",
+      "role": "Chief Executive Officer",
+      "value": 124000.8,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "SPT": [
@@ -36056,6 +36076,112 @@
       "value": 65170.03,
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LKFN": [
+    {
+      "id": "0001189422-26-000037_0",
+      "direction": "BUY",
+      "owner": "WELCH M SCOTT",
+      "role": "Director",
+      "value": 277999.5,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TSEM": [
+    {
+      "id": "0001976408-26-001040_0",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 126688.41,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_1",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 319286.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_2",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 324563.85,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_3",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 1416492.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_4",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 906877.92,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_5",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 698169.81,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_6",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 681146.07,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001040_7",
+      "direction": "SELL",
+      "owner": "Mor Rafy",
+      "role": "Chief Operating Officer",
+      "value": 213070.86,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SBUX": [
+    {
+      "id": "0000829224-26-000197_0",
+      "direction": "SELL",
+      "owner": "BREWER BRADY",
+      "role": "ceo, International",
+      "value": 244788.78,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ]
