@@ -481,6 +481,26 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000036_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 178229.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000036_1",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 177588.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "BFH": [
@@ -15612,6 +15632,36 @@
       "value": 67792.44,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001828057-26-000024_0",
+      "direction": "SELL",
+      "owner": "GOETTER GINA M",
+      "role": "EVP & CFO",
+      "value": 124437.17,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001828057-26-000024_1",
+      "direction": "SELL",
+      "owner": "GOETTER GINA M",
+      "role": "EVP & CFO",
+      "value": 68477.82,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001828057-26-000024_3",
+      "direction": "SELL",
+      "owner": "GOETTER GINA M",
+      "role": "EVP & CFO",
+      "value": 74698.91,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -35950,6 +36000,18 @@
       "owner": "KERSTEN GEERT R",
       "role": "Chief Executive Officer",
       "value": 500000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBW": [
+    {
+      "id": "0001235110-26-000068_0",
+      "direction": "BUY",
+      "owner": "Hurt J. Christopher",
+      "role": "Chief Executive Officer",
+      "value": 243368.4,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
