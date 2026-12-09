@@ -9339,6 +9339,16 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002061858-26-000009_0",
+      "direction": "BUY",
+      "owner": "Wang Anquan",
+      "role": "Chief Executive Officer",
+      "value": 777500.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "WMB": [
