@@ -23881,6 +23881,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001673358-26-000173_0",
+      "direction": "SELL",
+      "owner": "Wat Joey",
+      "role": "Chief Executive Officer",
+      "value": 3075194.74,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "LFS": [
@@ -35680,6 +35690,18 @@
       "value": 388440.8,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JCAP": [
+    {
+      "id": "0001193125-26-491285_0",
+      "direction": "SELL",
+      "owner": "JCF IV JCAP Holding L.P.",
+      "role": "10% Owner",
+      "value": 110880000.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
