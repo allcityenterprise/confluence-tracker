@@ -16615,6 +16615,66 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_0",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 3478613.45,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_1",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 452881.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_2",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 579736.21,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_3",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 75513.63,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_4",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 579801.6,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834988-26-000010_5",
+      "direction": "SELL",
+      "owner": "Lee Anthony P",
+      "role": "Director",
+      "value": 75447.04,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "PLTK": [
@@ -17950,6 +18010,16 @@
       "value": 58372.02,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001203561-26-000037_2",
+      "direction": "SELL",
+      "owner": "KANE CHARLES",
+      "role": "Director",
+      "value": 992402.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
   ],
@@ -20981,6 +21051,66 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_0",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 175718.86,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_1",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 149691.87,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_2",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 144750.48,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_4",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 268690.33,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_5",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 228935.71,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895148-26-000020_6",
+      "direction": "SELL",
+      "owner": "Phillips Dominic",
+      "role": "SEE REMARKS",
+      "value": 221309.27,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "BJRI": [
@@ -22367,6 +22497,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000518_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1377614.25,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "ANF": [
@@ -23126,6 +23266,16 @@
       "value": 293913.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001785783-26-000026_0",
+      "direction": "SELL",
+      "owner": "Patel Rahul G.",
+      "role": "See remarks below",
+      "value": 4319840.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -34914,6 +35064,160 @@
       "owner": "Washington Zuhairah Scott",
       "role": "Director",
       "value": 306221.97,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OSW": [
+    {
+      "id": "0001193125-26-491219_0",
+      "direction": "SELL",
+      "owner": "McLallen Walter Field",
+      "role": "Director",
+      "value": 130560.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "STGW": [
+    {
+      "id": "0001104659-26-135667_0",
+      "direction": "SELL",
+      "owner": "Penn Mark Jeffery",
+      "role": "Chief Executive Officer",
+      "value": 1230395.45,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-135667_1",
+      "direction": "SELL",
+      "owner": "Penn Mark Jeffery",
+      "role": "Chief Executive Officer",
+      "value": 194912.23,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMP": [
+    {
+      "id": "0001340573-26-000007_0",
+      "direction": "SELL",
+      "owner": "Sharpe Robert Francis JR",
+      "role": "Director",
+      "value": 251680.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001340573-26-000007_1",
+      "direction": "SELL",
+      "owner": "Sharpe Robert Francis JR",
+      "role": "Director",
+      "value": 1002000.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JBLU": [
+    {
+      "id": "0001158463-26-000100_0",
+      "direction": "SELL",
+      "owner": "Christie Warren",
+      "role": "Chief Operating Officer",
+      "value": 222095.08,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EW": [
+    {
+      "id": "0001225208-26-009516_1",
+      "direction": "SELL",
+      "owner": "STONE HEISZ LESLIE",
+      "role": "Director",
+      "value": 177639.99,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009516_2",
+      "direction": "SELL",
+      "owner": "STONE HEISZ LESLIE",
+      "role": "Director",
+      "value": 331669.86,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009517_0",
+      "direction": "SELL",
+      "owner": "Chopra Daveen",
+      "role": "CVP, TMTT, Surgical & IHFM",
+      "value": 537151.5,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009515_0",
+      "direction": "SELL",
+      "owner": "Markowitz Wayne",
+      "role": "CVP, JAPAC",
+      "value": 193554.7,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009514_1",
+      "direction": "SELL",
+      "owner": "Zovighian Bernard J",
+      "role": "CEO",
+      "value": 475302.89,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009514_2",
+      "direction": "SELL",
+      "owner": "Zovighian Bernard J",
+      "role": "CEO",
+      "value": 2004385.91,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INFU": [
+    {
+      "id": "0001628280-26-077985_2",
+      "direction": "SELL",
+      "owner": "Funke Jerod",
+      "role": "EVP-Chief HR Officer",
+      "value": 96900.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRCE": [
+    {
+      "id": "0001493152-26-055912_0",
+      "direction": "BUY",
+      "owner": "Opaleye Management Inc.",
+      "role": "10% Owner",
+      "value": 128383.2,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
