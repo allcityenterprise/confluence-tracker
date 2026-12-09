@@ -16423,6 +16423,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015274_0",
+      "direction": "SELL",
+      "owner": "Green Paula",
+      "role": "SVP of Human Resources",
+      "value": 98251.07,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "ROP": [
@@ -29090,6 +29100,16 @@
       "value": 3535256.02,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491980_0",
+      "direction": "SELL",
+      "owner": "KESSLER JAMES FRANCIS",
+      "role": "Chief Executive Officer",
+      "value": 2303686.9,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
