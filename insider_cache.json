@@ -36194,5 +36194,17 @@
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
     }
+  ],
+  "SBLK": [
+    {
+      "id": "0002005037-26-000018_0",
+      "direction": "SELL",
+      "owner": "Zagari Raffaele",
+      "role": "Director",
+      "value": 287400.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
