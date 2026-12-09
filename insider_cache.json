@@ -21903,6 +21903,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001111318-26-000014_0",
+      "direction": "BUY",
+      "owner": "OCONNELL MAUREEN",
+      "role": "Director",
+      "value": 135852.15,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "REPX": [
@@ -36214,6 +36224,38 @@
       "value": 287400.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NE": [
+    {
+      "id": "0000950103-26-019036_0",
+      "direction": "BUY",
+      "owner": "APMH Invest A/S",
+      "role": "10% Owner",
+      "value": 19695000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019036_1",
+      "direction": "BUY",
+      "owner": "APMH Invest A/S",
+      "role": "10% Owner",
+      "value": 6560439.7,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019036_2",
+      "direction": "BUY",
+      "owner": "APMH Invest A/S",
+      "role": "10% Owner",
+      "value": 9618222.5,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
