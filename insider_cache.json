@@ -973,6 +973,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001855612-26-000164_0",
+      "direction": "SELL",
+      "owner": "Ong Chin Yin",
+      "role": "Chief Org Capability Officer",
+      "value": 112620.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "MTDR": [
@@ -32100,6 +32110,66 @@
       "value": 171403.24,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000040_0",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 498354.48,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000040_1",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 597649.14,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000040_2",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 128395.68,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000039_0",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 429171.19,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001794156-26-000039_1",
+      "direction": "SELL",
+      "owner": "Rubenstein Andrew H.",
+      "role": "Director",
+      "value": 171403.24,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002161365-26-000014_0",
+      "direction": "SELL",
+      "owner": "Arntzen Steven W.",
+      "role": "Chief Strategy Officer",
+      "value": 136426.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
