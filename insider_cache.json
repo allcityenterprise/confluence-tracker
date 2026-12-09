@@ -14595,6 +14595,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001156375-26-000074_0",
+      "direction": "SELL",
+      "owner": "Dennis Michael G.",
+      "role": "Global Head of Fixed Income",
+      "value": 1127945.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "PED": [
@@ -14720,6 +14730,16 @@
       "value": 485475.0,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002039454-26-000007_0",
+      "direction": "BUY",
+      "owner": "Fouts John Louis",
+      "role": "Director",
+      "value": 468475.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -17957,6 +17977,66 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001624651-26-000063_0",
+      "direction": "SELL",
+      "owner": "Indelicarto Thomas C",
+      "role": "EVP, Gen Counsel & Secretary",
+      "value": 163280.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000072_0",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 352735.56,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000072_1",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 144345.21,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000072_2",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 131615.36,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000072_3",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 210986.75,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000072_4",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 218925.12,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "NANO": [
@@ -20468,6 +20548,16 @@
       "value": 91223.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001093557-26-000217_0",
+      "direction": "SELL",
+      "owner": "Malady Kyle",
+      "role": "Director",
+      "value": 83534.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -26193,6 +26283,46 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001024478-26-000082_1",
+      "direction": "SELL",
+      "owner": "MILLER JOHN M",
+      "role": "VP and Chief IP Counsel",
+      "value": 446094.88,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001024478-26-000082_2",
+      "direction": "SELL",
+      "owner": "MILLER JOHN M",
+      "role": "VP and Chief IP Counsel",
+      "value": 266886.81,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001024478-26-000082_3",
+      "direction": "SELL",
+      "owner": "MILLER JOHN M",
+      "role": "VP and Chief IP Counsel",
+      "value": 110328.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001024478-26-000082_4",
+      "direction": "SELL",
+      "owner": "MILLER JOHN M",
+      "role": "VP and Chief IP Counsel",
+      "value": 416962.39,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "VAL": [
@@ -27257,6 +27387,46 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078234_0",
+      "direction": "SELL",
+      "owner": "Patel Chirag K.",
+      "role": "President & Co-CEO",
+      "value": 19906511.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078234_1",
+      "direction": "SELL",
+      "owner": "Patel Chirag K.",
+      "role": "President & Co-CEO",
+      "value": 15997240.52,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078224_0",
+      "direction": "SELL",
+      "owner": "Patel Chintu",
+      "role": "Co-CEO",
+      "value": 19796247.88,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078224_1",
+      "direction": "SELL",
+      "owner": "Patel Chintu",
+      "role": "Co-CEO",
+      "value": 11140000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "CVLT": [
@@ -27824,6 +27994,26 @@
       "value": 93613.52,
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000100_0",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 101175.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000100_1",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 100725.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -31093,6 +31283,106 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_1",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 55804.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_2",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 83907.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_3",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 168225.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_4",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 112419.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_5",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 416696.37,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_6",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 698520.81,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_7",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1125298.39,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_8",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1408299.2,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_9",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1756474.4,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001216055-26-000016_10",
+      "direction": "SELL",
+      "owner": "CASPER MARC N",
+      "role": "Chairman & CEO",
+      "value": 1026484.65,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "EXPE": [
@@ -31576,6 +31866,46 @@
       "value": 390328.4,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000327_0",
+      "direction": "SELL",
+      "owner": "Allaire Jeremy",
+      "role": "Chairman and CEO",
+      "value": 206254.08,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000327_1",
+      "direction": "SELL",
+      "owner": "Allaire Jeremy",
+      "role": "Chairman and CEO",
+      "value": 1336176.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000327_2",
+      "direction": "SELL",
+      "owner": "Allaire Jeremy",
+      "role": "Chairman and CEO",
+      "value": 819963.12,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000327_3",
+      "direction": "SELL",
+      "owner": "Allaire Jeremy",
+      "role": "Chairman and CEO",
+      "value": 225671.18,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -35921,6 +36251,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001506307-26-000153_0",
+      "direction": "SELL",
+      "owner": "Grahmann Kevin P",
+      "role": "V.P., Corporate Development",
+      "value": 897440.88,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "S": [
@@ -37288,6 +37628,206 @@
       "owner": "PLATINUM EQUITY, LLC",
       "role": "10% Owner",
       "value": 344559000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LB": [
+    {
+      "id": "0001193125-26-492240_2",
+      "direction": "SELL",
+      "owner": "LandBridge Holdings LLC",
+      "role": "Director",
+      "value": 120000000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492235_2",
+      "direction": "SELL",
+      "owner": "Capobianco David N",
+      "role": "Director",
+      "value": 120000000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CCSI": [
+    {
+      "id": "0001214659-26-015294_1",
+      "direction": "SELL",
+      "owner": "Aubee Vithya",
+      "role": "Chief Legal Officer",
+      "value": 147945.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PAX": [
+    {
+      "id": "0000950103-26-019063_1",
+      "direction": "SELL",
+      "owner": "D'Ippolito Marco Nicola",
+      "role": "Officer",
+      "value": 102103.38,
+      "date": "2026-12-09",
+      "tx_date": "2026-11-05",
+      "source": "SEC Form 4"
+    }
+  ],
+  "REI": [
+    {
+      "id": "0001628280-26-078230_1",
+      "direction": "BUY",
+      "owner": "Petrelli Anthony Benedict",
+      "role": "Director",
+      "value": 79265.48,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LUNR": [
+    {
+      "id": "0001628280-26-078229_0",
+      "direction": "SELL",
+      "owner": "Liquori William John Jr",
+      "role": "Director",
+      "value": 141190.11,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVTR": [
+    {
+      "id": "0001722482-26-000004_0",
+      "direction": "BUY",
+      "owner": "MEHRA SANJEEV K",
+      "role": "Director",
+      "value": 1454169.75,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001722482-26-000004_1",
+      "direction": "BUY",
+      "owner": "MEHRA SANJEEV K",
+      "role": "Director",
+      "value": 1367423.88,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001722482-26-000003_0",
+      "direction": "BUY",
+      "owner": "LUCIER GREGORY T",
+      "role": "Director",
+      "value": 142500.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VLTO": [
+    {
+      "id": "0001991684-26-000006_1",
+      "direction": "SELL",
+      "owner": "Bystrom Mattias",
+      "role": "SVP, PQI",
+      "value": 1082385.15,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001991636-26-000008_1",
+      "direction": "SELL",
+      "owner": "Beneteau Lesley",
+      "role": "SVP, CHRO",
+      "value": 765589.65,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IEHC": [
+    {
+      "id": "0001174947-26-001037_0",
+      "direction": "SELL",
+      "owner": "Offerman Dave",
+      "role": "COB, President and CEO",
+      "value": 157575.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001174947-26-001037_1",
+      "direction": "SELL",
+      "owner": "Offerman Dave",
+      "role": "COB, President and CEO",
+      "value": 67589.12,
+      "date": "2026-12-09",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001174947-26-001037_4",
+      "direction": "SELL",
+      "owner": "Offerman Dave",
+      "role": "COB, President and CEO",
+      "value": 93778.04,
+      "date": "2026-12-09",
+      "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001174947-26-001037_8",
+      "direction": "SELL",
+      "owner": "Offerman Dave",
+      "role": "COB, President and CEO",
+      "value": 123240.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INDP": [
+    {
+      "id": "0001829126-26-013273_0",
+      "direction": "SELL",
+      "owner": "SINO LION VENTURES Ltd",
+      "role": "10% Owner",
+      "value": 5900000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRTS": [
+    {
+      "id": "0001385266-26-000010_0",
+      "direction": "BUY",
+      "owner": "MORRIS W HOWARD",
+      "role": "Director",
+      "value": 100000.02,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001385266-26-000010_2",
+      "direction": "BUY",
+      "owner": "MORRIS W HOWARD",
+      "role": "Director",
+      "value": 100000.2,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
