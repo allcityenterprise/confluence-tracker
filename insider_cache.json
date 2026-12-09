@@ -21559,6 +21559,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001831269-26-000005_0",
+      "direction": "BUY",
+      "owner": "Johnson Kathleen E",
+      "role": "Chief Executive Officer",
+      "value": 201210.24,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "CHE": [
@@ -24118,6 +24128,26 @@
       "value": 420586.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001038_0",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 430215.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001038_1",
+      "direction": "SELL",
+      "owner": "Moshe Meir",
+      "role": "Director",
+      "value": 255538.14,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -35898,6 +35928,30 @@
       "value": 159552.04,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRESY": [
+    {
+      "id": "0002119764-26-000047_0",
+      "direction": "BUY",
+      "owner": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "value": 99781.5,
+      "date": "2026-12-09",
+      "tx_date": "2026-10-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVM": [
+    {
+      "id": "0001236030-26-000010_0",
+      "direction": "BUY",
+      "owner": "KERSTEN GEERT R",
+      "role": "Chief Executive Officer",
+      "value": 500000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
