@@ -23877,6 +23877,26 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491524_0",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 74248.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-491524_1",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 75849.31,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "BZUN": [
@@ -33769,6 +33789,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150506-26-000009_0",
+      "direction": "BUY",
+      "owner": "Yetimoglu John",
+      "role": "Director",
+      "value": 10967625.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "GDEV": [
@@ -35816,6 +35846,18 @@
       "value": 19600000.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PESI": [
+    {
+      "id": "0001493152-26-055939_0",
+      "direction": "SELL",
+      "owner": "Grondin Richard",
+      "role": "EVP of Hanford Waste Ops",
+      "value": 159552.04,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
