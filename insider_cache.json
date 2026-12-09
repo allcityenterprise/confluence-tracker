@@ -1751,6 +1751,36 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001159_0",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 470721.85,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001159_1",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 622703.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001012975-26-001159_2",
+      "direction": "BUY",
+      "owner": "Docler Holding S.a r.l.",
+      "role": "Director",
+      "value": 612504.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "HPP": [
@@ -5966,6 +5996,16 @@
       "value": 1035347.88,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000849399-26-000089_0",
+      "direction": "SELL",
+      "owner": "KO BRYAN SEUK",
+      "role": "COO, CLO and Secretary",
+      "value": 318153.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -18693,6 +18733,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001337171-26-000016_0",
+      "direction": "SELL",
+      "owner": "Putman Luke Stevens",
+      "role": "SVP, General Counsel, and Sec",
+      "value": 335560.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "ANIP": [
@@ -26320,6 +26370,16 @@
       "owner": "MILLER JOHN M",
       "role": "VP and Chief IP Counsel",
       "value": 416962.39,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001024478-26-000084_0",
+      "direction": "SELL",
+      "owner": "House Rebecca W",
+      "role": "SVP, CLO and Secretary",
+      "value": 163876.83,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
@@ -34437,6 +34497,36 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834345-26-000036_6",
+      "direction": "SELL",
+      "owner": "SCHWARTZ RICHARD TODD",
+      "role": "Chief Executive Officer",
+      "value": 594307.76,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834345-26-000036_7",
+      "direction": "SELL",
+      "owner": "SCHWARTZ RICHARD TODD",
+      "role": "Chief Executive Officer",
+      "value": 699181.9,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001834345-26-000036_8",
+      "direction": "SELL",
+      "owner": "SCHWARTZ RICHARD TODD",
+      "role": "Chief Executive Officer",
+      "value": 699181.9,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "MARA": [
@@ -35368,6 +35458,16 @@
       "value": 2612880.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001679049-26-000175_0",
+      "direction": "SELL",
+      "owner": "Day Randee E",
+      "role": "Director",
+      "value": 338336.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -36797,6 +36897,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009559_1",
+      "direction": "SELL",
+      "owner": "Lippis Daniel J.",
+      "role": "CVP, TAVR",
+      "value": 66233.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "INFU": [
@@ -37830,6 +37940,74 @@
       "value": 100000.2,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSRR": [
+    {
+      "id": "0001130144-26-000105_0",
+      "direction": "SELL",
+      "owner": "THARP MORRIS A",
+      "role": "Director",
+      "value": 558765.11,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001130144-26-000105_1",
+      "direction": "SELL",
+      "owner": "THARP MORRIS A",
+      "role": "Director",
+      "value": 938366.7,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GBDC": [
+    {
+      "id": "0001476765-26-000090_0",
+      "direction": "BUY",
+      "owner": "Rival Anita J.",
+      "role": "Director",
+      "value": 98000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-02-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001476765-26-000090_1",
+      "direction": "BUY",
+      "owner": "Rival Anita J.",
+      "role": "Director",
+      "value": 97360.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-02-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IPAR": [
+    {
+      "id": "0001753926-26-002364_1",
+      "direction": "SELL",
+      "owner": "Bouillonnec Herve",
+      "role": "Chief Commercial Officer",
+      "value": 419313.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "USPH": [
+    {
+      "id": "0000885978-26-000096_0",
+      "direction": "SELL",
+      "owner": "Binstein Richard",
+      "role": "EVP Gen'l Counsel & Secretary",
+      "value": 239773.6,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
