@@ -36026,5 +36026,17 @@
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
+  ],
+  "BY": [
+    {
+      "id": "0001978033-26-000004_0",
+      "direction": "BUY",
+      "owner": "Stewart Pamela C",
+      "role": "Director",
+      "value": 65170.03,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
