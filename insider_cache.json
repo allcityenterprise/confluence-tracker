@@ -15517,6 +15517,36 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000079_0",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 77223.3,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000079_1",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 84674.24,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000079_2",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 84558.88,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "DELL": [
@@ -34341,6 +34371,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078012_0",
+      "direction": "BUY",
+      "owner": "Perry-Smith Robert Truxtun",
+      "role": "Director",
+      "value": 197450.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "GCT": [
@@ -35626,6 +35666,18 @@
       "owner": "Shoemaker Anthony",
       "role": "Chief Legal Officer",
       "value": 475470.0,
+      "date": "2026-12-08",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OHI": [
+    {
+      "id": "0002051514-26-000018_0",
+      "direction": "SELL",
+      "owner": "Gupta Vikas",
+      "role": "Chief Investment Officer",
+      "value": 388440.8,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
