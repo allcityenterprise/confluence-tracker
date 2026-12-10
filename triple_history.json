@@ -70,11 +70,15 @@
         "close": 259.43
       },
       {
+        "date": "2026-12-09",
+        "close": 257.55
+      },
+      {
         "date": "2026-12-10",
         "close": 257.55
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-10 02:01 UTC"
+    "last_updated": "2026-12-10 02:31 UTC"
   }
 }
