@@ -905,6 +905,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000004977-26-000114_0",
+      "direction": "SELL",
+      "owner": "LAKE CHARLES D II",
+      "role": "Chairman & Rep. Director, ALIJ",
+      "value": 2281800.57,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -1102,6 +1112,16 @@
       "owner": "Foran Joseph Wm",
       "role": "Chairman and CEO",
       "value": 95480.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001623187-26-000005_0",
+      "direction": "BUY",
+      "owner": "Ward Susan M",
+      "role": "Director",
+      "value": 239500.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
@@ -2433,6 +2453,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019115_1",
+      "direction": "SELL",
+      "owner": "Reinhardt Carsten Alexander Johannes",
+      "role": "Chief Development Officer",
+      "value": 118894.02,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "PLMR": [
@@ -3585,6 +3615,136 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 93403.03,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 121004.01,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 135572.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 458416.81,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 640576.4,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 305756.29,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000052_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 83691.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 75286.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 132850.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_3",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 202226.55,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_4",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 263905.64,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_5",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 117093.1,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000037_6",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 190254.54,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -3844,6 +4004,56 @@
       "value": 2216202.22,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001907735-26-000022_0",
+      "direction": "SELL",
+      "owner": "Gal Eido",
+      "role": "Chief Executive Officer",
+      "value": 2044187.26,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001907735-26-000022_1",
+      "direction": "SELL",
+      "owner": "Gal Eido",
+      "role": "Chief Executive Officer",
+      "value": 624655.33,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899771-26-000012_0",
+      "direction": "SELL",
+      "owner": "Kishon Eyal",
+      "role": "Director",
+      "value": 2537889.71,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001899771-26-000012_1",
+      "direction": "SELL",
+      "owner": "Kishon Eyal",
+      "role": "Director",
+      "value": 985393.25,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001601099-26-000082_0",
+      "direction": "SELL",
+      "owner": "Shachar Erez",
+      "role": "Director",
+      "value": 538165.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -17822,6 +18032,36 @@
       "owner": "Baszucki David",
       "role": "President & CEO",
       "value": 9476504.14,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000227_1",
+      "direction": "SELL",
+      "owner": "Reinstra Mark",
+      "role": "Chief Legal Off. & Corp. Sec.",
+      "value": 73454.04,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000227_2",
+      "direction": "SELL",
+      "owner": "Reinstra Mark",
+      "role": "Chief Legal Off. & Corp. Sec.",
+      "value": 100909.84,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000227_3",
+      "direction": "SELL",
+      "owner": "Reinstra Mark",
+      "role": "Chief Legal Off. & Corp. Sec.",
+      "value": 75932.01,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
@@ -38299,6 +38539,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056205_0",
+      "direction": "SELL",
+      "owner": "Grondin Richard",
+      "role": "EVP of Hanford Waste Ops",
+      "value": 91797.77,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "CRESY": [
@@ -39543,6 +39793,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009574_0",
+      "direction": "SELL",
+      "owner": "Clark Eric Andrew",
+      "role": "President & CEO",
+      "value": 689907.48,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "WY": [
@@ -39666,6 +39926,142 @@
       "owner": "HENRY CHRISTIAN O",
       "role": "Director",
       "value": 276635.64,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BLBD": [
+    {
+      "id": "0001884757-26-000010_0",
+      "direction": "SELL",
+      "owner": "Radulescu Razvan",
+      "role": "Chief Financial Officer",
+      "value": 169160.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MGY": [
+    {
+      "id": "0001221981-26-000007_0",
+      "direction": "BUY",
+      "owner": "LARSON JAMES R",
+      "role": "Director",
+      "value": 205380.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OOMA": [
+    {
+      "id": "0001193125-26-493324_1",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 1477488.24,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493320_1",
+      "direction": "SELL",
+      "owner": "Hamamatsu Shigeyuki",
+      "role": "SVP & Chief Financial Officer",
+      "value": 82991.79,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "W": [
+    {
+      "id": "0001950170-26-000005_0",
+      "direction": "SELL",
+      "owner": "Gulliver Kate",
+      "role": "CFO and Chief Admin Officer",
+      "value": 1013971.52,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CROX": [
+    {
+      "id": "0001750770-26-000013_0",
+      "direction": "SELL",
+      "owner": "MEHLMAN ANNE",
+      "role": "EVP & Crocs Brand President",
+      "value": 627692.88,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001750770-26-000013_1",
+      "direction": "SELL",
+      "owner": "MEHLMAN ANNE",
+      "role": "EVP & Crocs Brand President",
+      "value": 392028.81,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001750770-26-000013_2",
+      "direction": "SELL",
+      "owner": "MEHLMAN ANNE",
+      "role": "EVP & Crocs Brand President",
+      "value": 126884.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "STE": [
+    {
+      "id": "0001628280-26-078433_1",
+      "direction": "SELL",
+      "owner": "Majors Cary L",
+      "role": "SVP and President, Healthcare",
+      "value": 3730157.2,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078433_2",
+      "direction": "SELL",
+      "owner": "Majors Cary L",
+      "role": "SVP and President, Healthcare",
+      "value": 465140.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CZR": [
+    {
+      "id": "0001559438-26-000005_0",
+      "direction": "SELL",
+      "owner": "Biumi Bonnie",
+      "role": "Director",
+      "value": 166222.98,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ICE": [
+    {
+      "id": "0001193125-26-493275_1",
+      "direction": "SELL",
+      "owner": "Martin Lynn C",
+      "role": "President, NYSE Group",
+      "value": 1796940.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
