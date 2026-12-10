@@ -16925,6 +16925,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015334_0",
+      "direction": "SELL",
+      "owner": "Shah Vivek",
+      "role": "Chief Executive Officer",
+      "value": 134567.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "BBT": [
@@ -18838,6 +18848,26 @@
       "value": 191119.17,
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136241_0",
+      "direction": "BUY",
+      "owner": "Ladd Robert T.",
+      "role": "President and CEO",
+      "value": 57900.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136241_1",
+      "direction": "BUY",
+      "owner": "Ladd Robert T.",
+      "role": "President and CEO",
+      "value": 58000.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -30841,6 +30871,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493131_0",
+      "direction": "SELL",
+      "owner": "KESSLER JAMES FRANCIS",
+      "role": "Chief Executive Officer",
+      "value": 840262.8,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "ATR": [
@@ -39328,6 +39368,18 @@
       "value": 73803.79,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SO": [
+    {
+      "id": "0001193125-26-493147_0",
+      "direction": "SELL",
+      "owner": "Anderson Bryan D",
+      "role": "EVP",
+      "value": 1012407.24,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
