@@ -149,6 +149,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-13",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001964493-26-000014_0",
+      "direction": "BUY",
+      "owner": "McLaughlin Shawn Patrick",
+      "role": "Director",
+      "value": 67500.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "MKSI": [
@@ -22971,6 +22981,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000062_0",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 4314840.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "TEX": [
@@ -27558,6 +27578,26 @@
       "value": 215200.87,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767838-26-000003_0",
+      "direction": "SELL",
+      "owner": "Schweitzer Pascal",
+      "role": "President Transit",
+      "value": 391082.21,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767838-26-000003_1",
+      "direction": "SELL",
+      "owner": "Schweitzer Pascal",
+      "role": "President Transit",
+      "value": 389209.34,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
