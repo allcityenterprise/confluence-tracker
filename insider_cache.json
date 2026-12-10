@@ -21323,6 +21323,46 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492352_0",
+      "direction": "SELL",
+      "owner": "Naclerio Nicholas",
+      "role": "Director",
+      "value": 195419.24,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492352_1",
+      "direction": "SELL",
+      "owner": "Naclerio Nicholas",
+      "role": "Director",
+      "value": 230519.52,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492352_2",
+      "direction": "SELL",
+      "owner": "Naclerio Nicholas",
+      "role": "Director",
+      "value": 575793.54,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492352_3",
+      "direction": "SELL",
+      "owner": "Naclerio Nicholas",
+      "role": "Director",
+      "value": 75017.52,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "DLB": [
@@ -28502,6 +28542,66 @@
       "value": 1347575.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_4",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 214412.8,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_5",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 421833.85,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_6",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 319600.45,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_7",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 943501.8,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_10",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 269731.8,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001470831-26-001052_12",
+      "direction": "SELL",
+      "owner": "Hallen Ed",
+      "role": "Director",
+      "value": 104841.99,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -38618,6 +38718,18 @@
       "value": 6139800.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PRVA": [
+    {
+      "id": "0001858398-26-000009_1",
+      "direction": "SELL",
+      "owner": "Mehrotra Parth",
+      "role": "Chief Executive Officer",
+      "value": 484546.65,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ]
