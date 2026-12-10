@@ -3739,6 +3739,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000525_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 372371.02,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "MTSI": [
@@ -4864,6 +4874,16 @@
       "value": 145927.35,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000524_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 310335.62,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -38319,6 +38339,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078252_0",
+      "direction": "BUY",
+      "owner": "Johl Sundip Singh",
+      "role": "EVP, Chief Financial Officer",
+      "value": 142240.9,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "LUNR": [
@@ -38562,6 +38592,30 @@
       "owner": "Wong Gregory",
       "role": "CFO",
       "value": 138766.62,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HPQ": [
+    {
+      "id": "0002043764-26-000009_2",
+      "direction": "SELL",
+      "owner": "Olson Anneliese",
+      "role": "Pres Imaging Prtng & Solutions",
+      "value": 972187.84,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UWMC": [
+    {
+      "id": "0000945621-26-001516_0",
+      "direction": "BUY",
+      "owner": "OCO Capital GP LLC",
+      "role": "10% Owner",
+      "value": 6139800.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
