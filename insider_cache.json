@@ -5265,6 +5265,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000528_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 274819.08,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -20353,6 +20363,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000211_0",
+      "direction": "SELL",
+      "owner": "Synge James",
+      "role": "Director",
+      "value": 821530.08,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "AII": [
@@ -25098,6 +25118,56 @@
       "value": 162340.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001647_0",
+      "direction": "SELL",
+      "owner": "Herzog Carolyn",
+      "role": "Chief Legal Officer",
+      "value": 840253.44,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001647_1",
+      "direction": "SELL",
+      "owner": "Herzog Carolyn",
+      "role": "Chief Legal Officer",
+      "value": 415549.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001646_0",
+      "direction": "SELL",
+      "owner": "Welihinda Navam",
+      "role": "Chief Financial Officer",
+      "value": 678467.04,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001645_0",
+      "direction": "SELL",
+      "owner": "Kulkarni Ashutosh",
+      "role": "Chief Executive Officer",
+      "value": 2212957.92,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001644_0",
+      "direction": "SELL",
+      "owner": "Bone Jane E",
+      "role": "GVP & CAO",
+      "value": 299262.4,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -34251,6 +34321,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001034413-26-000004_0",
+      "direction": "SELL",
+      "owner": "Ferrari Richard",
+      "role": "Director",
+      "value": 84738.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "AI": [
@@ -40406,6 +40486,112 @@
       "value": 603162.99,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LX": [
+    {
+      "id": "0001193125-26-493506_1",
+      "direction": "BUY",
+      "owner": "Xiao Wenjie",
+      "role": "Chief Executive Officer",
+      "value": 94762.4,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ADP": [
+    {
+      "id": "0001225208-26-009579_0",
+      "direction": "SELL",
+      "owner": "Michaud Brian L.",
+      "role": "Executive VP",
+      "value": 386052.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CGNX": [
+    {
+      "id": "0001199723-26-000010_1",
+      "direction": "SELL",
+      "owner": "SUN ANTHONY",
+      "role": "Director",
+      "value": 1251523.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PDEX": [
+    {
+      "id": "0001079973-26-001609_0",
+      "direction": "SELL",
+      "owner": "CABILLOT RAYMOND E",
+      "role": "Director",
+      "value": 216600.01,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CAL": [
+    {
+      "id": "0000014707-26-000180_1",
+      "direction": "BUY",
+      "owner": "Schmidt John W",
+      "role": "President & CEO, Caleres",
+      "value": 166189.59,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OSPN": [
+    {
+      "id": "0001383360-26-000008_0",
+      "direction": "SELL",
+      "owner": "Limongelli Victor",
+      "role": "CEO and President",
+      "value": 1319196.48,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SLRC": [
+    {
+      "id": "0001193125-26-493482_0",
+      "direction": "BUY",
+      "owner": "GROSS MICHAEL S",
+      "role": "See Remarks",
+      "value": 207994.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493482_1",
+      "direction": "BUY",
+      "owner": "GROSS MICHAEL S",
+      "role": "See Remarks",
+      "value": 207968.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WSM": [
+    {
+      "id": "0000719955-26-000252_0",
+      "direction": "SELL",
+      "owner": "Yearout Karalyn",
+      "role": "EVP CHIEF TALENT OFFICER",
+      "value": 98579.7,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
