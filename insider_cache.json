@@ -2381,6 +2381,46 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002110401-26-000019_0",
+      "direction": "SELL",
+      "owner": "ROATH LISA R",
+      "role": "Executive Officer",
+      "value": 442459.16,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001288709-26-000025_0",
+      "direction": "SELL",
+      "owner": "Cornell Brian C",
+      "role": "Executive Officer",
+      "value": 3698322.33,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001288709-26-000025_1",
+      "direction": "SELL",
+      "owner": "Cornell Brian C",
+      "role": "Executive Officer",
+      "value": 1539064.67,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001288709-26-000025_2",
+      "direction": "SELL",
+      "owner": "Cornell Brian C",
+      "role": "Executive Officer",
+      "value": 1319573.25,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "IMTX": [
@@ -13987,6 +14027,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493222_0",
+      "direction": "BUY",
+      "owner": "TSAKOS NIKOLAOS",
+      "role": "Chief Executive Officer",
+      "value": 403891.78,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "MDGL": [
@@ -16489,6 +16539,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000183_2",
+      "direction": "SELL",
+      "owner": "Baxter Ralph",
+      "role": "Director",
+      "value": 206970.26,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "TWFG": [
@@ -16870,6 +16930,16 @@
       "value": 92608.16,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000920148-26-000236_3",
+      "direction": "SELL",
+      "owner": "Summy Amy B.",
+      "role": "EVP, Chief Marketing Officer",
+      "value": 1452162.62,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -17734,6 +17804,26 @@
       "value": 75447.04,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000225_0",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 4285956.42,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000225_4",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 9476504.14,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -19828,6 +19918,16 @@
       "value": 258039.04,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493193_0",
+      "direction": "SELL",
+      "owner": "Richison Chad R.",
+      "role": "CEO and Chairman",
+      "value": 2942388.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -28917,6 +29017,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493265_0",
+      "direction": "SELL",
+      "owner": "Ranelli John",
+      "role": "Director",
+      "value": 82518.02,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "MTG": [
@@ -36441,6 +36551,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001182684-26-000030_1",
+      "direction": "BUY",
+      "owner": "SIMPSON BOB R",
+      "role": "Director",
+      "value": 762617.27,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "ASND": [
@@ -39380,6 +39500,174 @@
       "value": 1012407.24,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MANH": [
+    {
+      "id": "0001225208-26-009573_0",
+      "direction": "SELL",
+      "owner": "Richards Bruce",
+      "role": "SVP, CLO & Secretary",
+      "value": 52310.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009573_1",
+      "direction": "SELL",
+      "owner": "Richards Bruce",
+      "role": "SVP, CLO & Secretary",
+      "value": 439775.96,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009573_2",
+      "direction": "SELL",
+      "owner": "Richards Bruce",
+      "role": "SVP, CLO & Secretary",
+      "value": 652687.49,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009573_3",
+      "direction": "SELL",
+      "owner": "Richards Bruce",
+      "role": "SVP, CLO & Secretary",
+      "value": 832337.35,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WY": [
+    {
+      "id": "0001165970-26-000008_0",
+      "direction": "BUY",
+      "owner": "Lewis Sara Grootwassink",
+      "role": "Director",
+      "value": 202145.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "H": [
+    {
+      "id": "0001610669-26-000008_2",
+      "direction": "SELL",
+      "owner": "Udell David",
+      "role": "See Remarks",
+      "value": 412815.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610669-26-000008_3",
+      "direction": "SELL",
+      "owner": "Udell David",
+      "role": "See Remarks",
+      "value": 643500.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TPCS": [
+    {
+      "id": "0001104659-26-136249_0",
+      "direction": "SELL",
+      "owner": "Schenker Walter Milton",
+      "role": "Director",
+      "value": 179404.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136249_1",
+      "direction": "SELL",
+      "owner": "Schenker Walter Milton",
+      "role": "Director",
+      "value": 178849.81,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BC": [
+    {
+      "id": "0001741006-26-000009_0",
+      "direction": "SELL",
+      "owner": "FOULKES DAVID M",
+      "role": "Chief Executive Officer",
+      "value": 2596074.66,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OIG": [
+    {
+      "id": "0001628280-26-078400_0",
+      "direction": "BUY",
+      "owner": "DEUTSCH ROBERT V",
+      "role": "Director",
+      "value": 285852.15,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VERX": [
+    {
+      "id": "0002071844-26-002016_0",
+      "direction": "SELL",
+      "owner": "ITEM SECOND IRR. TRUST FBO ANNE MARIE WESTPHAL u/a of JEFFREY R. WESTPHAL dated October 5, 2001",
+      "role": "10% Owner",
+      "value": 3207683.06,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRDN": [
+    {
+      "id": "0001193125-26-493185_0",
+      "direction": "SELL",
+      "owner": "Eakins Richard",
+      "role": "Senior Vice President, Sales",
+      "value": 645538.7,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493185_1",
+      "direction": "SELL",
+      "owner": "Eakins Richard",
+      "role": "Senior Vice President, Sales",
+      "value": 275849.84,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PACB": [
+    {
+      "id": "0001299130-26-000145_0",
+      "direction": "SELL",
+      "owner": "HENRY CHRISTIAN O",
+      "role": "Director",
+      "value": 276635.64,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
