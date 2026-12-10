@@ -875,6 +875,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136133_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1324258.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136133_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 50148.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -39146,6 +39166,38 @@
       "value": 123451.71,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLF": [
+    {
+      "id": "0000764065-26-000125_0",
+      "direction": "BUY",
+      "owner": "Koci Keith",
+      "role": "EVP & President, CC Services",
+      "value": 99591.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000764065-26-000123_0",
+      "direction": "BUY",
+      "owner": "GONCALVES LOURENCO",
+      "role": "Chairman and CEO",
+      "value": 1112870.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000764065-26-000121_0",
+      "direction": "BUY",
+      "owner": "Goncalves Celso L Jr",
+      "role": "President and CFO",
+      "value": 1104040.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
