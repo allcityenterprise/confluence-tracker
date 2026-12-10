@@ -5011,6 +5011,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000526_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 137772.81,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "TMS": [
@@ -9366,6 +9376,26 @@
       "value": 652800.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001979088-26-000025_2",
+      "direction": "SELL",
+      "owner": "Kleinerman Christian",
+      "role": "EVP, Product Management",
+      "value": 815971.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001767659-26-000022_1",
+      "direction": "SELL",
+      "owner": "Briggs Teresa",
+      "role": "Director",
+      "value": 880680.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -21415,6 +21445,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001880864-26-000032_0",
+      "direction": "SELL",
+      "owner": "Hug Joshua",
+      "role": "Director",
+      "value": 136125.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001880864-26-000032_1",
+      "direction": "SELL",
+      "owner": "Hug Joshua",
+      "role": "Director",
+      "value": 134750.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "ARDT": [
@@ -29263,6 +29313,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000402_0",
+      "direction": "SELL",
+      "owner": "WONG RICHARD",
+      "role": "CFO",
+      "value": 125820.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000401_0",
+      "direction": "SELL",
+      "owner": "Bergman Artur",
+      "role": "Chief Technology Officer",
+      "value": 1137807.36,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "URGN": [
@@ -29576,6 +29646,26 @@
       "value": 206311.33,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869994-26-000004_1",
+      "direction": "SELL",
+      "owner": "Rosati Fabio",
+      "role": "Director",
+      "value": 73386.27,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001869994-26-000004_3",
+      "direction": "SELL",
+      "owner": "Rosati Fabio",
+      "role": "Director",
+      "value": 101952.17,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -40280,6 +40370,42 @@
       "value": 348674400.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ISTR": [
+    {
+      "id": "0001437749-26-039413_0",
+      "direction": "BUY",
+      "owner": "Jordan Robert Chris",
+      "role": "Director",
+      "value": 51240.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLPI": [
+    {
+      "id": "0001575965-26-000077_0",
+      "direction": "BUY",
+      "owner": "SHANKS EARL C",
+      "role": "Director",
+      "value": 257110.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CALY": [
+    {
+      "id": "0002111904-26-000004_0",
+      "direction": "SELL",
+      "owner": "Reed Timothy R.",
+      "role": "EVP, Golf R&D, Strategy & Fit",
+      "value": 603162.99,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
