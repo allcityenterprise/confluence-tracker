@@ -5941,6 +5941,36 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136022_0",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 226464.11,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136022_1",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 1415374.39,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136022_2",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 259359.05,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "HBCP": [
@@ -20825,6 +20855,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999488-26-000019_0",
+      "direction": "SELL",
+      "owner": "Sharma Pankaj",
+      "role": "Chief Business Officer",
+      "value": 125000.0,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "ARDT": [
@@ -21114,6 +21154,26 @@
       "value": 100120.39,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000513_0",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 250276.64,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000513_1",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 250352.87,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -24413,6 +24473,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001371285-26-000289_0",
+      "direction": "SELL",
+      "owner": "GALLAGHER JOHN R",
+      "role": "Chief Operating Officer",
+      "value": 156731.36,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
     }
   ],
   "BH": [
@@ -24700,6 +24770,136 @@
       "value": 2648900.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_1",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 4301736.82,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_2",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 7733170.42,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_3",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 147836.57,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_4",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 425688.54,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_5",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 392954.66,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_6",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 144139.91,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_8",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 5357858.32,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_9",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 9625720.81,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_10",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 183708.81,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_11",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 529993.35,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_12",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 488796.9,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000133_13",
+      "direction": "SELL",
+      "owner": "Davis J. E.",
+      "role": "CEO and President",
+      "value": 179831.56,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001022079-26-000132_1",
+      "direction": "SELL",
+      "owner": "Plewman Patrick",
+      "role": "SVP for Diagnostic Services",
+      "value": 1177535.26,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
   ],
@@ -28542,6 +28742,26 @@
       "value": 1405096.0,
       "date": "2026-12-09",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000496_1",
+      "direction": "SELL",
+      "owner": "Liu Curtis",
+      "role": "Chief Technology Officer",
+      "value": 51700.67,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001610717-26-000496_3",
+      "direction": "SELL",
+      "owner": "Liu Curtis",
+      "role": "Chief Technology Officer",
+      "value": 1978236.45,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
