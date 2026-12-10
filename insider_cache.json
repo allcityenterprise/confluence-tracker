@@ -1045,6 +1045,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000043_0",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 95480.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "BEKE": [
@@ -1272,6 +1282,46 @@
       "value": 247041.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001044_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 1585535.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001044_2",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 2122975.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001044_4",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 172000.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001044_7",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 829722.57,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
