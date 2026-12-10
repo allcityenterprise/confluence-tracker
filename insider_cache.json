@@ -39224,5 +39224,29 @@
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
+  ],
+  "DLX": [
+    {
+      "id": "0000027996-26-000143_1",
+      "direction": "BUY",
+      "owner": "McCarthy Barry C",
+      "role": "President & CEO",
+      "value": 59980.38,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UTGN": [
+    {
+      "id": "0000832480-26-000031_0",
+      "direction": "BUY",
+      "owner": "FIRST SOUTHERN FUNDING LLC",
+      "role": "10% Owner",
+      "value": 53072.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
   ]
 }
