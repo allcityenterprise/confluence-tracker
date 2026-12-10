@@ -39136,5 +39136,17 @@
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
+  ],
+  "OPLN": [
+    {
+      "id": "0002012179-26-000006_1",
+      "direction": "SELL",
+      "owner": "Richer Tobin P",
+      "role": "EVP Marketing & Communications",
+      "value": 123451.71,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
