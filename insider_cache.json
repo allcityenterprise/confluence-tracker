@@ -223,6 +223,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-492373_0",
+      "direction": "SELL",
+      "owner": "Russell Blake",
+      "role": "EVP, Operations",
+      "value": 583490.82,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -20982,6 +20992,26 @@
       "value": 542500.0,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001553599-26-000004_0",
+      "direction": "BUY",
+      "owner": "Flynn Karen",
+      "role": "Director",
+      "value": 116972.1,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001553599-26-000004_1",
+      "direction": "BUY",
+      "owner": "Flynn Karen",
+      "role": "Director",
+      "value": 155927.34,
+      "date": "2026-12-09",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
