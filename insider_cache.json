@@ -29389,6 +29389,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001527678-26-000010_0",
+      "direction": "SELL",
+      "owner": "SANDBROOK WILLIAM J",
+      "role": "Director",
+      "value": 1716019.35,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "PYPL": [
