@@ -28231,6 +28231,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004808_1",
+      "direction": "SELL",
+      "owner": "Solus Alternative Asset Management LP",
+      "role": "10% Owner",
+      "value": 205271.93,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004808_2",
+      "direction": "SELL",
+      "owner": "Solus Alternative Asset Management LP",
+      "role": "10% Owner",
+      "value": 78507.75,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "PANW": [
@@ -28630,6 +28650,16 @@
       "value": 134180.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001809344-26-000010_1",
+      "direction": "SELL",
+      "owner": "Ziegler Brandon",
+      "role": "EVP, CLO, CAO & Corp Secretary",
+      "value": 534067.82,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -31515,6 +31545,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001777835-26-000119_0",
+      "direction": "SELL",
+      "owner": "Becker Dietrich",
+      "role": "President",
+      "value": 896616.1,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001777835-26-000119_1",
+      "direction": "SELL",
+      "owner": "Becker Dietrich",
+      "role": "President",
+      "value": 620096.96,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "MDB": [
@@ -33397,6 +33447,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001876042-26-000328_0",
+      "direction": "SELL",
+      "owner": "Chandhok Nikhil",
+      "role": "Chief Product & Tech. Officer",
+      "value": 1098900.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "GRND": [
@@ -33574,6 +33634,36 @@
       "value": 766017.63,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001607889-26-000046_0",
+      "direction": "SELL",
+      "owner": "Taira Thomas",
+      "role": "President, Special Projects",
+      "value": 52948.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001607889-26-000046_1",
+      "direction": "SELL",
+      "owner": "Taira Thomas",
+      "role": "President, Special Projects",
+      "value": 275688.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001607889-26-000046_2",
+      "direction": "SELL",
+      "owner": "Taira Thomas",
+      "role": "President, Special Projects",
+      "value": 99987.38,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -35516,6 +35606,16 @@
       "value": 1680000.21,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493352_0",
+      "direction": "SELL",
+      "owner": "Burdick Kenneth A",
+      "role": "Director",
+      "value": 313212.4,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -37606,6 +37706,36 @@
       "value": 1239646.64,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001835458-26-000016_0",
+      "direction": "SELL",
+      "owner": "Ragosa Mark",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 232992.9,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001835458-26-000016_1",
+      "direction": "SELL",
+      "owner": "Ragosa Mark",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 202090.9,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001835458-26-000016_2",
+      "direction": "SELL",
+      "owner": "Ragosa Mark",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 50195.2,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -40062,6 +40192,92 @@
       "owner": "Martin Lynn C",
       "role": "President, NYSE Group",
       "value": 1796940.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "YOU": [
+    {
+      "id": "0001628280-26-078451_0",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 17011421.68,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078451_1",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 2059054.74,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078451_2",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 230752.15,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078451_3",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 303974.84,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078451_4",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 3183834.87,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078451_5",
+      "direction": "SELL",
+      "owner": "Seidman Becker Caryn",
+      "role": "Chief Executive Officer",
+      "value": 2451641.36,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ABT": [
+    {
+      "id": "0001620564-26-000012_1",
+      "direction": "SELL",
+      "owner": "Salvadori Daniel Gesua Sive",
+      "role": "EVP AND GROUP PRESIDENT",
+      "value": 4098220.28,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSBR": [
+    {
+      "id": "0001292814-26-005498_0",
+      "direction": "SELL",
+      "owner": "Ohtsuki Vitor",
+      "role": "Officer w/o Specific Desig",
+      "value": 348674400.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
