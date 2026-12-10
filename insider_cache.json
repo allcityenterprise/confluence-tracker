@@ -39092,5 +39092,49 @@
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
     }
+  ],
+  "SILC": [
+    {
+      "id": "0001178913-26-005638_1",
+      "direction": "SELL",
+      "owner": "Eizenman Liron",
+      "role": "President and CEO",
+      "value": 266742.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005638_3",
+      "direction": "SELL",
+      "owner": "Eizenman Liron",
+      "role": "President and CEO",
+      "value": 1026950.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SEIC": [
+    {
+      "id": "0001628280-26-078298_2",
+      "direction": "SELL",
+      "owner": "WEST ALFRED P JR",
+      "role": "10% Owner",
+      "value": 2459503.08,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078298_3",
+      "direction": "SELL",
+      "owner": "WEST ALFRED P JR",
+      "role": "10% Owner",
+      "value": 244314.18,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
   ]
 }
