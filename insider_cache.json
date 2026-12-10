@@ -39200,5 +39200,29 @@
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
+  ],
+  "PRTA": [
+    {
+      "id": "0001045463-26-000028_0",
+      "direction": "BUY",
+      "owner": "SCULLY WILLIAM P",
+      "role": "10% Owner",
+      "value": 732033.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OIS": [
+    {
+      "id": "0001249072-26-000004_0",
+      "direction": "SELL",
+      "owner": "DICKERSON LAWRENCE R",
+      "role": "Director",
+      "value": 125136.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
