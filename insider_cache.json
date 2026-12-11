@@ -41832,5 +41832,17 @@
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
+  ],
+  "MYE": [
+    {
+      "id": "0001193125-26-493901_0",
+      "direction": "SELL",
+      "owner": "LIEBAU FREDERIC JACK JR",
+      "role": "Director",
+      "value": 269389.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
