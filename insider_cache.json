@@ -965,6 +965,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136562_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1263370.5,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136562_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 106428.5,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -14976,6 +14996,16 @@
       "value": 403891.78,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494466_0",
+      "direction": "BUY",
+      "owner": "TSAKOS NIKOLAOS",
+      "role": "Chief Executive Officer",
+      "value": 73411.45,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -31233,6 +31263,76 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 798853.83,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3800615.03,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 5022082.04,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_4",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 6102888.22,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_5",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 1373428.91,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_6",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 1162995.68,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000073_7",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 70540.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "GNRC": [
@@ -32508,6 +32608,26 @@
       "value": 483675.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000090_1",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3274000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000090_3",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3279500.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -38943,6 +39063,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002127470-26-000008_3",
+      "direction": "SELL",
+      "owner": "Zeitouni Patrick Elie",
+      "role": "Chief Strategy Officer",
+      "value": 53602.02,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "TWLO": [
@@ -40535,6 +40665,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001807986-26-000015_0",
+      "direction": "SELL",
+      "owner": "Saltz Aaron",
+      "role": "CHIEF LEGAL OFFICER",
+      "value": 316846.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "HRL": [
@@ -41945,6 +42085,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001988894-26-000101_1",
+      "direction": "SELL",
+      "owner": "Haselden Stuart",
+      "role": "CEO of Arc'teryx Equipment",
+      "value": 5891469.72,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "CING": [
@@ -42208,6 +42358,182 @@
       "value": 72100.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRNC": [
+    {
+      "id": "0001768267-26-000048_0",
+      "direction": "SELL",
+      "owner": "Salinas Jennifer",
+      "role": "EVP Chief Admin Officer",
+      "value": 353924.92,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CBRL": [
+    {
+      "id": "0001895381-26-000006_0",
+      "direction": "SELL",
+      "owner": "Roberts Donna",
+      "role": "SVP, Chief HR Officer",
+      "value": 206790.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FERG": [
+    {
+      "id": "0001540018-26-000009_0",
+      "direction": "SELL",
+      "owner": "Halligan Catherine Ann",
+      "role": "Director",
+      "value": 232661.52,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ADI": [
+    {
+      "id": "0000900729-26-000023_5",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 65350.59,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_6",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 82201.62,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_7",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 77319.47,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_9",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 64099.77,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_10",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 53960.08,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_12",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 70720.43,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_13",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 79546.42,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_14",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 77836.94,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900729-26-000023_15",
+      "direction": "SELL",
+      "owner": "STATA RAY",
+      "role": "Director",
+      "value": 83086.79,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VYLR": [
+    {
+      "id": "0001225208-26-009592_0",
+      "direction": "BUY",
+      "owner": "Kalathur Rajesh",
+      "role": "Director",
+      "value": 502342.78,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WGS": [
+    {
+      "id": "0001944119-26-000039_1",
+      "direction": "SELL",
+      "owner": "Feeley Kevin",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 79352.21,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALH": [
+    {
+      "id": "0001628280-26-078625_0",
+      "direction": "SELL",
+      "owner": "BDT CAPITAL PARTNERS, LLC",
+      "role": "Director",
+      "value": 346500000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ODC": [
+    {
+      "id": "0001628280-26-078624_0",
+      "direction": "SELL",
+      "owner": "Christiansen Aaron",
+      "role": "Vice President of Operations",
+      "value": 775957.15,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
