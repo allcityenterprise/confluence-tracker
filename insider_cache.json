@@ -32189,6 +32189,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039464_0",
+      "direction": "SELL",
+      "owner": "Shaikh Erhaan",
+      "role": "SVP, Sales",
+      "value": 214127.55,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "RBA": [
@@ -42070,6 +42080,18 @@
       "value": 89950.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SF": [
+    {
+      "id": "0001193125-26-494199_0",
+      "direction": "BUY",
+      "owner": "KRUSZEWSKI RONALD J",
+      "role": "Chief Executive Officer",
+      "value": 1000000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
