@@ -4033,6 +4033,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494779_1",
+      "direction": "SELL",
+      "owner": "Grover David J.",
+      "role": "Chief Accounting Officer",
+      "value": 1190952.3,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "PFGC": [
@@ -5310,6 +5320,16 @@
       "value": 137772.81,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000531_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 183475.05,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -25673,6 +25693,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001713445-26-000132_0",
+      "direction": "SELL",
+      "owner": "Gale Mary Porter",
+      "role": "Director",
+      "value": 490000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "SEPN": [
@@ -36287,6 +36317,56 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494777_0",
+      "direction": "SELL",
+      "owner": "Marnell Richard",
+      "role": "EVP, Marketing",
+      "value": 163936.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494777_1",
+      "direction": "SELL",
+      "owner": "Marnell Richard",
+      "role": "EVP, Marketing",
+      "value": 185742.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494777_3",
+      "direction": "SELL",
+      "owner": "Marnell Richard",
+      "role": "EVP, Marketing",
+      "value": 177306.4,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494777_4",
+      "direction": "SELL",
+      "owner": "Marnell Richard",
+      "role": "EVP, Marketing",
+      "value": 135747.84,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494777_6",
+      "direction": "SELL",
+      "owner": "Marnell Richard",
+      "role": "EVP, Marketing",
+      "value": 354025.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "TPC": [
@@ -39215,6 +39295,86 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001712_10",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select II, L.P.",
+      "role": "10% Owner",
+      "value": 2587273.36,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001712_11",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select II, L.P.",
+      "role": "10% Owner",
+      "value": 8526405.06,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001712_12",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select II, L.P.",
+      "role": "10% Owner",
+      "value": 515224.83,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001712_13",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select II, L.P.",
+      "role": "10% Owner",
+      "value": 100254.62,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001711_10",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners X, L.P.",
+      "role": "10% Owner",
+      "value": 2587273.36,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001711_11",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners X, L.P.",
+      "role": "10% Owner",
+      "value": 8526405.06,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001711_12",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners X, L.P.",
+      "role": "10% Owner",
+      "value": 515224.83,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001711_13",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners X, L.P.",
+      "role": "10% Owner",
+      "value": 100254.62,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "ALLT": [
@@ -39972,6 +40132,16 @@
       "value": 229700.21,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001866222-26-000049_0",
+      "direction": "SELL",
+      "owner": "Weingarten Tomer",
+      "role": "President, CEO",
+      "value": 2764269.91,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -42103,6 +42273,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078692_0",
+      "direction": "BUY",
+      "owner": "DEUTSCH ROBERT V",
+      "role": "Director",
+      "value": 100500.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "VERX": [
@@ -43302,6 +43482,30 @@
       "owner": "Mandalam Ramkumar",
       "role": "Director",
       "value": 248003.21,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LYV": [
+    {
+      "id": "0001248251-26-000009_0",
+      "direction": "SELL",
+      "owner": "HINSON JEFFREY T.",
+      "role": "Director",
+      "value": 193480.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RVSB": [
+    {
+      "id": "0001474005-26-000004_0",
+      "direction": "SELL",
+      "owner": "NIES GERALD LEE",
+      "role": "Director",
+      "value": 94401.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
