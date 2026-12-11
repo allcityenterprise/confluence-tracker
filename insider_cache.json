@@ -159,6 +159,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001964476-26-000006_0",
+      "direction": "BUY",
+      "owner": "Riojas Jose David",
+      "role": "Director",
+      "value": 67250.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "MKSI": [
@@ -520,6 +530,16 @@
       "value": 177588.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935596-26-000037_0",
+      "direction": "BUY",
+      "owner": "DONEGAL MUTUAL INSURANCE CO",
+      "role": "10% Owner",
+      "value": 176935.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -10234,6 +10254,26 @@
       "value": 2087850.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078546_0",
+      "direction": "BUY",
+      "owner": "Vaaler Magnus",
+      "role": "Chief Financial Officer",
+      "value": 913000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078546_1",
+      "direction": "SELL",
+      "owner": "Vaaler Magnus",
+      "role": "Chief Financial Officer",
+      "value": 1680308.98,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -41874,6 +41914,30 @@
       "owner": "Berry Tonya L",
       "role": "Executive Vice President & COO",
       "value": 196000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FFBC": [
+    {
+      "id": "0000708955-26-000214_0",
+      "direction": "SELL",
+      "owner": "Harris Gregory A",
+      "role": "President, Wealth Management",
+      "value": 198188.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TROW": [
+    {
+      "id": "0002006959-26-000003_1",
+      "direction": "SELL",
+      "owner": "Husain Arif",
+      "role": "10% Owner",
+      "value": 471040.9,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
