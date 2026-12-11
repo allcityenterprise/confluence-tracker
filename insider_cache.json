@@ -1701,6 +1701,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001228393-26-000020_0",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 84861.5,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001228393-26-000020_1",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 108863.25,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "NXG": [
@@ -19864,6 +19884,16 @@
       "value": 98098.0,
       "date": "2026-11-25",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494344_0",
+      "direction": "BUY",
+      "owner": "McDougal Rubin J",
+      "role": "Director",
+      "value": 51120.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -42089,6 +42119,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039488_0",
+      "direction": "BUY",
+      "owner": "MELBYE SCOTT",
+      "role": "EXECUTIVE VICE PRESIDENT",
+      "value": 75255.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "QCRH": [
@@ -42120,6 +42160,30 @@
       "owner": "KRUSZEWSKI RONALD J",
       "role": "Chief Executive Officer",
       "value": 1000000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TG": [
+    {
+      "id": "0001628280-26-078596_0",
+      "direction": "BUY",
+      "owner": "PRATT GREGORY A",
+      "role": "Director",
+      "value": 108800.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TFSL": [
+    {
+      "id": "0001757689-26-000004_1",
+      "direction": "SELL",
+      "owner": "Williams Ashley H",
+      "role": "Director",
+      "value": 124355.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
