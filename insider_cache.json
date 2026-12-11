@@ -4367,6 +4367,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493681_0",
+      "direction": "SELL",
+      "owner": "THOMA BRAVO CO-INVEST OPPORTUNITIES XV-3, L.P.",
+      "role": "10% Owner",
+      "value": 636396601.22,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493680_0",
+      "direction": "SELL",
+      "owner": "THOMA BRAVO UGP, LLC",
+      "role": "10% Owner",
+      "value": 636396601.22,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "CSCO": [
@@ -13782,6 +13802,26 @@
       "value": 602418.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008421_1",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 558410.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008421_2",
+      "direction": "BUY",
+      "owner": "Casdin Partners Master Fund, L.P.",
+      "role": "Director",
+      "value": 271343.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -40241,6 +40281,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019126_1",
+      "direction": "SELL",
+      "owner": "Arcline Double Eagle Master Fund-A LP",
+      "role": "Director",
+      "value": 793178672.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019126_2",
+      "direction": "SELL",
+      "owner": "Arcline Double Eagle Master Fund-A LP",
+      "role": "Director",
+      "value": 192999957.54,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "ANNX": [
@@ -41674,6 +41734,50 @@
       "value": 1838922.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CING": [
+    {
+      "id": "0001493152-26-056275_0",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 86804.04,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056275_1",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 85552.09,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056275_2",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 82971.9,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VIPS": [
+    {
+      "id": "0002114343-26-000004_0",
+      "direction": "SELL",
+      "owner": "Wang Yuhua",
+      "role": "Chief Financial Officer",
+      "value": 157157.68,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
