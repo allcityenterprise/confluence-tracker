@@ -13673,6 +13673,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078491_0",
+      "direction": "BUY",
+      "owner": "Kalnin Christopher P",
+      "role": "Chief Executive Officer",
+      "value": 501108.36,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078489_0",
+      "direction": "BUY",
+      "owner": "MILLER CHARLES C III",
+      "role": "Director",
+      "value": 582215.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "IBIO": [
@@ -21834,6 +21854,16 @@
       "value": 250352.87,
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000515_0",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 9838374.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ],
@@ -38571,6 +38601,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001701_20",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select, L.P.",
+      "role": "10% Owner",
+      "value": 158867.28,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001699_20",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners IX, L.P.",
+      "role": "10% Owner",
+      "value": 158867.28,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "AAON": [
@@ -40976,6 +41026,48 @@
       "value": 498269.88,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UTI": [
+    {
+      "id": "0001193125-26-493596_0",
+      "direction": "BUY",
+      "owner": "Coliseum Capital Management, LLC",
+      "role": "Director",
+      "value": 726873.8,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493596_1",
+      "direction": "BUY",
+      "owner": "Coliseum Capital Management, LLC",
+      "role": "Director",
+      "value": 4352820.7,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493596_2",
+      "direction": "BUY",
+      "owner": "Coliseum Capital Management, LLC",
+      "role": "Director",
+      "value": 10951209.24,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493596_3",
+      "direction": "BUY",
+      "owner": "Coliseum Capital Management, LLC",
+      "role": "Director",
+      "value": 16487177.96,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
