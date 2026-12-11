@@ -25567,6 +25567,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213272-26-000034_0",
+      "direction": "SELL",
+      "owner": "Bodensteiner Lisa",
+      "role": "See Remarks",
+      "value": 1779208.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001984784-26-000041_0",
+      "direction": "SELL",
+      "owner": "Gupta Vikram",
+      "role": "See Remarks",
+      "value": 870129.7,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "MOBI": [
@@ -41228,6 +41248,18 @@
       "value": 16487177.96,
       "date": "2026-12-10",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HPE": [
+    {
+      "id": "0001656326-26-000008_2",
+      "direction": "SELL",
+      "owner": "MYERS MARIE",
+      "role": "EVP & CFO",
+      "value": 3127373.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
   ]
