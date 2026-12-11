@@ -22231,6 +22231,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000863110-26-000126_0",
+      "direction": "SELL",
+      "owner": "TAYLOR DIAN C",
+      "role": "Director",
+      "value": 63520.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "QTRX": [
