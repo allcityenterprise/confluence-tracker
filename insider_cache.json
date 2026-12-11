@@ -4155,6 +4155,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001907705-26-000023_0",
+      "direction": "SELL",
+      "owner": "Feldman Assaf",
+      "role": "Chief Strategy Officer - Tech",
+      "value": 4031684.92,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001907705-26-000023_1",
+      "direction": "SELL",
+      "owner": "Feldman Assaf",
+      "role": "Chief Strategy Officer - Tech",
+      "value": 4181422.01,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "CAR": [
@@ -4616,6 +4636,16 @@
       "value": 349965.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019171_0",
+      "direction": "SELL",
+      "owner": "Wenger Howard",
+      "role": "President",
+      "value": 1476714.1,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -6849,6 +6879,16 @@
       "role": "Director",
       "value": 259359.05,
       "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002064832-26-000375_0",
+      "direction": "SELL",
+      "owner": "Doherty John N.",
+      "role": "EVP, CFO",
+      "value": 691884.7,
+      "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
@@ -29597,6 +29637,36 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078657_0",
+      "direction": "SELL",
+      "owner": "Patel Chintu",
+      "role": "Co-CEO",
+      "value": 30936247.88,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078654_0",
+      "direction": "SELL",
+      "owner": "Patel Chirag K.",
+      "role": "President & Co-CEO",
+      "value": 31046511.6,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078654_1",
+      "direction": "SELL",
+      "owner": "Patel Chirag K.",
+      "role": "President & Co-CEO",
+      "value": 4857240.52,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "CVLT": [
@@ -30494,6 +30564,16 @@
       "value": 100725.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000102_0",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 99225.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -39787,6 +39867,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078652_0",
+      "direction": "SELL",
+      "owner": "Lynch Alissa Hsu",
+      "role": "Director",
+      "value": 100980.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "DLTR": [
@@ -41745,6 +41835,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494503_0",
+      "direction": "SELL",
+      "owner": "Foley Douglas",
+      "role": "SVP, HR & Administration",
+      "value": 292858.72,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "YOU": [
@@ -42534,6 +42634,120 @@
       "value": 775957.15,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BV": [
+    {
+      "id": "0001193125-26-494589_0",
+      "direction": "SELL",
+      "owner": "Gottsegen Jonathan Mark",
+      "role": "EVP, CLO & Corporate Secretary",
+      "value": 393600.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-047843_0",
+      "direction": "SELL",
+      "owner": "KKR Group Partnership L.P.",
+      "role": "10% Owner",
+      "value": 194444100.69,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-047840_0",
+      "direction": "SELL",
+      "owner": "KKR BrightView Aggregator L.P.",
+      "role": "10% Owner",
+      "value": 194444100.69,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DT": [
+    {
+      "id": "0001775679-26-000023_0",
+      "direction": "SELL",
+      "owner": "Campbell Lisa M",
+      "role": "Director",
+      "value": 146040.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CASK": [
+    {
+      "id": "0001140361-26-047851_0",
+      "direction": "SELL",
+      "owner": "Lux Catherine N.",
+      "role": "10% Owner",
+      "value": 233123.97,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACGL": [
+    {
+      "id": "0001227095-26-000008_1",
+      "direction": "SELL",
+      "owner": "PETRILLO LOUIS T",
+      "role": "Officer of Subsidiary",
+      "value": 1753467.14,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GAIIX": [
+    {
+      "id": "0000900199-26-000003_1",
+      "direction": "BUY",
+      "owner": "GLADSTONE DAVID",
+      "role": "Chief Executive Officer",
+      "value": 273467.21,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900199-26-000003_2",
+      "direction": "BUY",
+      "owner": "GLADSTONE DAVID",
+      "role": "Chief Executive Officer",
+      "value": 115057.12,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LND": [
+    {
+      "id": "0002119764-26-000051_1",
+      "direction": "BUY",
+      "owner": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "value": 50278.72,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SARO": [
+    {
+      "id": "0001493152-26-056429_0",
+      "direction": "SELL",
+      "owner": "Carlyle Group Inc.",
+      "role": "10% Owner",
+      "value": 452454355.67,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
