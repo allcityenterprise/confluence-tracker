@@ -41942,5 +41942,39 @@
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
+  ],
+  "ZGN": [
+    {
+      "id": "0002022341-26-000006_1",
+      "direction": "SELL",
+      "owner": "Gavazza Lelio",
+      "role": "CEO of TOM FORD FASHION",
+      "value": 1793948.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002022341-26-000006_2",
+      "direction": "SELL",
+      "owner": "Gavazza Lelio",
+      "role": "CEO of TOM FORD FASHION",
+      "value": 195148.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "USCB": [
+    {
+      "id": "0001437749-26-039448_0",
+      "direction": "BUY",
+      "owner": "RODRIGUEZ RAMON A",
+      "role": "Director",
+      "value": 54570.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
