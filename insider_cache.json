@@ -6401,6 +6401,76 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_0",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 2329810.64,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_1",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 1304522.39,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_2",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 643827.12,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_3",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 471160.98,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_4",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 736838.97,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_5",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 93094.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136349_6",
+      "direction": "SELL",
+      "owner": "Zatlyn Michelle",
+      "role": "President and Board Co-Chair",
+      "value": 146898.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "WEX": [
@@ -39023,6 +39093,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001608511-26-000026_0",
+      "direction": "SELL",
+      "owner": "TOMASELLO ROBIN",
+      "role": "Chief Accounting Officer",
+      "value": 229700.21,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "ATI": [
@@ -41582,6 +41662,18 @@
       "value": 355330.8,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AS": [
+    {
+      "id": "0001988894-26-000100_0",
+      "direction": "SELL",
+      "owner": "Chen Wen-Chang (Victor)",
+      "role": "Chief Strategy Officer",
+      "value": 1838922.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
