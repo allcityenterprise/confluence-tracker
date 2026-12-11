@@ -41820,5 +41820,17 @@
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
     }
+  ],
+  "GE": [
+    {
+      "id": "0001205247-26-000012_0",
+      "direction": "SELL",
+      "owner": "CULP H LAWRENCE JR",
+      "role": "Chairman and CEO",
+      "value": 3519306.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
   ]
 }
