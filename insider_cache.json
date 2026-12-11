@@ -41844,5 +41844,29 @@
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
+  ],
+  "YPF": [
+    {
+      "id": "0001292814-26-005520_0",
+      "direction": "BUY",
+      "owner": "Marin Horacio Daniel",
+      "role": "Board Chairman and CEO",
+      "value": 90825.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CMS": [
+    {
+      "id": "0001910076-26-000010_0",
+      "direction": "SELL",
+      "owner": "Berry Tonya L",
+      "role": "Executive Vice President & COO",
+      "value": 196000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
   ]
 }
