@@ -42039,6 +42039,38 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039461_0",
+      "direction": "BUY",
+      "owner": "Man Josephine",
+      "role": "Chief Financial Officer",
+      "value": 52000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QCRH": [
+    {
+      "id": "0000906465-26-000069_1",
+      "direction": "BUY",
+      "owner": "Griesemer John F",
+      "role": "Director",
+      "value": 81958.5,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906465-26-000069_2",
+      "direction": "BUY",
+      "owner": "Griesemer John F",
+      "role": "Director",
+      "value": 89950.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ]
 }
