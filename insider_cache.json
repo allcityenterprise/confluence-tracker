@@ -561,6 +561,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001478360-26-000002_1",
+      "direction": "SELL",
+      "owner": "KRAFT KEVIN MICHAEL SR",
+      "role": "Director",
+      "value": 76556.7,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "BFH": [
@@ -10694,6 +10704,26 @@
       "value": 187500.0,
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078587_0",
+      "direction": "BUY",
+      "owner": "Cumming John D.",
+      "role": "Director",
+      "value": 197827.3,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078586_0",
+      "direction": "BUY",
+      "owner": "STEINBERG JOSEPH S",
+      "role": "Director",
+      "value": 197834.78,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
