@@ -22009,6 +22009,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-26",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002123122-26-000005_0",
+      "direction": "BUY",
+      "owner": "Ndlovu July",
+      "role": "Director",
+      "value": 104005.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "LENZ": [
@@ -42006,6 +42016,18 @@
       "value": 95310.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UEC": [
+    {
+      "id": "0001437749-26-039456_0",
+      "direction": "BUY",
+      "owner": "Adnani Amir",
+      "role": "President and CEO",
+      "value": 125000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
