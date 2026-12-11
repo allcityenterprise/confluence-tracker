@@ -3845,6 +3845,136 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 167911.09,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 89848.01,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 216540.05,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 515708.62,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 51796.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 437765.13,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000053_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 276500.11,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 77898.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 52996.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_3",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 352781.7,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_4",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 65544.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_5",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 169908.34,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000038_6",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 215106.15,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -17037,6 +17167,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001045434-26-000015_0",
+      "direction": "BUY",
+      "owner": "DIXON DONALD R",
+      "role": "Director",
+      "value": 373995.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
     }
   ],
   "TLN": [
@@ -22625,6 +22765,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000520_0",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 11000055.97,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "TYL": [
@@ -22791,6 +22941,36 @@
       "role": "Director",
       "value": 75017.52,
       "date": "2026-12-09",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001709_2",
+      "direction": "SELL",
+      "owner": "Qiming Corporate GP VI, Ltd.",
+      "role": "10% Owner",
+      "value": 293527.92,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001709_4",
+      "direction": "SELL",
+      "owner": "Qiming Corporate GP VI, Ltd.",
+      "role": "10% Owner",
+      "value": 68462.56,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001709_6",
+      "direction": "SELL",
+      "owner": "Qiming Corporate GP VI, Ltd.",
+      "role": "10% Owner",
+      "value": 82015.6,
+      "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
@@ -35195,6 +35375,46 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700537-26-000030_1",
+      "direction": "SELL",
+      "owner": "HUSTON BENJAMIN E.",
+      "role": "Chief Operating Officer",
+      "value": 6530877.6,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700537-26-000030_2",
+      "direction": "SELL",
+      "owner": "HUSTON BENJAMIN E.",
+      "role": "Chief Operating Officer",
+      "value": 577542.24,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700537-26-000030_3",
+      "direction": "SELL",
+      "owner": "HUSTON BENJAMIN E.",
+      "role": "Chief Operating Officer",
+      "value": 872754.32,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700537-26-000030_4",
+      "direction": "SELL",
+      "owner": "HUSTON BENJAMIN E.",
+      "role": "Chief Operating Officer",
+      "value": 209393.88,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "CAI": [
@@ -36059,6 +36279,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000077543-26-000236_0",
+      "direction": "SELL",
+      "owner": "TUTOR RONALD N",
+      "role": "Director",
+      "value": 4255618.08,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000077543-26-000236_1",
+      "direction": "SELL",
+      "owner": "TUTOR RONALD N",
+      "role": "Director",
+      "value": 72843.68,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "NN": [
@@ -36149,6 +36389,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494635_1",
+      "direction": "SELL",
+      "owner": "Crystal Adam",
+      "role": "President, R&D",
+      "value": 240000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494618_0",
+      "direction": "SELL",
+      "owner": "Ketchum John B",
+      "role": "Director",
+      "value": 113550.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "STEP": [
@@ -36170,6 +36430,16 @@
       "value": 2258430.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001822443-26-000005_0",
+      "direction": "SELL",
+      "owner": "Brem Monte M",
+      "role": "Director",
+      "value": 2225500.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -38387,6 +38657,56 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494665_1",
+      "direction": "SELL",
+      "owner": "Karlin Daniel",
+      "role": "Chief Medical Officer",
+      "value": 1100157.68,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494665_3",
+      "direction": "SELL",
+      "owner": "Karlin Daniel",
+      "role": "Chief Medical Officer",
+      "value": 1064684.43,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494663_1",
+      "direction": "SELL",
+      "owner": "Barrow Robert",
+      "role": "Chief Executive Officer",
+      "value": 1040571.42,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494663_3",
+      "direction": "SELL",
+      "owner": "Barrow Robert",
+      "role": "Chief Executive Officer",
+      "value": 2008588.24,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494663_5",
+      "direction": "SELL",
+      "owner": "Barrow Robert",
+      "role": "Chief Executive Officer",
+      "value": 1802655.84,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "DNLI": [
@@ -39254,6 +39574,16 @@
       "value": 71975.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039531_0",
+      "direction": "BUY",
+      "owner": "Oblak Steve",
+      "role": "Director",
+      "value": 70780.5,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -40860,6 +41190,36 @@
       "value": 56947.08,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001588670-26-000018_1",
+      "direction": "SELL",
+      "owner": "Kress Colette",
+      "role": "EVP & Chief Financial Officer",
+      "value": 112656.43,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001588670-26-000018_2",
+      "direction": "SELL",
+      "owner": "Kress Colette",
+      "role": "EVP & Chief Financial Officer",
+      "value": 749329.42,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001588670-26-000018_3",
+      "direction": "SELL",
+      "owner": "Kress Colette",
+      "role": "EVP & Chief Financial Officer",
+      "value": 118919.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -42746,6 +43106,54 @@
       "owner": "Carlyle Group Inc.",
       "role": "10% Owner",
       "value": 452454355.67,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OPRT": [
+    {
+      "id": "0001538716-26-000133_1",
+      "direction": "SELL",
+      "owner": "Schueller Joseph Andrew",
+      "role": "SVP-Controller, CAO",
+      "value": 50414.37,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TDOC": [
+    {
+      "id": "0001347535-26-000015_2",
+      "direction": "SELL",
+      "owner": "DIVITA CHARLES III",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 135636.67,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRAI": [
+    {
+      "id": "0001701764-26-000052_1",
+      "direction": "SELL",
+      "owner": "Yellin Jonathan D",
+      "role": "EVP AND GENERAL COUNSEL",
+      "value": 448467.79,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SFM": [
+    {
+      "id": "0001747971-26-000010_0",
+      "direction": "SELL",
+      "owner": "McGlinchey David",
+      "role": "Chief Development Officer",
+      "value": 301663.2,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
