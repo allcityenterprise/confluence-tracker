@@ -251,16 +251,18 @@ def scrape_house_clerk_ptrs():
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
                         continue
-                    # Start strictly at the ticker line (no idx - 1) so prior row's S/P never bleeds in
-                    row_text = " ".join(lines[idx:min(len(lines), idx + 7)])
-                    after_ticker = re.sub(r"^.*?\([A-Z]{1,5}\)", "", row_text, count=1).upper()
 
-                    min_val, amount_label = parse_dollar_min(after_ticker)
+                    # Include the full current line (in case P/S sits left of ticker) + forward lines
+                    row_block = " ".join(lines[idx:min(len(lines), idx + 7)]).upper()
+                    # Strip the ticker parentheses itself so single-letter tickers like (P) or (S) don't self-match
+                    cleaned_block = re.sub(r"\([A-Z]{1,5}\)", " ", row_block)
+
+                    min_val, amount_label = parse_dollar_min(cleaned_block)
                     if min_val < TRUMP_CONGRESS_MIN:
                         continue
 
-                    buy_match = re.search(r"(?:\bP\b|\bP\s*\(PARTIAL\)|\bPURCHASE\b)", after_ticker)
-                    sell_match = re.search(r"(?:\bS\b|\bS\s*\(PARTIAL\)|\bSALE\b)", after_ticker)
+                    buy_match = re.search(r"(?:\bP\b|\bP\s*\(PARTIAL\)|\bPURCHASE\b)", cleaned_block)
+                    sell_match = re.search(r"(?:\bS\b|\bS\s*\(PARTIAL\)|\bSALE\b)", cleaned_block)
                     if not buy_match and not sell_match:
                         continue
 
@@ -480,7 +482,6 @@ def save_insider_cache(cache_dict):
         print(f"[Insider Cache Save] Error: {e}")
 
 def parse_form4_xml_bytes(xml_bytes, fallback_date, accession_key, cache_dict):
-    """Parses raw SEC Form 4 XML (namespace-stripped) and records >= $50K P/S trades into persistent 45-day cache."""
     try:
         root = strip_xml_namespaces(ET.fromstring(xml_bytes))
     except Exception:
@@ -535,10 +536,6 @@ def parse_form4_xml_bytes(xml_bytes, fallback_date, accession_key, cache_dict):
     return added
 
 def ingest_sec_form4_stream(cache_dict):
-    """
-    Fetches up to 200 recent Issuer Form 4 filings directly from SEC EDGAR Atom feed,
-    extracting CIK & accession number directly from the link to download XML in 1 hop.
-    """
     parsed_trades = 0
     for start_offset in (0, 100):
         rss_url = (
@@ -606,10 +603,6 @@ def ingest_sec_form4_stream(cache_dict):
     return parsed_trades
 
 def backfill_sec_daily_form4_index(cache_dict):
-    """
-    If insider_cache.json has sparse coverage (< 25 tickers), scans the most recent SEC EDGAR
-    daily master form.idx files so the 45-day insider database populates immediately.
-    """
     now = datetime.datetime.now(datetime.timezone.utc)
     checked_days = 0
     for day_back in range(0, 10):
@@ -743,10 +736,6 @@ def ingest_openinsider_into_cache(cache_dict):
         time.sleep(1.5)
 
 def scrape_openinsider():
-    """
-    Maintains a persistent 45-day insider ledger (insider_cache.json) fed by both
-    SEC EDGAR Form 4 XMLs and OpenInsider so Pillar 2 retains the full 45-day window across sweeps.
-    """
     cache_dict = load_insider_cache()
 
     pruned_cache = {}
