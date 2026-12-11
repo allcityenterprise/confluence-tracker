@@ -17407,6 +17407,36 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000080_0",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 87788.96,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000080_1",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 87096.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001183010-26-000080_2",
+      "direction": "BUY",
+      "owner": "Hoffmann David Henry",
+      "role": "Director",
+      "value": 85827.84,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "DELL": [
@@ -21704,6 +21734,26 @@
       "value": 491318.85,
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780854-26-000011_3",
+      "direction": "SELL",
+      "owner": "BENZENO SHARON",
+      "role": "Chief Commercial Ofc Imm Med",
+      "value": 2138945.95,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780854-26-000011_4",
+      "direction": "SELL",
+      "owner": "BENZENO SHARON",
+      "role": "Chief Commercial Ofc Imm Med",
+      "value": 80428.48,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ],
@@ -38899,6 +38949,36 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001679049-26-000183_0",
+      "direction": "SELL",
+      "owner": "Solon Derek G.",
+      "role": "Senior Vice President",
+      "value": 593583.74,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001679049-26-000181_0",
+      "direction": "SELL",
+      "owner": "Nugent William F.",
+      "role": "Senior Vice President",
+      "value": 518354.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001679049-26-000179_0",
+      "direction": "SELL",
+      "owner": "Pribor Jeffrey",
+      "role": "SVP & CFO",
+      "value": 1037059.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "FWONK": [
@@ -41641,6 +41721,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001856906-26-000098_1",
+      "direction": "SELL",
+      "owner": "Remer Eric Richard",
+      "role": "Director",
+      "value": 80618.51,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "DG": [
@@ -43154,6 +43244,64 @@
       "owner": "McGlinchey David",
       "role": "Chief Development Officer",
       "value": 301663.2,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACAD": [
+    {
+      "id": "0001996325-26-000003_1",
+      "direction": "SELL",
+      "owner": "Garner Thomas",
+      "role": "EVP, Chief Commercial Officer",
+      "value": 210154.99,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NKLR": [
+    {
+      "id": "0001213900-26-129023_0",
+      "direction": "BUY",
+      "owner": "Petruzzi Alessandro",
+      "role": "Chief Executive Officer",
+      "value": 151946.17,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-129023_1",
+      "direction": "BUY",
+      "owner": "Petruzzi Alessandro",
+      "role": "Chief Executive Officer",
+      "value": 588637.2,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AX": [
+    {
+      "id": "0001529312-26-000007_0",
+      "direction": "SELL",
+      "owner": "Argalas James S",
+      "role": "Director",
+      "value": 172614.58,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CYRX": [
+    {
+      "id": "0001104659-26-136613_1",
+      "direction": "SELL",
+      "owner": "Mandalam Ramkumar",
+      "role": "Director",
+      "value": 248003.21,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
