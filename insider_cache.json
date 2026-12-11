@@ -4119,6 +4119,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000529_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1429189.5,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "MTSI": [
@@ -20087,6 +20097,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-047716_0",
+      "direction": "SELL",
+      "owner": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "value": 840187.26,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "PAYC": [
@@ -25169,6 +25189,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001649_0",
+      "direction": "SELL",
+      "owner": "Banon Shay",
+      "role": "Chief Technology Officer",
+      "value": 497909.28,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001123292-26-001648_0",
+      "direction": "SELL",
+      "owner": "Dodds Mark Eugene",
+      "role": "Chief Revenue Officer",
+      "value": 730066.88,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "WDC": [
@@ -29095,6 +29135,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001366050-26-000017_15",
+      "direction": "SELL",
+      "owner": "Mhatre Ravi",
+      "role": "Director",
+      "value": 361655.28,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "XPO": [
@@ -31061,6 +31111,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005275_1",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 8905822.63,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005275_2",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 6533627.89,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "DRS": [
@@ -31640,6 +31710,286 @@
       "value": 3532343.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_0",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 2925452.88,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_1",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 6863954.74,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_2",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 6615637.57,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_3",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 4568281.74,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_4",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 6799842.5,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_5",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 11332566.63,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_6",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 25568404.26,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_7",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 2621783.86,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_8",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 2318745.75,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_9",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 365932.05,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_10",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 4825108.72,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_11",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 7833755.81,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_12",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 22687934.1,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_13",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 5504180.0,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_14",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 8324576.26,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_15",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 1185639.21,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_16",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 1818417.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_17",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 5058281.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_18",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 7769687.27,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_19",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 7862817.56,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_20",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 2729552.4,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_21",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 4050211.37,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_22",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 11641758.94,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_23",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 16962248.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_24",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 5128157.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_25",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 2883460.32,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_26",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 3453719.04,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000908834-26-000601_27",
+      "direction": "SELL",
+      "owner": "Barrocas Mark",
+      "role": "Chief Executive Officer",
+      "value": 181518.02,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -40590,6 +40940,40 @@
       "owner": "Yearout Karalyn",
       "role": "EVP CHIEF TALENT OFFICER",
       "value": 98579.7,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TCPC": [
+    {
+      "id": "0001510281-26-000530_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1364046.3,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MELI": [
+    {
+      "id": "0001628280-26-078478_0",
+      "direction": "BUY",
+      "owner": "Sanders Richard A",
+      "role": "Director",
+      "value": 4529581.6,
+      "date": "2026-12-10",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078478_1",
+      "direction": "BUY",
+      "owner": "Sanders Richard A",
+      "role": "Director",
+      "value": 498269.88,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
