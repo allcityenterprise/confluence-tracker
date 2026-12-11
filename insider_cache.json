@@ -1159,6 +1159,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136384_0",
+      "direction": "BUY",
+      "owner": "Shen Ziyu",
+      "role": "Chief Executive Officer",
+      "value": 517872.08,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "TSM": [
@@ -26426,6 +26436,26 @@
       "value": 75849.31,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493814_0",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 76464.97,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-493814_1",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 76772.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
