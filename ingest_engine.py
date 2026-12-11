@@ -236,7 +236,7 @@ def scrape_house_clerk_ptrs():
                 recent_ptrs.append((dt, f"{first} {last}".strip(), doc_id, filing_date))
 
         recent_ptrs.sort(key=lambda x: x[0], reverse=True)
-        for _, rep_name, doc_id, f_date in recent_ptrs[:140]:
+        for _, rep_name, doc_id, f_date in recent_ptrs[:160]:
             pdf_url = f"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{current_year}/{doc_id}.pdf"
             try:
                 pr = requests.get(pdf_url, headers=HEADERS, timeout=10)
@@ -251,19 +251,26 @@ def scrape_house_clerk_ptrs():
                     ticker_matches = re.findall(r"\(([A-Z]{1,5})\)", line)
                     if not ticker_matches:
                         continue
-                    window_text = " ".join(lines[max(0, idx - 1):min(len(lines), idx + 8)])
-                    upper_win = window_text.upper()
+                    # Start strictly at the ticker line (no idx - 1) so prior row's S/P never bleeds in
+                    row_text = " ".join(lines[idx:min(len(lines), idx + 7)])
+                    after_ticker = re.sub(r"^.*?\([A-Z]{1,5}\)", "", row_text, count=1).upper()
 
-                    min_val, amount_label = parse_dollar_min(window_text)
+                    min_val, amount_label = parse_dollar_min(after_ticker)
                     if min_val < TRUMP_CONGRESS_MIN:
                         continue
 
-                    is_buy = bool(re.search(r"(?:\bP\b|\bPURCHASE\b)", upper_win))
-                    is_sell = bool(re.search(r"(?:\bS\b|\bSALE\b|\bS\s*\(PARTIAL\))", upper_win))
-                    if not is_buy and not is_sell:
+                    buy_match = re.search(r"(?:\bP\b|\bP\s*\(PARTIAL\)|\bPURCHASE\b)", after_ticker)
+                    sell_match = re.search(r"(?:\bS\b|\bS\s*\(PARTIAL\)|\bSALE\b)", after_ticker)
+                    if not buy_match and not sell_match:
                         continue
 
-                    direction = "BUY" if is_buy and not is_sell else "SELL"
+                    if buy_match and sell_match:
+                        direction = "BUY" if buy_match.start() < sell_match.start() else "SELL"
+                    elif buy_match:
+                        direction = "BUY"
+                    else:
+                        direction = "SELL"
+
                     for sym in ticker_matches:
                         if sym in NON_TICKERS or len(sym) < 2:
                             continue
@@ -529,8 +536,8 @@ def parse_form4_xml_bytes(xml_bytes, fallback_date, accession_key, cache_dict):
 
 def ingest_sec_form4_stream(cache_dict):
     """
-    Fetches up to 240 recent Issuer Form 4 filings directly from SEC EDGAR Atom feed,
-    extracting CIK & accession number directly from the link/id to download XML in 1 hop.
+    Fetches up to 200 recent Issuer Form 4 filings directly from SEC EDGAR Atom feed,
+    extracting CIK & accession number directly from the link to download XML in 1 hop.
     """
     parsed_trades = 0
     for start_offset in (0, 100):
@@ -555,14 +562,11 @@ def ingest_sec_form4_stream(cache_dict):
 
                 link_el = entry.find("link")
                 href = link_el.get("href", "") if link_el else ""
-                # Extract CIK and Accession Number directly from SEC index URL:
-                # e.g. https://www.sec.gov/Archives/edgar/data/123456/000123456726000123/0001234567-26-000123-index.htm
                 m = re.search(r"/Archives/edgar/data/(\d+)/(\d+)/([\d-]+)-index\.htm", href)
                 if not m:
                     continue
                 cik_int, acc_nodash, acc_dashed = m.group(1), m.group(2), m.group(3)
 
-                # Skip if we already processed this exact accession number on an earlier 30-min run
                 if any(
                     any(t.get("id", "").startswith(acc_dashed) for t in trades)
                     for trades in cache_dict.values()
@@ -630,7 +634,6 @@ def backfill_sec_daily_form4_index(cache_dict):
                     if m_path:
                         form4_paths.append(m_path.group(1))
 
-            # Sample evenly across the day's Form 4 filings (up to 90 per trading day)
             step = max(1, len(form4_paths) // 90)
             for rel_path in form4_paths[::step][:90]:
                 acc_m = re.search(r"/([\d-]+)\.txt$", rel_path)
@@ -742,11 +745,10 @@ def ingest_openinsider_into_cache(cache_dict):
 def scrape_openinsider():
     """
     Maintains a persistent 45-day insider ledger (insider_cache.json) fed by both
-    SEC EDGAR Form 4 XMLs and OpenInsider so Pillar 2 NEVER resets to neutral between sweeps.
+    SEC EDGAR Form 4 XMLs and OpenInsider so Pillar 2 retains the full 45-day window across sweeps.
     """
     cache_dict = load_insider_cache()
 
-    # 1. Prune trades older than LOOKBACK_DAYS (45 days)
     pruned_cache = {}
     for sym, trades in cache_dict.items():
         valid_trades = [t for t in trades if within_window(t.get("date", ""))]
@@ -754,17 +756,14 @@ def scrape_openinsider():
             pruned_cache[sym] = valid_trades
     cache_dict = pruned_cache
 
-    # 2. Ingest fresh filings from OpenInsider + SEC EDGAR real-time Form 4 Atom feed
     ingest_openinsider_into_cache(cache_dict)
     new_sec_trades = ingest_sec_form4_stream(cache_dict)
 
-    # 3. Backfill from SEC daily master index if cache has fewer than 25 active tickers
     if len(cache_dict) < 25:
         backfill_sec_daily_form4_index(cache_dict)
 
     save_insider_cache(cache_dict)
 
-    # 4. Compile Market Radar (>= $100K cluster or >= $250K executive block) & Trump Radar (>= $50K)
     market_results = {}
     trump_results = {}
 
@@ -781,7 +780,6 @@ def scrape_openinsider():
         latest_dt = max(t["date"] for t in chosen)
         action_lbl = "P - Purchase" if direction == "BUY" else "S - Sale"
 
-        # Trump Radar: >= $50,000 single or cluster open-market Form 4
         if total_dollars >= TRUMP_INSIDER_MIN:
             trump_results[sym] = {
                 "signal": direction,
@@ -789,7 +787,6 @@ def scrape_openinsider():
                 "proof": f"SEC Form 4 / Insider Ledger (>= $50K) | Filing: {latest_dt}"
             }
 
-        # Market Radar: >= $100K multi-insider cluster (2+ insiders) OR >= $250K single executive block
         if (len(unique_owners) >= 2 and total_dollars >= MKT_INSIDER_CLUSTER_MIN) or total_dollars >= 250000:
             grp_tag = f"{len(unique_owners)} insiders" if len(unique_owners) >= 2 else unique_owners[0]
             market_results[sym] = {
