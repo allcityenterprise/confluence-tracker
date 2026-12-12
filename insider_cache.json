@@ -10169,6 +10169,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136632_0",
+      "direction": "SELL",
+      "owner": "SCHEINBERG DAVID A",
+      "role": "Director",
+      "value": 87000.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "PUBM": [
@@ -23756,6 +23766,26 @@
       "value": 3503296.02,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001645551-26-000005_0",
+      "direction": "SELL",
+      "owner": "Yang Mandy",
+      "role": "EVP, Chief Financial Officer",
+      "value": 85789.26,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001645551-26-000005_1",
+      "direction": "SELL",
+      "owner": "Yang Mandy",
+      "role": "EVP, Chief Financial Officer",
+      "value": 100558.48,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -39409,6 +39439,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001658843-26-000018_0",
+      "direction": "SELL",
+      "owner": "Moradi David",
+      "role": "EXECUTIVE CHAIRMAN AND CPO",
+      "value": 3290975.1,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000898243-26-000036_0",
+      "direction": "BUY",
+      "owner": "HAWKINS JAMES B",
+      "role": "Director",
+      "value": 76519.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "ESE": [
@@ -42791,6 +42841,56 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700118-26-000013_0",
+      "direction": "SELL",
+      "owner": "RUSSO FIDELMA",
+      "role": "EVP, Pres,GM, Hybrid Cloud CTO",
+      "value": 1857392.64,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001812556-26-000012_0",
+      "direction": "SELL",
+      "owner": "MacDonald Neil B",
+      "role": "EVP, Pres, GM, Server",
+      "value": 1284433.92,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001584883-26-000014_0",
+      "direction": "SELL",
+      "owner": "Karros Kirt P",
+      "role": "SVP, Treasurer, Corp Dev",
+      "value": 385966.08,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060058-26-000008_0",
+      "direction": "SELL",
+      "owner": "Culloty Maeve C",
+      "role": "EVP, Pres & CEO Financial Serv",
+      "value": 170265.6,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001655286-26-000008_0",
+      "direction": "SELL",
+      "owner": "Cox Jeremy",
+      "role": "SVP, Controller & CTO",
+      "value": 2322524.16,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "QVCG": [
@@ -43508,6 +43608,38 @@
       "value": 94401.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BKSY": [
+    {
+      "id": "0001400954-26-000017_0",
+      "direction": "SELL",
+      "owner": "Lin Christiana L",
+      "role": "General Counsel & CAO",
+      "value": 188088.3,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753539-26-000174_0",
+      "direction": "SELL",
+      "owner": "O'Toole Brian E",
+      "role": "CEO and President",
+      "value": 401607.3,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001349983-26-000019_0",
+      "direction": "SELL",
+      "owner": "Dubois Henry Edward",
+      "role": "Chief Financial Officer",
+      "value": 219451.8,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
