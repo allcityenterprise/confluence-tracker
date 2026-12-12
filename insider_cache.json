@@ -7523,6 +7523,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078698_0",
+      "direction": "SELL",
+      "owner": "Streams Mark",
+      "role": "See Remarks",
+      "value": 263121.49,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078698_1",
+      "direction": "SELL",
+      "owner": "Streams Mark",
+      "role": "See Remarks",
+      "value": 379050.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "SNAP": [
@@ -22332,6 +22352,26 @@
       "value": 128654.74,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494930_0",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 128801.58,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494930_1",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 76774.91,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -43866,6 +43906,18 @@
       "value": 6262122.91,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HTFL": [
+    {
+      "id": "0001464521-26-000178_1",
+      "direction": "SELL",
+      "owner": "Farquhar John C.M.",
+      "role": "Chief Executive Officer",
+      "value": 1327159.08,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
