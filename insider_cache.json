@@ -5595,6 +5595,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000538_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 288486.75,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -13564,6 +13574,126 @@
       "value": 435241.17,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_0",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 197036.42,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_1",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 616689.84,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_2",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 140733.48,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_3",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 56947.2,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_4",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 203040.09,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_5",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 236474.88,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_6",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 195870.64,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_7",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 182406.72,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_9",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 150564.3,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_10",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 166492.04,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_11",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 73221.52,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000229_12",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 125183.52,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -40757,6 +40887,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009643_1",
+      "direction": "SELL",
+      "owner": "LORANGER STEVEN R",
+      "role": "Director",
+      "value": 357046.74,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "INFU": [
@@ -42795,6 +42935,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000537_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1463336.75,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "MELI": [
@@ -43704,6 +43854,18 @@
       "value": 492849.54,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APO": [
+    {
+      "id": "0000905148-26-005284_1",
+      "direction": "SELL",
+      "owner": "Belardi James Richard",
+      "role": "See Remarks",
+      "value": 6262122.91,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
       "source": "SEC Form 4"
     }
   ]
