@@ -4389,6 +4389,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000536_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 163863.6,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "MTSI": [
@@ -41177,6 +41187,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001957145-26-000016_0",
+      "direction": "SELL",
+      "owner": "Coleman Kirk L",
+      "role": "Chief Business Officer",
+      "value": 443257.94,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002059189-26-000010_0",
+      "direction": "SELL",
+      "owner": "Mukkamala Himagiri K",
+      "role": "Chief Operating Officer",
+      "value": 240789.46,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "COMP": [
@@ -42829,6 +42859,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-494843_1",
+      "direction": "SELL",
+      "owner": "Smith Sherrell",
+      "role": "SVP, Chief Development Officer",
+      "value": 236168.61,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
     }
   ],
   "HPE": [
@@ -43650,6 +43690,18 @@
       "owner": "Rowland Charles A Jr",
       "role": "Director",
       "value": 1289232.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JOF": [
+    {
+      "id": "0001510281-26-000535_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 492849.54,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
