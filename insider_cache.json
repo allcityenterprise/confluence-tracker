@@ -23753,6 +23753,26 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-495028_0",
+      "direction": "SELL",
+      "owner": "Seligman Milton",
+      "role": "Director",
+      "value": 430560.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-495020_2",
+      "direction": "SELL",
+      "owner": "Derbli de Carvalho Joao Coelho Rua",
+      "role": "See Remarks",
+      "value": 648480.0,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "WM": [
@@ -43950,6 +43970,18 @@
       "value": 184182.73,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IONQ": [
+    {
+      "id": "0001193125-26-495029_0",
+      "direction": "SELL",
+      "owner": "Raymond John w",
+      "role": "Director",
+      "value": 74995.02,
+      "date": "2026-12-11",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
