@@ -44342,5 +44342,17 @@
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
+  ],
+  "CSANY": [
+    {
+      "id": "0001292814-26-005526_0",
+      "direction": "BUY",
+      "owner": "Cordes Burkhard Otto",
+      "role": "Director",
+      "value": 502400.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
   ]
 }
