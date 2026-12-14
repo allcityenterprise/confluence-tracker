@@ -41359,6 +41359,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001189422-26-000039_0",
+      "direction": "BUY",
+      "owner": "WELCH M SCOTT",
+      "role": "Director",
+      "value": 542897.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "TSEM": [
