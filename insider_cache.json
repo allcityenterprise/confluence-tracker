@@ -44284,5 +44284,63 @@
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
+  ],
+  "RJF": [
+    {
+      "id": "0001225208-26-009657_0",
+      "direction": "SELL",
+      "owner": "Haynes Morgan Tarazeta J",
+      "role": "Chief Audit Executive",
+      "value": 471719.23,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NWFL": [
+    {
+      "id": "0001193125-26-495838_1",
+      "direction": "BUY",
+      "owner": "Carroll Joseph W",
+      "role": "Director",
+      "value": 80930.3,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SCI": [
+    {
+      "id": "0001628280-26-078879_0",
+      "direction": "SELL",
+      "owner": "COELHO TONY",
+      "role": "Director",
+      "value": 422683.07,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078879_1",
+      "direction": "SELL",
+      "owner": "COELHO TONY",
+      "role": "Director",
+      "value": 99333.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DHI": [
+    {
+      "id": "0000882184-26-000199_1",
+      "direction": "SELL",
+      "owner": "Auld David V",
+      "role": "Executive Chairman",
+      "value": 2908400.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
   ]
 }
