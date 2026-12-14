@@ -1279,6 +1279,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136794_0",
+      "direction": "BUY",
+      "owner": "Shen Ziyu",
+      "role": "Chief Executive Officer",
+      "value": 948560.58,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "TSM": [
