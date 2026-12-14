@@ -2755,6 +2755,26 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015419_2",
+      "direction": "SELL",
+      "owner": "Uchida T Christopher",
+      "role": "Chief Financial Officer",
+      "value": 63246.41,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015419_3",
+      "direction": "SELL",
+      "owner": "Uchida T Christopher",
+      "role": "Chief Financial Officer",
+      "value": 122111.25,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "FROG": [
@@ -18679,6 +18699,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021794_0",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 68968.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "ROOT": [
@@ -19334,6 +19364,26 @@
       "value": 75932.01,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000229_0",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 1512915.38,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001315098-26-000229_4",
+      "direction": "SELL",
+      "owner": "Baszucki David",
+      "role": "President & CEO",
+      "value": 3345145.73,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -32749,6 +32799,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001772921-26-000086_0",
+      "direction": "BUY",
+      "owner": "Singleton Philip Austin Jr.",
+      "role": "Executive Chairman",
+      "value": 90144.36,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "KNTK": [
@@ -34354,6 +34414,16 @@
       "value": 23875800.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048025_0",
+      "direction": "SELL",
+      "owner": "Control Empresarial de Capitales S.A. de C.V.",
+      "role": "10% Owner",
+      "value": 12001760.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -43391,6 +43461,46 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700118-26-000015_0",
+      "direction": "SELL",
+      "owner": "RUSSO FIDELMA",
+      "role": "EVP, Pres,GM, Hybrid Cloud CTO",
+      "value": 1382219.55,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700118-26-000015_1",
+      "direction": "SELL",
+      "owner": "RUSSO FIDELMA",
+      "role": "EVP, Pres,GM, Hybrid Cloud CTO",
+      "value": 7562355.41,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001700118-26-000015_2",
+      "direction": "SELL",
+      "owner": "RUSSO FIDELMA",
+      "role": "EVP, Pres,GM, Hybrid Cloud CTO",
+      "value": 109283.2,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001656326-26-000012_0",
+      "direction": "SELL",
+      "owner": "MYERS MARIE",
+      "role": "EVP & CFO",
+      "value": 1856476.3,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "QVCG": [
@@ -43675,6 +43785,36 @@
       "role": "Director",
       "value": 124355.0,
       "date": "2026-12-11",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001388161-26-000012_5",
+      "direction": "SELL",
+      "owner": "Stefanski Marc A",
+      "role": "Chairman, President and CEO",
+      "value": 234240.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001388161-26-000012_6",
+      "direction": "SELL",
+      "owner": "Stefanski Marc A",
+      "role": "Chairman, President and CEO",
+      "value": 484770.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001388161-26-000012_7",
+      "direction": "SELL",
+      "owner": "Stefanski Marc A",
+      "role": "Chairman, President and CEO",
+      "value": 124355.0,
+      "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
@@ -44350,6 +44490,30 @@
       "owner": "Cordes Burkhard Otto",
       "role": "Director",
       "value": 502400.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RCL": [
+    {
+      "id": "0001697820-26-000014_0",
+      "direction": "SELL",
+      "owner": "Lake Robert Alexander",
+      "role": "SVP,  CLO & Secretary",
+      "value": 518115.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CELC": [
+    {
+      "id": "0001202335-26-000009_0",
+      "direction": "BUY",
+      "owner": "GRYSKA DAVID W",
+      "role": "Director",
+      "value": 84999.97,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
