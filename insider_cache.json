@@ -24175,6 +24175,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000539_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 3775986.72,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "ENPH": [
@@ -26792,6 +26802,16 @@
       "value": 156731.36,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001371285-26-000291_0",
+      "direction": "SELL",
+      "owner": "Tooth Margaret",
+      "role": "CEO",
+      "value": 77160.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -36297,6 +36317,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783908-26-000024_0",
+      "direction": "SELL",
+      "owner": "Patil Neena M",
+      "role": "EVP & Chief Legal Officer",
+      "value": 303768.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "CSHR": [
@@ -37986,6 +38016,26 @@
       "value": 313586.86,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070664-26-000008_0",
+      "direction": "SELL",
+      "owner": "Ball Robert Joseph",
+      "role": "CEO & Executive Chairman",
+      "value": 119900.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070664-26-000008_1",
+      "direction": "SELL",
+      "owner": "Ball Robert Joseph",
+      "role": "CEO & Executive Chairman",
+      "value": 118289.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -41208,6 +41258,16 @@
       "value": 130560.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496301_0",
+      "direction": "SELL",
+      "owner": "HEYER ANDREW R",
+      "role": "Director",
+      "value": 324800.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -44938,6 +44998,48 @@
       "value": 819533.22,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RVMD": [
+    {
+      "id": "0001193125-26-496298_1",
+      "direction": "SELL",
+      "owner": "Kelsey Stephen Michael",
+      "role": "See Remarks",
+      "value": 2148243.79,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496298_2",
+      "direction": "SELL",
+      "owner": "Kelsey Stephen Michael",
+      "role": "See Remarks",
+      "value": 1911422.3,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496298_3",
+      "direction": "SELL",
+      "owner": "Kelsey Stephen Michael",
+      "role": "See Remarks",
+      "value": 804672.88,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496298_4",
+      "direction": "SELL",
+      "owner": "Kelsey Stephen Michael",
+      "role": "See Remarks",
+      "value": 73686.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
