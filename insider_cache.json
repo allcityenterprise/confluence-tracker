@@ -985,6 +985,56 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136806_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 770932.4,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136806_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 153346.15,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136806_2",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 126412.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136806_3",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 141016.77,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-136806_4",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 74124.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -22631,6 +22681,26 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000089_0",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 145190.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000089_1",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 250386.95,
+      "date": "2026-12-14",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
     }
   ],
   "VCEL": [
@@ -44074,6 +44144,18 @@
       "owner": "Kelly Jared",
       "role": "Chief Executive Officer",
       "value": 51700.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBDC": [
+    {
+      "id": "0001225208-26-009652_0",
+      "direction": "BUY",
+      "owner": "Mulhern Mark F",
+      "role": "Director",
+      "value": 248107.1,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
