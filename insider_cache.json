@@ -23165,6 +23165,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000895345-26-000521_0",
+      "direction": "BUY",
+      "owner": "Cardinale Gerald J.",
+      "role": "Director",
+      "value": 4161592.46,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "TYL": [
