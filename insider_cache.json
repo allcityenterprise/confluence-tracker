@@ -1195,6 +1195,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000045_0",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 118200.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000045_1",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 523440.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "BEKE": [
@@ -44002,6 +44022,18 @@
       "value": 74995.02,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QSI": [
+    {
+      "id": "0001193125-26-495264_1",
+      "direction": "BUY",
+      "owner": "Kummeth Charles R.",
+      "role": "Director",
+      "value": 944839.16,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
