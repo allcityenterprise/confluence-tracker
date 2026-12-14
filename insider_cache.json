@@ -4829,6 +4829,66 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000209_1",
+      "direction": "SELL",
+      "owner": "Tuszik Oliver",
+      "role": "EVP, Global Sales",
+      "value": 75922.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000207_1",
+      "direction": "SELL",
+      "owner": "Patel Jeetendra I",
+      "role": "President and CPO",
+      "value": 346314.6,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000207_2",
+      "direction": "SELL",
+      "owner": "Patel Jeetendra I",
+      "role": "President and CPO",
+      "value": 127686.02,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000207_3",
+      "direction": "SELL",
+      "owner": "Patel Jeetendra I",
+      "role": "President and CPO",
+      "value": 574220.11,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000207_4",
+      "direction": "SELL",
+      "owner": "Patel Jeetendra I",
+      "role": "President and CPO",
+      "value": 592444.21,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000858877-26-000207_5",
+      "direction": "SELL",
+      "owner": "Patel Jeetendra I",
+      "role": "President and CPO",
+      "value": 275279.41,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "EQPT": [
@@ -45038,6 +45098,42 @@
       "owner": "Kelsey Stephen Michael",
       "role": "See Remarks",
       "value": 73686.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EPR": [
+    {
+      "id": "0001251221-26-000011_0",
+      "direction": "SELL",
+      "owner": "Peterson Mark Alan",
+      "role": "EVP & Chief Financial Officer",
+      "value": 1570260.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DAIC": [
+    {
+      "id": "0002156811-26-000003_0",
+      "direction": "SELL",
+      "owner": "LHT I, LLC",
+      "role": "10% Owner",
+      "value": 221040.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FULC": [
+    {
+      "id": "0001940272-26-000036_0",
+      "direction": "BUY",
+      "owner": "ADAR1 Capital Management, LLC",
+      "role": "10% Owner",
+      "value": 583454.48,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
