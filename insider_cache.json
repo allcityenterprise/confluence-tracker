@@ -42501,6 +42501,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001045463-26-000029_0",
+      "direction": "BUY",
+      "owner": "SCULLY WILLIAM P",
+      "role": "10% Owner",
+      "value": 403250.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "OIS": [
@@ -44156,6 +44166,40 @@
       "owner": "Mulhern Mark F",
       "role": "Director",
       "value": 248107.1,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GRNT": [
+    {
+      "id": "0001628280-26-078761_0",
+      "direction": "BUY",
+      "owner": "Perry Griffin",
+      "role": "Director",
+      "value": 549000.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-05-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078761_1",
+      "direction": "BUY",
+      "owner": "Perry Griffin",
+      "role": "Director",
+      "value": 94800.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BGH": [
+    {
+      "id": "0001225208-26-009654_0",
+      "direction": "BUY",
+      "owner": "Mulhern Mark F",
+      "role": "Director",
+      "value": 250110.0,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
