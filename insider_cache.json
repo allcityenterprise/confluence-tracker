@@ -10413,6 +10413,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002051703-26-000011_0",
+      "direction": "BUY",
+      "owner": "Bernard Peter J",
+      "role": "Director",
+      "value": 164680.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "NMIH": [
@@ -27789,6 +27799,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784996-26-000121_0",
+      "direction": "SELL",
+      "owner": "Rosenbaum Michael George",
+      "role": "Chief Executive Officer",
+      "value": 157416.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "SKWD": [
@@ -29504,6 +29524,16 @@
       "value": 121155.02,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823608-26-000225_0",
+      "direction": "SELL",
+      "owner": "Fox Lynne P.",
+      "role": "Director",
+      "value": 353040.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -40751,6 +40781,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001723_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select, L.P.",
+      "role": "10% Owner",
+      "value": 154145.7,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001721_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners IX, L.P.",
+      "role": "10% Owner",
+      "value": 154145.7,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "AAON": [
@@ -42492,6 +42542,16 @@
       "value": 288633.39,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000096_1",
+      "direction": "SELL",
+      "owner": "TAYLOR EMILY C",
+      "role": "Chief Operating Officer",
+      "value": 665709.85,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
@@ -44516,6 +44576,50 @@
       "value": 84999.97,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LOGC": [
+    {
+      "id": "0001193125-26-496069_0",
+      "direction": "BUY",
+      "owner": "LEVY PAUL S",
+      "role": "Director",
+      "value": 137048.59,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496069_1",
+      "direction": "BUY",
+      "owner": "LEVY PAUL S",
+      "role": "Director",
+      "value": 1888577.37,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496068_0",
+      "direction": "BUY",
+      "owner": "Ward Mark Joseph",
+      "role": "President",
+      "value": 261742.25,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAA": [
+    {
+      "id": "0000912595-26-000104_0",
+      "direction": "BUY",
+      "owner": "McGrath Sheila K.",
+      "role": "Director",
+      "value": 52339.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
