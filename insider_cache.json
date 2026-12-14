@@ -27651,6 +27651,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912093-26-000122_0",
+      "direction": "SELL",
+      "owner": "Corrales Eugenia",
+      "role": "Director",
+      "value": 296460.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "WTRG": [
