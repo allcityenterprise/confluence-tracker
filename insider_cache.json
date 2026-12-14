@@ -13951,6 +13951,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-129136_0",
+      "direction": "SELL",
+      "owner": "Knoll Scott W.",
+      "role": "Executive Vice President",
+      "value": 534900.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
@@ -44042,6 +44052,18 @@
       "owner": "Kummeth Charles R.",
       "role": "Director",
       "value": 944839.16,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ONCY": [
+    {
+      "id": "0001493152-26-056603_0",
+      "direction": "BUY",
+      "owner": "Kelly Jared",
+      "role": "Chief Executive Officer",
+      "value": 51700.0,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
