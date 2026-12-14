@@ -41441,6 +41441,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001048_0",
+      "direction": "SELL",
+      "owner": "Racanelli Marco",
+      "role": "President",
+      "value": 148561.92,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "SBUX": [
