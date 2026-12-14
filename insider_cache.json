@@ -20703,6 +20703,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001319960-26-000018_0",
+      "direction": "BUY",
+      "owner": "Carter Thomas L Jr",
+      "role": "Executive Chairman",
+      "value": 470659.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001319960-26-000018_1",
+      "direction": "BUY",
+      "owner": "Carter Thomas L Jr",
+      "role": "Executive Chairman",
+      "value": 275433.9,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "ANIP": [
@@ -32553,6 +32573,26 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001567675-26-000009_0",
+      "direction": "BUY",
+      "owner": "Shepherd Brian A.",
+      "role": "Director",
+      "value": 493200.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001567675-26-000009_1",
+      "direction": "BUY",
+      "owner": "Shepherd Brian A.",
+      "role": "Director",
+      "value": 121350.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "GILD": [
@@ -40607,6 +40647,36 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001013594-26-001271_0",
+      "direction": "BUY",
+      "owner": "Equinox Partners Investment Management LLC",
+      "role": "10% Owner",
+      "value": 114911.91,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001013594-26-001271_1",
+      "direction": "BUY",
+      "owner": "Equinox Partners Investment Management LLC",
+      "role": "10% Owner",
+      "value": 696185.45,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001013594-26-001271_2",
+      "direction": "BUY",
+      "owner": "Equinox Partners Investment Management LLC",
+      "role": "10% Owner",
+      "value": 96799.76,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "CTRN": [
@@ -44618,6 +44688,254 @@
       "owner": "McGrath Sheila K.",
       "role": "Director",
       "value": 52339.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HR": [
+    {
+      "id": "0001693846-26-000006_0",
+      "direction": "SELL",
+      "owner": "Hull Robert E",
+      "role": "EVP and COO",
+      "value": 256250.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GEVO": [
+    {
+      "id": "0001628280-26-078960_0",
+      "direction": "BUY",
+      "owner": "Werpy Todd Allen",
+      "role": "Director",
+      "value": 112470.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BMRN": [
+    {
+      "id": "0001628280-26-078959_1",
+      "direction": "SELL",
+      "owner": "Guyer Charles Greg",
+      "role": "EVP, Chief Technical Officer",
+      "value": 616770.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OKTA": [
+    {
+      "id": "0002010033-26-000007_0",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 253751.03,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_1",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 809162.25,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_2",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 315412.05,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_3",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 277368.42,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_4",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 178564.47,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_5",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 301276.77,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_6",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 242083.56,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_7",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 364612.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_8",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 224510.33,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_9",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 102496.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_10",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 82475.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000007_11",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 83342.92,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OMDA": [
+    {
+      "id": "0001628280-26-078952_0",
+      "direction": "SELL",
+      "owner": "Duffy Sean P.",
+      "role": "Chief Executive Officer",
+      "value": 183838.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-078948_0",
+      "direction": "SELL",
+      "owner": "Cook Steven L.",
+      "role": "Chief Financial Officer",
+      "value": 83554.4,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CECO": [
+    {
+      "id": "0001193125-26-496191_0",
+      "direction": "BUY",
+      "owner": "Mannarino Claudio A",
+      "role": "Director",
+      "value": 53548.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496182_0",
+      "direction": "BUY",
+      "owner": "WALLMAN RICHARD F",
+      "role": "Director",
+      "value": 546826.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LFMD": [
+    {
+      "id": "0000912282-26-001658_0",
+      "direction": "BUY",
+      "owner": "FEBBO WILLIAM J",
+      "role": "Director",
+      "value": 100470.13,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OMER": [
+    {
+      "id": "0001437749-26-039728_1",
+      "direction": "SELL",
+      "owner": "Cancelmo Peter B",
+      "role": "VP, General Counsel",
+      "value": 366382.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039728_3",
+      "direction": "SELL",
+      "owner": "Cancelmo Peter B",
+      "role": "VP, General Counsel",
+      "value": 362100.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DINO": [
+    {
+      "id": "0001193125-26-496164_0",
+      "direction": "SELL",
+      "owner": "Joyce Matthew",
+      "role": "SVP, Lubricants & Specialties",
+      "value": 819533.22,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
