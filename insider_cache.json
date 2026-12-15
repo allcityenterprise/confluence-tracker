@@ -7489,6 +7489,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496474_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 258193.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496474_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 249648.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "LIND": [
@@ -17463,6 +17483,36 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079053_0",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 111261.6,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079053_1",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 157971.15,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079053_2",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 148274.93,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "SNDK": [
@@ -22194,6 +22244,56 @@
       "value": 80428.48,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000020_0",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 5397264.04,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000020_1",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 117244.26,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000020_2",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 3427581.44,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000020_3",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 3496177.66,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780649-26-000020_4",
+      "direction": "SELL",
+      "owner": "ROBINS CHAD M",
+      "role": "CEO and Chairman",
+      "value": 2403313.6,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -45244,6 +45344,18 @@
       "value": 113967.6,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MCB": [
+    {
+      "id": "0001720770-26-000004_0",
+      "direction": "BUY",
+      "owner": "Wolf George J Jr",
+      "role": "Director",
+      "value": 164383.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
