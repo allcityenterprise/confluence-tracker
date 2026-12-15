@@ -25127,6 +25127,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001052_0",
+      "direction": "SELL",
+      "owner": "Furman Carly Lisanne",
+      "role": "CEO NAYX North America",
+      "value": 158282.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "EL": [
@@ -40126,6 +40136,16 @@
       "value": 86259.67,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001803365-26-000011_0",
+      "direction": "BUY",
+      "owner": "Wininger Shai",
+      "role": "President",
+      "value": 1010240.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
