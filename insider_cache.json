@@ -29995,6 +29995,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001860008-26-000005_0",
+      "direction": "SELL",
+      "owner": "Telman Deborah H",
+      "role": "Director",
+      "value": 348000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "XBIT": [
@@ -45714,6 +45724,28 @@
       "value": 94000.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XPEV": [
+    {
+      "id": "0001193125-26-496766_0",
+      "direction": "SELL",
+      "owner": "Wang Fengying",
+      "role": "President",
+      "value": 213500.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496766_1",
+      "direction": "SELL",
+      "owner": "Wang Fengying",
+      "role": "President",
+      "value": 223500.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
