@@ -2825,6 +2825,46 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015463_1",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 170875.8,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015463_2",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 934805.44,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015463_3",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 129339.04,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015463_4",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 224874.83,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "FROG": [
@@ -23063,6 +23103,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137337_0",
+      "direction": "BUY",
+      "owner": "Feidakis Georgios",
+      "role": "Director",
+      "value": 84588.69,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "KMB": [
@@ -25811,6 +25861,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000749251-26-000355_0",
+      "direction": "SELL",
+      "owner": "GRABE WILLIAM O",
+      "role": "Director",
+      "value": 158981.16,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "KWR": [
@@ -26240,6 +26300,16 @@
       "value": 51597.98,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137350_0",
+      "direction": "BUY",
+      "owner": "Malka Meyer",
+      "role": "Director",
+      "value": 14941776.6,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -29398,6 +29468,16 @@
       "value": 65450.0,
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137336_0",
+      "direction": "BUY",
+      "owner": "Haggerty Stephen G",
+      "role": "Director",
+      "value": 86000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -34048,6 +34128,36 @@
       "value": 3279500.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000092_0",
+      "direction": "SELL",
+      "owner": "Walsh Alaine Susan",
+      "role": "EVP, Human Capital & Admin",
+      "value": 114675.44,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000091_1",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3336000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000091_3",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3331000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -40385,6 +40495,46 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001825383-26-000006_1",
+      "direction": "SELL",
+      "owner": "Schiller Derek Gordon",
+      "role": "EVP, Business",
+      "value": 253676.64,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001232631-26-000004_1",
+      "direction": "SELL",
+      "owner": "MCGUIRK TERENCE F",
+      "role": "Chairman, President & CEO",
+      "value": 331486.74,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036189-26-000012_1",
+      "direction": "SELL",
+      "owner": "Robinson Jill L.",
+      "role": "EVP, CFO & Treasurer",
+      "value": 194030.53,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036190-26-000010_1",
+      "direction": "SELL",
+      "owner": "Plant Michael P.",
+      "role": "EVP, Development",
+      "value": 274190.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "LASR": [
@@ -43273,6 +43423,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000098_1",
+      "direction": "SELL",
+      "owner": "ELLIOTT ANITA C",
+      "role": "SVP & Chief Accounting Officer",
+      "value": 628952.85,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "QNST": [
@@ -46014,6 +46174,112 @@
       "value": 124773.2,
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OLLI": [
+    {
+      "id": "0001213900-26-129738_3",
+      "direction": "SELL",
+      "owner": "Helm Robert F",
+      "role": "SVP/CFO",
+      "value": 524800.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PGY": [
+    {
+      "id": "0001628280-26-079315_1",
+      "direction": "SELL",
+      "owner": "Rosen Tami",
+      "role": "Director",
+      "value": 108025.57,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-12",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079308_1",
+      "direction": "SELL",
+      "owner": "DAS SANJIV",
+      "role": "President",
+      "value": 203338.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-12",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HTO": [
+    {
+      "id": "0001639398-26-000014_0",
+      "direction": "SELL",
+      "owner": "More Daniel B.",
+      "role": "Director",
+      "value": 370728.21,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "M": [
+    {
+      "id": "0002016845-26-000009_0",
+      "direction": "SELL",
+      "owner": "Bron Olivier",
+      "role": "CEO, Bloomingdale's",
+      "value": 165410.1,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ITT": [
+    {
+      "id": "0001193125-26-497522_0",
+      "direction": "SELL",
+      "owner": "Makowiecki Bartlomiej",
+      "role": "See Remarks",
+      "value": 402325.84,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLRE": [
+    {
+      "id": "0001385613-26-000144_0",
+      "direction": "SELL",
+      "owner": "Isaacs Ian",
+      "role": "Director",
+      "value": 152200.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MRSH": [
+    {
+      "id": "0000062709-26-000284_1",
+      "direction": "SELL",
+      "owner": "Moynihan Edward Francis",
+      "role": "President & CEO, Oliver Wyman",
+      "value": 1917856.27,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WAL": [
+    {
+      "id": "0001628280-26-079299_0",
+      "direction": "BUY",
+      "owner": "GIBBONS DALE",
+      "role": "Vice Chair and CBO, Deposits",
+      "value": 247120.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
