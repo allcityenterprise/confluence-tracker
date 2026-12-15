@@ -4095,6 +4095,116 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 111204.5,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 599390.76,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 414849.55,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 412695.89,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 76816.2,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000054_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 73636.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000039_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 88812.99,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000039_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 185475.6,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000039_3",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 265892.81,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000039_4",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 163559.89,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000039_5",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 212407.86,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -31659,6 +31769,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001973680-26-000004_2",
+      "direction": "SELL",
+      "owner": "Jones John William",
+      "role": "Director",
+      "value": 648536.38,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "DOCS": [
@@ -36482,6 +36602,26 @@
       "value": 90907.5,
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070849-26-000092_4",
+      "direction": "SELL",
+      "owner": "Lynch Thomas P.",
+      "role": "See Remarks",
+      "value": 108000.31,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070849-26-000092_7",
+      "direction": "SELL",
+      "owner": "Lynch Thomas P.",
+      "role": "See Remarks",
+      "value": 80975.93,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ],
