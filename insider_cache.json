@@ -45884,5 +45884,17 @@
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
+  ],
+  "EMYB": [
+    {
+      "id": "0001667682-26-000002_0",
+      "direction": "SELL",
+      "owner": "Smith Patti Gates",
+      "role": "Director",
+      "value": 60780.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
   ]
 }
