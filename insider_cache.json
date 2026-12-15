@@ -27717,6 +27717,26 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496653_0",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 78373.52,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496653_1",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 89389.96,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "BZUN": [
