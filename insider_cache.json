@@ -28523,6 +28523,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001425450-26-000106_0",
+      "direction": "SELL",
+      "owner": "Hauser Joseph W",
+      "role": "Pres. Trauma & Def. Correction",
+      "value": 163900.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "UMAC": [
@@ -45992,6 +46002,18 @@
       "value": 190072.96,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AOMC": [
+    {
+      "id": "0001193125-26-497439_0",
+      "direction": "BUY",
+      "owner": "Justh Mark B",
+      "role": "CEO",
+      "value": 124773.2,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
