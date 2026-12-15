@@ -37297,6 +37297,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496345_1",
+      "direction": "SELL",
+      "owner": "Vieira Roberto Wandenkolk",
+      "role": "President, Oncology",
+      "value": 166640.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496339_1",
+      "direction": "SELL",
+      "owner": "Swisher Daniel N JR",
+      "role": "Director",
+      "value": 108720.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "XENE": [
@@ -45136,6 +45156,50 @@
       "value": 583454.48,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BOX": [
+    {
+      "id": "0001193125-26-496372_0",
+      "direction": "SELL",
+      "owner": "Smith Dylan C",
+      "role": "Chief Financial Officer",
+      "value": 818057.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496367_0",
+      "direction": "SELL",
+      "owner": "Levie Aaron",
+      "role": "Chief Executive Officer",
+      "value": 466606.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496367_1",
+      "direction": "SELL",
+      "owner": "Levie Aaron",
+      "role": "Chief Executive Officer",
+      "value": 245503.8,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APPF": [
+    {
+      "id": "0002043379-26-000016_0",
+      "direction": "SELL",
+      "owner": "Eaton Timothy Mathias",
+      "role": "Chief Financial Officer",
+      "value": 305316.32,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
