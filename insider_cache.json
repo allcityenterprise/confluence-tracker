@@ -21091,6 +21091,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079062_0",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 2167540.19,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079062_1",
+      "direction": "BUY",
+      "owner": "PAGLIUCA STEPHEN G",
+      "role": "Director",
+      "value": 1028911.41,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "HSY": [
@@ -45584,6 +45604,40 @@
       "owner": "Wolf George J Jr",
       "role": "Director",
       "value": 164383.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NMM": [
+    {
+      "id": "0001193125-26-496528_0",
+      "direction": "BUY",
+      "owner": "Frangou Angeliki",
+      "role": "See Remarks",
+      "value": 1481286.13,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WSFS": [
+    {
+      "id": "0001739974-26-000009_2",
+      "direction": "SELL",
+      "owner": "BRUBAKER LISA M",
+      "role": "EVP, CHRO",
+      "value": 91189.68,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001739974-26-000009_3",
+      "direction": "SELL",
+      "owner": "BRUBAKER LISA M",
+      "role": "EVP, CHRO",
+      "value": 139463.64,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
