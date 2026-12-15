@@ -35803,6 +35803,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-496425_1",
+      "direction": "SELL",
+      "owner": "Argos Holdings GP LLC",
+      "role": "10% Owner",
+      "value": 400000008.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
     }
   ],
   "IRDM": [
@@ -45200,6 +45210,40 @@
       "value": 305316.32,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MITK": [
+    {
+      "id": "0001628280-26-079044_2",
+      "direction": "SELL",
+      "owner": "Gray Jason",
+      "role": "GC, Secretary & Admin Officer",
+      "value": 551383.0,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079044_3",
+      "direction": "SELL",
+      "owner": "Gray Jason",
+      "role": "GC, Secretary & Admin Officer",
+      "value": 476595.14,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PBAM": [
+    {
+      "id": "0001193125-26-496393_0",
+      "direction": "SELL",
+      "owner": "Pouraghabagher Setareh",
+      "role": "Director",
+      "value": 113967.6,
+      "date": "2026-12-14",
+      "tx_date": "2026-12-10",
       "source": "SEC Form 4"
     }
   ]
