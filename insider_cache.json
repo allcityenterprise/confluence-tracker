@@ -28161,6 +28161,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912093-26-000124_1",
+      "direction": "SELL",
+      "owner": "BARNES KEITH",
+      "role": "Director",
+      "value": 294061.9,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "WTRG": [
