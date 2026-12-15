@@ -22243,6 +22243,36 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000213_1",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 1234692.06,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000213_2",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 78674.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000213_4",
+      "direction": "SELL",
+      "owner": "Hulls Chris",
+      "role": "Director",
+      "value": 2546155.36,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
     }
   ],
   "AII": [
@@ -43891,6 +43921,26 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001759655-26-000092_1",
+      "direction": "SELL",
+      "owner": "Mehrotra Parth",
+      "role": "Chief Executive Officer",
+      "value": 1981549.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001759655-26-000092_3",
+      "direction": "SELL",
+      "owner": "Mehrotra Parth",
+      "role": "Chief Executive Officer",
+      "value": 1638104.16,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "SILC": [
@@ -45755,6 +45805,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000543_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 736166.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "APO": [
@@ -46984,6 +47044,54 @@
       "owner": "MANNING ROBERT J",
       "role": "Director",
       "value": 3107700.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TRIN": [
+    {
+      "id": "0001193125-26-497926_0",
+      "direction": "BUY",
+      "owner": "Lockridge Irma",
+      "role": "Director",
+      "value": 67899.93,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CVGI": [
+    {
+      "id": "0000921895-26-003341_0",
+      "direction": "BUY",
+      "owner": "Levy Ari B.",
+      "role": "Director",
+      "value": 74100.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RNGR": [
+    {
+      "id": "0001628280-26-079386_0",
+      "direction": "BUY",
+      "owner": "Cougle Melissa",
+      "role": "EVP & Chief Financial Officer",
+      "value": 99111.12,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ECAT": [
+    {
+      "id": "0001193125-26-497852_0",
+      "direction": "SELL",
+      "owner": "Fairbairn Robert W",
+      "role": "Director",
+      "value": 287479.38,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
