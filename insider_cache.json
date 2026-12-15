@@ -39,6 +39,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653242-26-000189_0",
+      "direction": "BUY",
+      "owner": "Lynch Mark T",
+      "role": "Director",
+      "value": 102000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "CRMD": [
@@ -18422,6 +18432,16 @@
       "value": 62860.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056804_3",
+      "direction": "BUY",
+      "owner": "LOO SEE YUEN",
+      "role": "Chief Executive Officer",
+      "value": 50859.9,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -45830,6 +45850,28 @@
       "value": 91997.5,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COFS": [
+    {
+      "id": "0001140361-26-048128_0",
+      "direction": "BUY",
+      "owner": "Burrough Eric E",
+      "role": "Director",
+      "value": 74357.8,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048128_1",
+      "direction": "BUY",
+      "owner": "Burrough Eric E",
+      "role": "Director",
+      "value": 86295.9,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
