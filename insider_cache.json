@@ -45159,6 +45159,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079093_0",
+      "direction": "SELL",
+      "owner": "Nash Elisabeth G.",
+      "role": "Sr. V.P. Operations Services",
+      "value": 504511.41,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "DHI": [
