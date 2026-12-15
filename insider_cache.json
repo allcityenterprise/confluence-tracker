@@ -5995,6 +5995,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000542_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 161158.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -22343,6 +22353,66 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000294_0",
+      "direction": "SELL",
+      "owner": "Yi Steven",
+      "role": "See Remarks",
+      "value": 266680.95,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000294_1",
+      "direction": "SELL",
+      "owner": "Yi Steven",
+      "role": "See Remarks",
+      "value": 385872.19,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000293_0",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 253552.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000293_1",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 164655.86,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000293_2",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 453458.22,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000293_3",
+      "direction": "SELL",
+      "owner": "Nonko Eugene",
+      "role": "Director",
+      "value": 212167.06,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "META": [
@@ -29615,6 +29685,46 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002003074-26-000020_0",
+      "direction": "SELL",
+      "owner": "SYLEBRA CAPITAL LLC",
+      "role": "Director",
+      "value": 6283841.28,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002003074-26-000020_1",
+      "direction": "SELL",
+      "owner": "SYLEBRA CAPITAL LLC",
+      "role": "Director",
+      "value": 4206348.47,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002003074-26-000020_2",
+      "direction": "SELL",
+      "owner": "SYLEBRA CAPITAL LLC",
+      "role": "Director",
+      "value": 591757.76,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002003074-26-000020_3",
+      "direction": "SELL",
+      "owner": "SYLEBRA CAPITAL LLC",
+      "role": "Director",
+      "value": 3891761.03,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ANT": [
@@ -33051,6 +33161,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865525-26-000034_1",
+      "direction": "SELL",
+      "owner": "Hidalgo Medina Manuel",
+      "role": "Director",
+      "value": 126824.1,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865525-26-000034_2",
+      "direction": "SELL",
+      "owner": "Hidalgo Medina Manuel",
+      "role": "Director",
+      "value": 101812.5,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "HALO": [
@@ -36208,6 +36338,16 @@
       "value": 85624.03,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001837336-26-000058_0",
+      "direction": "SELL",
+      "owner": "Neagle Matthew",
+      "role": "Chief Operating Officer",
+      "value": 1304443.12,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -46798,6 +46938,54 @@
       "value": 797400.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MYN": [
+    {
+      "id": "0001193125-26-497798_0",
+      "direction": "SELL",
+      "owner": "Fairbairn Robert W",
+      "role": "Director",
+      "value": 397942.65,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IBOC": [
+    {
+      "id": "0001784919-26-000002_0",
+      "direction": "BUY",
+      "owner": "MILES RUDOLPH",
+      "role": "Director",
+      "value": 59620.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GSAT": [
+    {
+      "id": "0001366868-26-000049_0",
+      "direction": "SELL",
+      "owner": "Ponder L Barbee IV",
+      "role": "General Counsel",
+      "value": 1002407.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SWK": [
+    {
+      "id": "0001628280-26-079378_0",
+      "direction": "SELL",
+      "owner": "MANNING ROBERT J",
+      "role": "Director",
+      "value": 3107700.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
