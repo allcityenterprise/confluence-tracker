@@ -16135,6 +16135,56 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903980-26-000002_0",
+      "direction": "SELL",
+      "owner": "Walters Sean Michael",
+      "role": "Chief Revenue Officer",
+      "value": 1325610.15,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903980-26-000002_1",
+      "direction": "SELL",
+      "owner": "Walters Sean Michael",
+      "role": "Chief Revenue Officer",
+      "value": 133018.88,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903980-26-000002_2",
+      "direction": "SELL",
+      "owner": "Walters Sean Michael",
+      "role": "Chief Revenue Officer",
+      "value": 167419.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903980-26-000002_3",
+      "direction": "SELL",
+      "owner": "Walters Sean Michael",
+      "role": "Chief Revenue Officer",
+      "value": 201249.59,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903980-26-000002_4",
+      "direction": "SELL",
+      "owner": "Walters Sean Michael",
+      "role": "Chief Revenue Officer",
+      "value": 135662.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "REYN": [
@@ -16675,6 +16725,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001917308-26-000005_0",
+      "direction": "SELL",
+      "owner": "McCourt Timothy Francis",
+      "role": "Sr MD Global Head Equity & FX",
+      "value": 2026016.55,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "PED": [
@@ -16988,6 +17048,56 @@
       "value": 256250.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558242-26-000035_0",
+      "direction": "SELL",
+      "owner": "Thakar Sumedh S",
+      "role": "CEO & PRESIDENT",
+      "value": 232806.8,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558242-26-000035_1",
+      "direction": "SELL",
+      "owner": "Thakar Sumedh S",
+      "role": "CEO & PRESIDENT",
+      "value": 70383.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558242-26-000035_2",
+      "direction": "SELL",
+      "owner": "Thakar Sumedh S",
+      "role": "CEO & PRESIDENT",
+      "value": 165525.99,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558242-26-000035_3",
+      "direction": "SELL",
+      "owner": "Thakar Sumedh S",
+      "role": "CEO & PRESIDENT",
+      "value": 118991.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001558242-26-000035_4",
+      "direction": "SELL",
+      "owner": "Thakar Sumedh S",
+      "role": "CEO & PRESIDENT",
+      "value": 143397.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -26308,6 +26418,26 @@
       "owner": "Malka Meyer",
       "role": "Director",
       "value": 14941776.6,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001870914-26-000033_1",
+      "direction": "SELL",
+      "owner": "Bhatt Baiju",
+      "role": "Director",
+      "value": 2124202.44,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001870914-26-000033_2",
+      "direction": "SELL",
+      "owner": "Bhatt Baiju",
+      "role": "Director",
+      "value": 2713456.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
@@ -40535,6 +40665,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002036380-26-000006_1",
+      "direction": "SELL",
+      "owner": "Heller Gregory John",
+      "role": "EVP, CLO & Secretary",
+      "value": 193987.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "LASR": [
@@ -42845,6 +42985,26 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001603808-26-000007_1",
+      "direction": "SELL",
+      "owner": "Spillane Robert F",
+      "role": "Director",
+      "value": 285745.84,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865116-26-000017_0",
+      "direction": "SELL",
+      "owner": "Buckley Sean Patrick",
+      "role": "See Remarks",
+      "value": 642589.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "HRL": [
@@ -42928,6 +43088,16 @@
       "value": 534760.35,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001108524-26-000266_0",
+      "direction": "SELL",
+      "owner": "Niles Sabastian",
+      "role": "President and CLO",
+      "value": 61852.44,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -43433,6 +43603,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000100_1",
+      "direction": "SELL",
+      "owner": "Wenkoff Carman R",
+      "role": "EVP & Chief Information Ofc",
+      "value": 898017.91,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "QNST": [
@@ -43936,6 +44116,86 @@
       "value": 1013971.52,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000010_0",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 1171679.31,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000010_1",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 1021380.08,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000010_2",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 354662.03,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000010_3",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 171136.18,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000009_0",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 1150114.77,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000009_1",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 1043975.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000009_2",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 365480.08,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000009_3",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 158508.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -44986,6 +45246,16 @@
       "value": 194444100.69,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-497674_0",
+      "direction": "BUY",
+      "owner": "Cornog William L",
+      "role": "Director",
+      "value": 55140.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -46280,6 +46550,130 @@
       "value": 247120.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALCO": [
+    {
+      "id": "0001644122-26-000007_1",
+      "direction": "SELL",
+      "owner": "Kiernan John E",
+      "role": "President and CEO",
+      "value": 765548.62,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SWBI": [
+    {
+      "id": "0001193125-26-497649_0",
+      "direction": "SELL",
+      "owner": "Tengwall Kyle",
+      "role": "Vice President, Marketing",
+      "value": 166096.82,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GEV": [
+    {
+      "id": "0001628280-26-079346_0",
+      "direction": "BUY",
+      "owner": "ANGEL STEPHEN F",
+      "role": "Director",
+      "value": 55244.8,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079346_1",
+      "direction": "BUY",
+      "owner": "ANGEL STEPHEN F",
+      "role": "Director",
+      "value": 286031.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079346_2",
+      "direction": "BUY",
+      "owner": "ANGEL STEPHEN F",
+      "role": "Director",
+      "value": 701820.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TDW": [
+    {
+      "id": "0001105838-26-000011_0",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 8756290.7,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000011_1",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 2784466.83,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000011_2",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 1749498.66,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HUBB": [
+    {
+      "id": "0001628280-26-079332_0",
+      "direction": "SELL",
+      "owner": "CARDOSO CARLOS M.",
+      "role": "Director",
+      "value": 313017.85,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IRMD": [
+    {
+      "id": "0001253497-26-000015_2",
+      "direction": "SELL",
+      "owner": "GLENN JOHN",
+      "role": "CFO",
+      "value": 584724.84,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALB": [
+    {
+      "id": "0000915913-26-000139_0",
+      "direction": "SELL",
+      "owner": "Lima Cynthia Renee",
+      "role": "SVP, Ext. Affairs & Comm.",
+      "value": 108301.59,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ]
