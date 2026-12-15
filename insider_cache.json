@@ -45674,5 +45674,17 @@
       "tx_date": "2026-09-22",
       "source": "SEC Form 4"
     }
+  ],
+  "OPAL": [
+    {
+      "id": "0001628280-26-079070_0",
+      "direction": "BUY",
+      "owner": "Unger David C",
+      "role": "Executive Vice President",
+      "value": 94000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
   ]
 }
