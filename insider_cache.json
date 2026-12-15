@@ -4295,6 +4295,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000040_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 926906.12,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -16647,6 +16657,36 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000356_1",
+      "direction": "SELL",
+      "owner": "Morris John Christopher",
+      "role": "EVP & CTO",
+      "value": 245197.6,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000353_1",
+      "direction": "SELL",
+      "owner": "Romano Gianluca",
+      "role": "EVP & CFO",
+      "value": 475249.87,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000352_1",
+      "direction": "SELL",
+      "owner": "MOSLEY WILLIAM D",
+      "role": "CEO",
+      "value": 930523.57,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "KIM": [
@@ -17016,6 +17056,26 @@
       "value": 288000.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002061361-26-000021_2",
+      "direction": "SELL",
+      "owner": "Asmerom Amine",
+      "role": "Chief Accounting Officer",
+      "value": 563468.76,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002061361-26-000021_3",
+      "direction": "SELL",
+      "owner": "Asmerom Amine",
+      "role": "Chief Accounting Officer",
+      "value": 523276.72,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -26041,6 +26101,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000093751-26-000762_0",
+      "direction": "SELL",
+      "owner": "Horgan Kathryn M",
+      "role": "Executive Vice President",
+      "value": 995160.2,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "TPST": [
@@ -29684,6 +29754,16 @@
       "value": 184415.25,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001543503-26-000012_2",
+      "direction": "SELL",
+      "owner": "Kennedy Keith",
+      "role": "CFO & COO",
+      "value": 148686.83,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -41865,6 +41945,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048593-26-000015_0",
+      "direction": "SELL",
+      "owner": "Saint Sean",
+      "role": "President & CEO",
+      "value": 114440.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -46674,6 +46764,40 @@
       "value": 108301.59,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KRG": [
+    {
+      "id": "0001219344-26-000006_0",
+      "direction": "SELL",
+      "owner": "Lynch Peter L",
+      "role": "Director",
+      "value": 1183099.2,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LADR": [
+    {
+      "id": "0001104659-26-137398_0",
+      "direction": "BUY",
+      "owner": "Durst Douglas",
+      "role": "Director",
+      "value": 86500.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137398_1",
+      "direction": "BUY",
+      "owner": "Durst Douglas",
+      "role": "Director",
+      "value": 797400.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
