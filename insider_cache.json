@@ -18645,6 +18645,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001732485-26-000006_0",
+      "direction": "BUY",
+      "owner": "STREETER JEFFREY B",
+      "role": "Director",
+      "value": 63975.61,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "GSBC": [
