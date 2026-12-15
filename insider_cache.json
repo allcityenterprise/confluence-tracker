@@ -45940,5 +45940,49 @@
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
+  ],
+  "PRTH": [
+    {
+      "id": "0001653558-26-000172_0",
+      "direction": "SELL",
+      "owner": "Kiewiet Sean",
+      "role": "Chief Strategy Officer",
+      "value": 235399.5,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653558-26-000172_1",
+      "direction": "SELL",
+      "owner": "Kiewiet Sean",
+      "role": "Chief Strategy Officer",
+      "value": 558896.6,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653558-26-000170_1",
+      "direction": "SELL",
+      "owner": "Kumar Rajiv",
+      "role": "Chief Accounting Officer",
+      "value": 80000.0,
+      "date": "2026-12-15",
+      "tx_date": "2025-08-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CAPL": [
+    {
+      "id": "0001556587-26-000002_0",
+      "direction": "BUY",
+      "owner": "Topper Joseph V. Jr.",
+      "role": "Director",
+      "value": 190072.96,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
