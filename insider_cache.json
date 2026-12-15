@@ -45896,5 +45896,27 @@
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
+  ],
+  "DE": [
+    {
+      "id": "0001772874-26-000006_0",
+      "direction": "SELL",
+      "owner": "Pryor Felecia J.",
+      "role": "Sr VP & Chief People Officer",
+      "value": 87140.22,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001772874-26-000006_1",
+      "direction": "SELL",
+      "owner": "Pryor Felecia J.",
+      "role": "Sr VP & Chief People Officer",
+      "value": 63013.5,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
