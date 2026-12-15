@@ -45918,5 +45918,27 @@
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
+  ],
+  "EGBN": [
+    {
+      "id": "0001292826-26-000011_0",
+      "direction": "SELL",
+      "owner": "Saltzman Paul",
+      "role": "EVP/Chief Legal Officer",
+      "value": 174130.39,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001292826-26-000011_2",
+      "direction": "SELL",
+      "owner": "Saltzman Paul",
+      "role": "EVP/Chief Legal Officer",
+      "value": 172799.4,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
