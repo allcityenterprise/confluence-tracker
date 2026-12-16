@@ -48050,5 +48050,17 @@
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
+  ],
+  "KLXE": [
+    {
+      "id": "0001845216-26-000012_0",
+      "direction": "BUY",
+      "owner": "Edmonds Franklin S. Jr.",
+      "role": "Director",
+      "value": 166000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
   ]
 }
