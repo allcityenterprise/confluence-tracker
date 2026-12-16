@@ -48128,5 +48128,17 @@
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
+  ],
+  "RBCAA": [
+    {
+      "id": "0001078587-26-000002_0",
+      "direction": "BUY",
+      "owner": "TRAGER STEVE",
+      "role": "EXECUTIVE CHAIR & CEO",
+      "value": 46345350.98,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
