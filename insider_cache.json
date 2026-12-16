@@ -5329,6 +5329,36 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000061_2",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 2715962.67,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000061_3",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 784982.35,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001743881-26-000061_4",
+      "direction": "SELL",
+      "owner": "Kumar Neil",
+      "role": "Chief Executive Officer",
+      "value": 126021.1,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "INSM": [
@@ -34129,6 +34159,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001772921-26-000088_0",
+      "direction": "BUY",
+      "owner": "Singleton Philip Austin Jr.",
+      "role": "Executive Chairman",
+      "value": 206598.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "KNTK": [
@@ -47638,6 +47678,40 @@
       "value": 171649.75,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NTRA": [
+    {
+      "id": "0001786240-26-000009_0",
+      "direction": "SELL",
+      "owner": "Chapman Rowan E",
+      "role": "Director",
+      "value": 99739.5,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AXTI": [
+    {
+      "id": "0001437749-26-039954_0",
+      "direction": "SELL",
+      "owner": "CHEN JESSE",
+      "role": "Director",
+      "value": 50700.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-039954_1",
+      "direction": "SELL",
+      "owner": "CHEN JESSE",
+      "role": "Director",
+      "value": 64180.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
