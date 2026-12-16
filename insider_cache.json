@@ -4915,6 +4915,36 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000124_3",
+      "direction": "SELL",
+      "owner": "Agarwal Arjun",
+      "role": "Senior Vice President, Finance",
+      "value": 587366.47,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000124_4",
+      "direction": "SELL",
+      "owner": "Agarwal Arjun",
+      "role": "Senior Vice President, Finance",
+      "value": 303170.88,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000124_5",
+      "direction": "SELL",
+      "owner": "Agarwal Arjun",
+      "role": "Senior Vice President, Finance",
+      "value": 61572.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "SAIL": [
@@ -10184,6 +10214,16 @@
       "value": 1705463.48,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000330_0",
+      "direction": "SELL",
+      "owner": "Nightingale Todd",
+      "role": "President and COO",
+      "value": 187330.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
@@ -23337,6 +23377,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079403_0",
+      "direction": "SELL",
+      "owner": "Beastrom Timothy",
+      "role": "Chief Legal Officer",
+      "value": 125973.9,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "WRD": [
@@ -27868,6 +27918,16 @@
       "value": 1438927.22,
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009674_0",
+      "direction": "SELL",
+      "owner": "Isotoff Leonard P",
+      "role": "Senior Vice President",
+      "value": 96575.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -39791,6 +39851,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137467_0",
+      "direction": "SELL",
+      "owner": "PATEL DINESH V PH D",
+      "role": "President and CEO",
+      "value": 147096.95,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "RKT": [
@@ -45117,6 +45187,36 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056921_0",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 78220.74,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056921_1",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 78376.8,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-056921_2",
+      "direction": "SELL",
+      "owner": "Werth Peter J.",
+      "role": "Director",
+      "value": 50295.42,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "VIPS": [
@@ -47218,6 +47318,104 @@
       "owner": "Goldberg Andrew D.",
       "role": "Director",
       "value": 677883.06,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FLG": [
+    {
+      "id": "0000950142-26-003295_0",
+      "direction": "BUY",
+      "owner": "Liberty 77 Capital L.P.",
+      "role": "Director",
+      "value": 9152300.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003295_1",
+      "direction": "BUY",
+      "owner": "Liberty 77 Capital L.P.",
+      "role": "Director",
+      "value": 9154100.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003295_2",
+      "direction": "BUY",
+      "owner": "Liberty 77 Capital L.P.",
+      "role": "Director",
+      "value": 31775535.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ILPT": [
+    {
+      "id": "0001104659-26-137464_0",
+      "direction": "BUY",
+      "owner": "PORTNOY ADAM D.",
+      "role": "Director",
+      "value": 154746.79,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137464_1",
+      "direction": "BUY",
+      "owner": "PORTNOY ADAM D.",
+      "role": "Director",
+      "value": 561062.23,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137464_2",
+      "direction": "BUY",
+      "owner": "PORTNOY ADAM D.",
+      "role": "Director",
+      "value": 171205.11,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SEVN": [
+    {
+      "id": "0001104659-26-137462_0",
+      "direction": "BUY",
+      "owner": "PORTNOY ADAM D.",
+      "role": "Director",
+      "value": 238746.18,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137462_1",
+      "direction": "BUY",
+      "owner": "PORTNOY ADAM D.",
+      "role": "Director",
+      "value": 266039.53,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WMS": [
+    {
+      "id": "0001193125-26-497967_1",
+      "direction": "SELL",
+      "owner": "BARBOUR D. SCOTT",
+      "role": "See Remarks",
+      "value": 171649.75,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
