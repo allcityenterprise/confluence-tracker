@@ -4373,6 +4373,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-498081_0",
+      "direction": "SELL",
+      "owner": "Mann Elizabeth",
+      "role": "Chief Financial Officer",
+      "value": 84852.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "PFGC": [
@@ -46968,6 +46978,16 @@
       "value": 1481286.13,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-498098_0",
+      "direction": "BUY",
+      "owner": "Frangou Angeliki",
+      "role": "See Remarks",
+      "value": 1454069.38,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
       "source": "SEC Form 4"
     }
   ],
