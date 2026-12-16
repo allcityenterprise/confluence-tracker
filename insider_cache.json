@@ -16147,6 +16147,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499381_0",
+      "direction": "BUY",
+      "owner": "TSAKOS NIKOLAOS",
+      "role": "Chief Executive Officer",
+      "value": 425808.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "MDGL": [
@@ -18243,6 +18253,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079751_0",
+      "direction": "SELL",
+      "owner": "Singer Eric",
+      "role": "Director",
+      "value": 172375.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "SNDK": [
@@ -20062,6 +20082,16 @@
       "value": 112233.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005361_0",
+      "direction": "SELL",
+      "owner": "DUCHENE TODD M",
+      "role": "See remarks",
+      "value": 105108.3,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -22644,6 +22674,26 @@
       "value": 823735.2,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499383_0",
+      "direction": "SELL",
+      "owner": "Smathers Steven E",
+      "role": "Director",
+      "value": 565800.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499383_1",
+      "direction": "SELL",
+      "owner": "Smathers Steven E",
+      "role": "Director",
+      "value": 58968.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -29221,6 +29271,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001965903-26-000013_0",
+      "direction": "SELL",
+      "owner": "Chi Michael",
+      "role": "Chief Operating Officer",
+      "value": 124895.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "KIDS": [
@@ -33473,6 +33533,66 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 1219207.76,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 8086205.29,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3493211.23,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_4",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3540720.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_5",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 983478.29,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000075_6",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 334697.57,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "GNRC": [
@@ -35558,6 +35678,16 @@
       "value": 85635.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079739_0",
+      "direction": "SELL",
+      "owner": "El Tabib Amir",
+      "role": "Chief Business Dev. Officer",
+      "value": 498294.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -40979,6 +41109,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499398_0",
+      "direction": "SELL",
+      "owner": "Demmings Keith",
+      "role": "President & CEO",
+      "value": 11295781.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "PHIN": [
@@ -43825,6 +43965,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001100612-26-000018_2",
+      "direction": "SELL",
+      "owner": "BARRETT MICHAEL G.",
+      "role": "CEO",
+      "value": 18216000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "HRL": [
@@ -44056,6 +44206,26 @@
       "value": 306652.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001036743-26-000046_0",
+      "direction": "SELL",
+      "owner": "MAHAN JAMES S III",
+      "role": "Chief Executive Officer",
+      "value": 285025.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001036743-26-000046_1",
+      "direction": "SELL",
+      "owner": "MAHAN JAMES S III",
+      "role": "Chief Executive Officer",
+      "value": 277160.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -47093,6 +47263,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079757_0",
+      "direction": "SELL",
+      "owner": "BELL ERIC CHRISTOPHER",
+      "role": "Chief Accounting Officer",
+      "value": 306510.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "PBAM": [
@@ -48236,6 +48416,630 @@
       "value": 74023.68,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SNX": [
+    {
+      "id": "0001177394-26-000144_0",
+      "direction": "SELL",
+      "owner": "POLK DENNIS",
+      "role": "Chair, Hyve Solutions",
+      "value": 73950.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001177394-26-000144_2",
+      "direction": "SELL",
+      "owner": "POLK DENNIS",
+      "role": "Chair, Hyve Solutions",
+      "value": 193248.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001177394-26-000144_3",
+      "direction": "SELL",
+      "owner": "POLK DENNIS",
+      "role": "Chair, Hyve Solutions",
+      "value": 140992.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001177394-26-000144_4",
+      "direction": "SELL",
+      "owner": "POLK DENNIS",
+      "role": "Chair, Hyve Solutions",
+      "value": 88532.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "OXM": [
+    {
+      "id": "0000075288-26-000110_6",
+      "direction": "BUY",
+      "owner": "Chubb Thomas Caldecot III",
+      "role": "CEO and President",
+      "value": 60425.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AXGN": [
+    {
+      "id": "0000805928-26-000122_1",
+      "direction": "SELL",
+      "owner": "DeVinney Erick Wayne",
+      "role": "Chief Scientific Officer",
+      "value": 1265062.34,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000805928-26-000122_3",
+      "direction": "SELL",
+      "owner": "DeVinney Erick Wayne",
+      "role": "Chief Scientific Officer",
+      "value": 547675.58,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000805928-26-000122_5",
+      "direction": "SELL",
+      "owner": "DeVinney Erick Wayne",
+      "role": "Chief Scientific Officer",
+      "value": 663665.93,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000805928-26-000121_0",
+      "direction": "SELL",
+      "owner": "THOMAS PAUL",
+      "role": "Director",
+      "value": 1165622.13,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000805928-26-000119_0",
+      "direction": "SELL",
+      "owner": "Quackenbush Doris",
+      "role": "Chief Revenue Officer",
+      "value": 231244.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000805928-26-000119_1",
+      "direction": "SELL",
+      "owner": "Quackenbush Doris",
+      "role": "Chief Revenue Officer",
+      "value": 819940.06,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TEL": [
+    {
+      "id": "0001225208-26-009702_0",
+      "direction": "SELL",
+      "owner": "CURTIN TERRENCE R",
+      "role": "Chief Exec. Officer & Director",
+      "value": 838778.36,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009702_1",
+      "direction": "SELL",
+      "owner": "CURTIN TERRENCE R",
+      "role": "Chief Exec. Officer & Director",
+      "value": 1813655.55,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009702_2",
+      "direction": "SELL",
+      "owner": "CURTIN TERRENCE R",
+      "role": "Chief Exec. Officer & Director",
+      "value": 2449656.45,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PCTY": [
+    {
+      "id": "0002046429-26-000010_0",
+      "direction": "SELL",
+      "owner": "King Melissa Ann",
+      "role": "SVP Product & Tech and CPTO",
+      "value": 416652.83,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CMCSA": [
+    {
+      "id": "0001225208-26-009701_0",
+      "direction": "SELL",
+      "owner": "Cavanagh Michael J",
+      "role": "Co-CEO",
+      "value": 998682.37,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009701_1",
+      "direction": "SELL",
+      "owner": "Cavanagh Michael J",
+      "role": "Co-CEO",
+      "value": 4417819.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AVGO": [
+    {
+      "id": "0001104659-26-137886_0",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 8828423.85,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_1",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 17592303.74,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_2",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 19324875.01,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_3",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 22976964.48,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_4",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 39590645.43,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_5",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 17376343.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_6",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 6501828.34,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_7",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 2129499.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_8",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 4379599.92,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_9",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 1830638.52,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_10",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 8010222.5,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_11",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 24566103.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_12",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 32832679.86,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_13",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 11529832.65,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_14",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 1792719.18,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_15",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 5581776.3,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137886_16",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 160938.8,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_0",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 849537.26,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_1",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 2374952.45,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_2",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 2059204.06,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_3",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 2944571.19,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_4",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 4302604.8,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_5",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 1633706.14,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_6",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 608581.76,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_7",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 351497.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_8",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 343296.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_9",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 202190.19,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_10",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 1001549.34,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_11",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 3128872.86,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_12",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 3374234.16,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_13",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 966572.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_14",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 160524.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137882_15",
+      "direction": "SELL",
+      "owner": "SAMUELI HENRY",
+      "role": "Director",
+      "value": 698935.38,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MIND": [
+    {
+      "id": "0001437749-26-040034_1",
+      "direction": "BUY",
+      "owner": "BLUM PETER H",
+      "role": "Director",
+      "value": 52200.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TFIN": [
+    {
+      "id": "0001628280-26-079736_0",
+      "direction": "BUY",
+      "owner": "Sepulveda Carlos M",
+      "role": "Director",
+      "value": 94750.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079735_0",
+      "direction": "BUY",
+      "owner": "Anderson Charles Albert",
+      "role": "Director",
+      "value": 702288.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APA": [
+    {
+      "id": "0001355799-26-000010_0",
+      "direction": "BUY",
+      "owner": "Joung Chansoo",
+      "role": "Director",
+      "value": 1142700.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HNGE": [
+    {
+      "id": "0002062781-26-000030_1",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 2747441.77,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000030_2",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 5943333.09,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000030_3",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 7269175.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000030_4",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 1433857.94,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000030_6",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 2418437.38,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BKNG": [
+    {
+      "id": "0001875741-26-000014_0",
+      "direction": "SELL",
+      "owner": "Pisano Paulo",
+      "role": "CHIEF HUMAN RESOURCES OFFICER",
+      "value": 232710.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
