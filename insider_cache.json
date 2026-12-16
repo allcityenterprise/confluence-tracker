@@ -48140,5 +48140,29 @@
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
+  ],
+  "MCK": [
+    {
+      "id": "0000927653-26-000297_0",
+      "direction": "SELL",
+      "owner": "Smith LeAnn B",
+      "role": "EVP & Chief HR Officer",
+      "value": 1240605.08,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TM": [
+    {
+      "id": "0000947871-26-001107_0",
+      "direction": "SELL",
+      "owner": "Sato Koji",
+      "role": "Vice Chairman",
+      "value": 2120000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
