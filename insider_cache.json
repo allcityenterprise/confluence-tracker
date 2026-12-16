@@ -48116,5 +48116,17 @@
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
+  ],
+  "ESQ": [
+    {
+      "id": "0001437749-26-039984_0",
+      "direction": "SELL",
+      "owner": "Coelho Anthony",
+      "role": "Director",
+      "value": 393949.84,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
   ]
 }
