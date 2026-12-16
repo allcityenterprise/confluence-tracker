@@ -1187,6 +1187,26 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002433_0",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 54929.16,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753926-26-002433_1",
+      "direction": "BUY",
+      "owner": "Williams Gregg",
+      "role": "Director",
+      "value": 297893.31,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "DRK": [
@@ -1314,6 +1334,26 @@
       "value": 523440.0,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000047_0",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 106475.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001540655-26-000047_1",
+      "direction": "BUY",
+      "owner": "Foran Joseph Wm",
+      "role": "Chairman and CEO",
+      "value": 84000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
