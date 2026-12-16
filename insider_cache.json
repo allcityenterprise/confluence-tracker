@@ -48038,5 +48038,17 @@
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
+  ],
+  "BRC": [
+    {
+      "id": "0001232523-26-000004_0",
+      "direction": "SELL",
+      "owner": "RICHARDSON BRADLEY C",
+      "role": "Director",
+      "value": 157140.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
   ]
 }
