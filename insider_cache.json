@@ -8567,6 +8567,146 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_0",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 468516.39,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_1",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 376754.62,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_2",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1131050.99,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_3",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 909361.28,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_4",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1493076.5,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_5",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1200279.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_6",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1914157.14,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_7",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1538863.17,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_8",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 818932.09,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_9",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 658334.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_10",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1255236.65,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_11",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 1009061.32,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_12",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 233370.17,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499480_13",
+      "direction": "SELL",
+      "owner": "Susan Lior",
+      "role": "Director",
+      "value": 187602.85,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "GKOS": [
@@ -16554,6 +16694,186 @@
       "value": 135662.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_2",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 326840.32,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_3",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 195419.95,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_4",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 53496.99,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_5",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 161812.98,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_7",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 72895.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000364_8",
+      "direction": "SELL",
+      "owner": "Acocella Kerry",
+      "role": "General Counsel and Secretary",
+      "value": 73190.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_1",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 67123.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_2",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 153571.23,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_3",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 103174.02,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_5",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 1960402.65,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_6",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 2481378.96,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_7",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 1572016.53,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_8",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 607433.8,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_9",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 1022548.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_10",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 470800.74,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_11",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 327192.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_12",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 858302.72,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001561550-26-000363_13",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 205341.05,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -27687,6 +28007,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499465_0",
+      "direction": "SELL",
+      "owner": "SLTA IV (GP), L.L.C.",
+      "role": "Director",
+      "value": 203232600.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499465_1",
+      "direction": "SELL",
+      "owner": "SLTA IV (GP), L.L.C.",
+      "role": "Director",
+      "value": 3767400.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "ESTC": [
@@ -30468,6 +30808,26 @@
       "value": 100491.16,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008485_0",
+      "direction": "SELL",
+      "owner": "Jensen Jesper Sondergaard",
+      "role": "Head of Technical Division",
+      "value": 571030.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008485_1",
+      "direction": "SELL",
+      "owner": "Jensen Jesper Sondergaard",
+      "role": "Head of Technical Division",
+      "value": 868887.99,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -33970,6 +34330,16 @@
       "value": 151540.84,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001650164-26-000247_0",
+      "direction": "SELL",
+      "owner": "Hawkins Mark J",
+      "role": "Director",
+      "value": 1414012.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -38679,6 +39049,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000077543-26-000239_0",
+      "direction": "SELL",
+      "owner": "TUTOR RONALD N",
+      "role": "Director",
+      "value": 93490000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "NN": [
@@ -42825,6 +43205,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-09-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048588-26-000024_2",
+      "direction": "SELL",
+      "owner": "Feider Stephen",
+      "role": "Chief Financial Officer",
+      "value": 210731.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -46725,6 +47115,56 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009706_0",
+      "direction": "SELL",
+      "owner": "REILLY PAUL C",
+      "role": "Executive Chair",
+      "value": 188656.71,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009706_2",
+      "direction": "SELL",
+      "owner": "REILLY PAUL C",
+      "role": "Executive Chair",
+      "value": 2091515.58,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009706_3",
+      "direction": "SELL",
+      "owner": "REILLY PAUL C",
+      "role": "Executive Chair",
+      "value": 2138556.42,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009706_4",
+      "direction": "SELL",
+      "owner": "REILLY PAUL C",
+      "role": "Executive Chair",
+      "value": 2465773.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009706_5",
+      "direction": "SELL",
+      "owner": "REILLY PAUL C",
+      "role": "Executive Chair",
+      "value": 3530013.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "NWFL": [
@@ -49040,6 +49480,352 @@
       "value": 232710.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FBP": [
+    {
+      "id": "0001193125-26-499514_0",
+      "direction": "SELL",
+      "owner": "LUZ CRESPO",
+      "role": "Director",
+      "value": 133982.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CSTL": [
+    {
+      "id": "0001628280-26-079798_0",
+      "direction": "SELL",
+      "owner": "Juvenal Tobin W",
+      "role": "Chief Commercial Officer",
+      "value": 271989.9,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079798_1",
+      "direction": "SELL",
+      "owner": "Juvenal Tobin W",
+      "role": "Chief Commercial Officer",
+      "value": 63260.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079797_0",
+      "direction": "SELL",
+      "owner": "Stokes Frank",
+      "role": "Chief Financial Officer",
+      "value": 218488.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079797_1",
+      "direction": "SELL",
+      "owner": "Stokes Frank",
+      "role": "Chief Financial Officer",
+      "value": 69005.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079795_0",
+      "direction": "SELL",
+      "owner": "MAETZOLD DEREK J",
+      "role": "Pres. & Chief Exec. Officer",
+      "value": 663683.4,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079795_1",
+      "direction": "SELL",
+      "owner": "MAETZOLD DEREK J",
+      "role": "Pres. & Chief Exec. Officer",
+      "value": 51995.88,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MSGE": [
+    {
+      "id": "0001653340-26-000009_0",
+      "direction": "SELL",
+      "owner": "DOLAN QUENTIN F",
+      "role": "Director",
+      "value": 1121165.75,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000933028-26-000017_1",
+      "direction": "SELL",
+      "owner": "DOLAN JAMES LAWRENCE",
+      "role": "Executive Chairman / CEO",
+      "value": 21899186.8,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000933028-26-000017_2",
+      "direction": "SELL",
+      "owner": "DOLAN JAMES LAWRENCE",
+      "role": "Executive Chairman / CEO",
+      "value": 1954815.72,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RUN": [
+    {
+      "id": "0001648690-26-000002_0",
+      "direction": "SELL",
+      "owner": "Fenster Edward Harris",
+      "role": "Director",
+      "value": 800852.23,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMS": [
+    {
+      "id": "0001437749-26-040049_0",
+      "direction": "BUY",
+      "owner": "Stachowiak Raymond C",
+      "role": "Executive Chairman",
+      "value": 54714.3,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RAL": [
+    {
+      "id": "0001901021-26-000024_2",
+      "direction": "SELL",
+      "owner": "Newcombe Tamara S.",
+      "role": "President and CEO",
+      "value": 922854.24,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TYGO": [
+    {
+      "id": "0001213900-26-130158_0",
+      "direction": "BUY",
+      "owner": "ROESCHLEIN BILL",
+      "role": "Chief Financial Officer",
+      "value": 61830.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CARG": [
+    {
+      "id": "0001494259-26-000090_0",
+      "direction": "SELL",
+      "owner": "Zales Samuel",
+      "role": "COO and President",
+      "value": 326100.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARE": [
+    {
+      "id": "0001778861-26-000011_0",
+      "direction": "SELL",
+      "owner": "Hakman Joseph",
+      "role": "Co-Chief Operating Officer",
+      "value": 509727.5,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SSNC": [
+    {
+      "id": "0001193125-26-499461_1",
+      "direction": "SELL",
+      "owner": "BOULANGER NORMAND A",
+      "role": "Director",
+      "value": 1140766.5,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CACI": [
+    {
+      "id": "0001628280-26-079768_0",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 1263178.18,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_1",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 572640.74,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_2",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 1235321.1,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_3",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 955466.09,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_4",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 809733.86,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_5",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 1840618.87,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_6",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 1164397.68,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_7",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 560036.4,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_8",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 1871558.4,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_9",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 937600.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_10",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 2003843.79,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079768_11",
+      "direction": "SELL",
+      "owner": "Mengucci John S",
+      "role": "President & CEO",
+      "value": 137540.8,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMBQ": [
+    {
+      "id": "0001482249-26-000008_0",
+      "direction": "SELL",
+      "owner": "TAUTGES JOSEPH A",
+      "role": "Director",
+      "value": 206014.59,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001482249-26-000008_1",
+      "direction": "SELL",
+      "owner": "TAUTGES JOSEPH A",
+      "role": "Director",
+      "value": 79695.27,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRDN": [
+    {
+      "id": "0001193125-26-499439_0",
+      "direction": "SELL",
+      "owner": "Harmon Seth",
+      "role": "Chief Financial Officer",
+      "value": 68440.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
