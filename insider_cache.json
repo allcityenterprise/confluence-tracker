@@ -34423,6 +34423,26 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-498592_0",
+      "direction": "SELL",
+      "owner": "Debbi Nir",
+      "role": "President",
+      "value": 243808.07,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-498592_1",
+      "direction": "SELL",
+      "owner": "Debbi Nir",
+      "role": "President",
+      "value": 57772.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "CIEN": [
