@@ -47287,6 +47287,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001772874-26-000008_0",
+      "direction": "SELL",
+      "owner": "Pryor Felecia J.",
+      "role": "Sr VP & Chief People Officer",
+      "value": 68036.76,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "EGBN": [
@@ -48190,6 +48200,40 @@
       "owner": "Sato Koji",
       "role": "Vice Chairman",
       "value": 2120000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ORI": [
+    {
+      "id": "0000074260-26-000114_5",
+      "direction": "SELL",
+      "owner": "LANGE JEFFREY",
+      "role": "SVPUnderwriting & Distribution",
+      "value": 960769.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000074260-26-000112_2",
+      "direction": "SELL",
+      "owner": "Smiddy Craig R",
+      "role": "President & CEO",
+      "value": 297110.6,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATO": [
+    {
+      "id": "0000731802-26-000163_0",
+      "direction": "SELL",
+      "owner": "Ale John C.",
+      "role": "Director",
+      "value": 74023.68,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
