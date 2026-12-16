@@ -46895,6 +46895,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912282-26-001676_0",
+      "direction": "BUY",
+      "owner": "Schreiber Justin",
+      "role": "Chairman and CEO",
+      "value": 113520.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "OMER": [
@@ -48136,6 +48146,16 @@
       "owner": "TRAGER STEVE",
       "role": "EXECUTIVE CHAIR & CEO",
       "value": 46345350.98,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001078585-26-000002_0",
+      "direction": "SELL",
+      "owner": "TEEBANK FAMILY LTD PARTNERSHIP",
+      "role": "10% Owner",
+      "value": 78963422.7,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
