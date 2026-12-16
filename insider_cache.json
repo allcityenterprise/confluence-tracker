@@ -17473,6 +17473,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001769628-26-000498_1",
+      "direction": "SELL",
+      "owner": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "value": 2741271.9,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "TXG": [
@@ -27605,6 +27615,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003344_0",
+      "direction": "BUY",
+      "owner": "BIGLARI, SARDAR",
+      "role": "Chairman and CEO",
+      "value": 3982000.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "SYNA": [
@@ -37379,6 +37399,36 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005351_1",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 182321.37,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005351_2",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 184479.41,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005351_3",
+      "direction": "SELL",
+      "owner": "Masters Daniel",
+      "role": "Director",
+      "value": 178856.34,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "PACS": [
@@ -42124,6 +42174,16 @@
       "value": 114440.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048467-26-000009_1",
+      "direction": "SELL",
+      "owner": "Jones Christy",
+      "role": "Director",
+      "value": 147890.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-09-22",
       "source": "SEC Form 4"
     }
   ],
@@ -47092,6 +47152,72 @@
       "owner": "Fairbairn Robert W",
       "role": "Director",
       "value": 287479.38,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PRPO": [
+    {
+      "id": "0001104659-26-137453_1",
+      "direction": "BUY",
+      "owner": "Cohen David Seth",
+      "role": "Director",
+      "value": 53850.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137453_2",
+      "direction": "BUY",
+      "owner": "Cohen David Seth",
+      "role": "Director",
+      "value": 53100.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137453_4",
+      "direction": "BUY",
+      "owner": "Cohen David Seth",
+      "role": "Director",
+      "value": 58775.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PROK": [
+    {
+      "id": "0001140361-26-048197_0",
+      "direction": "BUY",
+      "owner": "Control Empresarial de Capitales S.A. de C.V.",
+      "role": "10% Owner",
+      "value": 9999999.68,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TARS": [
+    {
+      "id": "0001827722-26-000007_2",
+      "direction": "SELL",
+      "owner": "Goldberg Andrew D.",
+      "role": "Director",
+      "value": 560691.2,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001827722-26-000007_3",
+      "direction": "SELL",
+      "owner": "Goldberg Andrew D.",
+      "role": "Director",
+      "value": 677883.06,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
