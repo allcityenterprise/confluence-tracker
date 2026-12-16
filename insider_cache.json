@@ -45683,6 +45683,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-498888_0",
+      "direction": "BUY",
+      "owner": "Ludwig Helmuth",
+      "role": "Director",
+      "value": 51820.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "YPF": [
@@ -48058,6 +48068,50 @@
       "owner": "Edmonds Franklin S. Jr.",
       "role": "Director",
       "value": 166000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TER": [
+    {
+      "id": "0000904454-26-000653_0",
+      "direction": "SELL",
+      "owner": "Smith Gregory Stephen",
+      "role": "President and CEO",
+      "value": 894520.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DRTS": [
+    {
+      "id": "0001213900-26-129999_3",
+      "direction": "SELL",
+      "owner": "Avruch Michael",
+      "role": "Director",
+      "value": 58590.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-129999_5",
+      "direction": "SELL",
+      "owner": "Avruch Michael",
+      "role": "Director",
+      "value": 66981.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-129999_7",
+      "direction": "SELL",
+      "owner": "Avruch Michael",
+      "role": "Director",
+      "value": 53253.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
