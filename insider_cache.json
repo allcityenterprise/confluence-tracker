@@ -34495,6 +34495,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001032553-26-000054_0",
+      "direction": "SELL",
+      "owner": "SMITH GARY B",
+      "role": "President & CEO",
+      "value": 743187.25,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "HMN": [
