@@ -40045,6 +40045,46 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000021_0",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 155932.11,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000021_2",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 85016.71,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000021_3",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 152064.62,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000021_4",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 236001.81,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "RSI": [
@@ -47710,6 +47750,18 @@
       "owner": "CHEN JESSE",
       "role": "Director",
       "value": 64180.0,
+      "date": "2026-12-15",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DIBS": [
+    {
+      "id": "0001336088-26-000014_2",
+      "direction": "SELL",
+      "owner": "Etergino Thomas J",
+      "role": "Chief Financial Officer",
+      "value": 55491.35,
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
