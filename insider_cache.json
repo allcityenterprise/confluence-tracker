@@ -47916,5 +47916,17 @@
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
+  ],
+  "BRSL": [
+    {
+      "id": "0001619762-26-000087_0",
+      "direction": "BUY",
+      "owner": "Drago Enrico",
+      "role": "Director",
+      "value": 3943800.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
   ]
 }
