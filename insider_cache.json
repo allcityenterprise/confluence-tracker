@@ -1075,6 +1075,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137670_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 262651.06,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137670_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 868695.02,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
