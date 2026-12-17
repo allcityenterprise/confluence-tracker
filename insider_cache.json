@@ -35907,6 +35907,16 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080036_0",
+      "direction": "SELL",
+      "owner": "MURPHY MATTHEW J",
+      "role": "Chairman of the Board and CEO",
+      "value": 1140750.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ONEW": [
@@ -42592,6 +42602,16 @@
       "value": 116130.56,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001310979-26-000002_0",
+      "direction": "SELL",
+      "owner": "Stewart Edward",
+      "role": "Director",
+      "value": 2078085.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -52552,6 +52572,30 @@
       "value": 50000.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BGDE": [
+    {
+      "id": "0000912282-26-001687_2",
+      "direction": "BUY",
+      "owner": "Endeavor Blockchain, LLC",
+      "role": "SEE REMARKS",
+      "value": 53100.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BXP": [
+    {
+      "id": "0001255086-26-000006_0",
+      "direction": "SELL",
+      "owner": "DIEHL RODNEY",
+      "role": "Executive Vice President",
+      "value": 150504.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
