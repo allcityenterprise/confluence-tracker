@@ -10585,6 +10585,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000332_0",
+      "direction": "SELL",
+      "owner": "Nightingale Todd",
+      "role": "President and COO",
+      "value": 243750.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "SNOW": [
@@ -10926,6 +10936,16 @@
       "value": 880680.0,
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001715472-26-000015_2",
+      "direction": "SELL",
+      "owner": "Ramaswamy Sridhar",
+      "role": "Chief Executive Officer",
+      "value": 80167.14,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -15486,6 +15506,16 @@
       "value": 65492.62,
       "date": "2026-11-23",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079877_0",
+      "direction": "SELL",
+      "owner": "Singer Benjamin C",
+      "role": "Chief Legal Officer; Secretary",
+      "value": 249805.71,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -33999,6 +34029,56 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999371-26-027784_0",
+      "direction": "SELL",
+      "owner": "Resource Group International Ltd",
+      "role": "Director",
+      "value": 1934691.05,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999371-26-027784_1",
+      "direction": "SELL",
+      "owner": "Resource Group International Ltd",
+      "role": "Director",
+      "value": 230848.3,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999371-26-027784_2",
+      "direction": "SELL",
+      "owner": "Resource Group International Ltd",
+      "role": "Director",
+      "value": 215197.89,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999371-26-027784_3",
+      "direction": "SELL",
+      "owner": "Resource Group International Ltd",
+      "role": "Director",
+      "value": 2537426.87,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001999371-26-027784_4",
+      "direction": "SELL",
+      "owner": "Resource Group International Ltd",
+      "role": "Director",
+      "value": 1096066.01,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "DOCS": [
@@ -44693,6 +44773,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499908_1",
+      "direction": "SELL",
+      "owner": "Thomson David",
+      "role": "EVP Genl Counsel & Secretary",
+      "value": 156104.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "CCB": [
@@ -48054,6 +48144,16 @@
       "value": 248003.21,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137970_1",
+      "direction": "SELL",
+      "owner": "Mandalam Ramkumar",
+      "role": "Director",
+      "value": 185000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -51608,6 +51708,40 @@
       "owner": "Dean Lia",
       "role": "Pres, Banking & Prem. Products",
       "value": 439375.32,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NREF": [
+    {
+      "id": "0001437749-26-040073_0",
+      "direction": "BUY",
+      "owner": "McGraner Matt",
+      "role": "See Remarks",
+      "value": 112375.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040073_1",
+      "direction": "BUY",
+      "owner": "McGraner Matt",
+      "role": "See Remarks",
+      "value": 90000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "HLT": [
+    {
+      "id": "0001827369-26-000010_0",
+      "direction": "SELL",
+      "owner": "Fuentes Laura",
+      "role": "See Remarks",
+      "value": 1996170.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
