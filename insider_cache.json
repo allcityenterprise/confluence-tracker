@@ -36215,6 +36215,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001444157-26-000034_0",
+      "direction": "SELL",
+      "owner": "Rothenstein David M",
+      "role": "EVP & Chief Strategy Officer",
+      "value": 633950.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "HMN": [
@@ -52328,6 +52338,18 @@
       "owner": "Micallef Andrew",
       "role": "EVP, Chief Operations Officer",
       "value": 244330.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MAIA": [
+    {
+      "id": "0001878313-26-000109_0",
+      "direction": "BUY",
+      "owner": "Guerrero Ramiro",
+      "role": "Director",
+      "value": 100809.36,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
