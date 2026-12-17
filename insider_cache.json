@@ -3311,6 +3311,76 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501626_0",
+      "direction": "SELL",
+      "owner": "Rahmer Peter",
+      "role": "See remarks",
+      "value": 249575.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501620_0",
+      "direction": "SELL",
+      "owner": "Patel Sanjiv",
+      "role": "President and CEO",
+      "value": 712933.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501620_1",
+      "direction": "SELL",
+      "owner": "Patel Sanjiv",
+      "role": "President and CEO",
+      "value": 986807.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501620_2",
+      "direction": "SELL",
+      "owner": "Patel Sanjiv",
+      "role": "President and CEO",
+      "value": 856413.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501620_3",
+      "direction": "SELL",
+      "owner": "Patel Sanjiv",
+      "role": "President and CEO",
+      "value": 655573.64,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501616_0",
+      "direction": "SELL",
+      "owner": "Catinazzo Thomas",
+      "role": "Chief Financial Officer",
+      "value": 409810.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501616_1",
+      "direction": "SELL",
+      "owner": "Catinazzo Thomas",
+      "role": "Chief Financial Officer",
+      "value": 558104.31,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "AVEX": [
@@ -5851,6 +5921,26 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138595_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 274527.36,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138595_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 253785.24,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "PTON": [
@@ -7746,6 +7836,16 @@
       "value": 268440.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080171_6",
+      "direction": "SELL",
+      "owner": "Coleman Sonia L",
+      "role": "Sr. EVP & Chief People Officer",
+      "value": 429996.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -15386,6 +15486,26 @@
       "value": 1244071.57,
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138601_0",
+      "direction": "SELL",
+      "owner": "Astley-Sparke Philip",
+      "role": "Director",
+      "value": 3747196.01,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138601_1",
+      "direction": "SELL",
+      "owner": "Astley-Sparke Philip",
+      "role": "Director",
+      "value": 3046700.16,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -26735,6 +26855,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000551_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 219282.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "ENPH": [
@@ -31381,6 +31511,36 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000126_1",
+      "direction": "SELL",
+      "owner": "Malik Fady Ibraham",
+      "role": "EVP Research & Development",
+      "value": 121232.66,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000125_1",
+      "direction": "SELL",
+      "owner": "Blum Robert I",
+      "role": "President & CEO",
+      "value": 325390.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000125_2",
+      "direction": "SELL",
+      "owner": "Blum Robert I",
+      "role": "President & CEO",
+      "value": 177625.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ETON": [
@@ -35550,6 +35710,26 @@
       "value": 101812.5,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001927831-26-000026_0",
+      "direction": "SELL",
+      "owner": "Kalia Kumud",
+      "role": "Chief Information Officer",
+      "value": 525960.3,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001702824-26-000018_0",
+      "direction": "SELL",
+      "owner": "Bell Michael Brian",
+      "role": "Chief Financial Officer",
+      "value": 4470021.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -40987,6 +41167,26 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501617_0",
+      "direction": "SELL",
+      "owner": "WILSON JAMES N",
+      "role": "Director",
+      "value": 288908.89,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501617_1",
+      "direction": "SELL",
+      "owner": "WILSON JAMES N",
+      "role": "Director",
+      "value": 473094.62,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "XENE": [
@@ -43826,6 +44026,16 @@
       "value": 165884.29,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080178_0",
+      "direction": "SELL",
+      "owner": "MOORE GEOFFREY",
+      "role": "Director",
+      "value": 172826.64,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -50619,6 +50829,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501656_0",
+      "direction": "BUY",
+      "owner": "Brown Kyle Steven",
+      "role": "CEO, President and CIO",
+      "value": 55120.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "CVGI": [
@@ -50740,6 +50960,36 @@
       "value": 677883.06,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001842190-26-000014_1",
+      "direction": "SELL",
+      "owner": "Lin Elizabeth Yeu",
+      "role": "Chief Medical Officer",
+      "value": 364537.23,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001842190-26-000014_2",
+      "direction": "SELL",
+      "owner": "Lin Elizabeth Yeu",
+      "role": "Chief Medical Officer",
+      "value": 241354.44,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002044770-26-000011_1",
+      "direction": "SELL",
+      "owner": "Goodrich Katherine",
+      "role": "Director",
+      "value": 174441.96,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -53742,6 +53992,76 @@
       "owner": "NARAYEN SHANTANU",
       "role": "Director",
       "value": 236749.34,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WLTH": [
+    {
+      "id": "0002082564-26-000018_3",
+      "direction": "SELL",
+      "owner": "Fortunato David",
+      "role": "CEO and President",
+      "value": 1182729.52,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KTOS": [
+    {
+      "id": "0001509409-26-000016_0",
+      "direction": "SELL",
+      "owner": "Carrai Phillip D",
+      "role": "President, STC Division",
+      "value": 164748.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001509409-26-000016_1",
+      "direction": "SELL",
+      "owner": "Carrai Phillip D",
+      "role": "President, STC Division",
+      "value": 50604.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PD": [
+    {
+      "id": "0001736979-26-000034_1",
+      "direction": "SELL",
+      "owner": "Tejada Jennifer",
+      "role": "Director",
+      "value": 952573.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ZIP": [
+    {
+      "id": "0001859446-26-000009_6",
+      "direction": "SELL",
+      "owner": "SHIMANOVSKY BORIS F.",
+      "role": "EVP, Chief Technology Officer",
+      "value": 343334.17,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IMXI": [
+    {
+      "id": "0001628280-26-080170_0",
+      "direction": "SELL",
+      "owner": "Lisy Robert",
+      "role": "CEO, President & Chairman",
+      "value": 488000.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
