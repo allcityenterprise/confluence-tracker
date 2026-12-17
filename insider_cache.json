@@ -48067,6 +48067,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001936663-26-000012_0",
+      "direction": "BUY",
+      "owner": "Weir Daniel F",
+      "role": "Director",
+      "value": 231165.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "STNE": [
@@ -52392,6 +52402,16 @@
       "owner": "Phillips Elizabeth D",
       "role": "SVP, People & Culture",
       "value": 101465.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001775052-26-000009_1",
+      "direction": "SELL",
+      "owner": "Gardner Donald T. III",
+      "role": "Chief Financial Officer",
+      "value": 507711.54,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
