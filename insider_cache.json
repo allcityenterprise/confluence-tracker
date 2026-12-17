@@ -36173,6 +36173,26 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500394_0",
+      "direction": "SELL",
+      "owner": "Tamari Shahar",
+      "role": "COO",
+      "value": 215663.42,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500394_1",
+      "direction": "SELL",
+      "owner": "Tamari Shahar",
+      "role": "COO",
+      "value": 716326.88,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "CIEN": [
