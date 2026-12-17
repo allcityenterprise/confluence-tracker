@@ -6265,6 +6265,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000550_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 654248.98,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -7491,6 +7501,116 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_3",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 142722.76,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_4",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 157488.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_5",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 287154.32,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_6",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 532746.87,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_7",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 422143.37,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_8",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 314826.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_9",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 406008.78,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_10",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 538679.45,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_11",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 816771.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_12",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 740605.53,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001473289-26-000035_13",
+      "direction": "SELL",
+      "owner": "SEIFERT THOMAS J",
+      "role": "Chief Financial Officer",
+      "value": 132379.86,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "WEX": [
@@ -7616,6 +7736,16 @@
       "value": 317520.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080156_3",
+      "direction": "SELL",
+      "owner": "WOODFORD BRENT",
+      "role": "EVP, Control, Fin Plan & Tax",
+      "value": 268440.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -16030,6 +16160,16 @@
       "value": 63840.0,
       "date": "2026-11-24",
       "tx_date": "2026-11-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080160_0",
+      "direction": "BUY",
+      "owner": "Cacioppo James",
+      "role": "Chief Executive Officer",
+      "value": 10000000.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -27854,6 +27994,16 @@
       "value": 124181.92,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000813672-26-000135_1",
+      "direction": "SELL",
+      "owner": "Cunningham Paul",
+      "role": "Sr. Vice President",
+      "value": 614120.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -43449,6 +43599,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001679049-26-000185_0",
+      "direction": "SELL",
+      "owner": "Zabrocky Lois K",
+      "role": "President & CEO",
+      "value": 183880.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "FWONK": [
@@ -49589,6 +49749,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501600_0",
+      "direction": "SELL",
+      "owner": "White Scott Stephen",
+      "role": "SVP, Operations",
+      "value": 86101.26,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "RVMD": [
@@ -50414,6 +50584,16 @@
       "value": 1002407.4,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001496862-26-000015_0",
+      "direction": "SELL",
+      "owner": "Ponder L Barbee IV",
+      "role": "General Counsel",
+      "value": 708242.22,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -53356,6 +53536,214 @@
       "value": 550689.48,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRGY": [
+    {
+      "id": "0001866175-26-000151_0",
+      "direction": "BUY",
+      "owner": "ROWLAND MARCUS C",
+      "role": "Director",
+      "value": 88990.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FSCO": [
+    {
+      "id": "0001104659-26-138589_0",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 208268.85,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138589_1",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 208036.35,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138589_2",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 222084.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "INTU": [
+    {
+      "id": "0001628280-26-080136_4",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 464817.02,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080136_5",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 2578877.12,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080136_6",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 749691.42,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080136_7",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 622219.14,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080136_8",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 1520677.12,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080136_9",
+      "direction": "SELL",
+      "owner": "Hanebrink Anton",
+      "role": "EVP, Corp Strategy and Dev",
+      "value": 372852.54,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ADBE": [
+    {
+      "id": "0000796343-26-000185_0",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 6998568.1,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_1",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 3914479.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_2",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 243568.01,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_3",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 856049.3,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_4",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 1828605.43,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_5",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 1246664.81,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_6",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 489911.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_7",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 2555476.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_8",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 1475401.49,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000796343-26-000185_9",
+      "direction": "SELL",
+      "owner": "NARAYEN SHANTANU",
+      "role": "Director",
+      "value": 236749.34,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
