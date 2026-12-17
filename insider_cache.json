@@ -19293,6 +19293,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001520262-26-000139_1",
+      "direction": "SELL",
+      "owner": "Cooke Shane",
+      "role": "Director",
+      "value": 936273.07,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001520262-26-000139_2",
+      "direction": "SELL",
+      "owner": "Cooke Shane",
+      "role": "Director",
+      "value": 384926.53,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "AJG": [
@@ -24752,6 +24772,26 @@
       "value": 76774.91,
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500096_0",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 71084.01,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500096_1",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 82142.52,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -33586,6 +33626,26 @@
       "value": 948632.81,
       "date": "2026-12-09",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000051_3",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 897768.75,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000051_5",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 881034.38,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -51970,6 +52030,50 @@
       "value": 86025937.34,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DSP": [
+    {
+      "id": "0001284309-26-000033_0",
+      "direction": "SELL",
+      "owner": "MADDEN LARRY",
+      "role": "Chief Financial Officer",
+      "value": 274130.79,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001843104-26-000019_0",
+      "direction": "SELL",
+      "owner": "Vanderhook Christopher",
+      "role": "Chief Operating Officer",
+      "value": 98565.58,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001843103-26-000020_0",
+      "direction": "SELL",
+      "owner": "Vanderhook Timothy",
+      "role": "CEO and Chairman",
+      "value": 98565.58,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CE": [
+    {
+      "id": "0002000660-26-000006_0",
+      "direction": "BUY",
+      "owner": "Kyrish Chuck",
+      "role": "SVP & CFO",
+      "value": 124515.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
