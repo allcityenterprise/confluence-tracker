@@ -1105,6 +1105,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000004977-26-000116_0",
+      "direction": "SELL",
+      "owner": "Lloyd Karole",
+      "role": "Director",
+      "value": 594259.72,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -22645,6 +22655,26 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001822629-26-000024_0",
+      "direction": "SELL",
+      "owner": "Lalwani Nikhil",
+      "role": "PRESIDENT & CEO",
+      "value": 202409.1,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001822629-26-000024_1",
+      "direction": "SELL",
+      "owner": "Lalwani Nikhil",
+      "role": "PRESIDENT & CEO",
+      "value": 182821.74,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "AU": [
@@ -43177,6 +43207,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501566_0",
+      "direction": "SELL",
+      "owner": "Barrow Robert",
+      "role": "Chief Executive Officer",
+      "value": 321514.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "DNLI": [
@@ -45968,6 +46008,26 @@
       "value": 51933.42,
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501532_1",
+      "direction": "SELL",
+      "owner": "Patten Jarrod M",
+      "role": "Director",
+      "value": 54192.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501532_3",
+      "direction": "SELL",
+      "owner": "Patten Jarrod M",
+      "role": "Director",
+      "value": 50373.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -50813,6 +50873,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000904454-26-000656_0",
+      "direction": "SELL",
+      "owner": "MATZ MARILYN",
+      "role": "Director",
+      "value": 192000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "DRTS": [
@@ -51789,6 +51859,26 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001919167-26-000011_0",
+      "direction": "SELL",
+      "owner": "Lee Orraparn C.",
+      "role": "EVP - Accounting",
+      "value": 286752.96,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001839037-26-000007_0",
+      "direction": "SELL",
+      "owner": "Kass Hunter",
+      "role": "Co-President  and  RMD",
+      "value": 1716237.5,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "SSNC": [
@@ -52364,6 +52454,16 @@
       "value": 3974629.35,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000909832-26-000195_0",
+      "direction": "SELL",
+      "owner": "POLIT JAVIER",
+      "role": "Executive Vice President",
+      "value": 883407.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -53075,6 +53175,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040180_0",
+      "direction": "BUY",
+      "owner": "Drummond Robert Wayne Jr",
+      "role": "Director",
+      "value": 102089.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "DKNG": [
@@ -53096,6 +53206,154 @@
       "owner": "Dimovic Justine",
       "role": "Director",
       "value": 256950.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KOD": [
+    {
+      "id": "0001754045-26-000012_1",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 163160.36,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_2",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 608495.34,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_3",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 234403.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_4",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 245632.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_5",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 342806.1,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_6",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 519309.63,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_7",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 585137.7,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_8",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 439544.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_9",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 388820.35,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_10",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 156970.7,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000012_11",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 65860.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ALKT": [
+    {
+      "id": "0001506757-26-000006_0",
+      "direction": "SELL",
+      "owner": "Yastine Barbara A.",
+      "role": "Director",
+      "value": 335840.23,
+      "date": "2026-12-17",
+      "tx_date": "2026-05-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LYCA": [
+    {
+      "id": "0001872564-26-000016_0",
+      "direction": "BUY",
+      "owner": "Burroughs Amy L.",
+      "role": "Director",
+      "value": 503962.5,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FRPT": [
+    {
+      "id": "0000929638-26-004743_1",
+      "direction": "SELL",
+      "owner": "Walsh Cathal",
+      "role": "SVP-Managing Director, Europe",
+      "value": 550689.48,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
