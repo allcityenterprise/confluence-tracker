@@ -24581,6 +24581,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501460_0",
+      "direction": "SELL",
+      "owner": "Chao Xingjuan",
+      "role": "President and CEO",
+      "value": 374785.52,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501454_1",
+      "direction": "SELL",
+      "owner": "Woo Raymond",
+      "role": "Chief Technology Officer",
+      "value": 94264.1,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ADMA": [
@@ -27905,6 +27925,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001531152-26-000090_0",
+      "direction": "SELL",
+      "owner": "Eddy Robert W.",
+      "role": "President & CEO",
+      "value": 533388.24,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001531152-26-000090_1",
+      "direction": "SELL",
+      "owner": "Eddy Robert W.",
+      "role": "President & CEO",
+      "value": 238256.56,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ZVRA": [
@@ -28428,6 +28468,26 @@
       "value": 573800.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501510_1",
+      "direction": "SELL",
+      "owner": "Wilczek Mira",
+      "role": "Director",
+      "value": 1125600.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501510_3",
+      "direction": "SELL",
+      "owner": "Wilczek Mira",
+      "role": "Director",
+      "value": 783396.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -31108,6 +31168,16 @@
       "value": 290763.2,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080092_3",
+      "direction": "SELL",
+      "owner": "Welgus Howard G.",
+      "role": "Director",
+      "value": 152241.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -39055,6 +39125,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019459_0",
+      "direction": "SELL",
+      "owner": "FRAZIER LEON ANTHONY",
+      "role": "Director",
+      "value": 140998.59,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "CRCL": [
@@ -41774,6 +41854,26 @@
       "value": 324333.2,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001397086-26-000008_1",
+      "direction": "SELL",
+      "owner": "Ballotti Geoffrey A",
+      "role": "President and CEO",
+      "value": 1226925.68,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001397086-26-000008_2",
+      "direction": "SELL",
+      "owner": "Ballotti Geoffrey A",
+      "role": "President and CEO",
+      "value": 213776.92,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -44715,6 +44815,36 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048497-26-000035_2",
+      "direction": "SELL",
+      "owner": "Hopman Mark",
+      "role": "Chief Commercial Officer",
+      "value": 619639.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-09-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048497-26-000033_4",
+      "direction": "SELL",
+      "owner": "Hopman Mark",
+      "role": "Chief Commercial Officer",
+      "value": 664550.02,
+      "date": "2026-12-17",
+      "tx_date": "2026-09-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048467-26-000011_1",
+      "direction": "SELL",
+      "owner": "Jones Christy",
+      "role": "Director",
+      "value": 57776.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -46258,6 +46388,26 @@
       "value": 214490.0,
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-057233_0",
+      "direction": "BUY",
+      "owner": "Phua Yong Tat",
+      "role": "Director",
+      "value": 59840.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-057232_0",
+      "direction": "BUY",
+      "owner": "Phua Yong Pin",
+      "role": "Director",
+      "value": 58520.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -48174,6 +48324,16 @@
       "owner": "Weir Daniel F",
       "role": "Director",
       "value": 231165.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001530997-26-000018_0",
+      "direction": "SELL",
+      "owner": "WEIL MEREDITH S",
+      "role": "Chief Financial Officer",
+      "value": 115218.24,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
@@ -52864,6 +53024,78 @@
       "owner": "Woodward Peter H",
       "role": "Director",
       "value": 205500.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PACK": [
+    {
+      "id": "0002152866-26-000001_0",
+      "direction": "BUY",
+      "owner": "JS Capital Management LLC",
+      "role": "10% Owner",
+      "value": 17363595.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RCAT": [
+    {
+      "id": "0001493152-26-057230_0",
+      "direction": "SELL",
+      "owner": "Thompson Jeffrey M",
+      "role": "Chairman of the Board, CEO",
+      "value": 280500.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SEZL": [
+    {
+      "id": "0001662991-26-000198_0",
+      "direction": "SELL",
+      "owner": "Brehm Kyle M.",
+      "role": "Director",
+      "value": 88635.12,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XPRO": [
+    {
+      "id": "0001437749-26-040179_0",
+      "direction": "BUY",
+      "owner": "Jardon Michael",
+      "role": "President & CEO",
+      "value": 257625.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DKNG": [
+    {
+      "id": "0001825006-26-000012_0",
+      "direction": "SELL",
+      "owner": "Moore Jocelyn",
+      "role": "Director",
+      "value": 89270.1,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TIGO": [
+    {
+      "id": "0000950103-26-019457_0",
+      "direction": "SELL",
+      "owner": "Dimovic Justine",
+      "role": "Director",
+      "value": 256950.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
