@@ -1,8 +1,8 @@
 {
-  "pillar_1_congress": 63,
-  "pillar_2_insiders": 2018,
-  "pillar_3_whales": 2209,
-  "details": "House:51 | Senate:0 | InsiderLedger:1153 (+1 new) | 13F:2191",
+  "pillar_1_congress": 70,
+  "pillar_2_insiders": 2019,
+  "pillar_3_whales": 2203,
+  "details": "House:51 | Senate:4 | InsiderLedger:1154 (+1 new) | 13F:2191",
   "pillar_1_congress_alerted": false,
   "pillar_2_insiders_alerted": false,
   "pillar_3_whales_alerted": false
