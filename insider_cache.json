@@ -11227,6 +11227,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002130310-26-000011_0",
+      "direction": "SELL",
+      "owner": "Russell Amber",
+      "role": "EVP, Refining",
+      "value": 266017.29,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "BOLD": [
@@ -15514,6 +15524,66 @@
       "value": 2622212.52,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_0",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 331008.98,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_1",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 6048631.14,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_2",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 15182418.83,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_3",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 5414632.7,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_4",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 1771261.28,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500059_6",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 16698785.85,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -39191,6 +39261,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001652037-26-000002_0",
+      "direction": "SELL",
+      "owner": "Start Valerie Denise Harding",
+      "role": "Director",
+      "value": 199540.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "BLLN": [
@@ -39242,6 +39322,26 @@
       "value": 80975.93,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002087127-26-000022_1",
+      "direction": "SELL",
+      "owner": "Tsao David",
+      "role": "Chief Technology Officer",
+      "value": 879900.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002087126-26-000024_0",
+      "direction": "SELL",
+      "owner": "ten Bosch John Roderick",
+      "role": "SVP of Laboratory Operations",
+      "value": 61593.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -51834,6 +51934,42 @@
       "value": 1996170.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIVN": [
+    {
+      "id": "0001639691-26-000125_0",
+      "direction": "SELL",
+      "owner": "Bianchi Francesco",
+      "role": "Director",
+      "value": 97385.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MBX": [
+    {
+      "id": "0001193125-26-500036_0",
+      "direction": "SELL",
+      "owner": "Hoerter Steven L.",
+      "role": "Chairman, President and CEO",
+      "value": 1241400.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RCUS": [
+    {
+      "id": "0001123292-26-001696_0",
+      "direction": "SELL",
+      "owner": "GILEAD SCIENCES, INC.",
+      "role": "10% Owner",
+      "value": 86025937.34,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
