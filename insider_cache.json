@@ -52448,5 +52448,17 @@
       "tx_date": "2026-11-02",
       "source": "SEC Form 4"
     }
+  ],
+  "ZUMZ": [
+    {
+      "id": "0001556913-26-000005_0",
+      "direction": "SELL",
+      "owner": "Work Christopher Codington",
+      "role": "Chief Financial Officer",
+      "value": 81002.09,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
   ]
 }
