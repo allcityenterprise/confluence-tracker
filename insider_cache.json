@@ -49837,6 +49837,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001385613-26-000147_0",
+      "direction": "SELL",
+      "owner": "Isaacs Ian",
+      "role": "Director",
+      "value": 75250.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "MRSH": [
