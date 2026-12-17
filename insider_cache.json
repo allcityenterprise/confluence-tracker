@@ -36655,6 +36655,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001477932-26-007603_0",
+      "direction": "BUY",
+      "owner": "Siokas Grigorios",
+      "role": "Chief Executive Officer",
+      "value": 74999.25,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "SPT": [
@@ -48351,6 +48361,26 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048547_0",
+      "direction": "SELL",
+      "owner": "Lux Catherine N.",
+      "role": "10% Owner",
+      "value": 351637.3,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048547_1",
+      "direction": "SELL",
+      "owner": "Lux Catherine N.",
+      "role": "10% Owner",
+      "value": 336964.98,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "ACGL": [
@@ -49608,6 +49638,16 @@
       "value": 191400.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002133000-26-000009_0",
+      "direction": "BUY",
+      "owner": "Rogerson Donald Scott",
+      "role": "Director",
+      "value": 62115.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -52500,6 +52540,18 @@
       "value": 1312110.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TPYTX": [
+    {
+      "id": "0001531536-26-000003_0",
+      "direction": "BUY",
+      "owner": "ROGERS VICTORIA B",
+      "role": "Director",
+      "value": 50000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
