@@ -43547,6 +43547,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001058_0",
+      "direction": "SELL",
+      "owner": "Makov Efrat",
+      "role": "Director",
+      "value": 54000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "AEYE": [
@@ -52288,6 +52298,18 @@
       "value": 62000.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NXPI": [
+    {
+      "id": "0001341767-26-000012_0",
+      "direction": "SELL",
+      "owner": "Micallef Andrew",
+      "role": "EVP, Chief Operations Officer",
+      "value": 244330.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
