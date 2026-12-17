@@ -20335,6 +20335,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015573_0",
+      "direction": "SELL",
+      "owner": "Shah Vivek",
+      "role": "Chief Executive Officer",
+      "value": 129214.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "BBT": [
@@ -48375,6 +48385,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000900199-26-000005_0",
+      "direction": "BUY",
+      "owner": "GLADSTONE DAVID",
+      "role": "Chief Executive Officer",
+      "value": 310430.18,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "LND": [
@@ -50635,6 +50655,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000074260-26-000118_0",
+      "direction": "SELL",
+      "owner": "MONROE CAROLYN",
+      "role": "SVP - Title Insurance",
+      "value": 277827.88,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ATO": [
@@ -52458,6 +52488,18 @@
       "value": 81002.09,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JMIA": [
+    {
+      "id": "0002069822-26-000002_0",
+      "direction": "BUY",
+      "owner": "Hiridjee Hassanein Shahreza",
+      "role": "Director",
+      "value": 1312110.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
