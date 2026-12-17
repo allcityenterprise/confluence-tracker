@@ -24543,6 +24543,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048383_1",
+      "direction": "SELL",
+      "owner": "Grossman Adam S",
+      "role": "President and CEO",
+      "value": 189150.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048383_2",
+      "direction": "SELL",
+      "owner": "Grossman Adam S",
+      "role": "President and CEO",
+      "value": 75660.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "HG": [
@@ -49359,6 +49379,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500151_0",
+      "direction": "BUY",
+      "owner": "Frangou Angeliki",
+      "role": "See Remarks",
+      "value": 1157198.62,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "WSFS": [
@@ -52074,6 +52104,68 @@
       "value": 124515.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TKO": [
+    {
+      "id": "0001193125-26-500181_0",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 320070.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500181_1",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 514416.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500181_2",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 172352.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500181_3",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 86684.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500181_4",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 130770.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500181_5",
+      "direction": "SELL",
+      "owner": "Khan Nick",
+      "role": "Director",
+      "value": 853189.88,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
