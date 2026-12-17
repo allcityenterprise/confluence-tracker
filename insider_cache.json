@@ -32221,6 +32221,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-500213_0",
+      "direction": "SELL",
+      "owner": "Wang Yanjun",
+      "role": "CCO and GC",
+      "value": 53052.56,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "WHWK": [
@@ -52234,6 +52244,30 @@
       "value": 107573.2,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "USAR": [
+    {
+      "id": "0001458423-26-000014_0",
+      "direction": "BUY",
+      "owner": "BLITZER MICHAEL",
+      "role": "Director",
+      "value": 2796000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XTIA": [
+    {
+      "id": "0001213900-26-130243_0",
+      "direction": "BUY",
+      "owner": "Evans Allan Thomas",
+      "role": "Director",
+      "value": 62000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
