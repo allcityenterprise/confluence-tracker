@@ -23773,6 +23773,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000219_0",
+      "direction": "BUY",
+      "owner": "Antonoff Lauren",
+      "role": "Chief Executive Officer",
+      "value": 515700.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001581760-26-000217_0",
+      "direction": "SELL",
+      "owner": "Wiadrowski David",
+      "role": "Director",
+      "value": 186600.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "AII": [
@@ -25424,6 +25444,16 @@
       "value": 108500.0,
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138483_0",
+      "direction": "BUY",
+      "owner": "Crespo Jose Luis",
+      "role": "CEO & President",
+      "value": 50250.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -32769,6 +32799,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001551306-26-000199_0",
+      "direction": "SELL",
+      "owner": "GORDON KEVIN K",
+      "role": "Director",
+      "value": 131350.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "VTOL": [
@@ -34347,6 +34387,16 @@
       "role": "Director",
       "value": 1096066.01,
       "date": "2026-12-16",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001973678-26-000022_0",
+      "direction": "SELL",
+      "owner": "Darwal Michael Joseph",
+      "role": "Chief AI & Digital Officer",
+      "value": 170400.29,
+      "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
@@ -51359,6 +51409,36 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000031_1",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 5365306.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000031_2",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 1151331.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002062781-26-000031_3",
+      "direction": "SELL",
+      "owner": "Mecklenburg Gabriel M.I.",
+      "role": "Director",
+      "value": 109818.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "BKNG": [
@@ -52594,6 +52674,196 @@
       "owner": "DIEHL RODNEY",
       "role": "Executive Vice President",
       "value": 150504.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TTAN": [
+    {
+      "id": "0001638826-26-000134_0",
+      "direction": "SELL",
+      "owner": "Sherry David",
+      "role": "Chief Financial Officer",
+      "value": 69329.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "G": [
+    {
+      "id": "0001944295-26-000009_0",
+      "direction": "SELL",
+      "owner": "Schaub Sydney",
+      "role": "SVP and Chief Legal Officer",
+      "value": 78221.44,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMD": [
+    {
+      "id": "0000002488-26-000231_0",
+      "direction": "SELL",
+      "owner": "Su Lisa T",
+      "role": "Chair, President & CEO",
+      "value": 3247596.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000231_1",
+      "direction": "SELL",
+      "owner": "Su Lisa T",
+      "role": "Chair, President & CEO",
+      "value": 13187446.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_0",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 197054.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_1",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 855088.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_3",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 100132.34,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_5",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 333552.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_6",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 735961.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_7",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 1776866.26,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000002488-26-000229_8",
+      "direction": "SELL",
+      "owner": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "value": 83936.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MDT": [
+    {
+      "id": "0001708062-26-000017_1",
+      "direction": "SELL",
+      "owner": "KIIL HARRY SKIP",
+      "role": "EVP & President Cardiovascular",
+      "value": 964381.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001708062-26-000017_4",
+      "direction": "SELL",
+      "owner": "KIIL HARRY SKIP",
+      "role": "EVP & President Cardiovascular",
+      "value": 911675.32,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001708062-26-000017_8",
+      "direction": "SELL",
+      "owner": "KIIL HARRY SKIP",
+      "role": "EVP & President Cardiovascular",
+      "value": 1270858.24,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002137804-26-000009_1",
+      "direction": "SELL",
+      "owner": "Thompson Kweli",
+      "role": "EVP & President, Neuroscience",
+      "value": 152108.76,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002137804-26-000009_3",
+      "direction": "SELL",
+      "owner": "Thompson Kweli",
+      "role": "EVP & President, Neuroscience",
+      "value": 112656.69,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002137804-26-000009_4",
+      "direction": "SELL",
+      "owner": "Thompson Kweli",
+      "role": "EVP & President, Neuroscience",
+      "value": 304265.76,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TSSI": [
+    {
+      "id": "0001654954-26-010638_2",
+      "direction": "BUY",
+      "owner": "Woodward Peter H",
+      "role": "Director",
+      "value": 205500.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
