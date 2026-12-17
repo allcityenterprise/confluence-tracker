@@ -52168,5 +52168,73 @@
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
+  ],
+  "ZM": [
+    {
+      "id": "0001585521-26-000179_0",
+      "direction": "SELL",
+      "owner": "Yuan Eric S.",
+      "role": "Chief Executive Officer",
+      "value": 977060.72,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001585521-26-000179_1",
+      "direction": "SELL",
+      "owner": "Yuan Eric S.",
+      "role": "Chief Executive Officer",
+      "value": 953902.19,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001585521-26-000179_2",
+      "direction": "SELL",
+      "owner": "Yuan Eric S.",
+      "role": "Chief Executive Officer",
+      "value": 65000.83,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LOBO": [
+    {
+      "id": "0001493152-26-057100_0",
+      "direction": "BUY",
+      "owner": "Xu Huajian",
+      "role": "CEO/Chairman",
+      "value": 2200000.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MQ": [
+    {
+      "id": "0001864306-26-000010_0",
+      "direction": "SELL",
+      "owner": "Gardner Jason M.",
+      "role": "Director",
+      "value": 4884840.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LMRI": [
+    {
+      "id": "0000905148-26-005372_1",
+      "direction": "SELL",
+      "owner": "Zulla Caitlin",
+      "role": "Chief Executive Officer",
+      "value": 107573.2,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
   ]
 }
