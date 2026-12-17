@@ -5045,6 +5045,76 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_2",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 179811.94,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_3",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 106698.5,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_4",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 64554.12,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_5",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 183065.51,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_6",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 145558.44,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_7",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 77331.45,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000132_8",
+      "direction": "SELL",
+      "owner": "Goncalves Joana",
+      "role": "Chief Medical Officer",
+      "value": 104122.65,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "SAIL": [
@@ -44569,6 +44639,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-079857_0",
+      "direction": "BUY",
+      "owner": "HUSS BEVERLY A",
+      "role": "Director",
+      "value": 210481.95,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "GRCE": [
@@ -44714,6 +44794,26 @@
       "value": 1056781.99,
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137966_1",
+      "direction": "SELL",
+      "owner": "Zhu Xiaotong",
+      "role": "SVP",
+      "value": 7263108.97,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-137966_2",
+      "direction": "SELL",
+      "owner": "Zhu Xiaotong",
+      "role": "SVP",
+      "value": 4759937.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ],
@@ -46875,6 +46975,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001628_0",
+      "direction": "SELL",
+      "owner": "CABILLOT RAYMOND E",
+      "role": "Director",
+      "value": 324800.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "CAL": [
@@ -47857,6 +47967,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001719121-26-000023_1",
+      "direction": "SELL",
+      "owner": "Sinclair Jack",
+      "role": "Chief Executive Officer",
+      "value": 991839.71,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
     }
   ],
   "ACAD": [
@@ -48338,6 +48458,36 @@
       "value": 261742.25,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499802_0",
+      "direction": "BUY",
+      "owner": "LEVY PAUL S",
+      "role": "Director",
+      "value": 361851.73,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499802_1",
+      "direction": "BUY",
+      "owner": "LEVY PAUL S",
+      "role": "Director",
+      "value": 512310.77,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-499802_2",
+      "direction": "BUY",
+      "owner": "LEVY PAUL S",
+      "role": "Director",
+      "value": 93646.76,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -51374,6 +51524,92 @@
       "value": 3974629.35,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ECHO": [
+    {
+      "id": "0002162273-26-000006_1",
+      "direction": "SELL",
+      "owner": "Flynn Katherine E",
+      "role": "Director",
+      "value": 164823.38,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162273-26-000006_3",
+      "direction": "SELL",
+      "owner": "Flynn Katherine E",
+      "role": "Director",
+      "value": 127370.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162273-26-000006_5",
+      "direction": "SELL",
+      "owner": "Flynn Katherine E",
+      "role": "Director",
+      "value": 145429.36,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162273-26-000006_7",
+      "direction": "SELL",
+      "owner": "Flynn Katherine E",
+      "role": "Director",
+      "value": 375200.0,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBSI": [
+    {
+      "id": "0001681778-26-000005_0",
+      "direction": "SELL",
+      "owner": "Kramer Gary",
+      "role": "President & CEO",
+      "value": 55752.24,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001681778-26-000005_1",
+      "direction": "SELL",
+      "owner": "Kramer Gary",
+      "role": "President & CEO",
+      "value": 1913210.39,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COF": [
+    {
+      "id": "0001741344-26-000030_0",
+      "direction": "SELL",
+      "owner": "Karam Celia",
+      "role": "Pres, Retail Bank",
+      "value": 315654.72,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001741273-26-000027_0",
+      "direction": "SELL",
+      "owner": "Dean Lia",
+      "role": "Pres, Banking & Prem. Products",
+      "value": 439375.32,
+      "date": "2026-12-16",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
