@@ -19331,6 +19331,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002039454-26-000009_0",
+      "direction": "BUY",
+      "owner": "Fouts John Louis",
+      "role": "Director",
+      "value": 444950.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "GRX": [
@@ -22074,6 +22084,26 @@
       "value": 416458.7,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001992808-26-000032_0",
+      "direction": "SELL",
+      "owner": "Nicholas Christopher James",
+      "role": "Executive Vice President",
+      "value": 343853.87,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001696737-26-000024_0",
+      "direction": "SELL",
+      "owner": "Furner John R.",
+      "role": "President & CEO",
+      "value": 1556173.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -27621,6 +27651,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015644_0",
+      "direction": "SELL",
+      "owner": "Bowers Thomas A.",
+      "role": "Executive Vice President",
+      "value": 2434637.37,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "ABEV": [
@@ -32059,6 +32099,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001586253-26-000026_0",
+      "direction": "SELL",
+      "owner": "King James Winston",
+      "role": "Chief Admin Officer, Gen Couns",
+      "value": 164619.44,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001586253-26-000026_1",
+      "direction": "SELL",
+      "owner": "King James Winston",
+      "role": "Chief Admin Officer, Gen Couns",
+      "value": 112102.14,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "SKWD": [
@@ -35662,6 +35722,46 @@
       "value": 1137807.36,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001993556-26-000015_0",
+      "direction": "SELL",
+      "owner": "Ford Jeffrey",
+      "role": "Principal Accounting Officer",
+      "value": 204175.26,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001993556-26-000015_1",
+      "direction": "SELL",
+      "owner": "Ford Jeffrey",
+      "role": "Principal Accounting Officer",
+      "value": 160621.28,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000406_0",
+      "direction": "SELL",
+      "owner": "Lovett Scott R.",
+      "role": "President, Go to Market",
+      "value": 659789.82,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000406_1",
+      "direction": "SELL",
+      "owner": "Lovett Scott R.",
+      "role": "President, Go to Market",
+      "value": 839931.96,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -44936,6 +45036,16 @@
       "value": 233213.86,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048884_0",
+      "direction": "SELL",
+      "owner": "Ki Atlantic Holdings Limited",
+      "role": "10% Owner",
+      "value": 5049090814.11,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -55701,6 +55811,36 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139213_0",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 243039.82,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139213_1",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 243039.82,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139213_2",
+      "direction": "BUY",
+      "owner": "Forman Michael C.",
+      "role": "See Remarks",
+      "value": 243039.82,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "INTU": [
@@ -56889,6 +57029,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139192_0",
+      "direction": "BUY",
+      "owner": "RAKIN KEVIN",
+      "role": "Director",
+      "value": 321000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "LIS": [
@@ -57442,6 +57592,30 @@
       "value": 325286.44,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PSX": [
+    {
+      "id": "0002021896-26-000014_0",
+      "direction": "SELL",
+      "owner": "Kluppel Ann M",
+      "role": "SVP & Controller",
+      "value": 480091.2,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EP": [
+    {
+      "id": "0001072613-26-000974_0",
+      "direction": "BUY",
+      "owner": "Mulacek Phil E",
+      "role": "Director",
+      "value": 58997.34,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-14",
       "source": "SEC Form 4"
     }
   ]
