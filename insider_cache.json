@@ -1333,6 +1333,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976718-26-000015_0",
+      "direction": "SELL",
+      "owner": "Oey Peter Henry",
+      "role": "Chief Financial Officer",
+      "value": 137655.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "MTDR": [
@@ -13532,6 +13542,66 @@
       "value": 20182937.38,
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_0",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 145793.32,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_1",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 203696.07,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_2",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 690227.67,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_3",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 1063835.98,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_4",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 599580.13,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823952-26-000028_5",
+      "direction": "SELL",
+      "owner": "Moore Alexander D.",
+      "role": "Director",
+      "value": 145132.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -31388,6 +31458,26 @@
       "value": 157416.0,
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784996-26-000125_0",
+      "direction": "SELL",
+      "owner": "Rosenbaum Michael George",
+      "role": "Chief Executive Officer",
+      "value": 722848.17,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001917389-26-000030_0",
+      "direction": "SELL",
+      "owner": "Mullen John P",
+      "role": "President",
+      "value": 516282.43,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -55179,6 +55269,46 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001921640-26-000024_0",
+      "direction": "SELL",
+      "owner": "ZAGORSEK MICHAEL",
+      "role": "Chief Operating Officer",
+      "value": 198636.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001917995-26-000022_0",
+      "direction": "SELL",
+      "owner": "MOHAJER KEYVAN",
+      "role": "CEO",
+      "value": 392145.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001920475-26-000027_0",
+      "direction": "SELL",
+      "owner": "EMAMI MAJID",
+      "role": "CSO & SVP, Engineering",
+      "value": 106972.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001920481-26-000022_0",
+      "direction": "SELL",
+      "owner": "HOM JAMES MING",
+      "role": "Chief Product Officer",
+      "value": 106972.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "ORIC": [
@@ -55242,6 +55372,60 @@
       "value": 2198716.94,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "RH": [
+    {
+      "id": "0001137443-26-000004_0",
+      "direction": "SELL",
+      "owner": "FRIEDMAN GARY G",
+      "role": "CHAIRMAN & CEO",
+      "value": 23755784.86,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137443-26-000004_1",
+      "direction": "SELL",
+      "owner": "FRIEDMAN GARY G",
+      "role": "CHAIRMAN & CEO",
+      "value": 1768185.64,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137443-26-000004_2",
+      "direction": "SELL",
+      "owner": "FRIEDMAN GARY G",
+      "role": "CHAIRMAN & CEO",
+      "value": 100047.27,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIME": [
+    {
+      "id": "0001628280-26-080209_0",
+      "direction": "SELL",
+      "owner": "Ting Wayne Hsing-Yuan",
+      "role": "Chief Executive Officer",
+      "value": 339674.79,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080208_0",
+      "direction": "SELL",
+      "owner": "GUGINO ANN B",
+      "role": "Chief Financial Officer",
+      "value": 168437.36,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
