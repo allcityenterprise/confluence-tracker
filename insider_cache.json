@@ -387,6 +387,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001211558-26-000022_0",
+      "direction": "SELL",
+      "owner": "GERSTENBERG ERIC W",
+      "role": "CO-CEO",
+      "value": 245748.9,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "SMG": [
@@ -2000,6 +2010,16 @@
       "value": 108863.25,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001228393-26-000022_0",
+      "direction": "SELL",
+      "owner": "KASEL JOHN F",
+      "role": "President & Chief Exec Officer",
+      "value": 170145.36,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -42117,6 +42137,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503144_1",
+      "direction": "SELL",
+      "owner": "Vieira Roberto Wandenkolk",
+      "role": "President, Oncology",
+      "value": 507645.05,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "XENE": [
@@ -42948,6 +42978,16 @@
       "value": 1735320.97,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001277397-26-000014_0",
+      "direction": "SELL",
+      "owner": "HERRERA GEORGE",
+      "role": "Director",
+      "value": 107401.28,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -45576,6 +45616,26 @@
       "value": 9999990.0,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080329_1",
+      "direction": "SELL",
+      "owner": "McNeill Jonathan",
+      "role": "President and COO",
+      "value": 89694.06,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080326_1",
+      "direction": "SELL",
+      "owner": "Brumm Joshua T",
+      "role": "Chief Executive Officer",
+      "value": 183127.32,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -56240,6 +56300,18 @@
       "owner": "GordonMD Global Investments LP",
       "role": "10% Owner",
       "value": 243240.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FMFG": [
+    {
+      "id": "0001631680-26-000002_0",
+      "direction": "BUY",
+      "owner": "RENBAUM BARRY J.",
+      "role": "10% Owner",
+      "value": 13065266.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
