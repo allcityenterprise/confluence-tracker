@@ -1115,6 +1115,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138639_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 703521.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138639_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 494956.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -11467,6 +11487,26 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001402348-26-000022_2",
+      "direction": "SELL",
+      "owner": "Slootman Frank",
+      "role": "Director",
+      "value": 2345165.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001979088-26-000026_3",
+      "direction": "SELL",
+      "owner": "Kleinerman Christian",
+      "role": "EVP, Product Management",
+      "value": 843694.3,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "SLS": [
@@ -15294,6 +15334,166 @@
       "value": 143772.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_0",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 66846.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_3",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 249733.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_4",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 68439.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_5",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 183600.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_6",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 184344.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_7",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 510576.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_8",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 303446.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_9",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 445151.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_10",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 164549.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_14",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 91268.7,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_15",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 101747.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_16",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 254041.92,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_17",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 387198.72,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_18",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 724284.18,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_19",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 478723.54,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000234_20",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 238195.05,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -32951,6 +33151,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001764013-26-000141_0",
+      "direction": "SELL",
+      "owner": "Van Tuyl Christopher",
+      "role": "Chief Legal Officer",
+      "value": 593332.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "WD": [
@@ -39781,6 +39991,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001544522-26-000194_0",
+      "direction": "SELL",
+      "owner": "Manning Ryan",
+      "role": "Chief Product & Tech Officer",
+      "value": 364785.74,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "CHWY": [
@@ -43080,6 +43300,26 @@
       "value": 147096.95,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138638_1",
+      "direction": "SELL",
+      "owner": "Waddill William D.",
+      "role": "Director",
+      "value": 1430000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138638_3",
+      "direction": "SELL",
+      "owner": "Waddill William D.",
+      "role": "Director",
+      "value": 2915000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -49915,6 +50155,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009774_3",
+      "direction": "SELL",
+      "owner": "JAMES THOMAS A",
+      "role": "10% Owner",
+      "value": 19406896.92,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "NWFL": [
@@ -54697,6 +54947,106 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141210-26-000004_0",
+      "direction": "SELL",
+      "owner": "Martinelli Enrico",
+      "role": "Co-Chief Financial Officer",
+      "value": 2382309.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141210-26-000004_1",
+      "direction": "SELL",
+      "owner": "Martinelli Enrico",
+      "role": "Co-Chief Financial Officer",
+      "value": 613559.62,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141041-26-000006_0",
+      "direction": "SELL",
+      "owner": "Ferrari Luca",
+      "role": "Chief Executive Officer",
+      "value": 2979823.44,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141041-26-000006_1",
+      "direction": "SELL",
+      "owner": "Ferrari Luca",
+      "role": "Chief Executive Officer",
+      "value": 5837978.51,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141041-26-000006_2",
+      "direction": "SELL",
+      "owner": "Ferrari Luca",
+      "role": "Chief Executive Officer",
+      "value": 6194731.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141041-26-000006_3",
+      "direction": "SELL",
+      "owner": "Ferrari Luca",
+      "role": "Chief Executive Officer",
+      "value": 1580527.53,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141043-26-000009_0",
+      "direction": "SELL",
+      "owner": "Danieli Matteo",
+      "role": "Director",
+      "value": 2253009.26,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141043-26-000009_1",
+      "direction": "SELL",
+      "owner": "Danieli Matteo",
+      "role": "Director",
+      "value": 4343247.07,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141043-26-000009_2",
+      "direction": "SELL",
+      "owner": "Danieli Matteo",
+      "role": "Director",
+      "value": 6766068.78,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141043-26-000009_3",
+      "direction": "SELL",
+      "owner": "Danieli Matteo",
+      "role": "Director",
+      "value": 2158884.48,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "CRK": [
@@ -54740,6 +55090,158 @@
       "value": 150317.1,
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FTAIX": [
+    {
+      "id": "0000905148-26-005389_0",
+      "direction": "SELL",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 59935.31,
+      "date": "2026-12-17",
+      "tx_date": "2026-10-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FERLX": [
+    {
+      "id": "0000905148-26-005388_0",
+      "direction": "SELL",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 113988.69,
+      "date": "2026-12-17",
+      "tx_date": "2026-10-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FECOF": [
+    {
+      "id": "0000905148-26-005387_0",
+      "direction": "BUY",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 999999.99,
+      "date": "2026-12-17",
+      "tx_date": "2020-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005387_1",
+      "direction": "BUY",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 100000.0,
+      "date": "2026-12-17",
+      "tx_date": "2022-05-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005387_2",
+      "direction": "BUY",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 8890201.75,
+      "date": "2026-12-17",
+      "tx_date": "2025-04-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005387_3",
+      "direction": "SELL",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 1948915.81,
+      "date": "2026-12-17",
+      "tx_date": "2026-10-07",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005387_4",
+      "direction": "SELL",
+      "owner": "First Eagle Investment Management, LLC",
+      "role": "10% Owner",
+      "value": 284201.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-10-07",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SOUN": [
+    {
+      "id": "0001806386-26-000027_0",
+      "direction": "SELL",
+      "owner": "Collins John DeNeen",
+      "role": "Chief Financial Officer",
+      "value": 105247.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ORIC": [
+    {
+      "id": "0001586894-26-000006_1",
+      "direction": "SELL",
+      "owner": "Multani Pratik S",
+      "role": "Chief Medical Officer",
+      "value": 102606.36,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001695028-26-000016_1",
+      "direction": "SELL",
+      "owner": "Piscitelli Dominic",
+      "role": "Chief Financial Officer",
+      "value": 144030.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001608936-26-000006_1",
+      "direction": "SELL",
+      "owner": "Chacko Jacob",
+      "role": "PRESIDENT AND CEO",
+      "value": 349882.32,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GTLB": [
+    {
+      "id": "0001653482-26-000189_0",
+      "direction": "SELL",
+      "owner": "Sijbrandij Sytse",
+      "role": "Director",
+      "value": 2482270.98,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653482-26-000189_1",
+      "direction": "SELL",
+      "owner": "Sijbrandij Sytse",
+      "role": "Director",
+      "value": 831600.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653482-26-000189_2",
+      "direction": "SELL",
+      "owner": "Sijbrandij Sytse",
+      "role": "Director",
+      "value": 2198716.94,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ]
