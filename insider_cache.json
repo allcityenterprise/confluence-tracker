@@ -26859,6 +26859,36 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005409_0",
+      "direction": "SELL",
+      "owner": "Turtle Creek Asset Management Inc.",
+      "role": "10% Owner",
+      "value": 167142.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005409_2",
+      "direction": "SELL",
+      "owner": "Turtle Creek Asset Management Inc.",
+      "role": "10% Owner",
+      "value": 150000.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005409_7",
+      "direction": "SELL",
+      "owner": "Turtle Creek Asset Management Inc.",
+      "role": "10% Owner",
+      "value": 52080.21,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "CTSH": [
@@ -27152,6 +27182,36 @@
       "value": 82015.6,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000007_1",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 102620.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000007_2",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 428812.55,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000007_3",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 72528.95,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -28360,6 +28420,56 @@
       "value": 221309.27,
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000015_0",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 9055429.75,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000015_1",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 3065778.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000015_2",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 2258846.72,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000015_3",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 3696884.13,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000015_4",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 6614521.12,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -44235,6 +44345,46 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000024_0",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 95916.52,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000024_1",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 232329.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000024_3",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 93015.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000024_4",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 214652.84,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "RSI": [
@@ -46780,6 +46930,26 @@
       "value": 154145.7,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001741_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select, L.P.",
+      "role": "10% Owner",
+      "value": 167477.22,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001739_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners IX, L.P.",
+      "role": "10% Owner",
+      "value": 167477.22,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -49613,6 +49783,36 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001415959-26-000012_0",
+      "direction": "SELL",
+      "owner": "Reeg Thomas",
+      "role": "Chief Executive Officer",
+      "value": 1029521.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001618255-26-000009_0",
+      "direction": "SELL",
+      "owner": "Carano Gary L.",
+      "role": "Exec. Chairman of the Board",
+      "value": 1029091.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001619264-26-000011_0",
+      "direction": "SELL",
+      "owner": "Carano Anthony L.",
+      "role": "President and COO",
+      "value": 501678.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "ICE": [
@@ -51149,6 +51349,36 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001464521-26-000180_4",
+      "direction": "SELL",
+      "owner": "Rogers Campbell",
+      "role": "Chief Medical Officer",
+      "value": 1002493.41,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001464521-26-000180_5",
+      "direction": "SELL",
+      "owner": "Rogers Campbell",
+      "role": "Chief Medical Officer",
+      "value": 236732.98,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001464521-26-000180_6",
+      "direction": "SELL",
+      "owner": "Rogers Campbell",
+      "role": "Chief Medical Officer",
+      "value": 272280.61,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "PPHC": [
@@ -51840,6 +52070,66 @@
       "value": 234000.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503517_0",
+      "direction": "SELL",
+      "owner": "Anders Jack",
+      "role": "Chief Financial Officer",
+      "value": 418612.12,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503516_0",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 1751058.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503515_0",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 1089523.86,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503513_0",
+      "direction": "SELL",
+      "owner": "Cislini Jeff",
+      "role": "SVP & General Counsel",
+      "value": 371726.15,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503512_0",
+      "direction": "SELL",
+      "owner": "Mancini Anthony",
+      "role": "See Remarks",
+      "value": 200636.58,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503511_0",
+      "direction": "SELL",
+      "owner": "Kelsey Stephen Michael",
+      "role": "Senior Advisor to the CEO",
+      "value": 729651.9,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -54148,6 +54438,16 @@
       "value": 800852.23,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001648690-26-000003_0",
+      "direction": "SELL",
+      "owner": "Fenster Edward Harris",
+      "role": "Director",
+      "value": 89727.48,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -57616,6 +57916,74 @@
       "value": 58997.34,
       "date": "2026-12-18",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BWG": [
+    {
+      "id": "0000314984-26-000054_0",
+      "direction": "BUY",
+      "owner": "THRIVENT FINANCIAL FOR LUTHERANS",
+      "role": "10% Owner",
+      "value": 7000000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COGT": [
+    {
+      "id": "0001193125-26-503506_2",
+      "direction": "SELL",
+      "owner": "Green John L.",
+      "role": "Chief Financial Officer",
+      "value": 533000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503496_2",
+      "direction": "SELL",
+      "owner": "Sachs Jessica",
+      "role": "Chief Medical Officer",
+      "value": 692900.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ANGX": [
+    {
+      "id": "0001865200-26-000116_0",
+      "direction": "BUY",
+      "owner": "Sarowitz Steven I",
+      "role": "Director",
+      "value": 928161.45,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865200-26-000116_1",
+      "direction": "BUY",
+      "owner": "Sarowitz Steven I",
+      "role": "Director",
+      "value": 1745592.66,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SBET": [
+    {
+      "id": "0001493152-26-057521_0",
+      "direction": "SELL",
+      "owner": "Bernhard Leslie",
+      "role": "Director",
+      "value": 117700.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ]
