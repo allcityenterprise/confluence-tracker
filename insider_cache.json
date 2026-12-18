@@ -27297,6 +27297,66 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_0",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 79986.82,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_3",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 139890.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_4",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 119987.28,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_5",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 97480.35,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_7",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 244650.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001960048-26-000017_8",
+      "direction": "SELL",
+      "owner": "Cowan Elvia",
+      "role": "SVP, Finance & CAO",
+      "value": 100000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "UVE": [
@@ -30532,6 +30592,36 @@
       "value": 3099790.77,
       "date": "2026-11-30",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001454001-26-000005_2",
+      "direction": "SELL",
+      "owner": "Squarer Ron",
+      "role": "Director",
+      "value": 714720.41,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001454001-26-000005_3",
+      "direction": "SELL",
+      "owner": "Squarer Ron",
+      "role": "Director",
+      "value": 390756.92,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001454001-26-000005_4",
+      "direction": "SELL",
+      "owner": "Squarer Ron",
+      "role": "Director",
+      "value": 534694.27,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -50949,6 +51039,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501828_0",
+      "direction": "BUY",
+      "owner": "Frangou Angeliki",
+      "role": "See Remarks",
+      "value": 905609.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "WSFS": [
@@ -51860,6 +51960,76 @@
       "value": 99739.5,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000046_0",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 155650.82,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000046_1",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 266150.74,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000046_2",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 96596.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000046_4",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 336388.63,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000046_5",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 61036.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001680739-26-000017_1",
+      "direction": "SELL",
+      "owner": "Baynes Roy D.",
+      "role": "Director",
+      "value": 849550.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001680739-26-000017_3",
+      "direction": "SELL",
+      "owner": "Baynes Roy D.",
+      "role": "Director",
+      "value": 1423935.32,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -55620,6 +55790,60 @@
       "value": 209760.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CYPH": [
+    {
+      "id": "0001104659-26-138700_3",
+      "direction": "SELL",
+      "owner": "Oei Khing Djien",
+      "role": "Director",
+      "value": 155210.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138700_4",
+      "direction": "SELL",
+      "owner": "Oei Khing Djien",
+      "role": "Director",
+      "value": 790285.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TMCR": [
+    {
+      "id": "0001104659-26-138684_0",
+      "direction": "BUY",
+      "owner": "O'Neill Brian Thomas",
+      "role": "Director",
+      "value": 54606.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138682_0",
+      "direction": "BUY",
+      "owner": "Paes-Braga Brian",
+      "role": "Chairman & CEO",
+      "value": 74743.39,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138682_1",
+      "direction": "BUY",
+      "owner": "Paes-Braga Brian",
+      "role": "Chairman & CEO",
+      "value": 136015.39,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
