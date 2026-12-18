@@ -52367,6 +52367,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040246_0",
+      "direction": "SELL",
+      "owner": "Powers Richard T",
+      "role": "Director",
+      "value": 56335.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "RBCAA": [
