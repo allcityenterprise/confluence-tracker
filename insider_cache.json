@@ -28301,6 +28301,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002117905-26-000066_1",
+      "direction": "SELL",
+      "owner": "Sousa Mauad Bruno",
+      "role": "Director",
+      "value": 946143.8,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "TEX": [
@@ -31488,6 +31498,16 @@
       "owner": "Daskal Ilan",
       "role": "EVP, CFO",
       "value": 4127616.58,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912093-26-000128_0",
+      "direction": "SELL",
+      "owner": "Siebert Kevin Christopher",
+      "role": "SVP Gen. Counsel & Secretary",
+      "value": 510720.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
@@ -56050,6 +56070,18 @@
       "value": 246000.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PYXS": [
+    {
+      "id": "0000919574-26-008500_0",
+      "direction": "BUY",
+      "owner": "GordonMD Global Investments LP",
+      "role": "10% Owner",
+      "value": 243240.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
