@@ -25725,6 +25725,36 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780662-26-000016_1",
+      "direction": "SELL",
+      "owner": "PISKEL KYLE",
+      "role": "Chief Financial Officer",
+      "value": 458463.1,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780662-26-000016_2",
+      "direction": "SELL",
+      "owner": "PISKEL KYLE",
+      "role": "Chief Financial Officer",
+      "value": 539997.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001780662-26-000016_3",
+      "direction": "SELL",
+      "owner": "PISKEL KYLE",
+      "role": "Chief Financial Officer",
+      "value": 739317.42,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "SITE": [
@@ -26738,6 +26768,136 @@
       "value": 148193.01,
       "date": "2026-11-27",
       "tx_date": "2026-11-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_0",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 304748.35,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_1",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 813450.08,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_2",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 1395729.72,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_3",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 1001905.94,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_4",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 202148.7,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_5",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 714385.37,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_6",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 1910313.36,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_7",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 3276882.84,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_8",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 2352794.78,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_9",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 474840.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_11",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 106032.88,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_12",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 181621.44,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001114357-26-000052_13",
+      "direction": "SELL",
+      "owner": "LEFKOFSKY ERIC P",
+      "role": "CEO and Chairman",
+      "value": 130532.08,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -30083,6 +30243,76 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_1",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 67330.56,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_2",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 120123.14,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_3",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 202876.05,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_4",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 290704.26,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_5",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 138051.69,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_7",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 51214.04,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080492_8",
+      "direction": "SELL",
+      "owner": "Shaker Benjamin",
+      "role": "President",
+      "value": 282714.32,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "DOCN": [
@@ -30292,6 +30522,46 @@
       "value": 490000.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001663651-26-000028_1",
+      "direction": "SELL",
+      "owner": "Wong Jennifer L.",
+      "role": "Chief Operating Officer",
+      "value": 1582249.96,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001663651-26-000028_2",
+      "direction": "SELL",
+      "owner": "Wong Jennifer L.",
+      "role": "Chief Operating Officer",
+      "value": 1050433.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001663651-26-000028_3",
+      "direction": "SELL",
+      "owner": "Wong Jennifer L.",
+      "role": "Chief Operating Officer",
+      "value": 1630285.44,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001663651-26-000028_4",
+      "direction": "SELL",
+      "owner": "Wong Jennifer L.",
+      "role": "Chief Operating Officer",
+      "value": 1506274.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -41229,6 +41499,26 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833678-26-000015_0",
+      "direction": "SELL",
+      "owner": "Zage George Raymond III",
+      "role": "Director",
+      "value": 6111000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833678-26-000015_1",
+      "direction": "SELL",
+      "owner": "Zage George Raymond III",
+      "role": "Director",
+      "value": 2614500.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "GDDY": [
@@ -52131,6 +52421,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503514_0",
+      "direction": "SELL",
+      "owner": "Horn Margaret A",
+      "role": "Chief Operating Officer",
+      "value": 624733.47,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "EPR": [
@@ -57951,6 +58251,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503520_2",
+      "direction": "SELL",
+      "owner": "Kearns Evan",
+      "role": "Chief Legal Officer",
+      "value": 445055.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "ANGX": [
@@ -57982,6 +58292,82 @@
       "owner": "Bernhard Leslie",
       "role": "Director",
       "value": 117700.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SBAC": [
+    {
+      "id": "0001106860-26-000012_0",
+      "direction": "SELL",
+      "owner": "STOOPS JEFFREY",
+      "role": "Director",
+      "value": 9083130.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PURR": [
+    {
+      "id": "0001193125-26-503531_0",
+      "direction": "SELL",
+      "owner": "Diamond Robert E. Jr.",
+      "role": "Director",
+      "value": 1522620.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COOK": [
+    {
+      "id": "0001872224-26-000005_3",
+      "direction": "SELL",
+      "owner": "ONTARIO TEACHERS PENSION PLAN BOARD",
+      "role": "10% Owner",
+      "value": 76718.32,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001872224-26-000005_4",
+      "direction": "SELL",
+      "owner": "ONTARIO TEACHERS PENSION PLAN BOARD",
+      "role": "10% Owner",
+      "value": 403331.94,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001872224-26-000005_6",
+      "direction": "SELL",
+      "owner": "ONTARIO TEACHERS PENSION PLAN BOARD",
+      "role": "10% Owner",
+      "value": 78361.44,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001872224-26-000005_7",
+      "direction": "SELL",
+      "owner": "ONTARIO TEACHERS PENSION PLAN BOARD",
+      "role": "10% Owner",
+      "value": 233530.2,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001872224-26-000005_8",
+      "direction": "SELL",
+      "owner": "ONTARIO TEACHERS PENSION PLAN BOARD",
+      "role": "10% Owner",
+      "value": 220608.06,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
