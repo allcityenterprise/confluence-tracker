@@ -55428,5 +55428,199 @@
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
+  ],
+  "GRMN": [
+    {
+      "id": "0001193125-26-501810_2",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 87788.05,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_3",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 93559.63,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_4",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 232619.81,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_5",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 210560.16,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_6",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 257078.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_7",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 385838.44,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501810_8",
+      "direction": "SELL",
+      "owner": "PEMBLE CLIFTON A",
+      "role": "President and CEO",
+      "value": 182457.49,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501817_4",
+      "direction": "SELL",
+      "owner": "Boessen Douglas G.",
+      "role": "CFO and Treasurer",
+      "value": 160649.2,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501817_5",
+      "direction": "SELL",
+      "owner": "Boessen Douglas G.",
+      "role": "CFO and Treasurer",
+      "value": 85814.67,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501817_6",
+      "direction": "SELL",
+      "owner": "Boessen Douglas G.",
+      "role": "CFO and Treasurer",
+      "value": 172559.28,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501817_7",
+      "direction": "SELL",
+      "owner": "Boessen Douglas G.",
+      "role": "CFO and Treasurer",
+      "value": 128527.61,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_2",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 53226.87,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_3",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 53719.98,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_4",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 205154.06,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_5",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 85980.7,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_6",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 170450.79,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_7",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 234762.21,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501809_8",
+      "direction": "SELL",
+      "owner": "Desbois Patrick",
+      "role": "co-COO",
+      "value": 61425.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AFRM": [
+    {
+      "id": "0001628280-26-080215_0",
+      "direction": "SELL",
+      "owner": "Watson Noel Bertram",
+      "role": "Director",
+      "value": 209760.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
   ]
 }
