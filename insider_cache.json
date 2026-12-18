@@ -4889,6 +4889,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000552_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 443760.8,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "MTSI": [
@@ -8015,6 +8025,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000553_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 119395.5,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "GEN": [
@@ -8258,6 +8278,36 @@
       "value": 249648.0,
       "date": "2026-12-14",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501661_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 232395.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501661_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 218455.5,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501661_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 217635.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -8504,6 +8554,16 @@
       "value": 528870.0,
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002156232-26-000013_0",
+      "direction": "SELL",
+      "owner": "Harris Ronan",
+      "role": "Chief Commercial Officer",
+      "value": 527190.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -15853,6 +15913,16 @@
       "role": "CEO and Chairman",
       "value": 16698785.85,
       "date": "2026-12-16",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-501658_0",
+      "direction": "SELL",
+      "owner": "Bernstein David C",
+      "role": "Chief Accounting Officer",
+      "value": 346932.93,
+      "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
@@ -23746,6 +23816,16 @@
       "value": 840187.26,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-048647_0",
+      "direction": "SELL",
+      "owner": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "value": 797143.16,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -35915,6 +35995,36 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001968977-26-000016_2",
+      "direction": "SELL",
+      "owner": "Chatwani Robert",
+      "role": "President General Mgr, Growth",
+      "value": 529296.57,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001968977-26-000016_3",
+      "direction": "SELL",
+      "owner": "Chatwani Robert",
+      "role": "President General Mgr, Growth",
+      "value": 501297.33,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001968977-26-000016_4",
+      "direction": "SELL",
+      "owner": "Chatwani Robert",
+      "role": "President General Mgr, Growth",
+      "value": 136867.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "ENSG": [
@@ -40492,6 +40602,16 @@
       "value": 1873186.56,
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001577526-26-000206_3",
+      "direction": "SELL",
+      "owner": "Lath Hitesh",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 95838.12,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -48125,6 +48245,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001633_0",
+      "direction": "SELL",
+      "owner": "CABILLOT RAYMOND E",
+      "role": "Director",
+      "value": 1208959.37,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "CAL": [
@@ -50689,6 +50819,46 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000014_0",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 4301851.43,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000014_1",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 2576818.57,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000014_2",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 8426864.27,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001105838-26-000014_3",
+      "direction": "SELL",
+      "owner": "ROBOTTI ROBERT",
+      "role": "Director",
+      "value": 5625989.41,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "HUBB": [
@@ -52465,6 +52635,46 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078339-26-000024_2",
+      "direction": "SELL",
+      "owner": "Hanson Scott McLean",
+      "role": "Chief Technology Officer",
+      "value": 133892.52,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078339-26-000024_3",
+      "direction": "SELL",
+      "owner": "Hanson Scott McLean",
+      "role": "Chief Technology Officer",
+      "value": 150735.66,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078454-26-000025_1",
+      "direction": "SELL",
+      "owner": "Esaka Fumihide",
+      "role": "Chief Executive Officer",
+      "value": 145638.66,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078454-26-000025_2",
+      "direction": "SELL",
+      "owner": "Esaka Fumihide",
+      "role": "Chief Executive Officer",
+      "value": 57659.42,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "VRDN": [
@@ -54007,6 +54217,96 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082674-26-000015_5",
+      "direction": "SELL",
+      "owner": "Lin Lauren",
+      "role": "CLO, CCO and Secretary",
+      "value": 271412.91,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082674-26-000015_6",
+      "direction": "SELL",
+      "owner": "Lin Lauren",
+      "role": "CLO, CCO and Secretary",
+      "value": 238876.72,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001497487-26-000014_4",
+      "direction": "SELL",
+      "owner": "IYER KAL",
+      "role": "VP, Engineering",
+      "value": 425874.24,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001497487-26-000014_5",
+      "direction": "SELL",
+      "owner": "IYER KAL",
+      "role": "VP, Engineering",
+      "value": 262683.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078580-26-000023_3",
+      "direction": "SELL",
+      "owner": "Wetterwald Julien",
+      "role": "Chief Technology Officer",
+      "value": 332579.49,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078580-26-000023_5",
+      "direction": "SELL",
+      "owner": "Wetterwald Julien",
+      "role": "Chief Technology Officer",
+      "value": 142681.67,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078580-26-000023_6",
+      "direction": "SELL",
+      "owner": "Wetterwald Julien",
+      "role": "Chief Technology Officer",
+      "value": 256907.16,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082642-26-000014_3",
+      "direction": "SELL",
+      "owner": "Imberman Alan",
+      "role": "CFO and Treasurer",
+      "value": 257432.36,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082642-26-000014_4",
+      "direction": "SELL",
+      "owner": "Imberman Alan",
+      "role": "CFO and Treasurer",
+      "value": 369575.87,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "KTOS": [
@@ -54064,6 +54364,60 @@
       "value": 488000.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BSP": [
+    {
+      "id": "0002141208-26-000004_1",
+      "direction": "SELL",
+      "owner": "Scarpazza Davide Giorgio Andrea",
+      "role": "Co-Chief Financial Officer",
+      "value": 2913680.5,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141208-26-000004_2",
+      "direction": "SELL",
+      "owner": "Scarpazza Davide Giorgio Andrea",
+      "role": "Co-Chief Financial Officer",
+      "value": 5293400.79,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRK": [
+    {
+      "id": "0002033484-26-000001_0",
+      "direction": "BUY",
+      "owner": "JWJ BES, LLC",
+      "role": "10% Owner",
+      "value": 3944673.81,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002033484-26-000001_1",
+      "direction": "BUY",
+      "owner": "JWJ BES, LLC",
+      "role": "10% Owner",
+      "value": 4270697.49,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002033484-26-000001_2",
+      "direction": "BUY",
+      "owner": "JWJ BES, LLC",
+      "role": "10% Owner",
+      "value": 66183.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
