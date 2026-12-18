@@ -4455,6 +4455,96 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002051813-26-000015_0",
+      "direction": "SELL",
+      "owner": "DUFFY BRIAN",
+      "role": "Chief Revenue Officer",
+      "value": 155611.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000042_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 336646.97,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000042_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 149359.92,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000042_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 462487.79,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000057_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 244968.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000057_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 260465.94,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000057_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 84889.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000057_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 733772.63,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000057_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 344725.7,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -10934,6 +11024,96 @@
       "value": 243750.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_0",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 1404104.23,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_1",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 4092097.39,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_2",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 14602890.6,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_3",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 15353506.57,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_4",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 14944259.69,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_5",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 5148530.82,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_6",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 1412552.61,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_7",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 382872.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000334_8",
+      "direction": "SELL",
+      "owner": "BECHTOLSHEIM ANDREAS",
+      "role": "10% Owner",
+      "value": 62672.77,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
       "source": "SEC Form 4"
     }
   ],
@@ -18677,6 +18857,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001318214-26-000019_0",
+      "direction": "SELL",
+      "owner": "Feuille James",
+      "role": "Director",
+      "value": 6344100.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001318214-26-000019_1",
+      "direction": "SELL",
+      "owner": "Feuille James",
+      "role": "Director",
+      "value": 7695000.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "QLYS": [
@@ -20888,6 +21088,36 @@
       "value": 68968.8,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021945_0",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 1940758.39,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021945_1",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 322255.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-021945_2",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 1524757.65,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -45375,6 +45605,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048497-26-000041_4",
+      "direction": "SELL",
+      "owner": "Hopman Mark",
+      "role": "Chief Commercial Officer",
+      "value": 63580.0,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -48344,6 +48584,16 @@
       "value": 59684.5,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000554_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 880271.28,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -54387,6 +54637,66 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141061-26-000006_0",
+      "direction": "SELL",
+      "owner": "Patarnello Francesco",
+      "role": "Head of Business Acquisitions",
+      "value": 4604340.39,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141061-26-000006_1",
+      "direction": "SELL",
+      "owner": "Patarnello Francesco",
+      "role": "Head of Business Acquisitions",
+      "value": 6645757.11,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141061-26-000006_2",
+      "direction": "SELL",
+      "owner": "Patarnello Francesco",
+      "role": "Head of Business Acquisitions",
+      "value": 6925455.23,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141061-26-000006_3",
+      "direction": "SELL",
+      "owner": "Patarnello Francesco",
+      "role": "Head of Business Acquisitions",
+      "value": 1782786.08,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141211-26-000004_1",
+      "direction": "SELL",
+      "owner": "Mancone Francesco",
+      "role": "Chief Technology Officer",
+      "value": 2211536.27,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002141211-26-000004_2",
+      "direction": "SELL",
+      "owner": "Mancone Francesco",
+      "role": "Chief Technology Officer",
+      "value": 3850008.4,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
     }
   ],
   "CRK": [
@@ -54416,6 +54726,18 @@
       "owner": "JWJ BES, LLC",
       "role": "10% Owner",
       "value": 66183.75,
+      "date": "2026-12-17",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "IE": [
+    {
+      "id": "0001104659-26-138625_0",
+      "direction": "BUY",
+      "owner": "Melvin Joseph Taylor",
+      "role": "President and CEO",
+      "value": 150317.1,
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
