@@ -5821,6 +5821,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080406_8",
+      "direction": "SELL",
+      "owner": "Kane Patrick Kevin",
+      "role": "Corporate Controller",
+      "value": 2720160.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "CLVT": [
@@ -23389,6 +23399,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139139_0",
+      "direction": "BUY",
+      "owner": "Ladd Robert T.",
+      "role": "President and CEO",
+      "value": 55800.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "PTCT": [
@@ -24824,6 +24844,16 @@
       "value": 58968.0,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503278_0",
+      "direction": "SELL",
+      "owner": "Smathers Steven E",
+      "role": "Director",
+      "value": 737114.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -31849,6 +31879,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139137_0",
+      "direction": "SELL",
+      "owner": "Bentley Raymond B.",
+      "role": "Director",
+      "value": 16247380.47,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139137_1",
+      "direction": "SELL",
+      "owner": "Bentley Raymond B.",
+      "role": "Director",
+      "value": 3101383.72,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "MASS": [
@@ -34046,6 +34096,16 @@
       "value": 401457.18,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503290_1",
+      "direction": "SELL",
+      "owner": "Lindner Stephen Craig Jr",
+      "role": "Director",
+      "value": 418038.3,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -46285,6 +46345,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048593-26-000017_1",
+      "direction": "SELL",
+      "owner": "Saint Sean",
+      "role": "President & CEO",
+      "value": 121412.09,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -50010,6 +50080,26 @@
       "value": 79352.21,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001944119-26-000041_1",
+      "direction": "SELL",
+      "owner": "Feeley Kevin",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 61569.88,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001944119-26-000041_2",
+      "direction": "SELL",
+      "owner": "Feeley Kevin",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 120359.32,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -54599,6 +54689,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001983991-26-000003_0",
+      "direction": "SELL",
+      "owner": "Harkless Guy Matthew",
+      "role": "Director",
+      "value": 75319.36,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "JMIA": [
@@ -56368,6 +56468,192 @@
       "value": 81600.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TBBB": [
+    {
+      "id": "0001193125-26-503320_0",
+      "direction": "SELL",
+      "owner": "Pizzuto Espinosa Eduardo",
+      "role": "Chief Financial Officer",
+      "value": 3598628.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FUSE": [
+    {
+      "id": "0001192482-26-000589_0",
+      "direction": "BUY",
+      "owner": "Consilium Frontier Equity Fund, L.P.",
+      "role": "10% Owner",
+      "value": 999999.5,
+      "date": "2026-12-18",
+      "tx_date": "2025-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "JBL": [
+    {
+      "id": "0001225208-26-009806_0",
+      "direction": "SELL",
+      "owner": "BORGES STEVEN D",
+      "role": "EVP, Global Business Units",
+      "value": 2322270.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009805_0",
+      "direction": "SELL",
+      "owner": "Dastoor Michael",
+      "role": "CEO",
+      "value": 6259066.27,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009804_0",
+      "direction": "SELL",
+      "owner": "Berry Adam E.",
+      "role": "SVP, IR and Corporate Affairs",
+      "value": 295590.1,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009803_0",
+      "direction": "SELL",
+      "owner": "Melachrino Kristine",
+      "role": "EVP, General Counsel",
+      "value": 2034477.89,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AAWH": [
+    {
+      "id": "0000929638-26-004758_0",
+      "direction": "SELL",
+      "owner": "Millstreet Capital Management LLC",
+      "role": "10% Owner",
+      "value": 4472608.8,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PEB": [
+    {
+      "id": "0001229310-26-000016_0",
+      "direction": "SELL",
+      "owner": "BORTZ JON E",
+      "role": "Chairman and CEO",
+      "value": 2195181.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AMBA": [
+    {
+      "id": "0001280263-26-000085_0",
+      "direction": "SELL",
+      "owner": "Young John Alexander",
+      "role": "CFO",
+      "value": 97356.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001280263-26-000084_0",
+      "direction": "SELL",
+      "owner": "Lee Chan W",
+      "role": "Chief Operations Officer",
+      "value": 90142.08,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001280263-26-000083_0",
+      "direction": "SELL",
+      "owner": "Ju Chi-Hong",
+      "role": "Senior VP, Systems & GM",
+      "value": 62563.2,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BETR": [
+    {
+      "id": "0001437749-26-040296_0",
+      "direction": "SELL",
+      "owner": "Framework Ventures IV L.P.",
+      "role": "10% Owner",
+      "value": 111626.3,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040296_1",
+      "direction": "SELL",
+      "owner": "Framework Ventures IV L.P.",
+      "role": "10% Owner",
+      "value": 401099.72,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040296_3",
+      "direction": "SELL",
+      "owner": "Framework Ventures IV L.P.",
+      "role": "10% Owner",
+      "value": 98584.9,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ICLR": [
+    {
+      "id": "0001628280-26-080401_0",
+      "direction": "SELL",
+      "owner": "CLIMAX JOHN DR",
+      "role": "Director",
+      "value": 265376.66,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080401_1",
+      "direction": "SELL",
+      "owner": "CLIMAX JOHN DR",
+      "role": "Director",
+      "value": 558274.3,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080401_2",
+      "direction": "SELL",
+      "owner": "CLIMAX JOHN DR",
+      "role": "Director",
+      "value": 312788.64,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
