@@ -31471,6 +31471,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912093-26-000126_0",
+      "direction": "SELL",
+      "owner": "Daskal Ilan",
+      "role": "EVP, CFO",
+      "value": 4127616.58,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "WTRG": [
@@ -55930,6 +55940,18 @@
       "value": 199998.0,
       "date": "2026-12-18",
       "tx_date": "2026-05-04",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BEAM": [
+    {
+      "id": "0001193125-26-502178_0",
+      "direction": "SELL",
+      "owner": "FMR LLC",
+      "role": "10% Owner",
+      "value": 4940095.48,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
