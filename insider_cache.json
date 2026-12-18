@@ -12025,6 +12025,46 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080296_0",
+      "direction": "BUY",
+      "owner": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "value": 83000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080296_1",
+      "direction": "BUY",
+      "owner": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "value": 83000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080296_2",
+      "direction": "SELL",
+      "owner": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "value": 227500.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080296_3",
+      "direction": "SELL",
+      "owner": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "value": 240000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "NCL": [
@@ -51516,6 +51556,16 @@
       "value": 75250.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001385613-26-000150_0",
+      "direction": "SELL",
+      "owner": "Isaacs Ian",
+      "role": "Director",
+      "value": 73700.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
