@@ -1135,6 +1135,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-138898_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1190062.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -55952,6 +55962,64 @@
       "value": 4940095.48,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BILI": [
+    {
+      "id": "0000950103-26-019488_0",
+      "direction": "SELL",
+      "owner": "Chen Rui",
+      "role": "Chairman of the Board and CEO",
+      "value": 30950000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KLIC": [
+    {
+      "id": "0001848475-26-000008_0",
+      "direction": "SELL",
+      "owner": "Dignam Denise",
+      "role": "Director",
+      "value": 178659.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ELUT": [
+    {
+      "id": "0001304079-26-000016_0",
+      "direction": "BUY",
+      "owner": "Ferguson Matthew",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 71400.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LIS": [
+    {
+      "id": "0001493152-26-057296_0",
+      "direction": "BUY",
+      "owner": "Yu Jiang",
+      "role": "CEO and Chairman",
+      "value": 246000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-057295_0",
+      "direction": "BUY",
+      "owner": "Liebenberg Christo Johannes",
+      "role": "President",
+      "value": 246000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
