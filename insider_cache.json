@@ -6645,6 +6645,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000556_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 973049.8,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "MORN": [
@@ -8304,6 +8314,16 @@
       "value": 119395.5,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000555_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 1144006.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -52159,6 +52179,186 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_1",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 243233.88,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_2",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 750278.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_3",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 1170693.96,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_4",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 1071746.37,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_5",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 620685.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_6",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 460909.87,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_7",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 1165983.66,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_8",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 1216437.72,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_9",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 84234.24,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_10",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 139467.51,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_11",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 504288.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_12",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 602699.13,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_13",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 615959.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_14",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 561959.12,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_15",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 371301.42,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_16",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 1358596.62,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_17",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 777293.48,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865084-26-000011_18",
+      "direction": "SELL",
+      "owner": "Tighe Brett",
+      "role": "Chief Financial Officer",
+      "value": 84330.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "OMDA": [
@@ -58370,6 +58570,30 @@
       "value": 220608.06,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PFX": [
+    {
+      "id": "0001213900-26-131061_7",
+      "direction": "BUY",
+      "owner": "Lorber David A",
+      "role": "CHAIRMAN AND CEO",
+      "value": 78924.88,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VIA": [
+    {
+      "id": "0001628280-26-080497_0",
+      "direction": "SELL",
+      "owner": "Ramot Daniel",
+      "role": "Chief Executive Officer",
+      "value": 2226479.93,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
