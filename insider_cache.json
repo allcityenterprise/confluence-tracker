@@ -5129,6 +5129,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000557_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 801220.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "MTSI": [
@@ -8281,6 +8291,56 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139242_1",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 2228882.65,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139242_2",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 262881.06,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139242_3",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 1974001.11,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139242_4",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 2961599.14,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139242_5",
+      "direction": "SELL",
+      "owner": "ROTHBERG JONATHAN M",
+      "role": "Director",
+      "value": 2398787.16,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "HBCP": [
@@ -11424,6 +11484,86 @@
       "value": 62672.77,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_0",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 91548.94,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_1",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 158713.82,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_2",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 134949.8,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_4",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 121008.87,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_5",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 124819.23,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_8",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 64929.52,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_9",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 73990.88,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000336_10",
+      "direction": "SELL",
+      "owner": "Giancarlo Charles H",
+      "role": "Director",
+      "value": 152899.37,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -40109,6 +40249,46 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000015_0",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 114670.08,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000015_1",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 312006.96,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000015_2",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 534954.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001930044-26-000015_3",
+      "direction": "SELL",
+      "owner": "GALLUP PATRICIA",
+      "role": "Chairman & Chief Admin Officer",
+      "value": 123718.14,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "UTHR": [
@@ -47618,6 +47798,16 @@
       "value": 331318.88,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139250_0",
+      "direction": "SELL",
+      "owner": "Maheshwari Aditya",
+      "role": "Chief Accounting Officer",
+      "value": 284700.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
@@ -57393,6 +57583,36 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653482-26-000194_1",
+      "direction": "SELL",
+      "owner": "Padisetty Sivaprasad",
+      "role": "Chief Technology Officer",
+      "value": 411968.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653482-26-000194_2",
+      "direction": "SELL",
+      "owner": "Padisetty Sivaprasad",
+      "role": "Chief Technology Officer",
+      "value": 795804.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653482-26-000194_3",
+      "direction": "SELL",
+      "owner": "Padisetty Sivaprasad",
+      "role": "Chief Technology Officer",
+      "value": 56782.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "RH": [
@@ -57882,6 +58102,16 @@
       "owner": "RENBAUM BARRY J.",
       "role": "10% Owner",
       "value": 13065266.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001631680-26-000003_0",
+      "direction": "BUY",
+      "owner": "RENBAUM BARRY J.",
+      "role": "10% Owner",
+      "value": 130652.66,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
@@ -58592,6 +58822,38 @@
       "owner": "Ramot Daniel",
       "role": "Chief Executive Officer",
       "value": 2226479.93,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080501_0",
+      "direction": "SELL",
+      "owner": "Fain Clara",
+      "role": "Chief Financial Officer",
+      "value": 369984.61,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080501_1",
+      "direction": "SELL",
+      "owner": "Fain Clara",
+      "role": "Chief Financial Officer",
+      "value": 1479890.7,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XE": [
+    {
+      "id": "0001994982-26-000002_0",
+      "direction": "SELL",
+      "owner": "SELL JEFFREY CLAY",
+      "role": "Chief Executive Officer",
+      "value": 2943500.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
