@@ -28229,6 +28229,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001287040-26-000019_0",
+      "direction": "SELL",
+      "owner": "DOWNES SEAN P",
+      "role": "Executive Chairman",
+      "value": 892040.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "POST": [
@@ -50983,6 +50993,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503574_0",
+      "direction": "SELL",
+      "owner": "OAKTREE CAPITAL MANAGEMENT LP",
+      "role": "10% Owner",
+      "value": 949319.25,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "AS": [
@@ -56131,6 +56151,126 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001182473-26-000013_0",
+      "direction": "SELL",
+      "owner": "ROSEN TERRY J",
+      "role": "Chief Executive Officer",
+      "value": 320945.95,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001182473-26-000013_1",
+      "direction": "SELL",
+      "owner": "ROSEN TERRY J",
+      "role": "Chief Executive Officer",
+      "value": 474654.6,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001182473-26-000013_2",
+      "direction": "SELL",
+      "owner": "ROSEN TERRY J",
+      "role": "Chief Executive Officer",
+      "value": 125623.65,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001836662-26-000012_0",
+      "direction": "SELL",
+      "owner": "Tang Carolyn C.",
+      "role": "General Counsel",
+      "value": 86861.59,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001836662-26-000012_2",
+      "direction": "SELL",
+      "owner": "Tang Carolyn C.",
+      "role": "General Counsel",
+      "value": 128459.22,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001422996-26-000014_0",
+      "direction": "SELL",
+      "owner": "Jaen Juan C.",
+      "role": "President",
+      "value": 119051.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001422996-26-000014_1",
+      "direction": "SELL",
+      "owner": "Jaen Juan C.",
+      "role": "President",
+      "value": 176064.5,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653881-26-000011_0",
+      "direction": "SELL",
+      "owner": "Goeltz II Robert C.",
+      "role": "Chief Financial Officer",
+      "value": 76046.08,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653881-26-000011_1",
+      "direction": "SELL",
+      "owner": "Goeltz II Robert C.",
+      "role": "Chief Financial Officer",
+      "value": 112482.81,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001771961-26-000016_1",
+      "direction": "SELL",
+      "owner": "Azoy Alexander",
+      "role": "Chief Accounting Officer",
+      "value": 55039.34,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002056093-26-000008_0",
+      "direction": "SELL",
+      "owner": "Markus Richard",
+      "role": "Chief Medical Officer",
+      "value": 70790.99,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002056093-26-000008_1",
+      "direction": "SELL",
+      "owner": "Markus Richard",
+      "role": "Chief Medical Officer",
+      "value": 104707.73,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "DSP": [
@@ -58986,6 +59126,28 @@
       "value": 2943500.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FENC": [
+    {
+      "id": "0001468308-26-000040_0",
+      "direction": "SELL",
+      "owner": "Andrade Robert",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 873000.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001468308-26-000040_1",
+      "direction": "SELL",
+      "owner": "Andrade Robert",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 442750.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ]
