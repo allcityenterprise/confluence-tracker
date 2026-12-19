@@ -43079,6 +43079,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000077543-26-000244_0",
+      "direction": "SELL",
+      "owner": "Ariqat Ghassan",
+      "role": "Executive Vice President",
+      "value": 389440.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "NN": [
@@ -59146,6 +59156,68 @@
       "owner": "Andrade Robert",
       "role": "CHIEF FINANCIAL OFFICER",
       "value": 442750.0,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DAL": [
+    {
+      "id": "0001193125-26-503585_0",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 58775546.64,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503585_1",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 22897719.53,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503585_2",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 30177659.66,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503585_3",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 13989157.71,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503585_4",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 160086115.98,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503585_5",
+      "direction": "BUY",
+      "owner": "BERKSHIRE HATHAWAY INC",
+      "role": "10% Owner",
+      "value": 22490353.78,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
