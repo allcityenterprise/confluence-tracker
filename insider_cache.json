@@ -12071,6 +12071,36 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833511-26-000045_1",
+      "direction": "SELL",
+      "owner": "Goel Rajeev K.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 735442.17,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833511-26-000045_2",
+      "direction": "SELL",
+      "owner": "Goel Rajeev K.",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 426942.49,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833462-26-000024_1",
+      "direction": "SELL",
+      "owner": "Kumar Mukul",
+      "role": "PRESIDENT, ENGINEERING",
+      "value": 179346.4,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
     }
   ],
   "UPST": [
@@ -26402,6 +26432,16 @@
       "value": 82142.52,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503587_0",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 66033.56,
+      "date": "2026-12-18",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ],
