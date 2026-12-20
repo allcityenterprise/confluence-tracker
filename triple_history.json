@@ -11,7 +11,7 @@
     "price_change_dollar": -2.96,
     "price_change_pct": -1.11,
     "signal_return_pct": 1.11,
-    "days_tracked": 31,
+    "days_tracked": 32,
     "daily_series": [
       {
         "date": "2026-11-18",
@@ -102,11 +102,11 @@
         "close": 264.38
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "close": 264.38
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-19 23:31 UTC"
+    "last_updated": "2026-12-20 00:01 UTC"
   }
 }
