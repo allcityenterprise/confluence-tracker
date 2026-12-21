@@ -3035,6 +3035,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015664_0",
+      "direction": "SELL",
+      "owner": "Christianson Jon",
+      "role": "President",
+      "value": 678623.2,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "FROG": [
@@ -16321,6 +16331,26 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-131390_0",
+      "direction": "SELL",
+      "owner": "Chandler Christian T.",
+      "role": "Executive Vice President",
+      "value": 436800.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-131389_0",
+      "direction": "SELL",
+      "owner": "Anania Peter V.",
+      "role": "Chairman and CEO",
+      "value": 5742750.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
@@ -21010,6 +21040,36 @@
       "value": 115277.09,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002023157-26-000006_0",
+      "direction": "SELL",
+      "owner": "Schmid Anette",
+      "role": "Director",
+      "value": 378046.94,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002023157-26-000006_1",
+      "direction": "SELL",
+      "owner": "Schmid Anette",
+      "role": "Director",
+      "value": 285110.3,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002023157-26-000006_2",
+      "direction": "SELL",
+      "owner": "Schmid Anette",
+      "role": "Director",
+      "value": 582500.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -40139,6 +40199,16 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080668_3",
+      "direction": "SELL",
+      "owner": "El Tabib Amir",
+      "role": "Chief Business Dev. Officer",
+      "value": 275000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "MSI": [
@@ -44445,6 +44515,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080667_0",
+      "direction": "SELL",
+      "owner": "Refo SCSp",
+      "role": "10% Owner",
+      "value": 18565200.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "SI": [
@@ -48095,6 +48175,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048500-26-000020_0",
+      "direction": "SELL",
+      "owner": "Mensinger Mike",
+      "role": "Chief Product Officer",
+      "value": 58750.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002048593-26-000019_1",
+      "direction": "SELL",
+      "owner": "Saint Sean",
+      "role": "President & CEO",
+      "value": 124355.48,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "XBP": [
@@ -50160,6 +50260,26 @@
       "value": 1638104.16,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001858398-26-000012_1",
+      "direction": "SELL",
+      "owner": "Mehrotra Parth",
+      "role": "Chief Executive Officer",
+      "value": 2714000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001858398-26-000012_3",
+      "direction": "SELL",
+      "owner": "Mehrotra Parth",
+      "role": "Chief Executive Officer",
+      "value": 1531988.8,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -53829,6 +53949,16 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-12",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080680_0",
+      "direction": "SELL",
+      "owner": "Rosen Tami",
+      "role": "Director",
+      "value": 131800.94,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "HTO": [
@@ -55829,6 +55959,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001918953-26-000013_0",
+      "direction": "SELL",
+      "owner": "Alsbrook Madeleine Thorp",
+      "role": "EVP - Talent Management",
+      "value": 98943.44,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "SSNC": [
@@ -56024,6 +56164,16 @@
       "value": 57659.42,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002078559-26-000018_1",
+      "direction": "SELL",
+      "owner": "Chen Sean Chihhsiang",
+      "role": "President and COO",
+      "value": 1500870.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -57837,6 +57987,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082564-26-000020_0",
+      "direction": "SELL",
+      "owner": "Fortunato David",
+      "role": "CEO and President",
+      "value": 161627.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002082564-26-000020_1",
+      "direction": "SELL",
+      "owner": "Fortunato David",
+      "role": "CEO and President",
+      "value": 161616.97,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "KTOS": [
@@ -58955,6 +59125,36 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009825_0",
+      "direction": "SELL",
+      "owner": "Priestley Andrew",
+      "role": "EVP, Chief Operations Officer",
+      "value": 886380.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009824_0",
+      "direction": "SELL",
+      "owner": "Hebard Gregory B",
+      "role": "CFO",
+      "value": 1627521.55,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009823_0",
+      "direction": "SELL",
+      "owner": "McKay Francis",
+      "role": "SVP, Chief Procurement Officer",
+      "value": 3023580.61,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "AAWH": [
@@ -59748,6 +59948,106 @@
       "owner": "MELCHER PATRICIA B",
       "role": "Director",
       "value": 103860.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRH": [
+    {
+      "id": "0001193125-26-505334_0",
+      "direction": "SELL",
+      "owner": "Buckley Peter J.",
+      "role": "See Remarks",
+      "value": 5336031.03,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505334_1",
+      "direction": "BUY",
+      "owner": "Buckley Peter J.",
+      "role": "See Remarks",
+      "value": 5338542.99,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BCRX": [
+    {
+      "id": "0000882796-26-000089_3",
+      "direction": "SELL",
+      "owner": "Barnes Alane P",
+      "role": "Chief Legal Officer",
+      "value": 156836.58,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "QCOM": [
+    {
+      "id": "0000804328-26-000148_1",
+      "direction": "SELL",
+      "owner": "Palkhiwala Akash J.",
+      "role": "EVP, CFO & COO",
+      "value": 50217.52,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000804328-26-000148_2",
+      "direction": "SELL",
+      "owner": "Palkhiwala Akash J.",
+      "role": "EVP, CFO & COO",
+      "value": 50722.58,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000804328-26-000148_4",
+      "direction": "SELL",
+      "owner": "Palkhiwala Akash J.",
+      "role": "EVP, CFO & COO",
+      "value": 90319.02,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000804328-26-000148_5",
+      "direction": "SELL",
+      "owner": "Palkhiwala Akash J.",
+      "role": "EVP, CFO & COO",
+      "value": 152264.05,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COCO": [
+    {
+      "id": "0001482981-26-000197_0",
+      "direction": "SELL",
+      "owner": "Sadowsky Kenneth",
+      "role": "Director",
+      "value": 249600.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ATAT": [
+    {
+      "id": "0000950103-26-019583_2",
+      "direction": "SELL",
+      "owner": "Wang Haijun",
+      "role": "Chief Executive Officer",
+      "value": 162702000.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
