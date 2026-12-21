@@ -4827,6 +4827,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040489_0",
+      "direction": "SELL",
+      "owner": "MEYERCORD EDWARD",
+      "role": "PRESIDENT AND CEO",
+      "value": 3335500.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "LEGN": [
@@ -29153,6 +29163,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505612_1",
+      "direction": "SELL",
+      "owner": "Ottinger Lea Anne",
+      "role": "Director",
+      "value": 177552.13,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "KEYS": [
@@ -34265,6 +34285,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001480603-26-000006_0",
+      "direction": "SELL",
+      "owner": "Rao Meera",
+      "role": "Director",
+      "value": 237823.2,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001480603-26-000006_2",
+      "direction": "SELL",
+      "owner": "Rao Meera",
+      "role": "Director",
+      "value": 360336.6,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "ANT": [
@@ -36954,6 +36994,36 @@
       "value": 99225.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000104_0",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 111825.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000104_1",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 86660.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001339396-26-000104_2",
+      "direction": "BUY",
+      "owner": "Global GP LLC",
+      "role": "10% Owner",
+      "value": 93635.08,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -51559,6 +51629,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505619_0",
+      "direction": "BUY",
+      "owner": "Coliseum Capital Management, LLC",
+      "role": "Director",
+      "value": 1692003.88,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "HPE": [
@@ -54264,6 +54344,16 @@
       "value": 166096.82,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505726_0",
+      "direction": "SELL",
+      "owner": "McPherson Deana L",
+      "role": "See Remarks",
+      "value": 180743.52,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -59304,6 +59394,16 @@
       "owner": "Brennan Thomas P JR",
       "role": "Chief Merch. Officer",
       "value": 907525.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000726958-26-000098_0",
+      "direction": "SELL",
+      "owner": "LENHARDT DAVID K",
+      "role": "Director",
+      "value": 254280.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
