@@ -4725,6 +4725,96 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 195285.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 364720.75,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_4",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 369483.95,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_5",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 115074.99,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_6",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 261931.67,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000059_7",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 309289.44,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000044_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 623617.28,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000044_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 173156.31,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000044_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 195178.95,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -5494,6 +5584,46 @@
       "value": 104122.65,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000136_0",
+      "direction": "SELL",
+      "owner": "Agarwal Arjun",
+      "role": "Senior Vice President, Finance",
+      "value": 63935.82,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000135_1",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 141380.28,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000135_2",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 292346.08,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000907654-26-000135_3",
+      "direction": "SELL",
+      "owner": "Quinlan Paul T",
+      "role": "General Counsel",
+      "value": 160426.38,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -30321,6 +30451,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505361_1",
+      "direction": "SELL",
+      "owner": "SLTA V (GP), L.L.C.",
+      "role": "Director",
+      "value": 90179.28,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505361_2",
+      "direction": "SELL",
+      "owner": "SLTA V (GP), L.L.C.",
+      "role": "Director",
+      "value": 1481904.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "GLOB": [
@@ -30480,6 +30630,16 @@
       "value": 2713456.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001707112-26-000013_0",
+      "direction": "SELL",
+      "owner": "Bazzano Dara",
+      "role": "Chief Accounting Officer",
+      "value": 84980.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -39608,6 +39768,26 @@
       "value": 3331000.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000094_1",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3294000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000094_3",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 3338500.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -54491,6 +54671,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001842190-26-000016_0",
+      "direction": "SELL",
+      "owner": "Lin Elizabeth Yeu",
+      "role": "Chief Medical Officer",
+      "value": 285563.98,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "FLG": [
@@ -59047,6 +59237,76 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001484697-26-000011_0",
+      "direction": "SELL",
+      "owner": "REBELEZ DARREN M",
+      "role": "President and CEO",
+      "value": 119433.33,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001484697-26-000011_1",
+      "direction": "SELL",
+      "owner": "REBELEZ DARREN M",
+      "role": "President and CEO",
+      "value": 840456.5,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001484697-26-000011_2",
+      "direction": "SELL",
+      "owner": "REBELEZ DARREN M",
+      "role": "President and CEO",
+      "value": 2329702.08,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001484697-26-000011_3",
+      "direction": "SELL",
+      "owner": "REBELEZ DARREN M",
+      "role": "President and CEO",
+      "value": 1707900.2,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001484697-26-000011_4",
+      "direction": "SELL",
+      "owner": "REBELEZ DARREN M",
+      "role": "President and CEO",
+      "value": 287889.48,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000726958-26-000102_0",
+      "direction": "SELL",
+      "owner": "FRAZELL CHAD MICHAEL",
+      "role": "Chief HR Officer",
+      "value": 1534951.08,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000726958-26-000100_0",
+      "direction": "SELL",
+      "owner": "Brennan Thomas P JR",
+      "role": "Chief Merch. Officer",
+      "value": 907525.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "OBT": [
@@ -59653,6 +59913,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001865200-26-000123_0",
+      "direction": "BUY",
+      "owner": "Sarowitz Steven I",
+      "role": "Director",
+      "value": 840318.46,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "SBET": [
@@ -60048,6 +60318,52 @@
       "owner": "Wang Haijun",
       "role": "Chief Executive Officer",
       "value": 162702000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AEVA": [
+    {
+      "id": "0001193125-26-505451_0",
+      "direction": "SELL",
+      "owner": "Maheshwari Rupesh",
+      "role": "See Remarks",
+      "value": 66716.19,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SONO": [
+    {
+      "id": "0001314727-26-000114_0",
+      "direction": "SELL",
+      "owner": "Lazarus Edward P",
+      "role": "Chief Legal Officer",
+      "value": 287700.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MCHP": [
+    {
+      "id": "0001181928-26-000044_0",
+      "direction": "BUY",
+      "owner": "Sanghi Steve",
+      "role": "President, CEO and Chair of Bd",
+      "value": 1914000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001181928-26-000044_1",
+      "direction": "BUY",
+      "owner": "Sanghi Steve",
+      "role": "President, CEO and Chair of Bd",
+      "value": 63600.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
