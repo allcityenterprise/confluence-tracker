@@ -1155,6 +1155,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139386_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 78911.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139386_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1223964.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -45134,6 +45154,46 @@
       "value": 12791790.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139394_1",
+      "direction": "SELL",
+      "owner": "Li Tie",
+      "role": "Chief Financial Officer",
+      "value": 1467675.56,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139394_2",
+      "direction": "SELL",
+      "owner": "Li Tie",
+      "role": "Chief Financial Officer",
+      "value": 823472.64,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139392_1",
+      "direction": "SELL",
+      "owner": "Ma Donghui",
+      "role": "President",
+      "value": 1612894.8,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139392_2",
+      "direction": "SELL",
+      "owner": "Ma Donghui",
+      "role": "President",
+      "value": 2467599.96,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
