@@ -1743,6 +1743,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001061_1",
+      "direction": "SELL",
+      "owner": "Offer Or",
+      "role": "Director",
+      "value": 783665.89,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "SWX": [
@@ -28945,6 +28955,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001712648-26-000019_0",
+      "direction": "SELL",
+      "owner": "Dhanasekaran Satish",
+      "role": "President and CEO",
+      "value": 975564.6,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "IPWR": [
@@ -29106,6 +29126,16 @@
       "value": 158282.4,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001063_1",
+      "direction": "SELL",
+      "owner": "Erel Tami",
+      "role": "CBO",
+      "value": 133948.23,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
@@ -46697,6 +46727,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001062_0",
+      "direction": "SELL",
+      "owner": "Makov Efrat",
+      "role": "Director",
+      "value": 54600.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "AEYE": [
@@ -59320,6 +59360,18 @@
       "value": 22490353.78,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AGCO": [
+    {
+      "id": "0001797543-26-000008_2",
+      "direction": "SELL",
+      "owner": "Caspari Stefan",
+      "role": "SVP Cust. Success/Bus. Effec.",
+      "value": 51994.34,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
