@@ -46445,6 +46445,66 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_0",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 1105500.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_1",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 4440000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_2",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 367401.87,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_3",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 666000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_4",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 3586131.45,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002060757-26-000065_5",
+      "direction": "SELL",
+      "owner": "Voss Capital, LP",
+      "role": "10% Owner",
+      "value": 25419000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "SYY": [
@@ -48052,6 +48112,16 @@
       "value": 129360.9,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002029836-26-000003_0",
+      "direction": "SELL",
+      "owner": "Rhine Michael D.",
+      "role": "See Remarks",
+      "value": 272659.13,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -54645,6 +54715,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001764225-26-000008_0",
+      "direction": "SELL",
+      "owner": "Taylor Timothy Evan",
+      "role": "VP, Finance & Operations",
+      "value": 5874155.56,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001764225-26-000008_1",
+      "direction": "SELL",
+      "owner": "Taylor Timothy Evan",
+      "role": "VP, Finance & Operations",
+      "value": 6142884.44,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "SWK": [
@@ -57564,6 +57654,16 @@
       "value": 53100.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000912282-26-001711_2",
+      "direction": "BUY",
+      "owner": "Endeavor Blockchain, LLC",
+      "role": "SEE REMARKS",
+      "value": 108000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -60799,6 +60899,306 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_0",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1735678.21,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_1",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1735678.21,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_2",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 8218037.38,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_3",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 8218037.38,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_4",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_5",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_6",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_7",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_8",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_9",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_10",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_11",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_12",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_13",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1590155.42,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_14",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_15",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 7528479.91,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_16",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_17",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_18",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_19",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_20",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_21",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_22",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_23",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_24",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_25",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 245745.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_26",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_27",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 1163425.51,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_28",
+      "direction": "SELL",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 85772548.73,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001008886-26-000272_29",
+      "direction": "BUY",
+      "owner": "DUNLAP MICHAEL S",
+      "role": "Executive Chairman of Board",
+      "value": 85772548.73,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "MFM": [
@@ -60810,6 +61210,70 @@
       "value": 60000000.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NWN": [
+    {
+      "id": "0001733998-26-000167_0",
+      "direction": "SELL",
+      "owner": "ANDERSON DAVID HUGO",
+      "role": "Director",
+      "value": 71878.65,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VOR": [
+    {
+      "id": "0001231919-26-001760_0",
+      "direction": "SELL",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "10% Owner",
+      "value": 16673232.37,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001760_1",
+      "direction": "SELL",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "10% Owner",
+      "value": 1081738.98,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001760_2",
+      "direction": "SELL",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "10% Owner",
+      "value": 12743384.28,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001760_3",
+      "direction": "SELL",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "10% Owner",
+      "value": 6002488.17,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001760_4",
+      "direction": "SELL",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "10% Owner",
+      "value": 12276644.4,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ]
