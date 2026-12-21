@@ -32207,6 +32207,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503770_0",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 88541.99,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-503770_1",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 87340.7,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "BZUN": [
@@ -51329,6 +51349,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040376_0",
+      "direction": "BUY",
+      "owner": "Abraham Spencer",
+      "role": "Director",
+      "value": 100122.4,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "QCRH": [
@@ -56538,6 +56568,16 @@
       "value": 62000.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-131091_0",
+      "direction": "BUY",
+      "owner": "Evans Allan Thomas",
+      "role": "Director",
+      "value": 99000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
