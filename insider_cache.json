@@ -59456,5 +59456,17 @@
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
+  ],
+  "PCSZX": [
+    {
+      "id": "0001193125-26-504698_0",
+      "direction": "BUY",
+      "owner": "Jain Rakesh",
+      "role": "10% Owner",
+      "value": 100000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
   ]
 }
