@@ -8463,6 +8463,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001903739-26-000017_0",
+      "direction": "SELL",
+      "owner": "Kimball Jennifer",
+      "role": "Chief Accounting Officer",
+      "value": 86562.36,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "ZWS": [
@@ -9098,6 +9108,36 @@
       "value": 217635.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507043_0",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 227281.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507043_1",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 240888.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507043_2",
+      "direction": "SELL",
+      "owner": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "value": 233851.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -18982,6 +19022,16 @@
       "value": 218352.84,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001838139-26-000045_0",
+      "direction": "SELL",
+      "owner": "Urist Marshall",
+      "role": "EVP, Research & Investments",
+      "value": 1665750.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -29639,6 +29689,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507044_0",
+      "direction": "SELL",
+      "owner": "MANCHESTER KEITH S",
+      "role": "Director",
+      "value": 41680000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "IOT": [
@@ -31658,6 +31718,16 @@
       "value": 783396.0,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507065_1",
+      "direction": "SELL",
+      "owner": "Wilczek Mira",
+      "role": "Director",
+      "value": 486777.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -46221,6 +46291,16 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001654737-26-000016_0",
+      "direction": "SELL",
+      "owner": "Binder Kurtis Joseph",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 180265.3,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "DAR": [
@@ -49998,6 +50078,16 @@
       "value": 284700.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000935703-26-000147_0",
+      "direction": "SELL",
+      "owner": "Schumacher Steven",
+      "role": "Chief People Officer",
+      "value": 458323.53,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -55411,6 +55501,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507066_0",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 521048.32,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "EPR": [
@@ -58589,6 +58689,36 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070979-26-000343_1",
+      "direction": "SELL",
+      "owner": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+      "role": "Director",
+      "value": 809200.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070979-26-000343_2",
+      "direction": "SELL",
+      "owner": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+      "role": "Director",
+      "value": 1780014.24,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002070979-26-000343_3",
+      "direction": "SELL",
+      "owner": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+      "role": "Director",
+      "value": 1968216.95,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "SSB": [
@@ -60590,6 +60720,16 @@
       "value": 150317.1,
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001654954-26-010797_0",
+      "direction": "BUY",
+      "owner": "Neeser Jordan",
+      "role": "Chief Financial Officer",
+      "value": 66125.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
