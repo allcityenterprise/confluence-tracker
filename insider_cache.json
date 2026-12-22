@@ -62406,5 +62406,17 @@
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
+  ],
+  "ATNI": [
+    {
+      "id": "0001628280-26-080792_0",
+      "direction": "SELL",
+      "owner": "PRIOR CORNELIUS B JR",
+      "role": "10% Owner",
+      "value": 58350.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
   ]
 }
