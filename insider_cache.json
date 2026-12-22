@@ -35491,6 +35491,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505969_0",
+      "direction": "SELL",
+      "owner": "Hou Tianyu",
+      "role": "CFO",
+      "value": 354892.79,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505969_1",
+      "direction": "SELL",
+      "owner": "Hou Tianyu",
+      "role": "CFO",
+      "value": 364581.18,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "WHWK": [
@@ -48885,6 +48905,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505986_0",
+      "direction": "SELL",
+      "owner": "Morehouse David J",
+      "role": "Director",
+      "value": 505518.17,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "PMT": [
@@ -55731,6 +55761,56 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000047_1",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 103777.54,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000047_2",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 51241.41,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000047_4",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 51539.01,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000047_6",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 111754.09,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001646649-26-000047_7",
+      "direction": "SELL",
+      "owner": "Sheena Jonathan",
+      "role": "Director",
+      "value": 64037.8,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "AXTI": [
@@ -57622,6 +57702,26 @@
       "value": 875115.51,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139779_0",
+      "direction": "SELL",
+      "owner": "Chatzis Evangelos",
+      "role": "VP, CFO, Treasurer & Secretary",
+      "value": 923884.39,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139779_1",
+      "direction": "SELL",
+      "owner": "Chatzis Evangelos",
+      "role": "VP, CFO, Treasurer & Secretary",
+      "value": 351794.76,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -61990,6 +62090,68 @@
       "value": 1764984.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DORM": [
+    {
+      "id": "0001628280-26-080760_0",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 71404.75,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080760_1",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 826959.99,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080760_2",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 93929.6,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080759_0",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 88941.72,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080759_1",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 73219.13,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080759_5",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 112143.54,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
