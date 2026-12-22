@@ -12785,6 +12785,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080780_0",
+      "direction": "BUY",
+      "owner": "Troim Tor Olav",
+      "role": "Director",
+      "value": 2499250.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "NCL": [
@@ -50155,6 +50165,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002011929-26-000012_0",
+      "direction": "SELL",
+      "owner": "Karellis Nikolaos",
+      "role": "Director",
+      "value": 56340.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "NE": [
@@ -62346,6 +62366,30 @@
       "owner": "Zhang Jun",
       "role": "Director",
       "value": 259250.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "A": [
+    {
+      "id": "0001090872-26-000109_0",
+      "direction": "SELL",
+      "owner": "Anand Mala",
+      "role": "Director",
+      "value": 483812.03,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CGNT": [
+    {
+      "id": "0001972766-26-000004_0",
+      "direction": "SELL",
+      "owner": "Cohen Gil",
+      "role": "Chief Product Officer",
+      "value": 125224.95,
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
