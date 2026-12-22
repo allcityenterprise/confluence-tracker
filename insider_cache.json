@@ -14383,6 +14383,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001823940-26-000016_1",
+      "direction": "SELL",
+      "owner": "Glazer David A.",
+      "role": "See Remarks",
+      "value": 1684080.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "CRWD": [
@@ -44567,6 +44577,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505944_0",
+      "direction": "SELL",
+      "owner": "Robb Gary Charles",
+      "role": "Chief Business Officer",
+      "value": 561601.48,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505944_1",
+      "direction": "SELL",
+      "owner": "Robb Gary Charles",
+      "role": "Chief Business Officer",
+      "value": 646788.16,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "XENE": [
@@ -51704,6 +51734,36 @@
       "value": 82991.79,
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505966_0",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 1565959.1,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505966_1",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 130583.48,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505966_2",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 1279989.89,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
