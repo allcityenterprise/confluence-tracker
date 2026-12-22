@@ -3065,6 +3065,36 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015705_0",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 134904.57,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015705_1",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 222409.2,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015705_2",
+      "direction": "SELL",
+      "owner": "Armstrong Mac",
+      "role": "CEO and Chairman",
+      "value": 239903.02,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "FROG": [
@@ -3500,6 +3530,16 @@
       "value": 558104.31,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506886_0",
+      "direction": "SELL",
+      "owner": "Rahmer Peter",
+      "role": "See remarks",
+      "value": 375425.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -6271,6 +6311,16 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001543655-26-000013_0",
+      "direction": "SELL",
+      "owner": "Jacobson Paul A",
+      "role": "Executive Vice President & CFO",
+      "value": 6576750.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "PRMB": [
@@ -7418,6 +7468,36 @@
       "value": 225072.64,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001860481-26-000026_1",
+      "direction": "SELL",
+      "owner": "Kappus Anthony Ray",
+      "role": "Chief Marketplace Officer",
+      "value": 80003.63,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001975669-26-000018_2",
+      "direction": "SELL",
+      "owner": "Gessert Erica",
+      "role": "Chief Financial Officer",
+      "value": 65320.01,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001753662-26-000021_2",
+      "direction": "SELL",
+      "owner": "Brown Hayden",
+      "role": "President & CEO",
+      "value": 167192.11,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -12380,6 +12460,106 @@
       "value": 179346.4,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_1",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 148900.26,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_3",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 146879.4,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_5",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 148916.02,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_7",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 146896.2,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_9",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 101226.26,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_11",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 220591.82,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_13",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 222639.82,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_15",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 220591.82,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_17",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 222615.14,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001833508-26-000018_19",
+      "direction": "SELL",
+      "owner": "Goel Amar K.",
+      "role": "CHAIRMAN, CHIEF INNOVATION OFF",
+      "value": 268337.36,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -19926,6 +20106,16 @@
       "value": 930523.57,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001137789-26-000358_1",
+      "direction": "SELL",
+      "owner": "Morris John Christopher",
+      "role": "EVP & CTO",
+      "value": 2249217.48,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -31067,6 +31257,26 @@
       "date": "2026-11-30",
       "tx_date": "2026-11-27",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080888_1",
+      "direction": "SELL",
+      "owner": "HURD JEFFREY J",
+      "role": "Chief Operating Officer",
+      "value": 653350.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080888_5",
+      "direction": "SELL",
+      "owner": "HURD JEFFREY J",
+      "role": "Chief Operating Officer",
+      "value": 745170.03,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "APLD": [
@@ -33618,6 +33828,16 @@
       "value": 112102.14,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001784996-26-000127_0",
+      "direction": "SELL",
+      "owner": "Rosenbaum Michael George",
+      "role": "Chief Executive Officer",
+      "value": 161904.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -45587,6 +45807,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506885_1",
+      "direction": "SELL",
+      "owner": "Gilde Healthcare Holding B.V.",
+      "role": "10% Owner",
+      "value": 314208.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "TNL": [
@@ -46096,6 +46326,16 @@
       "value": 75672.47,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080900_0",
+      "direction": "SELL",
+      "owner": "Fields Isaiah",
+      "role": "Chief Legal Officer",
+      "value": 457650.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -59051,6 +59291,66 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_0",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 5813766.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_1",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 94986234.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_2",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 2906946.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_3",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 47493054.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_4",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 726768.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506870_5",
+      "direction": "BUY",
+      "owner": "BAKER BROS. ADVISORS LP",
+      "role": "Director",
+      "value": 11873232.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "ALKT": [
@@ -62634,6 +62934,222 @@
       "owner": "Goldberg Steven H",
       "role": "Director",
       "value": 115552.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APP": [
+    {
+      "id": "0001209189-26-000011_0",
+      "direction": "SELL",
+      "owner": "WEBB MAYNARD G JR",
+      "role": "Director",
+      "value": 6887492.43,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001209189-26-000011_1",
+      "direction": "SELL",
+      "owner": "WEBB MAYNARD G JR",
+      "role": "Director",
+      "value": 808580.77,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PYYX": [
+    {
+      "id": "0000902664-26-004943_0",
+      "direction": "BUY",
+      "owner": "Owl Creek Asset Management, L.P.",
+      "role": "10% Owner",
+      "value": 249973.15,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004943_1",
+      "direction": "BUY",
+      "owner": "Owl Creek Asset Management, L.P.",
+      "role": "10% Owner",
+      "value": 1488058.56,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UNFI": [
+    {
+      "id": "0001628280-26-080911_2",
+      "direction": "SELL",
+      "owner": "Martin Louis Anthony",
+      "role": "Chief Commercial Officer",
+      "value": 1182285.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRUS": [
+    {
+      "id": "0001777830-26-000024_0",
+      "direction": "SELL",
+      "owner": "Baumgartner Jeffrey W",
+      "role": "EVP, R&D",
+      "value": 128283.32,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XZO": [
+    {
+      "id": "0001193125-26-506881_1",
+      "direction": "BUY",
+      "owner": "Baker Brook Armstrong",
+      "role": "General Counsel",
+      "value": 139678.8,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506877_1",
+      "direction": "BUY",
+      "owner": "Bulku Suela",
+      "role": "Chief Financial Officer",
+      "value": 139678.8,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506871_1",
+      "direction": "BUY",
+      "owner": "Mitchell Kevin Andrew",
+      "role": "President",
+      "value": 174389.4,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FEIM": [
+    {
+      "id": "0001185185-26-006198_0",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 152844.91,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006197_3",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 2411367.8,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006196_26",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 56700.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006195_0",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 103452.39,
+      "date": "2026-12-22",
+      "tx_date": "2026-01-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006195_1",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 57230.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-01-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006195_2",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 112066.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-01-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006195_3",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 53906.25,
+      "date": "2026-12-22",
+      "tx_date": "2026-10-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006195_6",
+      "direction": "SELL",
+      "owner": "MANCINI OLEANDRO",
+      "role": "Senior Vice President, BD",
+      "value": 75145.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-10-01",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AHR": [
+    {
+      "id": "0001193125-26-506862_0",
+      "direction": "SELL",
+      "owner": "Streiff Mathieu B.",
+      "role": "Director",
+      "value": 229279.4,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506862_1",
+      "direction": "SELL",
+      "owner": "Streiff Mathieu B.",
+      "role": "Director",
+      "value": 2448548.12,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KFY": [
+    {
+      "id": "0001193125-26-506861_0",
+      "direction": "SELL",
+      "owner": "MARTINEZ ANGEL R",
+      "role": "Director",
+      "value": 105959.7,
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
