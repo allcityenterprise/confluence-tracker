@@ -27881,6 +27881,16 @@
       "date": "2026-11-27",
       "tx_date": "2026-11-26",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001292814-26-005598_0",
+      "direction": "SELL",
+      "owner": "Ramalho Miranda Jose Augusto",
+      "role": "Executive Officer",
+      "value": 400728.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "CCG": [
@@ -49991,6 +50001,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-10-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002119764-26-000069_0",
+      "direction": "BUY",
+      "owner": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "value": 99567.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "CVM": [
@@ -62530,6 +62550,30 @@
       "value": 133726.63,
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BHM": [
+    {
+      "id": "0001104659-26-140051_0",
+      "direction": "BUY",
+      "owner": "Vohs Christopher J.",
+      "role": "CFO and Treasurer",
+      "value": 54000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GABC": [
+    {
+      "id": "0002055298-26-000009_0",
+      "direction": "SELL",
+      "owner": "McComb Gregory Scott",
+      "role": "Director",
+      "value": 342268.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ]
