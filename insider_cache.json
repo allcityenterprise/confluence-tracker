@@ -51323,6 +51323,26 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000104_1",
+      "direction": "SELL",
+      "owner": "ELLIOTT ANITA C",
+      "role": "SVP & Chief Accounting Officer",
+      "value": 642638.51,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000102_1",
+      "direction": "SELL",
+      "owner": "West Roderick J",
+      "role": "EVP, Global Supply Chain",
+      "value": 169155.59,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "QNST": [
@@ -62498,6 +62518,18 @@
       "value": 620796.4,
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SOPH": [
+    {
+      "id": "0001840706-26-000390_0",
+      "direction": "SELL",
+      "owner": "Truesdell John",
+      "role": "Chief Growth Officer",
+      "value": 133726.63,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
