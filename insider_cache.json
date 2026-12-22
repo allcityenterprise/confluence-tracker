@@ -155,6 +155,16 @@
       "date": "2026-11-24",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005852_0",
+      "direction": "SELL",
+      "owner": "Druker Ofer",
+      "role": "Chief Executive Officer",
+      "value": 158890.46,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "BOTJ": [
@@ -5031,6 +5041,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506960_0",
+      "direction": "SELL",
+      "owner": "OHAYER MATTHEW",
+      "role": "10% Owner",
+      "value": 446865.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "KNOP": [
@@ -5796,6 +5816,16 @@
       "value": 210250.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001917246-26-000018_0",
+      "direction": "SELL",
+      "owner": "REZVAN MITRA",
+      "role": "Chief Accounting Officer",
+      "value": 92120.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -29479,6 +29509,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506949_0",
+      "direction": "SELL",
+      "owner": "QVT Financial LP",
+      "role": "10% Owner",
+      "value": 41680000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "IOT": [
@@ -31156,6 +31196,16 @@
       "value": 433738.9,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506941_1",
+      "direction": "SELL",
+      "owner": "Khara Rahul",
+      "role": "Chief Legal Officer",
+      "value": 402116.16,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -48829,6 +48879,26 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-04",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001240666-26-000008_0",
+      "direction": "SELL",
+      "owner": "THIGPEN JEREMY D",
+      "role": "Executive Chair",
+      "value": 2435000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001240666-26-000008_1",
+      "direction": "SELL",
+      "owner": "THIGPEN JEREMY D",
+      "role": "Executive Chair",
+      "value": 2480000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "AMH": [
@@ -51505,6 +51575,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-02-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001476765-26-000098_0",
+      "direction": "BUY",
+      "owner": "Rival Anita J.",
+      "role": "Director",
+      "value": 171000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "IPAR": [
@@ -52326,6 +52406,86 @@
       "value": 158508.0,
       "date": "2026-12-15",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000013_0",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 431333.82,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000013_1",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 1084620.88,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000013_2",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 1547423.3,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620093-26-000013_3",
+      "direction": "SELL",
+      "owner": "Shah Niraj",
+      "role": "Chief Executive Officer",
+      "value": 846485.26,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000011_0",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 464539.23,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000011_1",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 1089683.76,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000011_2",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 1489441.7,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001620052-26-000011_3",
+      "direction": "SELL",
+      "owner": "Conine Steven",
+      "role": "Director",
+      "value": 865181.25,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -53390,6 +53550,16 @@
       "value": 353924.92,
       "date": "2026-12-11",
       "tx_date": "2026-12-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001768267-26-000050_0",
+      "direction": "SELL",
+      "owner": "Schanz Nils",
+      "role": "EVP Product & Technology",
+      "value": 269415.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -54698,6 +54868,56 @@
       "value": 84330.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000010_0",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 825309.74,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000010_1",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 133663.98,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000010_2",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 214356.43,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000010_3",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 112269.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002010033-26-000010_4",
+      "direction": "SELL",
+      "owner": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "value": 67988.01,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -59351,6 +59571,26 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754045-26-000014_1",
+      "direction": "SELL",
+      "owner": "BORGESON JOHN A.",
+      "role": "Chief Financial Officer",
+      "value": 12600000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001754181-26-000015_0",
+      "direction": "SELL",
+      "owner": "PERLROTH VICTOR",
+      "role": "Chairman and CEO",
+      "value": 50400000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
     }
   ],
   "ALKT": [
@@ -63152,6 +63392,82 @@
       "value": 105959.7,
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SND": [
+    {
+      "id": "0001315758-26-000022_0",
+      "direction": "SELL",
+      "owner": "Beckelman Lee E",
+      "role": "Chief Financial Officer",
+      "value": 192256.66,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BB": [
+    {
+      "id": "0001070235-26-000176_1",
+      "direction": "SELL",
+      "owner": "Wall John Christopher",
+      "role": "President, QNX",
+      "value": 137950.16,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000175_0",
+      "direction": "SELL",
+      "owner": "Kurtz Philip S.",
+      "role": "CLO & Corp. Secretary",
+      "value": 455000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000174_0",
+      "direction": "SELL",
+      "owner": "GIAMATTEO JOHN JOSEPH",
+      "role": "CEO & President, Secure Comm.",
+      "value": 1293000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000173_0",
+      "direction": "SELL",
+      "owner": "Armstrong-Owen Jennifer",
+      "role": "Sr VP & Chief People Officer",
+      "value": 533600.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000172_0",
+      "direction": "SELL",
+      "owner": "Foote Tim",
+      "role": "Chief Financial Officer",
+      "value": 195300.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "TATT": [
+    {
+      "id": "0001178913-26-005846_1",
+      "direction": "SELL",
+      "owner": "Hesbjerg Lars",
+      "role": "10% Owner",
+      "value": 223300.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ]
