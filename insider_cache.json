@@ -293,6 +293,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507069_1",
+      "direction": "SELL",
+      "owner": "Gliha Lee Ann",
+      "role": "EVP, Chief Financial Officer",
+      "value": 68246.64,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -18321,6 +18331,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080993_0",
+      "direction": "BUY",
+      "owner": "Cacioppo James",
+      "role": "Chief Executive Officer",
+      "value": 175708.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "AMCI": [
@@ -20565,6 +20585,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-080987_0",
+      "direction": "SELL",
+      "owner": "Livschitz Leonard",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 630400.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "CHYM": [
@@ -22204,6 +22234,16 @@
       "value": 784582.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001100682-26-000171_1",
+      "direction": "SELL",
+      "owner": "Andrews Nancy C",
+      "role": "Director",
+      "value": 73740.28,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -25284,6 +25324,26 @@
       "value": 182821.74,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773152-26-000010_0",
+      "direction": "SELL",
+      "owner": "Leonard Matthew J",
+      "role": "Director",
+      "value": 150000.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773152-26-000010_1",
+      "direction": "SELL",
+      "owner": "Leonard Matthew J",
+      "role": "Director",
+      "value": 65664.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -29270,6 +29330,16 @@
       "value": 2434637.37,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015732_0",
+      "direction": "SELL",
+      "owner": "Rey David A",
+      "role": "Director",
+      "value": 2016163.28,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -58488,6 +58558,16 @@
       "value": 1270223.95,
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001049521-26-000109_0",
+      "direction": "SELL",
+      "owner": "KUPINSKY STUART",
+      "role": "EVP, CLO & Corp Sec",
+      "value": 89110.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
