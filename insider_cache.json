@@ -46195,6 +46195,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717514-26-000025_1",
+      "direction": "SELL",
+      "owner": "Maddock Kevin",
+      "role": "EVP,ChiefRecurringRev.Officer",
+      "value": 58744.88,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717500-26-000021_1",
+      "direction": "SELL",
+      "owner": "Rowe David W.",
+      "role": "EVP & Chief Marketing Officer",
+      "value": 58744.88,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "RSI": [
@@ -62162,6 +62182,80 @@
       "value": 112143.54,
       "date": "2026-12-21",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FBLG": [
+    {
+      "id": "0001493152-26-057727_0",
+      "direction": "BUY",
+      "owner": "Khoja Hamid",
+      "role": "Chief Scientific Officer",
+      "value": 50570.32,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARWR": [
+    {
+      "id": "0001767584-26-000004_0",
+      "direction": "SELL",
+      "owner": "Lu Hongbo",
+      "role": "Director",
+      "value": 134079.02,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001506045-26-000002_0",
+      "direction": "SELL",
+      "owner": "Ferrari Mauro",
+      "role": "Director",
+      "value": 126805.21,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001250379-26-000004_0",
+      "direction": "SELL",
+      "owner": "PERRY MICHAEL S",
+      "role": "Director",
+      "value": 133615.72,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001242615-26-000004_0",
+      "direction": "SELL",
+      "owner": "OLUKOTUN ADEOYE Y",
+      "role": "Director",
+      "value": 324310.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001826263-26-000002_0",
+      "direction": "SELL",
+      "owner": "Vakiener Victoria",
+      "role": "Director",
+      "value": 179297.1,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000879407-26-000095_0",
+      "direction": "SELL",
+      "owner": "Waddill William D.",
+      "role": "Director",
+      "value": 138990.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
