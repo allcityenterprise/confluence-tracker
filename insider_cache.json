@@ -22127,6 +22127,46 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506734_1",
+      "direction": "SELL",
+      "owner": "Modig Berndt",
+      "role": "Chief Executive Officer",
+      "value": 878202.39,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506734_2",
+      "direction": "SELL",
+      "owner": "Modig Berndt",
+      "role": "Chief Executive Officer",
+      "value": 846771.79,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506734_4",
+      "direction": "SELL",
+      "owner": "Modig Berndt",
+      "role": "Chief Executive Officer",
+      "value": 663048.03,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-506734_5",
+      "direction": "SELL",
+      "owner": "Modig Berndt",
+      "role": "Chief Executive Officer",
+      "value": 639253.18,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "GOLD": [
