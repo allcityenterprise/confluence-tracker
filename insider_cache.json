@@ -11815,6 +11815,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001596532-26-000338_0",
+      "direction": "SELL",
+      "owner": "Breithaupt Chantelle Yvette",
+      "role": "Senior Vice President, CFO",
+      "value": 263160.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
     }
   ],
   "SNOW": [
@@ -27123,6 +27133,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505928_0",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 73819.25,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-505928_1",
+      "direction": "BUY",
+      "owner": "Zhao Bin",
+      "role": "Chief Executive Officer",
+      "value": 74781.77,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "LEGH": [
@@ -39118,6 +39148,16 @@
       "value": 2553000.0,
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-139762_0",
+      "direction": "SELL",
+      "owner": "DCVC V GP, LLC",
+      "role": "10% Owner",
+      "value": 5028000.0,
+      "date": "2026-12-21",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ],
