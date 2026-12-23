@@ -1215,6 +1215,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-140464_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1176949.8,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "VANI": [
@@ -7114,6 +7124,16 @@
       "value": 93354.18,
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000570_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 694365.18,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -64612,6 +64632,70 @@
       "value": 340619.62,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BCV": [
+    {
+      "id": "0001185533-26-000019_0",
+      "direction": "SELL",
+      "owner": "GABELLI MARIO J",
+      "role": "Director",
+      "value": 50383.5,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185533-26-000019_1",
+      "direction": "SELL",
+      "owner": "GABELLI MARIO J",
+      "role": "Director",
+      "value": 63641.85,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GAIA": [
+    {
+      "id": "0002162082-26-000010_0",
+      "direction": "BUY",
+      "owner": "Carson, LLC",
+      "role": "10% Owner",
+      "value": 86184.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162082-26-000010_1",
+      "direction": "BUY",
+      "owner": "Carson, LLC",
+      "role": "10% Owner",
+      "value": 86184.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162082-26-000010_2",
+      "direction": "BUY",
+      "owner": "Carson, LLC",
+      "role": "10% Owner",
+      "value": 91109.38,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002162082-26-000010_3",
+      "direction": "BUY",
+      "owner": "Carson, LLC",
+      "role": "10% Owner",
+      "value": 91109.38,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
