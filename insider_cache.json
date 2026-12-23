@@ -47927,6 +47927,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001835040-26-000033_0",
+      "direction": "SELL",
+      "owner": "STETZ MATTIAS",
+      "role": "Chief Operating Officer",
+      "value": 280124.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "MARA": [
@@ -49200,6 +49210,16 @@
       "value": 2560335.75,
       "date": "2026-12-07",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009844_0",
+      "direction": "SELL",
+      "owner": "Gilchrist Malcolm Ian Grant",
+      "role": "Director",
+      "value": 100052.01,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
@@ -59071,6 +59091,26 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001608425-26-000004_0",
+      "direction": "SELL",
+      "owner": "Kawwas Charlie B",
+      "role": "President, SSG",
+      "value": 3635666.93,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001730168-26-000100_1",
+      "direction": "SELL",
+      "owner": "Brazeal Mark David",
+      "role": "Chief Legal & Corp Affairs Ofc",
+      "value": 5047231.89,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "MIND": [
@@ -65310,6 +65350,16 @@
       "value": 2448548.12,
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-508884_0",
+      "direction": "SELL",
+      "owner": "Foster Mark E.",
+      "role": "EVP, GC & Secretary",
+      "value": 64940.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
