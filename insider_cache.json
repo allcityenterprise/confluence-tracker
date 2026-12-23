@@ -29775,6 +29775,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000571_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 101653.2,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "ENPH": [
@@ -64696,6 +64706,28 @@
       "value": 91109.38,
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ESOA": [
+    {
+      "id": "0001104659-26-140492_1",
+      "direction": "BUY",
+      "owner": "REYNOLDS DOUGLAS V",
+      "role": "President",
+      "value": 88236.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-140490_0",
+      "direction": "BUY",
+      "owner": "REYNOLDS MARSHALL T",
+      "role": "Director",
+      "value": 865000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ]
