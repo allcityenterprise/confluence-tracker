@@ -264,6 +264,29 @@ st.markdown("""
         margin-bottom: 6px;
         font-size: 0.82rem;
     }
+    .checklist-box {
+        background-color: var(--secondary-background-color);
+        border: 1px solid rgba(59, 130, 246, 0.35);
+        border-left: 5px solid #3b82f6;
+        border-radius: 8px;
+        padding: 10px 14px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+    .checklist-ok {
+        color: #008a36;
+        font-weight: 700;
+    }
+    .checklist-warn {
+        color: #d97706;
+        font-weight: 700;
+    }
+    .checklist-risk {
+        color: #d72638;
+        font-weight: 700;
+    }
     .company-desc-box {
         background-color: rgba(128, 128, 128, 0.08);
         border-left: 3px solid #3b82f6;
@@ -331,6 +354,40 @@ def query_yahoo_finance(search_term):
     except Exception:
         pass
     return {"valid": False}
+
+@st.cache_data(ttl=600)
+def fetch_pretrade_context(sym):
+    """Lightweight Yahoo Finance check for live price and upcoming earnings date."""
+    out = {"live_price": None, "earnings_date": None, "days_to_earnings": None}
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    try:
+        chart_url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"
+        r = requests.get(chart_url, headers=headers, timeout=4)
+        if r.status_code == 200:
+            meta = r.json().get("chart", {}).get("result", [{}])[0].get("meta", {})
+            px = meta.get("regularMarketPrice")
+            if px is not None:
+                out["live_price"] = round(float(px), 2)
+    except Exception:
+        pass
+
+    try:
+        qs_url = f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{sym}?modules=calendarEvents"
+        r2 = requests.get(qs_url, headers=headers, timeout=4)
+        if r2.status_code == 200:
+            res = r2.json().get("quoteSummary", {}).get("result", [])
+            if res:
+                ed_list = res[0].get("calendarEvents", {}).get("earnings", {}).get("earningsDate", [])
+                if ed_list:
+                    ts = ed_list[0].get("raw")
+                    if ts:
+                        e_dt = datetime.datetime.utcfromtimestamp(ts).date()
+                        out["earnings_date"] = e_dt.strftime("%Y-%m-%d")
+                        out["days_to_earnings"] = (e_dt - datetime.date.today()).days
+    except Exception:
+        pass
+
+    return out
 
 # --- DYNAMIC DATA LOADERS (2-MIN TTL) ---
 @st.cache_data(ttl=120)
@@ -411,6 +468,34 @@ def _extract_pillar1_from_snapshot(trk):
         }
     return None
 
+def _hydrate_item_from_snapshot(item, trk):
+    """Hydrates Pillar 1 fields on any watchlist/radar record when live feed reports NEUTRAL."""
+    if not isinstance(item, dict) or not isinstance(trk, dict):
+        return item
+    snap_p1 = _extract_pillar1_from_snapshot(trk)
+    if not snap_p1:
+        return item
+    if str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
+        item["Quiver"] = snap_p1["Quiver"]
+        item["Quiver_Detail"] = snap_p1["Quiver_Detail"]
+        item["Quiver_Proof"] = snap_p1["Quiver_Proof"]
+    if "OGE_Desk" in item and str(item.get("OGE_Desk", "NEUTRAL")).upper() == "NEUTRAL":
+        item["OGE_Desk"] = snap_p1["Quiver"]
+        item["OGE_Detail"] = snap_p1["Quiver_Detail"]
+        item["OGE_Proof"] = snap_p1["Quiver_Proof"]
+    return item
+
+# Hydrate raw list views BEFORE building tables so Master Watchlist & Trump Watchlist always match
+for item in data:
+    sym = item.get("Ticker")
+    if sym in triple_history:
+        _hydrate_item_from_snapshot(item, triple_history[sym])
+
+for t in trump_data:
+    sym = t.get("Ticker")
+    if sym in triple_history:
+        _hydrate_item_from_snapshot(t, triple_history[sym])
+
 # Merge both radars keeping the strongest active signal per ticker for Search & Watchlists
 data_dict = {}
 for item in data:
@@ -425,6 +510,8 @@ for t in trump_data:
         "WhaleWisdom": t.get("Affiliated_Whales", "NEUTRAL"), "Whale_Detail": t.get("Whale_Detail", ""), "WhaleWisdom_Proof": t.get("Whale_Proof", "13F Stream"),
         "NetScore": t.get("NetScore", 0), "Status": t.get("Status", "Neutral Hold")
     }
+    if sym in triple_history:
+        _hydrate_item_from_snapshot(normalized_t, triple_history[sym])
     if sym not in data_dict or abs(normalized_t["NetScore"]) > abs(data_dict[sym].get("NetScore", 0)):
         data_dict[sym] = normalized_t
 
@@ -453,12 +540,8 @@ for trk_sym, trk in triple_history.items():
         }
         data_dict[trk_sym] = synthetic
         data.insert(0, synthetic)
-    elif snap_p1 and str(data_dict[trk_sym].get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
-        data_dict[trk_sym]["Quiver"] = snap_p1["Quiver"]
-        if snap_p1["Quiver_Detail"]:
-            data_dict[trk_sym]["Quiver_Detail"] = snap_p1["Quiver_Detail"]
-        if snap_p1["Quiver_Proof"]:
-            data_dict[trk_sym]["Quiver_Proof"] = snap_p1["Quiver_Proof"]
+    else:
+        _hydrate_item_from_snapshot(data_dict[trk_sym], trk)
 
 def resolve_and_fetch_ticker(user_query):
     raw_query = user_query.strip().upper().replace("^", "")
@@ -468,26 +551,20 @@ def resolve_and_fetch_ticker(user_query):
         raw_query = SEARCH_ALIASES[raw_query]
     if raw_query in data_dict:
         item = dict(data_dict[raw_query])
-        snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(raw_query))
-        if snap_p1 and str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
-            item.update(snap_p1)
+        _hydrate_item_from_snapshot(item, triple_history.get(raw_query))
         return item
     for sym, item in data_dict.items():
         comp_name = item.get("Name", "").upper().replace("^", "")
         if raw_query in comp_name:
             merged = dict(item)
-            snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(sym))
-            if snap_p1 and str(merged.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
-                merged.update(snap_p1)
+            _hydrate_item_from_snapshot(merged, triple_history.get(sym))
             return merged
     yf = query_yahoo_finance(user_query)
     if yf.get("valid"):
         root_sym = yf["Ticker"].replace("^", "")
         if root_sym in data_dict:
             item = dict(data_dict[root_sym])
-            snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(root_sym))
-            if snap_p1 and str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
-                item.update(snap_p1)
+            _hydrate_item_from_snapshot(item, triple_history.get(root_sym))
             return item
         snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(root_sym))
         return {
@@ -572,6 +649,71 @@ def get_badge_and_card(score):
         card = "border-left: 7px solid rgba(128, 128, 128, 0.4); border: 1px solid rgba(128, 128, 128, 0.25);"
         badge = '<span class="badge badge-neutral">⚪ NEUTRAL (0)</span>'
     return card, badge
+
+def render_pretrade_checklist(sym, item, score):
+    """Displays supporting vs. conflicting pre-trade checks strictly on Triple (+3 / -3) signals."""
+    if score not in (3, -3):
+        return
+
+    is_buy = (score == 3)
+    trk = triple_history.get(sym, {})
+    entry_px = float(trk.get("entry_price", 0.0) or 0.0)
+    entry_date = trk.get("entry_date", "N/A")
+    ctx = fetch_pretrade_context(sym)
+    live_px = ctx.get("live_price") or float(trk.get("current_price", 0.0) or 0.0)
+    e_date = ctx.get("earnings_date")
+    dte = ctx.get("days_to_earnings")
+
+    supporting = []
+    conflicting = []
+
+    # 1. Price drift vs signal entry
+    if entry_px > 0 and live_px > 0:
+        drift_pct = round(((live_px - entry_px) / entry_px) * 100.0, 2)
+        if is_buy:
+            if drift_pct <= 5.0:
+                supporting.append(f'<span class="checklist-ok">✓ Entry Drift:</span> Live ${live_px:,.2f} vs Entry ${entry_px:,.2f} ({drift_pct:+.2f}%) — still near initial signal.')
+            else:
+                conflicting.append(f'<span class="checklist-risk">✗ Extended Move:</span> Live ${live_px:,.2f} is {drift_pct:+.2f}% above Entry ${entry_px:,.2f} — chasing risk elevated.')
+        else:
+            if drift_pct >= -5.0:
+                supporting.append(f'<span class="checklist-ok">✓ Entry Drift:</span> Live ${live_px:,.2f} vs Entry ${entry_px:,.2f} ({drift_pct:+.2f}%) — still near initial signal.')
+            else:
+                conflicting.append(f'<span class="checklist-risk">✗ Extended Drop:</span> Live ${live_px:,.2f} is {drift_pct:+.2f}% below Entry ${entry_px:,.2f} — move may already be priced in.')
+    else:
+        conflicting.append('<span class="checklist-warn">⚠ Entry Drift:</span> Live or entry price unavailable — verify quote before ordering.')
+
+    # 2. Pillar 1 source & conviction check
+    p1_det = str(item.get("Quiver_Detail") or item.get("OGE_Detail") or "")
+    p1_prf = str(item.get("Quiver_Proof") or item.get("OGE_Proof") or "")
+    if "Snapshot" in p1_prf or "snapshot" in p1_det.lower():
+        conflicting.append(f'<span class="checklist-warn">⚠ Filing Persistence:</span> Pillar 1 hydrated from saved signal snapshot ({entry_date}) — double-check latest live portal.')
+    elif "$15,001" in p1_det:
+        conflicting.append('<span class="checklist-warn">⚠ Lower Bracket:</span> Pillar 1 includes a $15K–$50K bracket filing — weigh alongside Insider/Whale dollar size.')
+    else:
+        supporting.append('<span class="checklist-ok">✓ Pillar 1 Live:</span> Congress/OGE trigger present in current feed.')
+
+    # 3. Upcoming earnings event risk
+    if e_date and dte is not None and dte >= 0:
+        if dte <= 14:
+            conflicting.append(f'<span class="checklist-risk">✗ Binary Event Soon:</span> Next earnings on <b>{e_date}</b> ({dte}d away) — consider sizing or waiting.')
+        else:
+            supporting.append(f'<span class="checklist-ok">✓ Earnings Runway:</span> Next earnings on <b>{e_date}</b> ({dte}d away).')
+    else:
+        conflicting.append('<span class="checklist-warn">⚠ Earnings Date:</span> Could not confirm next earnings date — verify before trading.')
+
+    sup_html = "<br>".join(supporting) if supporting else "<i>None confirmed.</i>"
+    con_html = "<br>".join(conflicting) if conflicting else "<i>No conflicts flagged.</i>"
+
+    st.markdown(
+        f'<div class="checklist-box">'
+        f'<b>🧾 Pre-Trade Decision Checklist ({sym} — {"TRIPLE BUY" if is_buy else "TRIPLE SELL"})</b>'
+        f'<div style="display:flex; gap:18px; flex-wrap:wrap; margin-top:6px;">'
+        f'<div style="flex:1; min-width:240px;"><b>Supporting Data</b><br>{sup_html}</div>'
+        f'<div style="flex:1; min-width:240px;"><b>Conflicting / Risk Checks</b><br>{con_html}</div>'
+        f'</div></div>',
+        unsafe_allow_html=True
+    )
 
 def render_triple_signal_chart(sym):
     """
@@ -791,6 +933,7 @@ def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (S
             unsafe_allow_html=True
         )
 
+    render_pretrade_checklist(sym, item, score)
     render_triple_signal_chart(sym)
 
     btn_col1, btn_col2, status_col = st.columns([1.2, 1.2, 4])
