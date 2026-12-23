@@ -48895,6 +48895,36 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081030_0",
+      "direction": "SELL",
+      "owner": "Cohen Ariel M.",
+      "role": "Chairperson and CEO",
+      "value": 1446233.56,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081028_0",
+      "direction": "SELL",
+      "owner": "Sindicich Michael Eric",
+      "role": "President",
+      "value": 388670.04,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081026_0",
+      "direction": "SELL",
+      "owner": "Twig Ilan Ezra",
+      "role": "Chief Technology Officer",
+      "value": 1127941.18,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "ALLT": [
@@ -53474,6 +53504,16 @@
       "value": 1128715.56,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000569_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 92740.14,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -64346,6 +64386,18 @@
       "owner": "Khetani Mansi",
       "role": "CFO",
       "value": 53530.2,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PSTL": [
+    {
+      "id": "0001628280-26-081032_1",
+      "direction": "SELL",
+      "owner": "Brandwein Matt",
+      "role": "EVP & Chief Accounting Officer",
+      "value": 169009.75,
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
