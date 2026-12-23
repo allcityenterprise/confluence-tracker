@@ -28823,6 +28823,36 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000009_0",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 110533.5,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000009_1",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 230760.6,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002126704-26-000009_2",
+      "direction": "SELL",
+      "owner": "White Timothy Ogden",
+      "role": "President",
+      "value": 184502.7,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "DLB": [
@@ -30130,6 +30160,66 @@
       "value": 6614521.12,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_0",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 9121489.73,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_1",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 3968049.69,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_2",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 11890387.1,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_3",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 1038572.48,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_4",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 10707909.79,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001160077-26-000016_5",
+      "direction": "SELL",
+      "owner": "Andreessen Marc L",
+      "role": "Director",
+      "value": 2163935.86,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -61522,6 +61612,26 @@
       "value": 243240.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008574_0",
+      "direction": "BUY",
+      "owner": "GordonMD Global Investments LP",
+      "role": "10% Owner",
+      "value": 242167.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008574_2",
+      "direction": "BUY",
+      "owner": "GordonMD Global Investments LP",
+      "role": "10% Owner",
+      "value": 62125.36,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
