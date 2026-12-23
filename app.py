@@ -483,7 +483,25 @@ def _hydrate_item_from_snapshot(item, trk):
         item["OGE_Desk"] = snap_p1["Quiver"]
         item["OGE_Detail"] = snap_p1["Quiver_Detail"]
         item["OGE_Proof"] = snap_p1["Quiver_Proof"]
+    direction = str(trk.get("direction", "")).upper()
+    if direction == "TRIPLE BUY" and _safe_score(item) != 3:
+        item["NetScore"] = 3
+        item["Status"] = "Triple Buy Greenlight"
+    elif direction == "TRIPLE SELL" and _safe_score(item) != -3:
+        item["NetScore"] = -3
+        item["Status"] = "Triple Sell Greenlight"
     return item
+
+def _safe_score(item):
+    try:
+        return int(float(item.get("NetScore", 0)))
+    except Exception:
+        status_txt = str(item.get("Status", "")).upper()
+        if "TRIPLE BUY" in status_txt:
+            return 3
+        if "TRIPLE SELL" in status_txt:
+            return -3
+        return 0
 
 # Hydrate raw list views BEFORE building tables so Master Watchlist & Trump Watchlist always match
 for item in data:
@@ -512,7 +530,7 @@ for t in trump_data:
     }
     if sym in triple_history:
         _hydrate_item_from_snapshot(normalized_t, triple_history[sym])
-    if sym not in data_dict or abs(normalized_t["NetScore"]) > abs(data_dict[sym].get("NetScore", 0)):
+    if sym not in data_dict or abs(_safe_score(normalized_t)) > abs(_safe_score(data_dict[sym])):
         data_dict[sym] = normalized_t
 
 for trk_sym, trk in triple_history.items():
@@ -667,7 +685,6 @@ def render_pretrade_checklist(sym, item, score):
     supporting = []
     conflicting = []
 
-    # 1. Price drift vs signal entry
     if entry_px > 0 and live_px > 0:
         drift_pct = round(((live_px - entry_px) / entry_px) * 100.0, 2)
         if is_buy:
@@ -683,7 +700,6 @@ def render_pretrade_checklist(sym, item, score):
     else:
         conflicting.append('<span class="checklist-warn">⚠ Entry Drift:</span> Live or entry price unavailable — verify quote before ordering.')
 
-    # 2. Pillar 1 source & conviction check
     p1_det = str(item.get("Quiver_Detail") or item.get("OGE_Detail") or "")
     p1_prf = str(item.get("Quiver_Proof") or item.get("OGE_Proof") or "")
     if "Snapshot" in p1_prf or "snapshot" in p1_det.lower():
@@ -693,7 +709,6 @@ def render_pretrade_checklist(sym, item, score):
     else:
         supporting.append('<span class="checklist-ok">✓ Pillar 1 Live:</span> Congress/OGE trigger present in current feed.')
 
-    # 3. Upcoming earnings event risk
     if e_date and dte is not None and dte >= 0:
         if dte <= 14:
             conflicting.append(f'<span class="checklist-risk">✗ Binary Event Soon:</span> Next earnings on <b>{e_date}</b> ({dte}d away) — consider sizing or waiting.')
@@ -756,7 +771,6 @@ def render_triple_signal_chart(sym):
             unsafe_allow_html=True
         )
 
-    # Deduplicate to strictly 1 daily point per trading date (YYYY-MM-DD)
     daily_map = {}
     for pt in series:
         d_key = str(pt.get("date", ""))[:10]
@@ -782,7 +796,6 @@ def render_triple_signal_chart(sym):
             "StrategyReturn": f"{'+' if strat_pct >= 0 else ''}{strat_pct:.2f}%"
         })
 
-    # If only 1 day exists so far, add a Start anchor point so the line sits cleanly in the middle
     if len(plot_rows) == 1:
         r0 = plot_rows[0]
         plot_rows = [
@@ -806,10 +819,9 @@ def render_triple_signal_chart(sym):
 
     chart_df = pd.DataFrame(plot_rows)
 
-    # Center the line vertically inside the chart with generous symmetric padding around Entry & Close
     all_vals = list(chart_df["Close"]) + [entry_px]
     min_v, max_v = min(all_vals), max(all_vals)
-    spread = max(max_v - min_v, entry_px * 0.04) # At least +/- 2% vertical breathing room
+    spread = max(max_v - min_v, entry_px * 0.04)
     mid_v = (min_v + max_v) / 2.0
     y_min = round(mid_v - spread * 0.85, 2)
     y_max = round(mid_v + spread * 0.85, 2)
@@ -833,14 +845,12 @@ def render_triple_signal_chart(sym):
             )
         )
 
-        # Dashed gray horizontal reference line at Signal Entry Price
         entry_rule = alt.Chart(pd.DataFrame({"Entry": [entry_px]})).mark_rule(
             color="#8b949e",
             strokeDash=[4, 4],
             strokeWidth=1.4
         ).encode(y="Entry:Q")
 
-        # Soft translucent area fill under the price curve
         area = base.mark_area(
             color=line_color,
             opacity=0.10,
@@ -850,14 +860,12 @@ def render_triple_signal_chart(sym):
             y2=alt.value(125)
         )
 
-        # Main price line
         line = base.mark_line(
             color=line_color,
             strokeWidth=2.5,
             interpolate="monotone"
         )
 
-        # Discrete day points with rich hover-over tooltip
         points = base.mark_circle(
             color=line_color,
             size=65,
@@ -892,7 +900,7 @@ def render_triple_signal_chart(sym):
 def render_ticker_card(item, key_prefix="live", f1_label="🏛 Congress & Gov (STOCK Act)", f2_label="👔 Corporate Insiders (OpenInsider)", f3_label="🐋 Institutional Whales (13F / 13D)", f1_key="Quiver", f2_key="OpenInsider", f3_key="WhaleWisdom", f1_det="Quiver_Detail", f2_det="OpenInsider_Detail", f3_det="Whale_Detail", f1_prf="Quiver_Proof", f2_prf="OpenInsider_Proof", f3_prf="WhaleWisdom_Proof"):
     sym = item["Ticker"].replace("^", "")
     name = item.get("Name", sym)
-    score = item.get("NetScore", 0)
+    score = _safe_score(item)
     card_style, badge_html = get_badge_and_card(score)
 
     header_html = (
@@ -978,10 +986,11 @@ else:
     st.caption(f"Active Profile: **{current_user}** | Auto-Refresh: **Every 30 Minutes** | Live Stream Ingestion")
 
 active_universe = data if nav_selection == "🌐 Live Market Confluence Radar" else (trump_data if nav_selection == "🦅 Trump Confluence Radar" else data)
-triple_buys = sum(1 for item in active_universe if item.get("NetScore") == 3)
-triple_sells = sum(1 for item in active_universe if item.get("NetScore") == -3)
-warnings = sum(1 for item in active_universe if item.get("NetScore") in [-1, -2])
-watch = sum(1 for item in active_universe if item.get("NetScore") in [0, 1, 2])
+scores = [_safe_score(item) for item in active_universe]
+triple_buys = sum(1 for s in scores if s == 3)
+triple_sells = sum(1 for s in scores if s == -3)
+warnings = sum(1 for s in scores if s in [-1, -2])
+watch = sum(1 for s in scores if s in [0, 1, 2])
 
 kpi1, kpi2, kpi3, kpi4 = st.columns(4)
 with kpi1:
@@ -1031,13 +1040,13 @@ if search_input:
 def filter_dataset(dataset):
     f = st.session_state.active_filter
     if f == "BUY":
-        return [item for item in dataset if item.get("NetScore") == 3]
+        return [item for item in dataset if _safe_score(item) == 3]
     elif f == "SELL":
-        return [item for item in dataset if item.get("NetScore") == -3]
+        return [item for item in dataset if _safe_score(item) == -3]
     elif f == "WARN":
-        return [item for item in dataset if item.get("NetScore") in [-1, -2]]
+        return [item for item in dataset if _safe_score(item) in [-1, -2]]
     elif f == "WATCH":
-        return [item for item in dataset if item.get("NetScore") in [0, 1, 2]]
+        return [item for item in dataset if _safe_score(item) in [0, 1, 2]]
     return dataset
 
 # --- ROUTING VIEWS ---
