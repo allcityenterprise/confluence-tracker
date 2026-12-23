@@ -442,47 +442,20 @@ data = fetch_json_list(CONFLUENCE_FILE)
 trump_data = fetch_json_list(TRUMP_FILE)
 triple_history = fetch_triple_history()
 
-def _is_generic_detail(text):
-    t = str(text or "").strip().lower()
-    return (not t) or t.startswith("no transactions >=") or t.startswith("recorded in triple signal snapshot")
-
 def _extract_pillar1_from_snapshot(trk):
     if not isinstance(trk, dict):
         return None
-    sig = (
-        trk.get("pillar1_signal")
-        or trk.get("quiver_signal")
-        or trk.get("congress_signal")
-        or trk.get("Quiver")
-        or trk.get("OGE_Desk")
-    )
-    detail = (
-        trk.get("pillar1_detail")
-        or trk.get("quiver_detail")
-        or trk.get("congress_detail")
-        or trk.get("congress_reason")
-        or trk.get("pillar1_reason")
-        or trk.get("Quiver_Detail")
-        or trk.get("OGE_Detail")
-        or trk.get("oge_detail")
-    )
-    proof = (
-        trk.get("pillar1_proof")
-        or trk.get("quiver_proof")
-        or trk.get("congress_proof")
-        or trk.get("Quiver_Proof")
-        or trk.get("OGE_Proof")
-    )
+    sig = trk.get("pillar1_signal") or trk.get("quiver_signal") or trk.get("congress_signal")
+    detail = trk.get("pillar1_detail") or trk.get("quiver_detail") or trk.get("congress_detail")
+    proof = trk.get("pillar1_proof") or trk.get("quiver_proof") or trk.get("congress_proof")
 
     nested = trk.get("signal_details") or trk.get("signals") or trk.get("pillars")
     if isinstance(nested, dict):
-        p1 = nested.get("pillar1") or nested.get("congress") or nested.get("quiver") or nested.get("oge")
+        p1 = nested.get("pillar1") or nested.get("congress") or nested.get("quiver")
         if isinstance(p1, dict):
             sig = sig or p1.get("signal") or p1.get("status")
-            detail = detail or p1.get("detail") or p1.get("reason") or p1.get("summary") or p1.get("text")
+            detail = detail or p1.get("detail") or p1.get("reason")
             proof = proof or p1.get("proof") or p1.get("source")
-        elif isinstance(p1, str) and not detail:
-            detail = p1
 
     if not sig and trk.get("direction"):
         sig = "BUY" if "BUY" in str(trk.get("direction")).upper() else ("SELL" if "SELL" in str(trk.get("direction")).upper() else "NEUTRAL")
@@ -490,7 +463,7 @@ def _extract_pillar1_from_snapshot(trk):
     if sig or detail or proof:
         return {
             "Quiver": str(sig or "NEUTRAL").upper(),
-            "Quiver_Detail": detail or "",
+            "Quiver_Detail": detail or f"Recorded in triple signal snapshot ({trk.get('entry_date', '')}).",
             "Quiver_Proof": proof or "Triple Signal Snapshot",
         }
     return None
@@ -504,16 +477,12 @@ def _hydrate_item_from_snapshot(item, trk):
         return item
     if str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
         item["Quiver"] = snap_p1["Quiver"]
-        if snap_p1["Quiver_Detail"] and _is_generic_detail(item.get("Quiver_Detail")):
-            item["Quiver_Detail"] = snap_p1["Quiver_Detail"]
-        if not item.get("Quiver_Proof") or "No Match" in str(item.get("Quiver_Proof", "")):
-            item["Quiver_Proof"] = snap_p1["Quiver_Proof"]
+        item["Quiver_Detail"] = snap_p1["Quiver_Detail"]
+        item["Quiver_Proof"] = snap_p1["Quiver_Proof"]
     if "OGE_Desk" in item and str(item.get("OGE_Desk", "NEUTRAL")).upper() == "NEUTRAL":
         item["OGE_Desk"] = snap_p1["Quiver"]
-        if snap_p1["Quiver_Detail"] and _is_generic_detail(item.get("OGE_Detail")):
-            item["OGE_Detail"] = snap_p1["Quiver_Detail"]
-        if not item.get("OGE_Proof") or "No Match" in str(item.get("OGE_Proof", "")):
-            item["OGE_Proof"] = snap_p1["Quiver_Proof"]
+        item["OGE_Detail"] = snap_p1["Quiver_Detail"]
+        item["OGE_Proof"] = snap_p1["Quiver_Proof"]
     direction = str(trk.get("direction", "")).upper()
     if direction == "TRIPLE BUY" and _safe_score(item) != 3:
         item["NetScore"] = 3
@@ -570,7 +539,7 @@ for trk_sym, trk in triple_history.items():
         sig_status = "Triple Buy Greenlight" if trk.get("direction") == "TRIPLE BUY" else "Triple Sell Greenlight"
         sig_score = 3 if trk.get("direction") == "TRIPLE BUY" else -3
         p1_sig = snap_p1["Quiver"] if snap_p1 else "NEUTRAL"
-        p1_det = (snap_p1["Quiver_Detail"] if snap_p1 and snap_p1["Quiver_Detail"] else f"Initial {trk.get('direction')} recorded on {trk.get('entry_date')}; daily price tracking remains active.")
+        p1_det = snap_p1["Quiver_Detail"] if snap_p1 else f"Initial {trk.get('direction')} recorded on {trk.get('entry_date')}; daily price tracking remains active."
         p1_prf = snap_p1["Quiver_Proof"] if snap_p1 else "Triple Signal Tracker"
         synthetic = {
             "Ticker": trk_sym,
@@ -620,7 +589,7 @@ def resolve_and_fetch_ticker(user_query):
             "Ticker": root_sym, "Name": yf["Name"], "Ticker_Name": f"{root_sym} - {yf['Name']}", "Sector": yf["Sector"],
             "Description": f"Verified public corporation via Yahoo Finance ({yf['Sector']}). Active entity not currently matching calibrated 3-pillar confluence thresholds.",
             "Quiver": snap_p1["Quiver"] if snap_p1 else "NEUTRAL",
-            "Quiver_Detail": (snap_p1["Quiver_Detail"] if snap_p1 and snap_p1["Quiver_Detail"] else "No transactions >= $50,001 filed under STOCK Act or OGE 278-T in current 45-day window."),
+            "Quiver_Detail": snap_p1["Quiver_Detail"] if snap_p1 else "No transactions >= $50,001 filed under STOCK Act or OGE 278-T in current 45-day window.",
             "Quiver_Proof": snap_p1["Quiver_Proof"] if snap_p1 else "Regulatory Portal (>= $50,001): No Match",
             "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "No discretionary open-market Form 4 cluster buys/sales >= $100,000 ($50K+ per leg) in current 45-day window.",
             "OpenInsider_Proof": "SEC EDGAR Form 4 (>= $100K Cluster): No Match",
