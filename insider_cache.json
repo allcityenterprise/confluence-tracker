@@ -22995,6 +22995,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015738_0",
+      "direction": "SELL",
+      "owner": "Shah Vivek",
+      "role": "Chief Executive Officer",
+      "value": 132685.5,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "BBT": [
