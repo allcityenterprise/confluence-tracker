@@ -6671,6 +6671,26 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-140616_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 178725.12,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-140616_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 52800.39,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "PTON": [
@@ -6724,6 +6744,16 @@
       "value": 78218.09,
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-140613_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 84990.88,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -22409,6 +22439,36 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000193_1",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 59393.1,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000193_2",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 63654.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000192_1",
+      "direction": "SELL",
+      "owner": "Baxter Ralph",
+      "role": "Director",
+      "value": 196339.73,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "TWFG": [
@@ -23123,6 +23183,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001214659-26-015770_0",
+      "direction": "SELL",
+      "owner": "Leproust Emily M.",
+      "role": "Chief Executive Officer",
+      "value": 225277.44,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "ROP": [
@@ -23772,6 +23842,16 @@
       "value": 105108.3,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005439_0",
+      "direction": "SELL",
+      "owner": "DUCHENE TODD M",
+      "role": "See remarks",
+      "value": 114800.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -28021,6 +28101,16 @@
       "date": "2026-12-14",
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000095_0",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 169149.53,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "VCEL": [
@@ -31426,6 +31516,46 @@
       "value": 178400.0,
       "date": "2026-11-30",
       "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001434647-26-000101_0",
+      "direction": "SELL",
+      "owner": "McFarlane Neil F.",
+      "role": "President and CEO",
+      "value": 254886.55,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001434647-26-000101_1",
+      "direction": "SELL",
+      "owner": "McFarlane Neil F.",
+      "role": "President and CEO",
+      "value": 249102.35,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001434647-26-000099_0",
+      "direction": "SELL",
+      "owner": "Schafer Joshua",
+      "role": "CCO",
+      "value": 74331.02,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001434647-26-000099_1",
+      "direction": "SELL",
+      "owner": "Schafer Joshua",
+      "role": "CCO",
+      "value": 72640.81,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -37947,6 +38077,36 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002106873-26-000019_0",
+      "direction": "SELL",
+      "owner": "Brown Claude Leonard",
+      "role": "Chief Business Officer",
+      "value": 266169.54,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000053_1",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 955345.31,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000053_3",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 967200.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "NBIX": [
@@ -38162,6 +38322,16 @@
       "value": 839931.96,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001517413-26-000410_0",
+      "direction": "SELL",
+      "owner": "Bergman Artur",
+      "role": "Chief Technology Officer",
+      "value": 386041.28,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -39482,6 +39652,56 @@
       "value": 5877105.55,
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000079_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 4174631.72,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000079_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 6729821.63,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000079_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3380213.54,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000079_4",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3074681.94,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000079_5",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 266654.08,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -41389,6 +41609,36 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000096_1",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 818862.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000096_3",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 2481138.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000906107-26-000096_5",
+      "direction": "SELL",
+      "owner": "NEITHERCUT DAVID J",
+      "role": "Director",
+      "value": 1669579.94,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "SN": [
@@ -41988,6 +42238,26 @@
       "value": 275000.0,
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081128_1",
+      "direction": "SELL",
+      "owner": "Leach Bryan",
+      "role": "CEO AND PRESIDENT",
+      "value": 492887.53,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081128_2",
+      "direction": "SELL",
+      "owner": "Leach Bryan",
+      "role": "CEO AND PRESIDENT",
+      "value": 341253.99,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -51591,6 +51861,26 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019749_0",
+      "direction": "SELL",
+      "owner": "Sealfon Ross Bradley",
+      "role": "See Remarks",
+      "value": 73255.5,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950103-26-019749_1",
+      "direction": "SELL",
+      "owner": "Sealfon Ross Bradley",
+      "role": "See Remarks",
+      "value": 206895.18,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "ANNX": [
@@ -54508,6 +54798,16 @@
       "value": 146040.0,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001983112-26-000014_0",
+      "direction": "SELL",
+      "owner": "Zugelder Dan",
+      "role": "EVP, Chief Revenue Officer",
+      "value": 265121.85,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -58389,6 +58689,36 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783108-26-000042_0",
+      "direction": "SELL",
+      "owner": "Pursley James",
+      "role": "President",
+      "value": 273800.28,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783108-26-000042_1",
+      "direction": "SELL",
+      "owner": "Pursley James",
+      "role": "President",
+      "value": 962387.34,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783108-26-000042_2",
+      "direction": "SELL",
+      "owner": "Pursley James",
+      "role": "President",
+      "value": 2062930.3,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "BKNG": [
@@ -59344,6 +59674,16 @@
       "value": 883407.2,
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000909832-26-000197_0",
+      "direction": "SELL",
+      "owner": "Rubanenko Yoram",
+      "role": "Executive Vice President",
+      "value": 2579924.36,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -64359,6 +64699,26 @@
       "date": "2026-12-22",
       "tx_date": "2026-10-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006228_0",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 842551.14,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006228_1",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 109782.58,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "AHR": [
@@ -64770,6 +65130,150 @@
       "owner": "How Antoinette",
       "role": "Chief Accounting Officer",
       "value": 110041.32,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PML": [
+    {
+      "id": "0001651747-26-000003_0",
+      "direction": "BUY",
+      "owner": "HAMMER DAVID S",
+      "role": "10% Owner",
+      "value": 321250.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NXRT": [
+    {
+      "id": "0001437749-26-040674_0",
+      "direction": "BUY",
+      "owner": "DONDERO JAMES D",
+      "role": "President",
+      "value": 270089.37,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040674_1",
+      "direction": "SELL",
+      "owner": "DONDERO JAMES D",
+      "role": "President",
+      "value": 270089.37,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    }
+  ],
+  "KMTS": [
+    {
+      "id": "0001193125-26-508576_0",
+      "direction": "SELL",
+      "owner": "Webster Brian Daniel",
+      "role": "See Remarks",
+      "value": 347019.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "AIT": [
+    {
+      "id": "0001716018-26-000008_1",
+      "direction": "SELL",
+      "owner": "Wells David K.",
+      "role": "Vice President-CFO & Treasurer",
+      "value": 74769.92,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001716018-26-000008_2",
+      "direction": "SELL",
+      "owner": "Wells David K.",
+      "role": "Vice President-CFO & Treasurer",
+      "value": 135882.99,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001716018-26-000008_3",
+      "direction": "SELL",
+      "owner": "Wells David K.",
+      "role": "Vice President-CFO & Treasurer",
+      "value": 407669.7,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001716018-26-000008_4",
+      "direction": "SELL",
+      "owner": "Wells David K.",
+      "role": "Vice President-CFO & Treasurer",
+      "value": 723467.12,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001716018-26-000008_5",
+      "direction": "SELL",
+      "owner": "Wells David K.",
+      "role": "Vice President-CFO & Treasurer",
+      "value": 69737.14,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GLNG": [
+    {
+      "id": "0002117342-26-000004_0",
+      "direction": "BUY",
+      "owner": "Staubo Karl Fredrik",
+      "role": "Chief Executive Officer",
+      "value": 675000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001709630-26-000007_0",
+      "direction": "BUY",
+      "owner": "Troim Tor Olav",
+      "role": "Director",
+      "value": 4522000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COR": [
+    {
+      "id": "0001633897-26-000018_0",
+      "direction": "SELL",
+      "owner": "Mauch Robert P.",
+      "role": "President & CEO",
+      "value": 531000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EMR": [
+    {
+      "id": "0001363092-26-000008_2",
+      "direction": "SELL",
+      "owner": "Baughman Michael J",
+      "role": "Exec VP, CFO & CAO",
+      "value": 636976.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
