@@ -4995,6 +4995,46 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000046_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 974841.97,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000061_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 817702.2,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000061_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 795818.13,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000061_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 103587.68,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -21283,6 +21323,36 @@
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001769628-26-000504_0",
+      "direction": "SELL",
+      "owner": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "value": 1099320.69,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001769628-26-000504_1",
+      "direction": "SELL",
+      "owner": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "value": 1683345.41,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001769628-26-000504_2",
+      "direction": "SELL",
+      "owner": "Agrawal Nitin",
+      "role": "Chief Financial Officer",
+      "value": 217357.73,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "TXG": [
@@ -24737,6 +24807,56 @@
       "date": "2026-12-16",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000076_0",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 534861.28,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000076_1",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 107262.02,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000076_2",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 228730.31,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000076_3",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 134874.4,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000076_4",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 101444.19,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "NANO": [
@@ -26982,6 +27102,46 @@
       "value": 212167.06,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000303_0",
+      "direction": "SELL",
+      "owner": "Yi Steven",
+      "role": "See Remarks",
+      "value": 280127.61,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000303_1",
+      "direction": "SELL",
+      "owner": "Yi Steven",
+      "role": "See Remarks",
+      "value": 426296.4,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000303_2",
+      "direction": "SELL",
+      "owner": "Yi Steven",
+      "role": "See Remarks",
+      "value": 200088.1,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001818383-26-000302_0",
+      "direction": "SELL",
+      "owner": "Cramer Keith",
+      "role": "Chief Revenue Officer",
+      "value": 169345.2,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -66122,6 +66282,48 @@
       "owner": "Grenfell Alistair",
       "role": "See Remarks",
       "value": 819120.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PRLD": [
+    {
+      "id": "0000947871-26-001131_0",
+      "direction": "BUY",
+      "owner": "Bonita David P",
+      "role": "Director",
+      "value": 3000000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001131_1",
+      "direction": "BUY",
+      "owner": "Bonita David P",
+      "role": "Director",
+      "value": 5000000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001130_0",
+      "direction": "BUY",
+      "owner": "ORBIMED ADVISORS LLC",
+      "role": "Director",
+      "value": 3000000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001130_1",
+      "direction": "BUY",
+      "owner": "ORBIMED ADVISORS LLC",
+      "role": "Director",
+      "value": 5000000.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
