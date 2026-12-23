@@ -7,10 +7,10 @@
     "entry_date": "2026-11-18",
     "entry_timestamp": "2026-11-18 20:51 UTC",
     "entry_price": 267.34,
-    "current_price": 270.57,
-    "price_change_dollar": 3.23,
-    "price_change_pct": 1.21,
-    "signal_return_pct": -1.21,
+    "current_price": 270.98,
+    "price_change_dollar": 3.64,
+    "price_change_pct": 1.36,
+    "signal_return_pct": -1.36,
     "days_tracked": 35,
     "daily_series": [
       {
@@ -107,11 +107,11 @@
       },
       {
         "date": "2026-12-23",
-        "close": 270.57
+        "close": 270.98
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-23 16:02 UTC"
+    "last_updated": "2026-12-23 16:31 UTC"
   },
   "DAL": {
     "ticker": "DAL",
@@ -121,10 +121,10 @@
     "entry_date": "2026-12-23",
     "entry_timestamp": "2026-12-23 16:02 UTC",
     "entry_price": 83.03,
-    "current_price": 83.03,
-    "price_change_dollar": 0.0,
-    "price_change_pct": 0.0,
-    "signal_return_pct": 0.0,
+    "current_price": 82.73,
+    "price_change_dollar": -0.3,
+    "price_change_pct": -0.36,
+    "signal_return_pct": -0.36,
     "days_tracked": 0,
     "daily_series": [
       {
@@ -133,6 +133,6 @@
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-23 16:02 UTC"
+    "last_updated": "2026-12-23 16:31 UTC"
   }
 }

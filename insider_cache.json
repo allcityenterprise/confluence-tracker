@@ -30577,6 +30577,26 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001068_1",
+      "direction": "SELL",
+      "owner": "Erel Tami",
+      "role": "CBO",
+      "value": 172217.15,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001068_2",
+      "direction": "SELL",
+      "owner": "Erel Tami",
+      "role": "CBO",
+      "value": 174477.18,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "EL": [
