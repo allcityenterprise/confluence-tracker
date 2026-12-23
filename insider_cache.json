@@ -32097,6 +32097,16 @@
       "date": "2026-12-08",
       "tx_date": "2026-12-07",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000563_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 281587.8,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "ANF": [
@@ -48795,6 +48805,26 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001768_13",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select II, L.P.",
+      "role": "10% Owner",
+      "value": 100943.44,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001766_13",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners X, L.P.",
+      "role": "10% Owner",
+      "value": 100943.44,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "ALLT": [
@@ -49830,6 +49860,26 @@
       "value": 167477.22,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001772_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners Select, L.P.",
+      "role": "10% Owner",
+      "value": 247411.92,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001770_19",
+      "direction": "SELL",
+      "owner": "Lightspeed Venture Partners IX, L.P.",
+      "role": "10% Owner",
+      "value": 247411.92,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
@@ -59271,6 +59321,16 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001771961-26-000018_0",
+      "direction": "SELL",
+      "owner": "Azoy Alexander",
+      "role": "Chief Accounting Officer",
+      "value": 105847.76,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "DSP": [
@@ -62278,6 +62338,16 @@
       "value": 1064938.4,
       "date": "2026-12-18",
       "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-507099_0",
+      "direction": "BUY",
+      "owner": "Bakst Evan",
+      "role": "Director",
+      "value": 500015.6,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
