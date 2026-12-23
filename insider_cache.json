@@ -12537,6 +12537,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081166_0",
+      "direction": "SELL",
+      "owner": "Raghunathan Vivek",
+      "role": "SVP, Engineering",
+      "value": 2009504.2,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "SLS": [
@@ -35231,6 +35241,36 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000132_0",
+      "direction": "SELL",
+      "owner": "Blum Robert I",
+      "role": "President & CEO",
+      "value": 147406.45,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000130_0",
+      "direction": "SELL",
+      "owner": "Lee Sung",
+      "role": "EVP, Chief Financial Officer",
+      "value": 55034.4,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001061983-26-000128_0",
+      "direction": "SELL",
+      "owner": "Malik Fady Ibraham",
+      "role": "EVP Research & Development",
+      "value": 51146.1,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "ETON": [
@@ -35292,6 +35332,86 @@
       "value": 1116146.8,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_1",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 375000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_3",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 5968465.09,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_4",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 1062954.94,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_5",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 67222.53,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_7",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 1476485.94,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_8",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 166773.34,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_11",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 1248557.07,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081159_12",
+      "direction": "SELL",
+      "owner": "Krempa David",
+      "role": "Chief Business Officer",
+      "value": 660453.87,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
@@ -57185,6 +57305,16 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001496862-26-000019_0",
+      "direction": "SELL",
+      "owner": "Ponder L Barbee IV",
+      "role": "General Counsel",
+      "value": 1692514.53,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "SWK": [
@@ -61271,6 +61401,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001554597-26-000009_0",
+      "direction": "SELL",
+      "owner": "Ferro Christopher G.",
+      "role": "Chief Legal Officer",
+      "value": 393913.14,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "ZIP": [
@@ -65276,6 +65416,358 @@
       "value": 636976.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "DKI": [
+    {
+      "id": "0001493152-26-058198_0",
+      "direction": "BUY",
+      "owner": "Hong Zhifang",
+      "role": "CEO",
+      "value": 504000.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
+  ],
+  "PMPEX": [
+    {
+      "id": "0001213900-26-132562_1",
+      "direction": "BUY",
+      "owner": "Kearns Sean",
+      "role": "Director",
+      "value": 61117.0,
+      "date": "2026-12-23",
+      "tx_date": "2023-08-31",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ASAN": [
+    {
+      "id": "0001477720-26-000072_0",
+      "direction": "SELL",
+      "owner": "Megji Aziz",
+      "role": "Chief Financial Officer",
+      "value": 344157.19,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002075006-26-000012_0",
+      "direction": "SELL",
+      "owner": "Rogers Daniel Mark",
+      "role": "Chief Executive Officer",
+      "value": 560585.09,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002099916-26-000016_0",
+      "direction": "SELL",
+      "owner": "Colendich Katie Marie",
+      "role": "GC, Corporate Secretary",
+      "value": 55198.17,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002099916-26-000016_1",
+      "direction": "SELL",
+      "owner": "Colendich Katie Marie",
+      "role": "GC, Corporate Secretary",
+      "value": 65157.37,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BTMD": [
+    {
+      "id": "0000921895-26-003390_2",
+      "direction": "SELL",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 118423.2,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_4",
+      "direction": "SELL",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 433269.75,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-12",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_5",
+      "direction": "SELL",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 107674.1,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-12",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_6",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 417093.5,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_8",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 241369.92,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-26",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_9",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 238230.72,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_10",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 458250.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_11",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 203125.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_12",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 155750.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-08-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_13",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 337386.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_14",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 139050.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-05",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_15",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 217350.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-06",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_16",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 372790.74,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-09",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_17",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 180540.0,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_18",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 207284.9,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_20",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 76234.47,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_22",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 1726726.68,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_23",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 308627.46,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003390_24",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 157745.34,
+      "date": "2026-12-23",
+      "tx_date": "2024-09-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "APEI": [
+    {
+      "id": "0000921895-26-003389_0",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 1952551.44,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_1",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 369800.48,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_2",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 307557.32,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_3",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 58271.34,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_4",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 473511.6,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_5",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 89692.4,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_6",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 2712287.24,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003389_7",
+      "direction": "BUY",
+      "owner": "325 CAPITAL LLC",
+      "role": "10% Owner",
+      "value": 513712.56,
+      "date": "2026-12-23",
+      "tx_date": "2026-11-20",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MOV": [
+    {
+      "id": "0000950142-26-003355_0",
+      "direction": "SELL",
+      "owner": "Kennedy Michelle",
+      "role": "SVP, Human Resources",
+      "value": 86080.0,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
