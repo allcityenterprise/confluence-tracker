@@ -29695,6 +29695,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000564_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 59925.6,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
     }
   ],
   "ENPH": [
@@ -37080,6 +37090,46 @@
       "value": 425000.0,
       "date": "2026-12-02",
       "tx_date": "2026-11-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001571521-26-000007_1",
+      "direction": "SELL",
+      "owner": "Kuhn Thomas R.",
+      "role": "Director",
+      "value": 120773.27,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001571521-26-000007_2",
+      "direction": "SELL",
+      "owner": "Kuhn Thomas R.",
+      "role": "Director",
+      "value": 250712.37,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001571521-26-000007_3",
+      "direction": "SELL",
+      "owner": "Kuhn Thomas R.",
+      "role": "Director",
+      "value": 58608.42,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001571521-26-000007_4",
+      "direction": "SELL",
+      "owner": "Kuhn Thomas R.",
+      "role": "Director",
+      "value": 99504.99,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
       "source": "SEC Form 4"
     }
   ],
@@ -53275,6 +53325,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001652_0",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 126834.88,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001652_1",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 55578.0,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "CAL": [
@@ -56664,6 +56734,16 @@
       "value": 287479.38,
       "date": "2026-12-15",
       "tx_date": "2026-12-11",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000565_0",
+      "direction": "SELL",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 285292.14,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-21",
       "source": "SEC Form 4"
     }
   ],
@@ -64214,6 +64294,18 @@
       "value": 1297500.0,
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FTLF": [
+    {
+      "id": "0002067752-26-000004_0",
+      "direction": "SELL",
+      "owner": "Hansen Ryan P.",
+      "role": "President",
+      "value": 150592.08,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
