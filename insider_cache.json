@@ -64402,5 +64402,17 @@
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
+  ],
+  "OPI": [
+    {
+      "id": "0000919574-26-008576_0",
+      "direction": "SELL",
+      "owner": "REDWOOD CAPITAL MANAGEMENT, LLC",
+      "role": "10% Owner",
+      "value": 139664.63,
+      "date": "2026-12-22",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    }
   ]
 }
