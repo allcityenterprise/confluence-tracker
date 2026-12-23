@@ -385,6 +385,32 @@ data = fetch_json_list(CONFLUENCE_FILE)
 trump_data = fetch_json_list(TRUMP_FILE)
 triple_history = fetch_triple_history()
 
+def _extract_pillar1_from_snapshot(trk):
+    if not isinstance(trk, dict):
+        return None
+    sig = trk.get("pillar1_signal") or trk.get("quiver_signal") or trk.get("congress_signal")
+    detail = trk.get("pillar1_detail") or trk.get("quiver_detail") or trk.get("congress_detail")
+    proof = trk.get("pillar1_proof") or trk.get("quiver_proof") or trk.get("congress_proof")
+
+    nested = trk.get("signal_details") or trk.get("signals") or trk.get("pillars")
+    if isinstance(nested, dict):
+        p1 = nested.get("pillar1") or nested.get("congress") or nested.get("quiver")
+        if isinstance(p1, dict):
+            sig = sig or p1.get("signal") or p1.get("status")
+            detail = detail or p1.get("detail") or p1.get("reason")
+            proof = proof or p1.get("proof") or p1.get("source")
+
+    if not sig and trk.get("direction"):
+        sig = "BUY" if "BUY" in str(trk.get("direction")).upper() else ("SELL" if "SELL" in str(trk.get("direction")).upper() else "NEUTRAL")
+
+    if sig or detail or proof:
+        return {
+            "Quiver": str(sig or "NEUTRAL").upper(),
+            "Quiver_Detail": detail or f"Recorded in triple signal snapshot ({trk.get('entry_date', '')}).",
+            "Quiver_Proof": proof or "Triple Signal Snapshot",
+        }
+    return None
+
 # Merge both radars keeping the strongest active signal per ticker for Search & Watchlists
 data_dict = {}
 for item in data:
@@ -403,17 +429,21 @@ for t in trump_data:
         data_dict[sym] = normalized_t
 
 for trk_sym, trk in triple_history.items():
+    snap_p1 = _extract_pillar1_from_snapshot(trk)
     if trk_sym not in data_dict:
         sig_status = "Triple Buy Greenlight" if trk.get("direction") == "TRIPLE BUY" else "Triple Sell Greenlight"
         sig_score = 3 if trk.get("direction") == "TRIPLE BUY" else -3
+        p1_sig = snap_p1["Quiver"] if snap_p1 else "NEUTRAL"
+        p1_det = snap_p1["Quiver_Detail"] if snap_p1 else f"Initial {trk.get('direction')} recorded on {trk.get('entry_date')}; daily price tracking remains active."
+        p1_prf = snap_p1["Quiver_Proof"] if snap_p1 else "Triple Signal Tracker"
         synthetic = {
             "Ticker": trk_sym,
             "Name": trk.get("name", trk_sym),
             "Ticker_Name": f"{trk_sym} - {trk.get('name', trk_sym)}",
             "Sector": trk.get("sector", "US Equity"),
             "Description": f"Active {trk.get('direction')} performance tracker initiated on {trk.get('entry_date')} at ${trk.get('entry_price', 0):.2f} (tracking daily until opposite triple signal fires).",
-            "Quiver": "NEUTRAL", "Quiver_Detail": f"Initial {trk.get('direction')} recorded on {trk.get('entry_date')}; daily price tracking remains active.",
-            "Quiver_Proof": "Triple Signal Tracker",
+            "Quiver": p1_sig, "Quiver_Detail": p1_det,
+            "Quiver_Proof": p1_prf,
             "OpenInsider": "NEUTRAL", "OpenInsider_Detail": f"Entry Price: ${trk.get('entry_price', 0):.2f} | Current: ${trk.get('current_price', 0):.2f}",
             "OpenInsider_Proof": "Triple Signal Tracker",
             "WhaleWisdom": "NEUTRAL", "Whale_Detail": "Tracking continues until opposite triple signal occurs.",
@@ -423,6 +453,12 @@ for trk_sym, trk in triple_history.items():
         }
         data_dict[trk_sym] = synthetic
         data.insert(0, synthetic)
+    elif snap_p1 and str(data_dict[trk_sym].get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
+        data_dict[trk_sym]["Quiver"] = snap_p1["Quiver"]
+        if snap_p1["Quiver_Detail"]:
+            data_dict[trk_sym]["Quiver_Detail"] = snap_p1["Quiver_Detail"]
+        if snap_p1["Quiver_Proof"]:
+            data_dict[trk_sym]["Quiver_Proof"] = snap_p1["Quiver_Proof"]
 
 def resolve_and_fetch_ticker(user_query):
     raw_query = user_query.strip().upper().replace("^", "")
@@ -431,26 +467,41 @@ def resolve_and_fetch_ticker(user_query):
     if raw_query in SEARCH_ALIASES:
         raw_query = SEARCH_ALIASES[raw_query]
     if raw_query in data_dict:
-        return data_dict[raw_query]
+        item = dict(data_dict[raw_query])
+        snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(raw_query))
+        if snap_p1 and str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
+            item.update(snap_p1)
+        return item
     for sym, item in data_dict.items():
         comp_name = item.get("Name", "").upper().replace("^", "")
         if raw_query in comp_name:
-            return item
+            merged = dict(item)
+            snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(sym))
+            if snap_p1 and str(merged.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
+                merged.update(snap_p1)
+            return merged
     yf = query_yahoo_finance(user_query)
     if yf.get("valid"):
         root_sym = yf["Ticker"].replace("^", "")
         if root_sym in data_dict:
-            return data_dict[root_sym]
+            item = dict(data_dict[root_sym])
+            snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(root_sym))
+            if snap_p1 and str(item.get("Quiver", "NEUTRAL")).upper() == "NEUTRAL":
+                item.update(snap_p1)
+            return item
+        snap_p1 = _extract_pillar1_from_snapshot(triple_history.get(root_sym))
         return {
             "Ticker": root_sym, "Name": yf["Name"], "Ticker_Name": f"{root_sym} - {yf['Name']}", "Sector": yf["Sector"],
             "Description": f"Verified public corporation via Yahoo Finance ({yf['Sector']}). Active entity not currently matching calibrated 3-pillar confluence thresholds.",
-            "Quiver": "NEUTRAL", "Quiver_Detail": "No transactions >= $50,001 filed under STOCK Act or OGE 278-T in current 45-day window.",
-            "Quiver_Proof": "Regulatory Portal (>= $50,001): No Match",
+            "Quiver": snap_p1["Quiver"] if snap_p1 else "NEUTRAL",
+            "Quiver_Detail": snap_p1["Quiver_Detail"] if snap_p1 else "No transactions >= $50,001 filed under STOCK Act or OGE 278-T in current 45-day window.",
+            "Quiver_Proof": snap_p1["Quiver_Proof"] if snap_p1 else "Regulatory Portal (>= $50,001): No Match",
             "OpenInsider": "NEUTRAL", "OpenInsider_Detail": "No discretionary open-market Form 4 cluster buys/sales >= $100,000 ($50K+ per leg) in current 45-day window.",
             "OpenInsider_Proof": "SEC EDGAR Form 4 (>= $100K Cluster): No Match",
             "WhaleWisdom": "NEUTRAL", "Whale_Detail": "No 13F position >= $10M (or 1.0%+ portfolio weight) or 5%+ Schedule 13D/13G filing in current window.",
             "WhaleWisdom_Proof": "SEC 13F / 13D-13G: No Match",
-            "NetScore": 0, "Status": "Neutral Hold"
+            "NetScore": 3 if (snap_p1 and snap_p1["Quiver"] == "BUY") else 0,
+            "Status": "Triple Buy Greenlight" if (snap_p1 and snap_p1["Quiver"] == "BUY") else "Neutral Hold"
         }
     return {"Ticker": raw_query, "Name": None, "valid": False}
 
@@ -928,7 +979,7 @@ elif nav_selection == "🦅 Trump Confluence Radar":
             """)
         with t3:
             st.markdown("""
-            **🐋 Pillar 3: Affiliated Whale Desks & Policy Funds**
+            **🐋 Affiliated Whale Desks & Policy Funds**
             * **Minimum Threshold:** **`$2,000,000+` position value (or `>= 0.5%` of fund AUM)** on Form 13F-HR, OR a **`5%+` beneficial ownership stake** on SEC Schedule 13D/13G.
             * **What We Hunt For:** Institutional capital rotation into Trump-aligned policy sectors (defense primes, digital assets, domestic energy, private corrections, commercial space) plus dynamic multi-pillar movers.
             * **Why This Filter:** Lowered from `$10M` to `$2,000,000+` (`0.5%+` weight) so mid-cap policy plays (`GEO`, `CXW`, `RKLB`, `HOOD`) trigger when institutional desks initiate high-conviction starter positions.
