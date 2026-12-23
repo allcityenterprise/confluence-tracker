@@ -3,6 +3,10 @@
         "AMZN": {
             "Type": "Watching",
             "Notes": "Added from Radar"
+        },
+        "DAL": {
+            "Type": "Holding",
+            "Notes": "Added 2026-12-23"
         }
     },
     "Mark": {}
