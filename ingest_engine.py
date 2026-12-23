@@ -252,9 +252,7 @@ def scrape_house_clerk_ptrs():
                     if not ticker_matches:
                         continue
 
-                    # Include the full current line (in case P/S sits left of ticker) + forward lines
                     row_block = " ".join(lines[idx:min(len(lines), idx + 7)]).upper()
-                    # Strip the ticker parentheses itself so single-letter tickers like (P) or (S) don't self-match
                     cleaned_block = re.sub(r"\([A-Z]{1,5}\)", " ", row_block)
 
                     min_val, amount_label = parse_dollar_min(cleaned_block)
@@ -1034,6 +1032,14 @@ def load_triple_history():
             pass
     return {}
 
+def _snapshot_pillar1_payload(item):
+    if not isinstance(item, dict):
+        return "NEUTRAL", "", "Triple Signal Snapshot"
+    sig = item.get("OGE_Desk") or item.get("Quiver") or "NEUTRAL"
+    detail = item.get("OGE_Detail") or item.get("Quiver_Detail") or ""
+    proof = item.get("OGE_Proof") or item.get("Quiver_Proof") or "Triple Signal Snapshot"
+    return str(sig).upper(), detail, proof
+
 def update_triple_signal_history(universe, trump_universe, history, old_universe, old_trump_universe):
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -1073,6 +1079,7 @@ def update_triple_signal_history(universe, trump_universe, history, old_universe
         new_score = info["score"]
         existing = history.get(sym)
         prev_live_score = old_scores.get(sym, 0)
+        p1_sig, p1_det, p1_prf = _snapshot_pillar1_payload(info["item"])
 
         if not existing or existing.get("direction") != new_dir:
             live_px, series = fetch_yahoo_price_series(sym, today_str)
@@ -1128,8 +1135,16 @@ def update_triple_signal_history(universe, trump_universe, history, old_universe
                     "signal_return_pct": 0.0,
                     "days_tracked": 0,
                     "daily_series": series if series else [{"date": today_str, "close": live_px}],
-                    "closed_previous": closed_summary
+                    "closed_previous": closed_summary,
+                    "pillar1_signal": p1_sig,
+                    "pillar1_detail": p1_det,
+                    "pillar1_proof": p1_prf
                 }
+        else:
+            if p1_det and "No House/Senate" not in p1_det and "No OGE" not in p1_det:
+                existing["pillar1_signal"] = p1_sig
+                existing["pillar1_detail"] = p1_det
+                existing["pillar1_proof"] = p1_prf
 
     for sym, tracker in list(history.items()):
         entry_date = tracker["entry_date"]
@@ -1160,48 +1175,9 @@ def update_triple_signal_history(universe, trump_universe, history, old_universe
     return history, newly_opened_triples, completed_round_trips
 
 # ==============================================================================
-# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR
+# PILLAR 4: TRUMP ENTITY & POLICY CONFLUENCE RADAR (FULL MARKET SCAN)
 # ==============================================================================
 def build_trump_universe(trump_congress, trump_insiders, trump_whales):
-    core_trump_watchlist = [
-        ("DJT", "Trump Media & Technology Group Corp.", "Communication Services (NASDAQ)",
-         "Parent company of Truth Social, Truth+, and Truth.Fi; primary public equity tied to The Donald J. Trump Revocable Trust."),
-        ("PLTR", "Palantir Technologies Inc.", "Technology / Defense AI (NASDAQ)",
-         "Federal defense and intelligence AI software contractor aligned with Pentagon modernization and border enforcement."),
-        ("COIN", "Coinbase Global, Inc.", "Financials / Digital Assets (NASDAQ)",
-         "Largest US regulated crypto exchange positioned for federal digital asset market structure and SEC regulatory clarity."),
-        ("MSTR", "Strategy (MicroStrategy Incorporated)", "Technology / Bitcoin Treasury (NASDAQ)",
-         "Enterprise software and leveraged corporate Bitcoin treasury vehicle sensitive to US Strategic Bitcoin Reserve policy."),
-        ("HOOD", "Robinhood Markets, Inc.", "Financials / Retail & Crypto Brokerage (NASDAQ)",
-         "Retail equities and digital asset trading platform sensitive to SEC crypto enforcement policy and retail capital flows."),
-        ("GEO", "The GEO Group, Inc.", "Industrials / Federal Corrections (NYSE)",
-         "Private detention and ICE electronic monitoring contractor directly exposed to federal border enforcement budgets."),
-        ("CXW", "CoreCivic, Inc.", "Real Estate / Federal Facilities (NYSE)",
-         "Government-contracted correctional and immigration processing facility operator."),
-        ("LMT", "Lockheed Martin Corporation", "Industrials / Aerospace & Defense (NYSE)",
-         "Prime US defense contractor across F-35, missile defense, and space systems."),
-        ("RTX", "RTX Corporation", "Industrials / Aerospace & Defense (NYSE)",
-         "Missile defense, radar, and propulsion contractor heavily exposed to Pentagon procurement budgets."),
-        ("NOC", "Northrop Grumman Corporation", "Industrials / Aerospace & Defense (NYSE)",
-         "Strategic bomber, autonomous systems, and space defense prime contractor."),
-        ("XOM", "Exxon Mobil Corporation", "Energy / Oil & Gas (NYSE)",
-         "Integrated US energy producer exposed to federal LNG export approvals and domestic drilling deregulation."),
-        ("CVX", "Chevron Corporation", "Energy / Oil & Gas (NYSE)",
-         "Global oil and gas major sensitive to federal offshore leasing and domestic energy permitting."),
-        ("ET", "Energy Transfer LP", "Energy / Midstream Pipelines (NYSE)",
-         "Major US natural gas and NGL pipeline operator directly benefiting from federal LNG and pipeline permitting."),
-        ("TSLA", "Tesla, Inc.", "Consumer Cyclical / AI & Autonomy (NASDAQ)",
-         "EV, energy storage, and autonomous robotics leader exposed to federal AV deregulation and tariff policy."),
-        ("RKLB", "Rocket Lab USA, Inc.", "Industrials / Space & Defense Launch (NASDAQ)",
-         "Commercial and national security launch provider aligned with Space Force and defense satellite procurement."),
-        ("INTC", "Intel Corporation", "Technology / US Semiconductor Foundry (NASDAQ)",
-         "Domestic semiconductor manufacturing anchor tied to US reshoring tariffs and federal foundry incentives."),
-        ("AVGO", "Broadcom Inc.", "Technology / AI Semiconductors (NASDAQ)",
-         "Custom AI accelerator and networking silicon giant aligned with domestic AI infrastructure buildouts."),
-        ("NVDA", "NVIDIA Corporation", "Technology / AI Compute & Export Policy (NASDAQ)",
-         "Dominant AI GPU supplier directly affected by federal AI export controls and sovereign AI infrastructure deals.")
-    ]
-
     djt_sec_note = "[Threshold: Direct Trust Filing] Monitoring SEC EDGAR CIK 0001849635 for Revocable Trust Form 4 & Schedule 13D amendments."
     djt_sec_sig = "NEUTRAL"
     try:
@@ -1218,22 +1194,35 @@ def build_trump_universe(trump_congress, trump_insiders, trump_whales):
     except Exception:
         pass
 
-    output = []
-    seen_syms = set()
+    all_trump_syms = set(trump_congress.keys()) | set(trump_insiders.keys()) | set(trump_whales.keys()) | {"DJT"}
+    score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
 
-    for sym, name, sector, desc in core_trump_watchlist:
-        seen_syms.add(sym)
-        p1 = trump_congress.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $15,001 Bracket] No OGE 278-T or Congressional STOCK Act filing in last 45d.", "proof": "OGE / STOCK Act (>= $15,001)"})
-        p2 = trump_insiders.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $50,000 Form 4] No C-suite open-market insider trade in last 45d.", "proof": "SEC EDGAR Form 4 (>= $50,000)"})
-        p3 = trump_whales.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $2M / 0.5% 13F or 5%+ 13D/13G] No institutional overweight shift in last 45d.", "proof": "SEC 13F / 13D Stream"})
+    candidates = []
+    for sym in all_trump_syms:
+        p1 = trump_congress.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $15,001 Bracket] No OGE 278-T or Congressional STOCK Act filing in last {LOOKBACK_DAYS}d.", "proof": "OGE / STOCK Act (>= $15,001)"})
+        p2 = trump_insiders.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $50,000 Form 4] No C-suite open-market insider trade in last {LOOKBACK_DAYS}d.", "proof": "SEC EDGAR Form 4 (>= $50,000)"})
+        p3 = trump_whales.get(sym, {"signal": "NEUTRAL", "detail": f"[Threshold: >= $2M / 0.5% 13F or 5%+ 13D/13G] No institutional overweight shift in last {LOOKBACK_DAYS}d.", "proof": "SEC 13F / 13D Stream"})
 
-        if sym == "DJT" and djt_sec_sig != "NEUTRAL":
-            p2 = {"signal": djt_sec_sig, "detail": djt_sec_note, "proof": "SEC EDGAR CIK 0001849635"}
-        elif sym == "DJT":
-            p2["detail"] = djt_sec_note
+        if sym == "DJT":
+            if djt_sec_sig != "NEUTRAL":
+                p2 = {"signal": djt_sec_sig, "detail": djt_sec_note, "proof": "SEC EDGAR CIK 0001849635"}
+            else:
+                p2 = {"signal": p2["signal"], "detail": djt_sec_note, "proof": "SEC EDGAR CIK 0001849635"}
 
-        score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
         net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
+        active_cnt = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
+        if sym == "DJT" or active_cnt >= 1:
+            candidates.append((abs(net_score), active_cnt, sym, p1, p2, p3, net_score))
+
+    candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
+
+    output = []
+    for _, _, sym, p1, p2, p3, net_score in candidates[:120]:
+        meta = resolve_ticker_meta(sym)
+        if not meta["valid"] and sym != "DJT":
+            continue
+        name = "Trump Media & Technology Group Corp." if sym == "DJT" and not meta["valid"] else meta["Name"]
+        sector = "Communication Services (NASDAQ)" if sym == "DJT" and not meta["valid"] else meta["Sector"]
         status = (
             "Triple Buy Greenlight" if net_score == 3 else
             "Triple Sell Greenlight" if net_score == -3 else
@@ -1241,56 +1230,12 @@ def build_trump_universe(trump_congress, trump_insiders, trump_whales):
             "Accumulation Watch" if net_score > 0 else
             "Neutral Hold"
         )
-
         output.append({
             "Ticker": sym,
             "Name": name,
             "Ticker_Name": f"{sym} - {name}",
             "Sector": sector,
-            "Description": desc,
-            "OGE_Desk": p1["signal"],
-            "OGE_Detail": p1["detail"],
-            "OGE_Proof": p1["proof"],
-            "Trust_Form4": p2["signal"],
-            "Trust_Detail": p2["detail"],
-            "Trust_Proof": p2["proof"],
-            "Affiliated_Whales": p3["signal"],
-            "Whale_Detail": p3["detail"],
-            "Whale_Proof": p3["proof"],
-            "NetScore": net_score,
-            "Status": status
-        })
-
-    extra_candidates = []
-    all_trump_syms = (set(trump_congress.keys()) | set(trump_insiders.keys()) | set(trump_whales.keys())) - seen_syms
-    score_map = {"BUY": 1, "SELL": -1, "NEUTRAL": 0}
-    for sym in all_trump_syms:
-        p1 = trump_congress.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $15,001 Bracket] No OGE 278-T / STOCK Act filing in last 45d.", "proof": "OGE / STOCK Act (>= $15,001)"})
-        p2 = trump_insiders.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $50,000 Form 4] No C-suite trade in last 45d.", "proof": "SEC Form 4 (>= $50,000)"})
-        p3 = trump_whales.get(sym, {"signal": "NEUTRAL", "detail": "[Threshold: >= $2M / 0.5% 13F or 5%+ 13D/13G] No institutional shift in last 45d.", "proof": "SEC 13F / 13D Stream"})
-        net_score = score_map[p1["signal"]] + score_map[p2["signal"]] + score_map[p3["signal"]]
-        active_cnt = sum(1 for s in (p1["signal"], p2["signal"], p3["signal"]) if s != "NEUTRAL")
-        if active_cnt >= 2 and abs(net_score) >= 2:
-            extra_candidates.append((abs(net_score), sym, p1, p2, p3, net_score))
-
-    extra_candidates.sort(key=lambda x: x[0], reverse=True)
-    for _, sym, p1, p2, p3, net_score in extra_candidates[:12]:
-        meta = resolve_ticker_meta(sym)
-        if not meta["valid"]:
-            continue
-        status = (
-            "Triple Buy Greenlight" if net_score == 3 else
-            "Triple Sell Greenlight" if net_score == -3 else
-            "Distribution Warning" if net_score < 0 else
-            "Accumulation Watch" if net_score > 0 else
-            "Neutral Hold"
-        )
-        output.append({
-            "Ticker": sym,
-            "Name": meta["Name"],
-            "Ticker_Name": f"{sym} - {meta['Name']}",
-            "Sector": meta["Sector"],
-            "Description": f"Dynamic high-conviction equity ({meta['Sector']}) triggered under calibrated policy/entity thresholds (>= $15,001 Gov / >= $50,000 Insider / >= $2M or 5%+ Whale).",
+            "Description": f"Full-market policy/entity scan match ({sector}) under calibrated thresholds (>= $15,001 Gov / >= $50,000 Insider / >= $2M or 5%+ Whale).",
             "OGE_Desk": p1["signal"],
             "OGE_Detail": p1["detail"],
             "OGE_Proof": p1["proof"],
