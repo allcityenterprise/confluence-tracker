@@ -18741,6 +18741,46 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000269_0",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 1099443.21,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000269_1",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 701323.85,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000269_2",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 796265.58,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001065088-26-000269_3",
+      "direction": "SELL",
+      "owner": "IANNONE JAMIE",
+      "role": "President and CEO",
+      "value": 90835.81,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "BKV": [
@@ -48374,6 +48414,16 @@
       "value": 58744.88,
       "date": "2026-12-21",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001717861-26-000028_3",
+      "direction": "SELL",
+      "owner": "Lyskawa Nancy",
+      "role": "EVP  & Chief Client Officer",
+      "value": 62581.32,
+      "date": "2026-12-23",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ],
