@@ -114,15 +114,19 @@
         "close": 273.24
       },
       {
+        "date": "2026-12-24",
+        "close": 274.21
+      },
+      {
         "date": "2026-12-25",
         "close": 274.21
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-25 02:31 UTC",
+    "last_updated": "2026-12-25 03:02 UTC",
     "pillar1_signal": "SELL",
-    "pillar1_detail": "[Threshold: >= $50,001 STOCK Act Bracket] 1 Sale(s) in last 45d: Jared Moskowitz (House: $100,001 - $250,000) (Latest: 12/21/2026).",
-    "pillar1_proof": "Official House/Senate PTR (>= $50,001) | DocID: 20037985"
+    "pillar1_detail": "[Threshold: >= $15,001 STOCK Act Bracket] 2 Sale(s) in last 45d: Jared Moskowitz (House: $100,001 - $250,000), William R. Keating (House: $15,001 - $50,000) (Latest: 12/21/2026).",
+    "pillar1_proof": "Official House/Senate PTR (>= $15,001) | DocID: 20037985"
   },
   "DAL": {
     "ticker": "DAL",
@@ -143,12 +147,16 @@
         "close": 83.03
       },
       {
+        "date": "2026-12-24",
+        "close": 84.25
+      },
+      {
         "date": "2026-12-25",
         "close": 84.25
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-25 02:31 UTC",
+    "last_updated": "2026-12-25 03:02 UTC",
     "pillar1_signal": "BUY",
     "pillar1_detail": "[Threshold: >= $15,001 STOCK Act Bracket] 1 Purchase(s) in last 45d: Lucia Kay Ms McBath (House: $15,001 - $50,000) (Latest: 12/22/2026).",
     "pillar1_proof": "Official House/Senate PTR (>= $15,001) | DocID: 20035402"
