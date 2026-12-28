@@ -5055,6 +5055,106 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000063_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 1088026.61,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000063_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 620416.75,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000048_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 219007.19,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000048_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 124275.44,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000048_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 626370.37,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000062_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 189942.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000062_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 648788.25,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000062_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 843154.16,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000047_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 714291.95,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000047_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 244624.98,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -5188,6 +5288,16 @@
       "value": 107091.0,
       "date": "2026-11-20",
       "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001808766-26-000012_1",
+      "direction": "SELL",
+      "owner": "Moura Timothy",
+      "role": "See remarks",
+      "value": 141222.56,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
@@ -24138,6 +24248,16 @@
       "value": 747935.5,
       "date": "2026-12-23",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-022295_0",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 345246.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
@@ -52217,6 +52337,16 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000902664-26-004993_1",
+      "direction": "BUY",
+      "owner": "Gates Capital Management, Inc.",
+      "role": "10% Owner",
+      "value": 60638.08,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "BALL": [
@@ -58118,6 +58248,16 @@
       "value": 245503.8,
       "date": "2026-12-14",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-510911_0",
+      "direction": "SELL",
+      "owner": "Nottebohm Olivia",
+      "role": "Chief Operating Officer",
+      "value": 244324.88,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
@@ -68334,6 +68474,18 @@
       "value": 290760.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XIVYX": [
+    {
+      "id": "0002014737-26-000007_0",
+      "direction": "BUY",
+      "owner": "O'Neil Brian Stephen",
+      "role": "Director",
+      "value": 170672.7,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-16",
       "source": "SEC Form 4"
     }
   ]
