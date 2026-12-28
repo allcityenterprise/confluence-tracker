@@ -31481,6 +31481,166 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_0",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 3780755.2,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_1",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1052054.54,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_2",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 378015.52,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_4",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1297699.95,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_5",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 311677.11,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_6",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 3807303.55,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_7",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 304758.8,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895111-26-000025_8",
+      "direction": "SELL",
+      "owner": "Biswas Sanjit",
+      "role": "CHIEF EXECUTIVE OFFICER",
+      "value": 1274171.78,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_0",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 3945570.69,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_1",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 879747.05,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_2",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 375774.57,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_4",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 1308839.7,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_5",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 303325.47,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_6",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 3805799.09,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_7",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 301982.85,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895106-26-000027_8",
+      "direction": "SELL",
+      "owner": "Bicket John",
+      "role": "SEE REMARKS",
+      "value": 1266328.88,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
     }
   ],
   "BJRI": [
@@ -48490,6 +48650,16 @@
       "value": 99403.0,
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081327_0",
+      "direction": "BUY",
+      "owner": "HAWKINS PHILIP L",
+      "role": "Director",
+      "value": 113962.2,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -68060,6 +68230,110 @@
       "value": 4880505.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "UA": [
+    {
+      "id": "0000947871-26-001134_0",
+      "direction": "BUY",
+      "owner": "WATSA V PREM ET AL",
+      "role": "10% Owner",
+      "value": 5776528.4,
+      "date": "2026-12-28",
+      "tx_date": "2026-05-15",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001134_1",
+      "direction": "BUY",
+      "owner": "WATSA V PREM ET AL",
+      "role": "10% Owner",
+      "value": 279904.07,
+      "date": "2026-12-28",
+      "tx_date": "2026-05-19",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001134_2",
+      "direction": "BUY",
+      "owner": "WATSA V PREM ET AL",
+      "role": "10% Owner",
+      "value": 17000000.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000947871-26-001134_3",
+      "direction": "BUY",
+      "owner": "WATSA V PREM ET AL",
+      "role": "10% Owner",
+      "value": 6300000.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRDO": [
+    {
+      "id": "0001628280-26-081315_0",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 118976.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081315_1",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 798867.74,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081315_2",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 496051.74,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081315_3",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 407554.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081315_4",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 478500.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081315_5",
+      "direction": "SELL",
+      "owner": "Cheng Chi Fung",
+      "role": "Chief Technology Officer",
+      "value": 290760.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ]
