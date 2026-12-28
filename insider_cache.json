@@ -18585,6 +18585,26 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001076_0",
+      "direction": "SELL",
+      "owner": "Paz Amit",
+      "role": "CHIEF INNOVATION OFFICER",
+      "value": 2080885.71,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001976408-26-001076_1",
+      "direction": "SELL",
+      "owner": "Paz Amit",
+      "role": "CHIEF INNOVATION OFFICER",
+      "value": 748860.14,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
     }
   ],
   "CRNT": [
