@@ -57867,6 +57867,16 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-509724_0",
+      "direction": "SELL",
+      "owner": "Wang Fengying",
+      "role": "President",
+      "value": 177450.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "EQBK": [
@@ -67410,6 +67420,28 @@
       "value": 1048458.95,
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BNC": [
+    {
+      "id": "0000921895-26-003399_0",
+      "direction": "BUY",
+      "owner": "YZILabs Management Ltd.",
+      "role": "10% Owner",
+      "value": 809965.46,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003399_1",
+      "direction": "BUY",
+      "owner": "YZILabs Management Ltd.",
+      "role": "10% Owner",
+      "value": 595518.58,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ]
