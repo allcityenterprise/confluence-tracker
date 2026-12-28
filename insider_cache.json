@@ -36411,6 +36411,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002073679-26-000186_0",
+      "direction": "BUY",
+      "owner": "Funicular Funds, LP",
+      "role": "10% Owner",
+      "value": 125034.67,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002073679-26-000186_3",
+      "direction": "BUY",
+      "owner": "Funicular Funds, LP",
+      "role": "10% Owner",
+      "value": 292552.69,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "BMNR": [
@@ -46845,6 +46865,16 @@
       "date": "2026-12-07",
       "tx_date": "2026-12-03",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081332_2",
+      "direction": "SELL",
+      "owner": "Gradl Christian",
+      "role": "SVP, GeoBlock Factory",
+      "value": 472039.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "VIK": [
@@ -54452,6 +54482,16 @@
       "value": 169155.59,
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000029534-26-000106_0",
+      "direction": "SELL",
+      "owner": "Herrmann Tracey N",
+      "role": "EVP, Store Operations",
+      "value": 841311.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
@@ -68486,6 +68526,18 @@
       "value": 170672.7,
       "date": "2026-12-28",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GEMI": [
+    {
+      "id": "0001104659-26-141053_0",
+      "direction": "BUY",
+      "owner": "Winklevoss Capital Fund, LLC",
+      "role": "Director",
+      "value": 1479327.5,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ]
