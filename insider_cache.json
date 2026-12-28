@@ -25305,6 +25305,16 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001437749-26-040767_0",
+      "direction": "SELL",
+      "owner": "Brown Brian Michael",
+      "role": "Chief Legal Officer",
+      "value": 666400.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "VRSN": [
@@ -37651,6 +37661,26 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-17",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001764013-26-000144_1",
+      "direction": "SELL",
+      "owner": "Pande Atul",
+      "role": "Director",
+      "value": 54375.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001764013-26-000142_0",
+      "direction": "SELL",
+      "owner": "Van Tuyl Christopher",
+      "role": "Chief Legal Officer",
+      "value": 100144.31,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "WD": [
@@ -43833,6 +43863,96 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_2",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 807904.8,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_3",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 1091693.88,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_4",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 5237377.38,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_5",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 2969539.38,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_6",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 877960.08,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_7",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 2491176.93,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_8",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 1869616.87,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_9",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 2809627.1,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003362_10",
+      "direction": "SELL",
+      "owner": "Sanghi Anand",
+      "role": "Pres. Americas",
+      "value": 1501265.6,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "TALO": [
@@ -48306,6 +48426,16 @@
       "value": 1811435.92,
       "date": "2026-12-04",
       "tx_date": "2026-12-03",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002080703-26-000007_0",
+      "direction": "SELL",
+      "owner": "Smollen John",
+      "role": "EVP, New Product Development",
+      "value": 2470990.8,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
@@ -54625,6 +54755,26 @@
       "date": "2026-12-21",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-510783_0",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 233481.08,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-510783_1",
+      "direction": "SELL",
+      "owner": "STANG ERIC B",
+      "role": "President & CEO",
+      "value": 1154307.61,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "W": [
@@ -55088,6 +55238,26 @@
       "value": 141728.69,
       "date": "2026-12-18",
       "tx_date": "2026-12-17",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-510786_0",
+      "direction": "BUY",
+      "owner": "Xiao Wenjie",
+      "role": "Chief Executive Officer",
+      "value": 96000.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-510786_1",
+      "direction": "BUY",
+      "owner": "Xiao Wenjie",
+      "role": "Chief Executive Officer",
+      "value": 80132.86,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
@@ -66319,6 +66489,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006253_0",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 3902762.16,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185185-26-006253_1",
+      "direction": "SELL",
+      "owner": "Sarachek Russell M",
+      "role": "Director",
+      "value": 520921.92,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "AHR": [
@@ -67573,6 +67763,26 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003402_0",
+      "direction": "BUY",
+      "owner": "YZILabs Management Ltd.",
+      "role": "10% Owner",
+      "value": 741205.91,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000921895-26-003402_1",
+      "direction": "BUY",
+      "owner": "YZILabs Management Ltd.",
+      "role": "10% Owner",
+      "value": 650763.13,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "DMAC": [
@@ -67692,6 +67902,164 @@
       "value": 318592.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-02",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MITT": [
+    {
+      "id": "0001628280-26-081305_0",
+      "direction": "BUY",
+      "owner": "Smith Nicholas P",
+      "role": "Chief Investment Officer",
+      "value": 792756.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ARR": [
+    {
+      "id": "0001306260-26-000012_0",
+      "direction": "SELL",
+      "owner": "Behar Z Jamie",
+      "role": "Director",
+      "value": 78030.81,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001207637-26-000021_0",
+      "direction": "SELL",
+      "owner": "PAPERIN STEWART J",
+      "role": "Director",
+      "value": 116488.07,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "LGND": [
+    {
+      "id": "0001950232-26-000008_1",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 83021.76,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001950232-26-000008_2",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 549788.21,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001950232-26-000008_3",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 445960.55,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001950232-26-000008_4",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 225326.88,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001950232-26-000008_5",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 75894.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001950232-26-000008_6",
+      "direction": "SELL",
+      "owner": "Reardon Andrew",
+      "role": "CLO & Secretary",
+      "value": 70288.8,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ESLT": [
+    {
+      "id": "0001178913-26-005907_2",
+      "direction": "SELL",
+      "owner": "Machlis Bezhalel",
+      "role": "President and CEO",
+      "value": 97617255.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005906_2",
+      "direction": "SELL",
+      "owner": "Kril Ran",
+      "role": "Executive Vice President",
+      "value": 12201660.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005905_2",
+      "direction": "SELL",
+      "owner": "Shmuely Yoram",
+      "role": "Executive Vice President",
+      "value": 12201660.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005904_2",
+      "direction": "SELL",
+      "owner": "Delmar Haim Daniel",
+      "role": "Executive Vice President",
+      "value": 9761805.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005903_2",
+      "direction": "SELL",
+      "owner": "Ariel Jonathan",
+      "role": "Executive Vice President",
+      "value": 9761805.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005902_2",
+      "direction": "SELL",
+      "owner": "Cohen Boaz",
+      "role": "Executive Vice President",
+      "value": 4880505.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
