@@ -1631,6 +1631,16 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001046179-26-000886_0",
+      "direction": "BUY",
+      "owner": "Yuan Lipen",
+      "role": "VP",
+      "value": 64460.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "SMWB": [
@@ -34837,6 +34847,16 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-509106_0",
+      "direction": "BUY",
+      "owner": "Yang Donghao",
+      "role": "Chief Financial Officer",
+      "value": 88753.98,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "BZUN": [
@@ -66289,6 +66309,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-509111_0",
+      "direction": "SELL",
+      "owner": "Shen Kai",
+      "role": "See Remarks",
+      "value": 1148787.5,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-509111_2",
+      "direction": "SELL",
+      "owner": "Shen Kai",
+      "role": "See Remarks",
+      "value": 416484.25,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
     }
   ],
   "GLSI": [
@@ -67176,6 +67216,18 @@
       "value": 250048.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NVMI": [
+    {
+      "id": "0001178913-26-005879_0",
+      "direction": "SELL",
+      "owner": "Hadar Rami",
+      "role": "Director",
+      "value": 73246.32,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ]
