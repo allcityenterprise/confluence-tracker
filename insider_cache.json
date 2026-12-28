@@ -67444,5 +67444,17 @@
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
+  ],
+  "DMAC": [
+    {
+      "id": "0001887436-26-000007_0",
+      "direction": "BUY",
+      "owner": "TRILL AB",
+      "role": "10% Owner",
+      "value": 12461250.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-11-25",
+      "source": "SEC Form 4"
+    }
   ]
 }
