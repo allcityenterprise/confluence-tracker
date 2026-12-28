@@ -67456,5 +67456,17 @@
       "tx_date": "2026-11-25",
       "source": "SEC Form 4"
     }
+  ],
+  "DRI": [
+    {
+      "id": "0001225208-26-009847_1",
+      "direction": "SELL",
+      "owner": "Madonna John W.",
+      "role": "SVP, Corporate Controller",
+      "value": 1087914.12,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
   ]
 }
