@@ -5595,6 +5595,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002150555-26-000010_0",
+      "direction": "SELL",
+      "owner": "Shauli Avi",
+      "role": "Chief Technology Officer",
+      "value": 161431.5,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "CAR": [
@@ -20714,6 +20724,46 @@
       "value": 205341.05,
       "date": "2026-12-16",
       "tx_date": "2026-12-14",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783984-26-000004_1",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 678309.38,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783984-26-000004_2",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 3282474.87,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783984-26-000004_3",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 5094303.28,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001783984-26-000004_4",
+      "direction": "SELL",
+      "owner": "Le-Quoc Alexis",
+      "role": "Chief Technology Officer",
+      "value": 636050.74,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -39263,6 +39313,86 @@
       "date": "2026-12-02",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_1",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 157660.8,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_2",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 355672.8,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_3",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 356126.4,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_4",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 1091046.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_5",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 903715.58,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_6",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 378932.34,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_7",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 259334.4,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058600_8",
+      "direction": "SELL",
+      "owner": "Golechha Dipak",
+      "role": "EVP, Chief Financial Officer",
+      "value": 160019.2,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "OKLO": [
@@ -45476,6 +45606,46 @@
       "value": 127200.0,
       "date": "2026-12-04",
       "tx_date": "2026-12-04",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005931_1",
+      "direction": "SELL",
+      "owner": "Kochan Sharon",
+      "role": "Director",
+      "value": 227700.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005931_2",
+      "direction": "SELL",
+      "owner": "Kochan Sharon",
+      "role": "Director",
+      "value": 228906.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005929_1",
+      "direction": "SELL",
+      "owner": "Ben-Or Eyal",
+      "role": "Chief Financial Officer",
+      "value": 102870.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001178913-26-005927_1",
+      "direction": "SELL",
+      "owner": "Glezin Michael",
+      "role": "Chief Business Officer",
+      "value": 323625.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
@@ -69075,6 +69245,16 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081421_0",
+      "direction": "BUY",
+      "owner": "Durkin Thomas",
+      "role": "CEO and President",
+      "value": 448000.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "ARR": [
@@ -69540,6 +69720,60 @@
       "value": 372292.76,
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "BBTX": [
+    {
+      "id": "0001231919-26-001797_0",
+      "direction": "BUY",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "Director",
+      "value": 181461.6,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001231919-26-001797_1",
+      "direction": "BUY",
+      "owner": "RA CAPITAL MANAGEMENT, L.P.",
+      "role": "Director",
+      "value": 1094488.62,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ELVN": [
+    {
+      "id": "0001701247-26-000016_1",
+      "direction": "SELL",
+      "owner": "Collins Helen Louise",
+      "role": "CHIEF MEDICAL OFFICER",
+      "value": 251592.5,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001882764-26-000010_0",
+      "direction": "SELL",
+      "owner": "Hohl Benjamin",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 211490.92,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001882764-26-000010_1",
+      "direction": "SELL",
+      "owner": "Hohl Benjamin",
+      "role": "CHIEF FINANCIAL OFFICER",
+      "value": 114098.43,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ]
