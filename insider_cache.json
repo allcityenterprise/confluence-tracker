@@ -68887,6 +68887,46 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009879_1",
+      "direction": "SELL",
+      "owner": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "value": 296548.8,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009879_2",
+      "direction": "SELL",
+      "owner": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "value": 407862.33,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009879_4",
+      "direction": "SELL",
+      "owner": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "value": 2711401.72,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001225208-26-009879_5",
+      "direction": "SELL",
+      "owner": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "value": 4848964.35,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
     }
   ],
   "NUE": [
