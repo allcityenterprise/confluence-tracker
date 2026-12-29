@@ -7,10 +7,10 @@
     "entry_date": "2026-11-18",
     "entry_timestamp": "2026-11-18 20:51 UTC",
     "entry_price": 267.34,
-    "current_price": 274.04,
-    "price_change_dollar": 6.7,
-    "price_change_pct": 2.51,
-    "signal_return_pct": -2.51,
+    "current_price": 274.02,
+    "price_change_dollar": 6.68,
+    "price_change_pct": 2.5,
+    "signal_return_pct": -2.5,
     "days_tracked": 41,
     "daily_series": [
       {
@@ -123,11 +123,11 @@
       },
       {
         "date": "2026-12-29",
-        "close": 274.04
+        "close": 274.02
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-29 14:01 UTC",
+    "last_updated": "2026-12-29 14:32 UTC",
     "pillar1_signal": "SELL",
     "pillar1_detail": "[Threshold: >= $50,001 STOCK Act Bracket] 1 Sale(s) in last 45d: Jared Moskowitz (House: $100,001 - $250,000) (Latest: 12/21/2026).",
     "pillar1_proof": "Official House/Senate PTR (>= $50,001) | DocID: 20037985"
@@ -140,10 +140,10 @@
     "entry_date": "2026-12-23",
     "entry_timestamp": "2026-12-23 16:02 UTC",
     "entry_price": 83.03,
-    "current_price": 83.58,
-    "price_change_dollar": 0.55,
-    "price_change_pct": 0.66,
-    "signal_return_pct": 0.66,
+    "current_price": 82.78,
+    "price_change_dollar": -0.25,
+    "price_change_pct": -0.3,
+    "signal_return_pct": -0.3,
     "days_tracked": 6,
     "daily_series": [
       {
@@ -160,11 +160,11 @@
       },
       {
         "date": "2026-12-29",
-        "close": 83.58
+        "close": 82.78
       }
     ],
     "closed_previous": null,
-    "last_updated": "2026-12-29 14:01 UTC",
+    "last_updated": "2026-12-29 14:32 UTC",
     "pillar1_signal": "BUY",
     "pillar1_detail": "[Threshold: >= $15,001 STOCK Act Bracket] 1 Purchase(s) in last 45d: Lucia Kay Ms McBath (House: $15,001 - $50,000) (Latest: 12/22/2026).",
     "pillar1_proof": "Official House/Senate PTR (>= $15,001) | DocID: 20035402"

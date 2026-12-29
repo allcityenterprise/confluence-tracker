@@ -69292,5 +69292,17 @@
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
+  ],
+  "MDXG": [
+    {
+      "id": "0001376339-26-000101_0",
+      "direction": "BUY",
+      "owner": "Capper Joseph H",
+      "role": "Chief Executive Officer",
+      "value": 958371.15,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    }
   ]
 }
