@@ -485,6 +485,16 @@
       "date": "2026-11-20",
       "tx_date": "2026-11-19",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-133349_0",
+      "direction": "BUY",
+      "owner": "Ng Chen Lok",
+      "role": "Chief Executive Officer",
+      "value": 5775000.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
     }
   ],
   "ELV": [
@@ -1244,6 +1254,36 @@
       "value": 1265110.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141170_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1174024.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141170_1",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 105066.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141169_0",
+      "direction": "SELL",
+      "owner": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "value": 1184667.2,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ],
