@@ -22275,6 +22275,66 @@
       "date": "2026-12-18",
       "tx_date": "2026-12-16",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786720-26-000005_0",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 580290.24,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786720-26-000005_1",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 710188.53,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786720-26-000005_2",
+      "direction": "SELL",
+      "owner": "Saxonov Serge",
+      "role": "Chief Executive Officer",
+      "value": 425443.86,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786391-26-000005_0",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 155304.17,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786391-26-000005_1",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 139939.92,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001786391-26-000005_2",
+      "direction": "SELL",
+      "owner": "Hindson Benjamin J.",
+      "role": "See Remarks",
+      "value": 70690.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
     }
   ],
   "CSQR": [
@@ -42380,6 +42440,56 @@
       "value": 7221032.91,
       "date": "2026-12-21",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005449_0",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 8821112.76,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005449_1",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 7692154.08,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005449_2",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 4547037.6,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005449_3",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 409631.95,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005449_4",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 7413567.4,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -63142,6 +63252,46 @@
       "value": 372852.54,
       "date": "2026-12-17",
       "tx_date": "2026-12-16",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081334_0",
+      "direction": "SELL",
+      "owner": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "value": 351008.43,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081334_1",
+      "direction": "SELL",
+      "owner": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "value": 628740.01,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081334_2",
+      "direction": "SELL",
+      "owner": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "value": 857591.24,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081334_3",
+      "direction": "SELL",
+      "owner": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "value": 140552.91,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
