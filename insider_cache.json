@@ -5215,6 +5215,66 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000049_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 188661.9,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000049_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 213493.48,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000049_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 558050.31,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000064_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 802036.65,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000064_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 679847.34,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000064_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 227561.58,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -32300,6 +32360,16 @@
       "value": 1266328.88,
       "date": "2026-12-28",
       "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001895101-26-000025_0",
+      "direction": "SELL",
+      "owner": "Eltoukhy Adam",
+      "role": "SEE REMARKS",
+      "value": 315002.53,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -60114,6 +60184,16 @@
       "value": 1692514.53,
       "date": "2026-12-23",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001571391-26-000021_0",
+      "direction": "SELL",
+      "owner": "Clary Rebecca",
+      "role": "VP & Chief Financial Officer",
+      "value": 100862.21,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
