@@ -51505,6 +51505,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081337_0",
+      "direction": "SELL",
+      "owner": "Cohen Ariel M.",
+      "role": "Chairperson and CEO",
+      "value": 1467669.93,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "ALLT": [
@@ -69134,6 +69144,30 @@
       "value": 124548.44,
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CEVA": [
+    {
+      "id": "0001437749-26-040789_0",
+      "direction": "SELL",
+      "owner": "Panush Amir",
+      "role": "Chief Executive Officer",
+      "value": 105294.72,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "FCHL": [
+    {
+      "id": "0001493152-26-058540_0",
+      "direction": "BUY",
+      "owner": "Lee Joyce Jue Hui",
+      "role": "CEO & Director",
+      "value": 72800.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-17",
       "source": "SEC Form 4"
     }
   ]
