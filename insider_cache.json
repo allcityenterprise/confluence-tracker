@@ -17755,6 +17755,146 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_0",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 142225.06,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_1",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 212664.96,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_2",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 356276.91,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_3",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 1135079.52,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_4",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 634429.25,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_5",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 77301.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_6",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 815576.52,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_7",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 715342.53,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_8",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 823661.3,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001778564-26-000241_9",
+      "direction": "SELL",
+      "owner": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "value": 219970.8,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001921602-26-000016_0",
+      "direction": "SELL",
+      "owner": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 150942.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001921602-26-000016_1",
+      "direction": "SELL",
+      "owner": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 703600.32,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001921602-26-000016_2",
+      "direction": "SELL",
+      "owner": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 230178.0,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001921602-26-000016_3",
+      "direction": "SELL",
+      "owner": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "value": 459536.7,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "RMIX": [
@@ -55924,6 +56064,66 @@
       "value": 55578.0,
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_0",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 381535.48,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_1",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 82679.86,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_2",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 59680.61,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_4",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 129444.22,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_5",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 289484.61,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001079973-26-001662_6",
+      "direction": "SELL",
+      "owner": "Van Kirk Richard Lee Jr",
+      "role": "Chief Executive Officer",
+      "value": 134451.23,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
