@@ -18799,6 +18799,16 @@
       "date": "2026-11-23",
       "tx_date": "2026-11-20",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002032458-26-000036_0",
+      "direction": "SELL",
+      "owner": "Keough Kelli",
+      "role": "EVP, GBUL, SIPS",
+      "value": 128890.36,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
     }
   ],
   "HURN": [
@@ -69068,6 +69078,62 @@
       "value": 1479327.5,
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CDZI": [
+    {
+      "id": "0001854939-26-000002_0",
+      "direction": "SELL",
+      "owner": "Kennedy Susan P",
+      "role": "Chief Executive Officer",
+      "value": 102549.27,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CLDI": [
+    {
+      "id": "0001493152-26-058530_0",
+      "direction": "BUY",
+      "owner": "Schoeneck James A",
+      "role": "Director",
+      "value": 299999.55,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058528_0",
+      "direction": "BUY",
+      "owner": "Poma Eric E",
+      "role": "Chief Executive Officer",
+      "value": 150000.25,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058526_0",
+      "direction": "BUY",
+      "owner": "Leftwich Scott",
+      "role": "Director",
+      "value": 500000.2,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACHR": [
+    {
+      "id": "0001870608-26-000016_0",
+      "direction": "SELL",
+      "owner": "Lyon Benjamin",
+      "role": "President, Aircraft OEM",
+      "value": 124548.44,
+      "date": "2026-12-28",
+      "tx_date": "2026-12-22",
       "source": "SEC Form 4"
     }
   ]
