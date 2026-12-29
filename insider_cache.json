@@ -323,6 +323,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-513282_0",
+      "direction": "SELL",
+      "owner": "Russell Blake",
+      "role": "EVP, Operations",
+      "value": 286469.04,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "TISI": [
@@ -24628,6 +24638,16 @@
       "value": 345246.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-24",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001398344-26-022410_0",
+      "direction": "BUY",
+      "owner": "KAMFAR RAMIN",
+      "role": "Director",
+      "value": 872827.5,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
