@@ -7031,6 +7031,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141698_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 321025.62,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141698_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 416173.76,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "PTON": [
@@ -23939,6 +23959,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000195_1",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 62550.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001565687-26-000195_2",
+      "direction": "SELL",
+      "owner": "HALL JOHN T",
+      "role": "Chief Executive Officer",
+      "value": 63135.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "TWFG": [
@@ -25442,6 +25482,16 @@
       "value": 114800.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005461_0",
+      "direction": "SELL",
+      "owner": "DUCHENE TODD M",
+      "role": "See remarks",
+      "value": 114600.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -27953,6 +28003,66 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_4",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 123532.24,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_5",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 269642.34,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_6",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 996592.21,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_7",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 349178.79,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_8",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 88926.52,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000950142-26-003391_9",
+      "direction": "SELL",
+      "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "role": "10% Owner",
+      "value": 1683872.98,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "LTH": [
@@ -30159,6 +30269,16 @@
       "date": "2026-12-09",
       "tx_date": "2026-12-08",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001093557-26-000223_0",
+      "direction": "SELL",
+      "owner": "Stern Sadie",
+      "role": "EVP Chief People & Culture Off",
+      "value": 209355.3,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "ARTNA": [
@@ -31648,6 +31768,16 @@
       "value": 892040.0,
       "date": "2026-12-18",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001492959-26-000007_0",
+      "direction": "SELL",
+      "owner": "Donaghy Stephen",
+      "role": "CEO",
+      "value": 2236000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -37209,6 +37339,26 @@
       "date": "2026-12-01",
       "tx_date": "2026-11-30",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515290_0",
+      "direction": "SELL",
+      "owner": "KM&T Investment Holdings, LLC",
+      "role": "10% Owner",
+      "value": 472023.87,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515290_1",
+      "direction": "SELL",
+      "owner": "KM&T Investment Holdings, LLC",
+      "role": "10% Owner",
+      "value": 439657.06,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "ABEO": [
@@ -40547,6 +40697,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000055_1",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 948750.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001773914-26-000055_3",
+      "direction": "SELL",
+      "owner": "Silbermann Benjamin",
+      "role": "Director",
+      "value": 927309.37,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "NBIX": [
@@ -42152,6 +42322,36 @@
       "value": 266654.08,
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000081_1",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 815784.19,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000081_2",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 13845526.95,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000938071-26-000081_3",
+      "direction": "SELL",
+      "owner": "DUFFIELD DAVID A",
+      "role": "10% Owner",
+      "value": 3202738.11,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -47894,6 +48094,16 @@
       "value": 472039.0,
       "date": "2026-12-28",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081496_2",
+      "direction": "SELL",
+      "owner": "Gradl Christian",
+      "role": "SVP, GeoBlock Factory",
+      "value": 466468.8,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -56177,6 +56387,96 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515295_0",
+      "direction": "SELL",
+      "owner": "Bindley Capital Partners I, LLC",
+      "role": "10% Owner",
+      "value": 3854993.56,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515295_1",
+      "direction": "SELL",
+      "owner": "Bindley Capital Partners I, LLC",
+      "role": "10% Owner",
+      "value": 1224284.7,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515295_2",
+      "direction": "SELL",
+      "owner": "Bindley Capital Partners I, LLC",
+      "role": "10% Owner",
+      "value": 4948405.9,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515293_0",
+      "direction": "SELL",
+      "owner": "BINDLEY WILLIAM E",
+      "role": "Director",
+      "value": 3854993.56,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515293_1",
+      "direction": "SELL",
+      "owner": "BINDLEY WILLIAM E",
+      "role": "Director",
+      "value": 1224284.7,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515293_2",
+      "direction": "SELL",
+      "owner": "BINDLEY WILLIAM E",
+      "role": "Director",
+      "value": 4948405.9,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515292_0",
+      "direction": "SELL",
+      "owner": "Salentine Thomas J Jr",
+      "role": "Director",
+      "value": 3854993.56,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515292_1",
+      "direction": "SELL",
+      "owner": "Salentine Thomas J Jr",
+      "role": "Director",
+      "value": 1224284.7,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515292_2",
+      "direction": "SELL",
+      "owner": "Salentine Thomas J Jr",
+      "role": "Director",
+      "value": 4948405.9,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "PACB": [
@@ -56788,6 +57088,16 @@
       "value": 80132.86,
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515352_0",
+      "direction": "BUY",
+      "owner": "Xiao Wenjie",
+      "role": "Chief Executive Officer",
+      "value": 63567.49,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-24",
       "source": "SEC Form 4"
     }
   ],
@@ -63301,6 +63611,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001653881-26-000013_0",
+      "direction": "SELL",
+      "owner": "Goeltz II Robert C.",
+      "role": "Chief Financial Officer",
+      "value": 114911.55,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "DSP": [
@@ -69761,6 +70081,16 @@
       "date": "2026-12-30",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001119639-26-000007_0",
+      "direction": "SELL",
+      "owner": "Filho Jose Joao Abdalla",
+      "role": "Director",
+      "value": 4185000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "SBS": [
@@ -70580,6 +70910,88 @@
       "value": 402000.0,
       "date": "2026-12-30",
       "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "GSL": [
+    {
+      "id": "0001140361-26-049889_0",
+      "direction": "SELL",
+      "owner": "Lister Thomas Arthur",
+      "role": "Chief Executive Officer",
+      "value": 1058785.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VTS": [
+    {
+      "id": "0001400706-26-000013_0",
+      "direction": "BUY",
+      "owner": "Henderson James P",
+      "role": "Chief Financial Officer",
+      "value": 131700.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRTO": [
+    {
+      "id": "0002056554-26-000016_0",
+      "direction": "SELL",
+      "owner": "Komasinski Michael",
+      "role": "CEO",
+      "value": 325343.7,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SATL": [
+    {
+      "id": "0001545591-26-000012_0",
+      "direction": "SELL",
+      "owner": "Kennedy Kelly J.",
+      "role": "Director",
+      "value": 104800.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "VRNO": [
+    {
+      "id": "0001493152-26-058850_0",
+      "direction": "BUY",
+      "owner": "Archos George Peter",
+      "role": "CEO, President",
+      "value": 175000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058850_1",
+      "direction": "BUY",
+      "owner": "Archos George Peter",
+      "role": "CEO, President",
+      "value": 1110000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SFIX": [
+    {
+      "id": "0001628280-26-081493_0",
+      "direction": "SELL",
+      "owner": "Amoo-Gottfried Kofi Owusu",
+      "role": "Director",
+      "value": 118011.78,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ]
