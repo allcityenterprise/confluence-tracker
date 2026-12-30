@@ -29341,6 +29341,16 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-513794_0",
+      "direction": "SELL",
+      "owner": "Parvizi Josef",
+      "role": "Director",
+      "value": 766750.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "ADMA": [
@@ -70230,6 +70240,80 @@
       "value": 1014750.0,
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WULF": [
+    {
+      "id": "0001628280-26-081454_3",
+      "direction": "SELL",
+      "owner": "Prager Paul B.",
+      "role": "Chief Executive Officer",
+      "value": 5004250.0,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "XRPN": [
+    {
+      "id": "0001140361-26-049789_0",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 276335.95,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-049789_1",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 276335.95,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-049789_2",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 1089502.26,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-049789_3",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 1089502.26,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-049789_4",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 787639.11,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001140361-26-049789_5",
+      "direction": "BUY",
+      "owner": "SBI Holdings USA, Inc.",
+      "role": "10% Owner",
+      "value": 787639.11,
+      "date": "2026-12-29",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ]
