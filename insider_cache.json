@@ -43635,6 +43635,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001174947-26-001074_1",
+      "direction": "SELL",
+      "owner": "WOOL MICHAEL W",
+      "role": "Director",
+      "value": 64470.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "SECZ": [
@@ -69721,6 +69731,16 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001119639-26-000005_0",
+      "direction": "SELL",
+      "owner": "Filho Jose Joao Abdalla",
+      "role": "Director",
+      "value": 4120000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "SBS": [
@@ -70518,6 +70538,28 @@
       "value": 296606.8,
       "date": "2026-12-30",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MONIX": [
+    {
+      "id": "0001953760-26-000002_0",
+      "direction": "BUY",
+      "owner": "Meli Ali",
+      "role": "President and CEO",
+      "value": 55275.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001953760-26-000002_1",
+      "direction": "SELL",
+      "owner": "Meli Ali",
+      "role": "President and CEO",
+      "value": 402000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ]
