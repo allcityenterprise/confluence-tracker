@@ -54149,6 +54149,16 @@
       "date": "2026-12-10",
       "tx_date": "2026-12-09",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001493152-26-058699_1",
+      "direction": "SELL",
+      "owner": "Duggan Kerry C",
+      "role": "Director",
+      "value": 71165.69,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "CRESY": [
@@ -67883,6 +67893,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001972190-26-000004_0",
+      "direction": "SELL",
+      "owner": "Chouli Sharon",
+      "role": "Chief Operating Officer",
+      "value": 171800.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "UBCP": [
@@ -70358,6 +70378,18 @@
       "value": 5307600.0,
       "date": "2026-12-30",
       "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "COE": [
+    {
+      "id": "0002029760-26-000012_1",
+      "direction": "BUY",
+      "owner": "Huang Jack Jiajia",
+      "role": "Chief Executive Officer",
+      "value": 86200.2,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
   ]
