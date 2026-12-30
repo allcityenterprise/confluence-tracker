@@ -23547,6 +23547,16 @@
       "date": "2026-12-11",
       "tx_date": "2026-12-11",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0002011620-26-000008_1",
+      "direction": "BUY",
+      "owner": "Quint Digital Ltd",
+      "role": "10% Owner",
+      "value": 308859.94,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "DELL": [
@@ -70420,6 +70430,30 @@
       "owner": "Locke Simon Heidi",
       "role": "Director",
       "value": 66654.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SUI": [
+    {
+      "id": "0000912593-26-000296_0",
+      "direction": "SELL",
+      "owner": "SHIFFMAN GARY A",
+      "role": "Director",
+      "value": 637755.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "EFC": [
+    {
+      "id": "0001628280-26-081470_0",
+      "direction": "BUY",
+      "owner": "Penn Laurence",
+      "role": "CEO and President",
+      "value": 115973.0,
       "date": "2026-12-30",
       "tx_date": "2026-12-29",
       "source": "SEC Form 4"
