@@ -32781,6 +32781,16 @@
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001375800-26-000007_0",
+      "direction": "SELL",
+      "owner": "Chadwick Jonathan",
+      "role": "Director",
+      "value": 433347.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "BJRI": [
@@ -71270,6 +71280,28 @@
       "value": 99445.04,
       "date": "2026-12-30",
       "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "WTTR": [
+    {
+      "id": "0001539285-26-000015_0",
+      "direction": "SELL",
+      "owner": "Schmitz John",
+      "role": "President & CEO",
+      "value": 407354.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001539285-26-000015_1",
+      "direction": "SELL",
+      "owner": "Schmitz John",
+      "role": "President & CEO",
+      "value": 407388.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ]
