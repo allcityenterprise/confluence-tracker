@@ -68625,6 +68625,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185533-26-000021_0",
+      "direction": "SELL",
+      "owner": "GABELLI MARIO J",
+      "role": "Director",
+      "value": 58071.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001185533-26-000021_1",
+      "direction": "SELL",
+      "owner": "GABELLI MARIO J",
+      "role": "Director",
+      "value": 80959.2,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "GAIA": [
