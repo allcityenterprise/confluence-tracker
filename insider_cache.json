@@ -70412,5 +70412,17 @@
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
     }
+  ],
+  "TK": [
+    {
+      "id": "0000911971-26-000062_1",
+      "direction": "SELL",
+      "owner": "Locke Simon Heidi",
+      "role": "Director",
+      "value": 66654.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
   ]
 }
