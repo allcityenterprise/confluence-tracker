@@ -19185,6 +19185,56 @@
       "date": "2026-12-17",
       "tx_date": "2026-12-15",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515471_0",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 561613.74,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515471_1",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 3629779.15,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515471_2",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 15764084.63,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515471_5",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 15719379.45,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515471_6",
+      "direction": "SELL",
+      "owner": "Chesky Brian",
+      "role": "CEO and Chairman",
+      "value": 2160347.63,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "PCOR": [
@@ -27314,6 +27364,16 @@
       "value": 65664.0,
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001674236-26-000030_0",
+      "direction": "SELL",
+      "owner": "CAREY STEPHEN P.",
+      "role": "SVP & CFO",
+      "value": 223383.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -36836,6 +36896,16 @@
       "value": 503273.24,
       "date": "2026-12-01",
       "tx_date": "2026-11-27",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515422_0",
+      "direction": "SELL",
+      "owner": "Minaya Jose",
+      "role": "Senior Executive VP",
+      "value": 499782.62,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
   ],
@@ -71125,6 +71195,36 @@
       "date": "2026-12-30",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001604457-26-000011_0",
+      "direction": "SELL",
+      "owner": "Walker Neal",
+      "role": "CEO",
+      "value": 525816.82,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001604457-26-000011_1",
+      "direction": "SELL",
+      "owner": "Walker Neal",
+      "role": "CEO",
+      "value": 509871.62,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001604457-26-000011_2",
+      "direction": "SELL",
+      "owner": "Walker Neal",
+      "role": "CEO",
+      "value": 497556.05,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "SDHY": [
@@ -71158,6 +71258,18 @@
       "value": 148705.35,
       "date": "2026-12-30",
       "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ISD": [
+    {
+      "id": "0001601702-26-000002_0",
+      "direction": "BUY",
+      "owner": "Cignarella Robert",
+      "role": "10% Owner",
+      "value": 99445.04,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ]
