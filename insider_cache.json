@@ -43939,6 +43939,16 @@
       "date": "2026-12-03",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001434653-26-000010_0",
+      "direction": "BUY",
+      "owner": "Garcia Rodriguez Roberto",
+      "role": "Director",
+      "value": 79574.4,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "AMLX": [
