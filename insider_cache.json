@@ -2269,6 +2269,26 @@
       "date": "2026-11-25",
       "tx_date": "2026-11-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001532809-26-000010_0",
+      "direction": "SELL",
+      "owner": "Agrawal Neeraj",
+      "role": "Director",
+      "value": 8807028.34,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001532809-26-000010_1",
+      "direction": "SELL",
+      "owner": "Agrawal Neeraj",
+      "role": "Director",
+      "value": 5387825.7,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "DTI": [
@@ -5275,6 +5295,66 @@
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000065_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 712809.88,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000065_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 149628.29,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000065_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 829275.09,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000050_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 437576.76,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000050_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 221228.1,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000050_2",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 312239.9,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -7554,6 +7634,16 @@
       "value": 192639.1,
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000577_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 77745.26,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -26416,6 +26506,16 @@
       "value": 101444.19,
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001204816-26-000078_0",
+      "direction": "SELL",
+      "owner": "BIDZOS D JAMES",
+      "role": "Exec. Chairman, Pres, & CEO",
+      "value": 343370.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -60755,6 +60855,26 @@
       "date": "2026-12-29",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001496862-26-000024_0",
+      "direction": "SELL",
+      "owner": "Ponder L Barbee IV",
+      "role": "General Counsel",
+      "value": 100862.21,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001496862-26-000024_3",
+      "direction": "SELL",
+      "owner": "Ponder L Barbee IV",
+      "role": "General Counsel",
+      "value": 127576.89,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "SWK": [
@@ -70990,6 +71110,52 @@
       "owner": "Amoo-Gottfried Kofi Owusu",
       "role": "Director",
       "value": 118011.78,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "ACRS": [
+    {
+      "id": "0001957554-26-000015_0",
+      "direction": "SELL",
+      "owner": "Balthaser Kevin",
+      "role": "Chief Financial Officer",
+      "value": 370569.92,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
+  ],
+  "SDHY": [
+    {
+      "id": "0001601702-26-000001_0",
+      "direction": "BUY",
+      "owner": "Cignarella Robert",
+      "role": "10% Owner",
+      "value": 668331.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "NCMI": [
+    {
+      "id": "0001193125-26-515366_1",
+      "direction": "SELL",
+      "owner": "Ng Ronnie Y.",
+      "role": "Chief Financial Officer",
+      "value": 56577.65,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-515364_1",
+      "direction": "SELL",
+      "owner": "Lesinski Thomas F.",
+      "role": "Chief Executive Officer",
+      "value": 148705.35,
       "date": "2026-12-30",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
