@@ -18701,6 +18701,16 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001213900-26-134196_0",
+      "direction": "SELL",
+      "owner": "Schott George P.",
+      "role": "10% Owner",
+      "value": 20000000.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
     }
   ],
   "PRE": [
