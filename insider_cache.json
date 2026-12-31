@@ -39587,6 +39587,16 @@
       "date": "2026-12-01",
       "tx_date": "2026-12-01",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001885246-26-000012_0",
+      "direction": "SELL",
+      "owner": "Jammet Nicolas",
+      "role": "Chief Concept Officer",
+      "value": 521872.0,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "BLKB": [
