@@ -5551,6 +5551,26 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516437_0",
+      "direction": "SELL",
+      "owner": "OHAYER MATTHEW",
+      "role": "10% Owner",
+      "value": 195841.5,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516437_1",
+      "direction": "SELL",
+      "owner": "OHAYER MATTHEW",
+      "role": "10% Owner",
+      "value": 223432.5,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "KNOP": [
@@ -30530,6 +30550,26 @@
       "value": 169149.53,
       "date": "2026-12-23",
       "tx_date": "2026-12-21",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000097_0",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 259359.19,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001373604-26-000097_2",
+      "direction": "BUY",
+      "owner": "Leonard Braden Michael",
+      "role": "10% Owner",
+      "value": 271278.75,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
       "source": "SEC Form 4"
     }
   ],
@@ -71910,6 +71950,42 @@
       "value": 514460.0,
       "date": "2026-12-31",
       "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MTZ": [
+    {
+      "id": "0000015615-26-000154_0",
+      "direction": "SELL",
+      "owner": "Love Timothy Michael",
+      "role": "CAO",
+      "value": 188756.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
+  ],
+  "CRVO": [
+    {
+      "id": "0001437749-26-040983_1",
+      "direction": "BUY",
+      "owner": "Gregoire Sylvie",
+      "role": "Director",
+      "value": 116768.07,
+      "date": "2026-12-31",
+      "tx_date": "2026-11-18",
+      "source": "SEC Form 4"
+    }
+  ],
+  "MPU": [
+    {
+      "id": "0001213900-26-134633_0",
+      "direction": "BUY",
+      "owner": "Demir Yaman",
+      "role": "Director",
+      "value": 114950.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
       "source": "SEC Form 4"
     }
   ]
