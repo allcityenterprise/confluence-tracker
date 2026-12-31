@@ -66643,6 +66643,16 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000919574-26-008665_0",
+      "direction": "BUY",
+      "owner": "GordonMD Global Investments LP",
+      "role": "10% Owner",
+      "value": 199205.5,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "FMFG": [
