@@ -7215,6 +7215,26 @@
       "date": "2026-12-23",
       "tx_date": "2026-12-22",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141976_0",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 208830.16,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001104659-26-141976_1",
+      "direction": "BUY",
+      "owner": "OLIVER ERIC L",
+      "role": "10% Owner",
+      "value": 138976.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "TDUP": [
@@ -50335,6 +50355,46 @@
       "date": "2026-12-04",
       "tx_date": "2026-12-02",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000946581-26-000116_0",
+      "direction": "SELL",
+      "owner": "GORDON WILLIAM B",
+      "role": "Director",
+      "value": 400869.12,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000946581-26-000116_1",
+      "direction": "SELL",
+      "owner": "GORDON WILLIAM B",
+      "role": "Director",
+      "value": 560717.52,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000946581-26-000116_2",
+      "direction": "SELL",
+      "owner": "GORDON WILLIAM B",
+      "role": "Director",
+      "value": 860178.54,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000946581-26-000116_3",
+      "direction": "SELL",
+      "owner": "GORDON WILLIAM B",
+      "role": "Director",
+      "value": 261248.56,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "LFST": [
@@ -57135,6 +57195,16 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-23",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516376_0",
+      "direction": "SELL",
+      "owner": "Hamamatsu Shigeyuki",
+      "role": "SVP & Chief Financial Officer",
+      "value": 309853.25,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
     }
   ],
   "W": [
@@ -58646,6 +58716,16 @@
       "value": 83086.79,
       "date": "2026-12-11",
       "tx_date": "2026-12-10",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0002009110-26-000017_0",
+      "direction": "SELL",
+      "owner": "Puccio Richard C Jr",
+      "role": "Chief Financial Officer",
+      "value": 535215.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
@@ -69347,6 +69427,36 @@
       "date": "2026-12-22",
       "tx_date": "2026-12-21",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000186_0",
+      "direction": "SELL",
+      "owner": "GIAMATTEO JOHN JOSEPH",
+      "role": "CEO & President, Secure Comm.",
+      "value": 1309000.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000185_0",
+      "direction": "SELL",
+      "owner": "Foote Tim",
+      "role": "Chief Financial Officer",
+      "value": 292400.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001070235-26-000184_0",
+      "direction": "SELL",
+      "owner": "Kurtz Philip S.",
+      "role": "CLO & Corp. Secretary",
+      "value": 289400.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "TATT": [
@@ -70390,6 +70500,36 @@
       "value": 1153500.0,
       "date": "2026-12-23",
       "tx_date": "2026-12-23",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001354116-26-000007_0",
+      "direction": "SELL",
+      "owner": "Wright MaryAnn",
+      "role": "Director",
+      "value": 1597920.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001354116-26-000007_1",
+      "direction": "SELL",
+      "owner": "Wright MaryAnn",
+      "role": "Director",
+      "value": 1164765.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001354116-26-000007_2",
+      "direction": "SELL",
+      "owner": "Wright MaryAnn",
+      "role": "Director",
+      "value": 1153500.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
