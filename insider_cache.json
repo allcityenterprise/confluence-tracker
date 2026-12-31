@@ -71668,5 +71668,17 @@
       "tx_date": "2026-12-30",
       "source": "SEC Form 4"
     }
+  ],
+  "FTH": [
+    {
+      "id": "0001193125-26-515680_0",
+      "direction": "SELL",
+      "owner": "Khosla Ventures VI, L.P.",
+      "role": "10% Owner",
+      "value": 1207147.36,
+      "date": "2026-12-30",
+      "tx_date": "2026-12-28",
+      "source": "SEC Form 4"
+    }
   ]
 }
