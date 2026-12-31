@@ -71700,5 +71700,17 @@
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
     }
+  ],
+  "MCD": [
+    {
+      "id": "0001962944-26-000011_0",
+      "direction": "SELL",
+      "owner": "Flatley Edith Morgan",
+      "role": "EVP - Global CMO",
+      "value": 514460.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    }
   ]
 }
