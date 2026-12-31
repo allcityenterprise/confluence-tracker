@@ -5375,6 +5375,116 @@
       "date": "2026-12-30",
       "tx_date": "2026-12-29",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000052_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 51250.0,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000052_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 914188.56,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000067_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 862195.31,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000067_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 642052.46,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000067_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 198728.6,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000051_0",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 352366.33,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666121-26-000051_1",
+      "direction": "SELL",
+      "owner": "Farquhar Scott",
+      "role": "Director",
+      "value": 635462.61,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000066_0",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 365363.88,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000066_1",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 736092.1,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000066_2",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 207608.96,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001666120-26-000066_3",
+      "direction": "BUY",
+      "owner": "Cannon-Brookes Michael",
+      "role": "CEO, Co-Founder",
+      "value": 415901.33,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "EXTR": [
@@ -7704,6 +7814,16 @@
       "value": 77745.26,
       "date": "2026-12-30",
       "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001510281-26-000580_0",
+      "direction": "BUY",
+      "owner": "Saba Capital Management, L.P.",
+      "role": "10% Owner",
+      "value": 186919.08,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
       "source": "SEC Form 4"
     }
   ],
@@ -44081,6 +44201,46 @@
       "date": "2026-12-28",
       "tx_date": "2026-12-28",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005465_0",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 7406954.62,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005465_1",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 5570051.2,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005465_2",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 10988485.2,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0000905148-26-005465_3",
+      "direction": "SELL",
+      "owner": "ISQ Global Fund II GP LLC",
+      "role": "10% Owner",
+      "value": 113099.14,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-31",
+      "source": "SEC Form 4"
     }
   ],
   "DRS": [
@@ -60520,6 +60680,176 @@
       "value": 521048.32,
       "date": "2026-12-22",
       "tx_date": "2026-12-18",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_3",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 451995.18,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_4",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 357727.97,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_5",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 1401980.07,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_6",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 1079948.83,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_7",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 1087605.66,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_8",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 251202.98,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_9",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 559224.84,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516481_10",
+      "direction": "SELL",
+      "owner": "GOLDSMITH MARK A",
+      "role": "President and CEO",
+      "value": 127124.97,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_1",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 1655507.4,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_2",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 1067076.77,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_3",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 1342870.98,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_4",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 1249762.17,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_5",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 640244.16,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_6",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 196796.05,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_7",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 486370.06,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_8",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 72649.17,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001193125-26-516480_9",
+      "direction": "SELL",
+      "owner": "Sandler Alan B.",
+      "role": "Chief Development Officer",
+      "value": 109045.98,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
       "source": "SEC Form 4"
     }
   ],
