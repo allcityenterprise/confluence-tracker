@@ -68753,6 +68753,36 @@
       "date": "2026-12-29",
       "tx_date": "2026-12-24",
       "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081563_0",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 365324.5,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081563_1",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 264685.35,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-29",
+      "source": "SEC Form 4"
+    },
+    {
+      "id": "0001628280-26-081563_2",
+      "direction": "SELL",
+      "owner": "BERMAN STEVEN L",
+      "role": "Director",
+      "value": 373718.19,
+      "date": "2026-12-31",
+      "tx_date": "2026-12-30",
+      "source": "SEC Form 4"
     }
   ],
   "FBLG": [
